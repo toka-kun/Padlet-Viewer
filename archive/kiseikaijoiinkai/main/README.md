@@ -1,4 +1,4 @@
-最終取得: 2026/11/27 12:16:14
+最終取得: 2026/11/29 07:57:54
 
 # 規制解除解除委員会
 
@@ -7,7 +7,7 @@
 - **Builder:** とるっぷい (TORI_TORI2)
 - **Posts:** 20
 - **Created At:** Apr 12, 2026 10:30am
-- **Updated At:** Nov 27, 2026 01:25am
+- **Updated At:** Nov 28, 2026 10:17pm
 
 ## 受付
 
@@ -64,7 +64,7 @@
 (投稿を確認したら即BAN&読者)
 
 #### Reactions
-- **Emojis:** ❤️ (5)
+- **Emojis:** ❤️ (5) 👍 (1)
 
 #### Additional Information
 - **Created At:** Mar 25, 2026 11:38am
