@@ -1,13 +1,13 @@
-最終取得: 2026/11/29 12:45:51
+最終取得: 2026/11/29 19:16:51
 
 # 学タブ規制回避共有掲示板
 
 ## Summary
 - **Link:** https://padlet.com/20174373/padlet-1tycqnl33538fc6f
 - **Builder:** メロン (20174373)
-- **Posts:** 1513
+- **Posts:** 1515
 - **Created At:** Oct 22, 2025 08:22am
-- **Updated At:** Nov 29, 2026 03:04am
+- **Updated At:** Nov 29, 2026 09:09am
 
 ### 1. Post 1
 **Author:** ばなな (20190011_28)
@@ -16,7 +16,7 @@
 
 [https://padlet.com/20190011\_28/padlet-exm79tqycw02ik04](https://padlet.com/20190011_28/padlet-exm79tqycw02ik04)
 
-#### Comments (50)
+#### Comments (51)
 - **I-FILTERに苦しまれし者** (Jul 12, 2026 10:49am): まじか
 - **ぱぴこ** (Jul 15, 2026 01:47am): り
 - **芽吹** (Jul 16, 2026 12:05am): ｄ
@@ -67,6 +67,7 @@
 - **フエフキ** (Oct 29, 2026 10:24pm): わお
 - **森岡晄** (Nov 04, 2026 01:08am): みんな触らせて
 - **ナギコ** (Nov 06, 2026 04:42am): https://petezah.nana.inbucort.com
+- **psレモン** (Nov 29, 2026 04:20am): https://padlet.com/s26686_1/2-s025wn1m1fxrco3im82t入って
 
 #### Additional Information
 - **Post color:** White
@@ -27816,7 +27817,7 @@ YouTube見せてください
 
 なう2026、7時半夜11月18日
 
-#### Comments (542)
+#### Comments (544)
 - **春巻き** (Nov 18, 2026 10:32am): やるぞ
 - **ツキヨコ** (Nov 18, 2026 10:42am): いいよ
 - **ツキヨコ** (Nov 18, 2026 11:43am): うい？
@@ -28359,6 +28360,8 @@ YouTube見せてください
 - **マガド様** (Nov 28, 2026 11:48am): にしこおでGoogleの画面投稿したからにしこもできたら見せて
 - **マガド様** (Nov 28, 2026 11:49am): できたら投稿してやからな
 - **マガド様** (Nov 28, 2026 11:49am): できたらでいいで
+- **にしこ** (Nov 29, 2026 04:38am): どうやって投稿すんの
+- **マガド様** (Nov 29, 2026 09:09am): まずGoogleのホーム画面をスクリーンショットして、その写真をコピーして、貼る。
 
 #### Additional Information
 - **Post color:** Green
@@ -29606,7 +29609,7 @@ yes
 
 月横宗教
 
-#### Comments (102)
+#### Comments (107)
 - **マガド様** (Nov 24, 2026 09:03am): オッケーやって行くか
 - **マガド様** (Nov 24, 2026 09:03am): [Attachment](https://padlet.com/20174373/padlet-1tycqnl33538fc6f/wish/j40PQD7w3wGVavXB) 
 - **春巻き** (Nov 24, 2026 09:03am): うん直人明日にしこと一緒にやろ俺飯食う
@@ -29709,6 +29712,11 @@ yes
 - **マガド様** (Nov 28, 2026 10:12pm): ？？？？？？？？
 - **春巻** (Nov 29, 2026 02:02am): ？？？？
 - **マガド様** (Nov 29, 2026 02:56am): イェイ
+- **にしこ** (Nov 29, 2026 04:40am): 今日遊べる？マガドと春巻
+- **にしこ** (Nov 29, 2026 04:41am): マガドはもし遊べたらボール持って来て
+- **にしこ** (Nov 29, 2026 04:41am): 集合はちびっこに14:30
+- **にしこ** (Nov 29, 2026 04:41am): 遊べたら
+- **マガド様** (Nov 29, 2026 05:25am): ごめん俺今日用事あって遊べへんごめん
 
 #### Additional Information
 - **Post color:** Blue
@@ -30845,5 +30853,29 @@ iPadでjamf っていうフィルターがかかっているのですが、最�
 - **Post color:** White
 - **Created At:** Nov 29, 2026 03:02am
 - **Updated At:** Nov 29, 2026 03:02am
+
+---
+
+### 1514. Post 1514
+**Author:** 匿名
+
+ユーチューブを見る方法教えてください「しあtube以外でお願いします」
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Nov 29, 2026 06:30am
+- **Updated At:** Nov 29, 2026 06:30am
+
+---
+
+### 1515. Post 1515
+**Author:** ソライロ
+
+あ
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Nov 29, 2026 07:17am
+- **Updated At:** Nov 29, 2026 07:17am
 
 ---
