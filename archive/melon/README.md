@@ -1,13 +1,13 @@
-最終取得: 2026/11/29 11:23:19
+最終取得: 2026/11/29 12:45:51
 
 # 学タブ規制回避共有掲示板
 
 ## Summary
 - **Link:** https://padlet.com/20174373/padlet-1tycqnl33538fc6f
 - **Builder:** メロン (20174373)
-- **Posts:** 1510
+- **Posts:** 1513
 - **Created At:** Oct 22, 2025 08:22am
-- **Updated At:** Nov 29, 2026 02:02am
+- **Updated At:** Nov 29, 2026 03:04am
 
 ### 1. Post 1
 **Author:** ばなな (20190011_28)
@@ -29606,7 +29606,7 @@ yes
 
 月横宗教
 
-#### Comments (101)
+#### Comments (102)
 - **マガド様** (Nov 24, 2026 09:03am): オッケーやって行くか
 - **マガド様** (Nov 24, 2026 09:03am): [Attachment](https://padlet.com/20174373/padlet-1tycqnl33538fc6f/wish/j40PQD7w3wGVavXB) 
 - **春巻き** (Nov 24, 2026 09:03am): うん直人明日にしこと一緒にやろ俺飯食う
@@ -29708,6 +29708,7 @@ yes
 - **春巻** (Nov 28, 2026 02:00pm): 運命よそこをどけ俺がとうる
 - **マガド様** (Nov 28, 2026 10:12pm): ？？？？？？？？
 - **春巻** (Nov 29, 2026 02:02am): ？？？？
+- **マガド様** (Nov 29, 2026 02:56am): イェイ
 
 #### Additional Information
 - **Post color:** Blue
@@ -29895,9 +29896,10 @@ yes
 
 スプラをやってる人いない？雑談がしたいんだが(ボカロも来てくれると嬉しいまだ詳しくないけど)
 
-#### Comments (2)
+#### Comments (3)
 - **やっほ〜(((o(*ﾟ▽ﾟ*)o)))** (Nov 24, 2026 01:23pm): [Attachment](https://youtube.com/watch?pdlt=1&v=GrWTHGLTQsA) 動画軽く載せときます
 - **ミニ四駆大好きマン** (Nov 26, 2026 10:30pm): スプラやってます
+- **やっほ〜(((o(*ﾟ▽ﾟ*)o)))** (Nov 29, 2026 03:05am): 好きです(？)
 
 #### Additional Information
 - **Post color:** White
@@ -29911,7 +29913,7 @@ yes
 
 イラスト見せて(みんなが描いたの)
 
-#### Comments (11)
+#### Comments (12)
 - **やっほ〜(((o(*ﾟ▽ﾟ*)o)))** (Nov 24, 2026 01:47pm): みんなが載せてくれたら主の下手なイラスト見せるわ  
 - **^^** (Nov 24, 2026 11:38pm): [Attachment](https://padlet.com/20174373/padlet-1tycqnl33538fc6f/wish/dMA1W8KpVLLjZ4OV) ちゃちゃっと描いた落書き
 - **カケルビ** (Nov 25, 2026 02:08am): [Attachment](https://padlet.com/20174373/padlet-1tycqnl33538fc6f/wish/dMA1W8KpVLLjZ4OV) ヒヨコ書いたよ
@@ -29923,6 +29925,7 @@ yes
 - **水無月** (Nov 28, 2026 06:45am): [Attachment](https://padlet.com/20174373/padlet-1tycqnl33538fc6f/wish/dMA1W8KpVLLjZ4OV) まだ未完成だけど
 - **やっほ〜(((o(*ﾟ▽ﾟ*)o)))** (Nov 28, 2026 09:55am): うめぇぇぇ
 - **とくめー** (Nov 28, 2026 08:32pm): [Attachment](https://padlet.com/20174373/padlet-1tycqnl33538fc6f/wish/dMA1W8KpVLLjZ4OV) ラフだがのせるぜ(？)
+- **やっほ〜(((o(*ﾟ▽ﾟ*)o)))** (Nov 29, 2026 03:04am): 天才しかいないのか？
 
 #### Additional Information
 - **Post color:** White
@@ -30797,9 +30800,50 @@ Switch民いない？フレなりたいYouTubeはやってないよ
 
 ねむい！！！！(？)
 
+#### Comments (1)
+- **やっほ〜(((o(*ﾟ▽ﾟ*)o)))** (Nov 29, 2026 02:56am): 寝ていいんだよ!知らないけど
+
 #### Additional Information
 - **Post color:** Green
 - **Created At:** Nov 28, 2026 08:39pm
 - **Updated At:** Nov 28, 2026 08:39pm
+
+---
+
+### 1511. Post 1511
+**Author:** ハヤ
+
+iPadでjamf っていうフィルターがかかっているのですが、最近スクリーンタイムをいじり再起動することでYouTubeや普通ならブロックされるゲームサイトに入れることがあるらしいのですが、どうやってやるか詳しく知っている人がいれば教えて欲しいです。
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Nov 29, 2026 02:37am
+- **Updated At:** Nov 29, 2026 02:37am
+
+---
+
+### 1512. Post 1512
+**Author:** やっほ〜(((o(*ﾟ▽ﾟ*)o))) (w21618)
+
+[https://padlet.com/w21618/switch-s025wkmi3xtidzu7fa0h](https://padlet.com/w21618/switch-s025wkmi3xtidzu7fa0h)
+
+来てくださいお願いしますSwitch民、雑談したい人、特のルールは存在しません荒らしたらどうなるかは、、ね？誰でもいいからきてね暇だかあら
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Nov 29, 2026 02:55am
+- **Updated At:** Nov 29, 2026 02:55am
+
+---
+
+### 1513. Post 1513
+**Author:** やっほ〜(((o(*ﾟ▽ﾟ*)o))) (w21618)
+
+暇ー〜〜〜
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Nov 29, 2026 03:02am
+- **Updated At:** Nov 29, 2026 03:02am
 
 ---

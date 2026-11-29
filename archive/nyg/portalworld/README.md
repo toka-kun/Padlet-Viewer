@@ -1,4 +1,4 @@
-最終取得: 2026/11/29 11:23:19
+最終取得: 2026/11/29 12:45:51
 
 # Padletポータルワールド
 
@@ -159,7 +159,7 @@
 ---
 
 ### 4. 反教育委員会
-**Author:** 𝓝𝓪𝓰𝓪𝓷𝓮𝓰𝓲＿ねぎっち🟩🧅🅢🅛🅘🅜🅔＿＃makunami族14代目　＃𝓜𝓫𝓪𝓹𝓹𝓮́の1番弟子　＃初代つばさ教　＃くろつきの弟子19番目　＃ネギネギファミリー5代目 (manasusieru)
+**Author:** 𝓝𝓪𝓰𝓪𝓷𝓮𝓰𝓲＿ねぎっち🟩🧅＿＃makunami族14代目　＃𝓜𝓫𝓪𝓹𝓹𝓮́の1番弟子　＃初代つばさ教　＃くろつきの弟子19番目　＃ネギネギファミリー5代目 (manasusieru)
 
 プロキシいっぱい☺️
 
@@ -817,7 +817,7 @@ youtubeサイトやプロキシチャットサイトGoogleで作った系のサ�
 ---
 
 ### 31. クッキークリッカーの場所
-**Author:** CB　鮭のハラミなんだよね (zina176)
+**Author:** CB　白ネコの雌キツネなんだよね (remiria)
 
 クッキークリッカーしてる人は来てねー
 
@@ -3930,7 +3930,7 @@ a
 ### 1. Post 1
 **Author:** ᏁγᎶ » Tøka_Kuŋ_ (Toka_Kun_)
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/7fe65f50e8d99dc4fcbb26cd145f7593/68747470733a2f2f73746f726167652e676f6f676c65617069732e636f6d2f7061646c65742d75706c6f6164732d757363312f323330393239393132312f66613739346235323131653832353837313039623864316263363163326532392f5f5f5f5f5f5f5f5f315f2e706e673f457870697265733d3137.png?Expires=1796523822&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=S41lO3c5hz9vVQ5RY6HZRmwwMJTrF2HTy%2FdZmXWC6yab%2FmampznxzKmKhU9WFeuJMLzuf2WqYFGrcWbWaNKYxRzv4YQdepkEkkA4jv3vIuYJ%2FTL6%2FDUTwK8bnlqLyp3twVI4UugZSQsbW5e6tiVD7dUg%2F7qtCvY2yB7QQJDem7jMmd%2B1MFLB3vegNc6HIdKgvjbVu19niA%2BuRyDFlv%2Bb10YojNhIwGQtZ17TIVgCnmSylfPnISxsNRDpqEzeaO%2B8ln%2B8mbvD8tnT4crVVhp9UOw3HdZGWviDbIwNtU094M2P7l1RWPbRZkZQPBgAgYz4ic63u9m2p6bC2ElFauoUSw%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2F7fe65f50e8d99dc4fcbb26cd145f7593%2F68747470733a2f2f73746f726167652e676f6f676c65617069732e636f6d2f7061646c65742d75706c6f6164732d757363312f323330393239393132312f66613739346235323131653832353837313039623864316263363163326532392f5f5f5f5f5f5f5f5f315f2e706e673f457870697265733d3137.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/7fe65f50e8d99dc4fcbb26cd145f7593/68747470733a2f2f73746f726167652e676f6f676c65617069732e636f6d2f7061646c65742d75706c6f6164732d757363312f323330393239393132312f66613739346235323131653832353837313039623864316263363163326532392f5f5f5f5f5f5f5f5f315f2e706e673f457870697265733d3137.png?Expires=1796528792&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=BoSLfqLOKi%2Fl1tj7SopEf6vNMIy9t9uT4BvTZ%2BvZ31RYErE9EwbzL3ZN6Vf72Rsy6ZJOclqxwNLbDNzpo4lcHqwxCBtGX36o6iv%2FofecFrR4hNVuIAoGbcYr8Bnib2oGvxJ7Qnj8fwgiIbRtMGfc9AFdcOw0W93iAyUpESD0pAvBDZq%2Fiy83kPRukzvDLNRw18nNhPUBrZtwUUQz3qZ5JyNeISuJVha6pKaKNqQNslaEhQESCIobbqJSdZb4%2FocW2RYr1vQJLNFcJ6HTfTYeOiFLp0Ewf9khs4pNK7%2FhsI%2F2xuZ0Uv0Uax49a2dvmDdjTcN3lG%2BTgEKnqsUtIJHaQw%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2F7fe65f50e8d99dc4fcbb26cd145f7593%2F68747470733a2f2f73746f726167652e676f6f676c65617069732e636f6d2f7061646c65742d75706c6f6164732d757363312f323330393239393132312f66613739346235323131653832353837313039623864316263363163326532392f5f5f5f5f5f5f5f5f315f2e706e673f457870697265733d3137.png)
 
 #### Reactions
 - **Emojis:** ❤️ (4)
