@@ -1,4 +1,4 @@
-import sys, json, re, os, time, csv, io, urllib.request
+import sys, json, re, os, time, csv, io, urllib.request, urllib.parse
 from datetime import datetime, timedelta, timezone
 
 # グローバル変数
@@ -90,11 +90,11 @@ def convert_iso_time(iso_str):
     return dt.astimezone(timezone(timedelta(hours=9))).strftime("%Y/%m/%d %H:%M:%S")
 
 
-def fetch_markdown(url):
+def fetch_markdown(url, timeout=60):
     req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})
     try:
-        # timeout=None でタイムアウトを無効化（無期限待機）
-        with urllib.request.urlopen(req, timeout=None) as res:
+        # 大規模ボード(2000投稿〜)の生成にも耐えつつ無期限ハングを防ぐため timeout=60
+        with urllib.request.urlopen(req, timeout=timeout) as res:
             return res.read().decode('utf-8'), None
     except Exception as e:
         return None, str(e)
@@ -153,27 +153,30 @@ def fetch_wall_info(hashid):
     return None
 
 
-def count_posts(hashid, max_pages=60):
-    """投稿数をAPIで数える（1ページ100件 / 331投稿で 4ページ・約3秒）"""
+def count_posts(hashid, max_pages=120):
+    """投稿数をAPIで数える（markdown.md が取れなかったときのフォールバック専用）"""
     if not POSTS_MODE:
         return None
     cur = ""
     n = 0
+    fetched_any = False
     for _ in range(max_pages):
-        js, err = fetch_text(f"https://padlet.com/api/10/wishes?wall_hashid={hashid}&page_start={cur}")
+        q = f"&page_start={urllib.parse.quote(cur)}" if cur else ""
+        js, err = fetch_text(f"https://padlet.com/api/10/wishes?wall_hashid={hashid}{q}")
         if not js:
             break
         try:
             d = json.loads(js)
         except Exception:
             break
+        fetched_any = True
         n += len(d.get("data", []))
         nxt = (d.get("meta") or {}).get("next")
         if not nxt:
             break
         cur = nxt
-        time.sleep(0.15)
-    return n or None
+        time.sleep(0.2)
+    return n if fetched_any else None
 
 
 def fetch_analytics(board_id, cache):
@@ -255,18 +258,15 @@ def update_csv(csv_path, ts_str, row):
     return len(out)
 
 
-def parse_md_info(md_path):
-    """mdから読む（APIが使えないときのフォールバック専用）"""
+def parse_md_text(raw_content, fetched=""):
+    """markdown.md の文字列からボード情報（特に Summary の Posts 数）を抽出する"""
     empty = {"title": "", "desc": "", "link": "", "builder": "",
-             "posts": 0, "created": "", "updated": "", "fetched": ""}
-    if not os.path.exists(md_path):
+             "posts": None, "created": "", "updated": "", "fetched": fetched}
+    if not raw_content:
         return empty
-    with open(md_path, 'r', encoding='utf-8') as f:
-        saved_lines = [line.strip() for line in f.read().split('\n')]
-    fetched = saved_lines[0].replace("最終取得: ", "").strip() if saved_lines and saved_lines[0].startswith("最終取得: ") else ""
-    content_lines = saved_lines[2:] if len(saved_lines) > 2 else []
+    content_lines = [line.strip() for line in raw_content.split('\n')]
     title = content_lines[0][2:] if content_lines and content_lines[0].startswith('# ') else ""
-    desc, link, builder, posts, created, updated = "", "", "", "0", "", ""
+    desc, link, builder, posts, created, updated = "", "", "", None, "", ""
     for line in content_lines[1:10]:
         if line == "": continue
         if line.startswith('## '): break
@@ -288,26 +288,48 @@ def parse_md_info(md_path):
         m = re.search(r'\*\*(?:Builder|所有者):\*\*\s*(.*)', line)
         if m: builder = m.group(1)
         m = re.search(r'\*\*(?:Posts|投稿):\*\*\s*(.*)', line)
-        if m: posts = m.group(1)
+        if m:
+            try:
+                posts = int(m.group(1).strip().replace(',', ''))
+            except ValueError:
+                posts = None
         m = re.search(r'\*\*(?:Created At|作成日)(?:\s*[\(（]UTC[\)）])?:\*\*\s*(.*)', line)
         if m: created = convert_time(m.group(1))
         m = re.search(r'\*\*(?:Updated At|更新日)(?:\s*[\(（]UTC[\)）])?:\*\*\s*(.*)', line)
         if m: updated = convert_time(m.group(1))
-    try:
-        posts = int(posts)
-    except ValueError:
-        pass
     return {"title": title, "desc": desc, "link": link, "builder": builder,
-            "posts": posts, "created": created, "updated": updated, "fetched": fetched}
+            "posts": posts if POSTS_MODE else None,
+            "created": created, "updated": updated, "fetched": fetched}
 
 
-def build_meta(board_id, md_path):
+def parse_md_info(md_path):
+    """保存済み README.md から読む（APIや通信が使えないときのフォールバック用）"""
+    empty = {"title": "", "desc": "", "link": "", "builder": "",
+             "posts": 0, "created": "", "updated": "", "fetched": ""}
+    if not os.path.exists(md_path):
+        return empty
+    with open(md_path, 'r', encoding='utf-8') as f:
+        saved_lines = f.read().split('\n')
+    fetched = saved_lines[0].replace("最終取得: ", "").strip() if saved_lines and saved_lines[0].startswith("最終取得: ") else ""
+    raw_content = '\n'.join(saved_lines[2:]) if len(saved_lines) > 2 else ""
+    parsed = parse_md_text(raw_content, fetched=fetched)
+    if parsed["posts"] is None:
+        parsed["posts"] = 0
+    return parsed
+
+
+def build_meta(board_id, md_path, fresh_md=None):
     """ボード情報を組み立てる。**API (/api/9/walls/{hashid}) を優先**し、
     失敗したときだけ md にフォールバックする。
-    記録するのは title/desc/link/builder/posts/created/updated の7項目だけ
-    （mdと同じ項目を、形式の安定したAPIから取るのが目的）。"""
-    md = parse_md_info(md_path)                     # フォールバック用
+    投稿数 (posts) は、今回取得できた markdown.md の Summary に含まれていれば
+    そのまま採用し（/api/10/wishes の連続呼び出しをゼロにする）、
+    markdown.md が取れなかった場合のみ count_posts(hashid) にフォールバックする。"""
+    md = parse_md_info(md_path)                     # 保存済みREADME.md（フォールバック用）
     md["source"] = "md"                             # こっちを使ったら md と分かるように
+    fresh_posts = None
+    if fresh_md:
+        fresh_posts = parse_md_text(fresh_md).get("posts")
+
     hashid = resolve_ids(board_id)[0]
 
     if not hashid:
@@ -328,12 +350,19 @@ def build_meta(board_id, md_path):
     else:
         builder = bname or md["builder"]
 
+    if not POSTS_MODE:
+        posts = None
+    elif fresh_posts is not None:
+        posts = fresh_posts                  # 取得済み markdown.md の Summary から採用（追加API 0回）
+    else:
+        posts = count_posts(hashid)          # markdown.md 取得失敗時のみ API でカウント
+
     meta = {
         "title": a.get("title") or a.get("name") or md["title"],
         "desc": a.get("description") or md["desc"],
         "link": links.get("show") or md["link"] or build_fallback_url(board_id),
         "builder": builder,
-        "posts": count_posts(hashid),        # 属性に無いのでAPIで数える（POSTS=0 で省略）
+        "posts": posts,
         "created": convert_iso_time(a.get("created_at")),
         "updated": convert_iso_time(a.get("updated_at")),
         "fetched": md["fetched"] or now_jst,
@@ -403,8 +432,8 @@ def process_padlet(board_id, name, is_info, ana_cache):
             else:
                 print(f"🔄 更新完了(info除外): {md_path} ({now_jst})")
 
-    # 3. ボード情報の取得（API優先／失敗時のみmdへフォールバック）
-    meta, hashid = build_meta(board_id, md_path)
+    # 3. ボード情報の取得（API優先・投稿数は取得済みmd優先／失敗時のみフォールバック）
+    meta, hashid = build_meta(board_id, md_path, fresh_md=content if valid_fetch else None)
 
     # 4. 統計値の取得とCSV保存（is_info に関係なく必ず実行）
     ana = fetch_analytics(board_id, ana_cache)
@@ -414,11 +443,12 @@ def process_padlet(board_id, name, is_info, ana_cache):
                                 now_jst_dt.strftime("%Y"),
                                 now_jst_dt.strftime("%m") + ".csv")
         ts_str = now_jst_dt.strftime("%Y-%m-%d %H:%M:%S")
+        posts_val = meta.get("posts")
         n = update_csv(csv_path, ts_str, {
             "pageviews": ana.get("pageviews"),
             "visitors": ana.get("visitors"),
             "engagementTimeMin": ana.get("engagementTimeMin"),
-            "posts": meta.get("posts") or "",
+            "posts": "" if posts_val is None else posts_val,
             "title": meta.get("title", ""),
         })
         tag = "" if is_info else "(info除外)"
