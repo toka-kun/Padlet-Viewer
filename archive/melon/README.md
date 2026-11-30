@@ -1,13 +1,13 @@
-最終取得: 2026/11/30 19:04:56
+最終取得: 2026/11/30 19:35:35
 
 # 学タブ規制回避共有掲示板
 
 ## Summary
 - **Link:** https://padlet.com/20174373/padlet-1tycqnl33538fc6f
 - **Builder:** メロン (20174373)
-- **Posts:** 1544
+- **Posts:** 1545
 - **Created At:** Oct 22, 2025 08:22am
-- **Updated At:** Nov 30, 2026 10:00am
+- **Updated At:** Nov 30, 2026 10:16am
 
 ### 1. Post 1
 **Author:** ばなな (20190011_28)
@@ -30921,8 +30921,9 @@ iPadでjamf っていうフィルターがかかっているのですが、最�
 
 ユーチューブを見る方法教えてください「しあtube以外でお願いします」
 
-#### Comments (1)
+#### Comments (2)
 - **青葉　こと　#らら教 信者** (Nov 29, 2026 02:37pm): https://awakest.net/youtube-video-downloader/はい❤️
+- **ホワイトタイガー** (Nov 30, 2026 10:16am): 無理でしたでもありがとうございます
 
 #### Additional Information
 - **Post color:** White
@@ -31273,5 +31274,17 @@ w
 - **Post color:** White
 - **Created At:** Nov 30, 2026 08:46am
 - **Updated At:** Nov 30, 2026 08:46am
+
+---
+
+### 1545. Post 1545
+**Author:** ホシノオト
+
+✴️
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Nov 30, 2026 10:14am
+- **Updated At:** Nov 30, 2026 10:14am
 
 ---

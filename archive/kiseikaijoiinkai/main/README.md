@@ -1,4 +1,4 @@
-最終取得: 2026/11/30 19:04:56
+最終取得: 2026/11/30 19:35:35
 
 # 規制解除解除委員会
 
@@ -7,7 +7,7 @@
 - **Builder:** とるっぷい (TORI_TORI2)
 - **Posts:** 20
 - **Created At:** Apr 12, 2026 10:30am
-- **Updated At:** Nov 30, 2026 05:54am
+- **Updated At:** Nov 30, 2026 10:29am
 
 ## 受付
 
@@ -159,8 +159,9 @@
 
 s2000941@g.ueis.ed.jp
 
-#### Comments (1)
+#### Comments (2)
 - **復活** (Nov 07, 2026 11:40pm): この部屋はまだ生きている
+- **ダマスンスン** (Nov 30, 2026 10:29am): この部屋俺は死んでた
 
 #### Additional Information
 - **Created At:** Jun 19, 2026 12:04am
