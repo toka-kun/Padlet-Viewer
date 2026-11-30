@@ -1,4 +1,4 @@
-最終取得: 2026/11/30 19:35:35
+最終取得: 2026/12/01 08:29:46
 
 # 規制解除解除委員会
 
@@ -7,7 +7,7 @@
 - **Builder:** とるっぷい (TORI_TORI2)
 - **Posts:** 20
 - **Created At:** Apr 12, 2026 10:30am
-- **Updated At:** Nov 30, 2026 10:29am
+- **Updated At:** Nov 30, 2026 10:34pm
 
 ## 受付
 
@@ -16,7 +16,7 @@
 
 [Attachment 1](https://padlet.com/HONDA_Believer/padlet-5db70e80bto7rnxl)
 
-#### Comments (16)
+#### Comments (17)
 - **ゲーム教えて** (May 15, 2026 02:58am): 学タブでできるゲーム教えてください
 - **ｈ** (May 18, 2026 02:17am): 2048風ゲームとかテトリス風ゲームとか結構できるのはあるよ
 - **久保寺航希** (May 22, 2026 05:55am): リンクも欲しいです
@@ -33,6 +33,7 @@
 - **土肥竜馬** (Nov 17, 2026 04:57am): ブロック解除したいですやり方教えてください
 - **中居正広はイケメン。#鳥肉(ｸﾙｲﾄﾞﾘ)大好き#最近体がいたい人😭#勉強してください** (Nov 27, 2026 01:24am): https://unpkg.com/classroomduck@1.0.29/index.html#/class/gun-spin
 - **中居正広はイケメン。#鳥肉(ｸﾙｲﾄﾞﾘ)大好き#最近体がいたい人😭#勉強してください** (Nov 27, 2026 01:25am): https://sites.google.com/classroom.center/view-1/
+- **soya_508** (Nov 30, 2026 12:36pm): YouTubeが見たいです 
 
 #### Additional Information
 - **Created At:** Apr 12, 2026 10:39am
@@ -507,13 +508,14 @@ https[://utopia.iei---trumpet-0006.dinprima.ro/](https://utopia.iei---trumpet-00
 
 [Attachment 1](https://app.apponfly.com/trial)
 
-#### Comments (6)
+#### Comments (7)
 - **中居正広はイケメン。#鳥肉(ｸﾙｲﾄﾞﾘ)大好き#最近体がいたい人😭#勉強してください** (Aug 23, 2026 01:36pm): ナイス
 - **ホタル** (Sep 07, 2026 03:38am): 2026/09/0712:37使えんくなった確認プロキシ情報によりブロック
 - **けけ** (Oct 02, 2026 02:56am): 最悪
 - **根釧台地(元いときち)** (Oct 02, 2026 10:19pm): めんご地域学校によってはブロックされるかも
 - **takagi** (Nov 11, 2026 01:20am): できないセキュリティ回避ってでる
 - **あ** (Nov 12, 2026 06:27am): あ
+- **ブルーレットお掃除場** (Nov 30, 2026 10:34pm): 風呂
 
 #### Additional Information
 - **Created At:** Aug 22, 2026 08:15am
