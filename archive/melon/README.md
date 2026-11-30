@@ -1,13 +1,13 @@
-最終取得: 2026/11/30 03:51:51
+最終取得: 2026/11/30 10:02:22
 
 # 学タブ規制回避共有掲示板
 
 ## Summary
 - **Link:** https://padlet.com/20174373/padlet-1tycqnl33538fc6f
 - **Builder:** メロン (20174373)
-- **Posts:** 1519
+- **Posts:** 1523
 - **Created At:** Oct 22, 2025 08:22am
-- **Updated At:** Nov 29, 2026 02:39pm
+- **Updated At:** Nov 30, 2026 12:51am
 
 ### 1. Post 1
 **Author:** ばなな (20190011_28)
@@ -6106,13 +6106,15 @@ YouTube見る方法知りませんか？誰か教えてくださいよ～～～�
 
 67676767676767676767676767676767676767676767677676767676767676767676767676767676767676767676767676767676767676767676767
 
-#### Comments (6)
+#### Comments (8)
 - **朔　　#白狼ボス** (Jul 10, 2026 12:39am): はぁ、、、(呆れ)
 - **ニイヌマサクト** (Jul 11, 2026 09:43am): 呆れってｗこんな掲示板いる時点で周りから呆れられてるよ君ｗ
 - **I-FILTERに苦しめられし者** (Jul 12, 2026 01:38am): お前も呆れられてること自覚しようね
 - **カトウコウシロウ** (Jul 12, 2026 10:43am): 悲しいこと言ってる
 - **青葉　こと　#らら教 信者** (Jul 25, 2026 10:06am): なんかどんまい笑
 - **もやし** (Sep 08, 2026 07:47am): シックスセ〜ブン〜
+- **ハレマチ** (Nov 29, 2026 11:19pm): [Attachment](https://padlet.com/20174373/padlet-1tycqnl33538fc6f/wish/LNV1Q7rqPgKJamq3) 
+- **ハレマチ** (Nov 29, 2026 11:19pm): [Attachment](https://padlet.com/20174373/padlet-1tycqnl33538fc6f/wish/LNV1Q7rqPgKJamq3) 
 
 #### Additional Information
 - **Post color:** White
@@ -30957,5 +30959,53 @@ iPadでjamf っていうフィルターがかかっているのですが、最�
 - **Post color:** White
 - **Created At:** Nov 29, 2026 02:38pm
 - **Updated At:** Nov 29, 2026 02:38pm
+
+---
+
+### 1520. Post 1520
+**Author:** 暇人
+
+iフィルター制限厳しすぎ
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Nov 29, 2026 11:23pm
+- **Updated At:** Nov 29, 2026 11:23pm
+
+---
+
+### 1521. Post 1521
+**Author:** フワカゼ
+
+う
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Nov 30, 2026 12:39am
+- **Updated At:** Nov 30, 2026 12:40am
+
+---
+
+### 1522. Post 1522
+**Author:** フワカゼ
+
+い
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Nov 30, 2026 12:40am
+- **Updated At:** Nov 30, 2026 12:40am
+
+---
+
+### 1523. Post 1523
+**Author:** かおる
+
+w
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Nov 30, 2026 12:51am
+- **Updated At:** Nov 30, 2026 12:51am
 
 ---
