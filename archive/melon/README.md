@@ -1,13 +1,13 @@
-最終取得: 2026/12/01 12:13:09
+最終取得: 2026/12/01 21:02:24
 
 # 学タブ規制回避共有掲示板
 
 ## Summary
 - **Link:** https://padlet.com/20174373/padlet-1tycqnl33538fc6f
 - **Builder:** メロン (20174373)
-- **Posts:** 1556
+- **Posts:** 1560
 - **Created At:** Oct 22, 2025 08:22am
-- **Updated At:** Dec 01, 2026 02:33am
+- **Updated At:** Dec 01, 2026 11:38am
 
 ### 1. Post 1
 **Author:** ばなな (20190011_28)
@@ -16444,7 +16444,7 @@ k
 ---
 
 ### 609. Post 609
-**Author:** 宇郷奏多　(^○^) (14113716)
+**Author:** 宇郷奏多　💔 (14113716)
 
 [https://padlet.com/padlets/s023misqfyvoxl8sv36h](https://padlet.com/padlets/s023misqfyvoxl8sv36h)
 
@@ -17541,7 +17541,7 @@ YouTubeみかた教えてください
 ---
 
 ### 674. Post 674
-**Author:** 宇郷奏多　(^○^) (14113716)
+**Author:** 宇郷奏多　💔 (14113716)
 
 ロブロ好きの人入って❤️
 
@@ -18079,7 +18079,7 @@ fdymader
 ---
 
 ### 709. Post 709
-**Author:** 宇郷奏多　(^○^) (14113716)
+**Author:** 宇郷奏多　💔 (14113716)
 
 学校のタブレットのブロック解除法教えて下さい。
 
@@ -18095,8 +18095,8 @@ fdymader
 - **アメヒカリ** (Nov 06, 2026 08:21am): 教えてもいいよ
 - **アメヒカリ** (Nov 06, 2026 08:23am): ブロック解除教えて欲しい人ーーー
 - **ティティティーン** (Nov 09, 2026 05:34am): 絶対嘘で草
-- **宇郷奏多　(^○^)** (Nov 09, 2026 07:47am): そゆこと言わないで！
-- **宇郷奏多　(^○^)** (Nov 09, 2026 07:47am): 教えて下さい！
+- **宇郷奏多　💔** (Nov 09, 2026 07:47am): そゆこと言わないで！
+- **宇郷奏多　💔** (Nov 09, 2026 07:47am): 教えて下さい！
 - **ミズモ** (Nov 11, 2026 10:11am): いいですよ
 - **ミズモ** (Nov 11, 2026 10:12am): 僕わからんやった
 - **アメヒカリ** (Nov 11, 2026 10:16am): お兄ちゃん読んでくる
@@ -18112,7 +18112,7 @@ fdymader
 ---
 
 ### 710. Post 710
-**Author:** 宇郷奏多　(^○^) (14113716)
+**Author:** 宇郷奏多　💔 (14113716)
 
 こんにちは
 
@@ -18216,7 +18216,7 @@ fdymader
 ---
 
 ### 717. Post 717
-**Author:** 宇郷奏多　(^○^) (14113716)
+**Author:** 宇郷奏多　💔 (14113716)
 
 Hello
 
@@ -18425,7 +18425,7 @@ Hello
 ---
 
 ### 731. Post 731
-**Author:** 宇郷奏多　(^○^) (14113716)
+**Author:** 宇郷奏多　💔 (14113716)
 
 学校のiPadでのロブロのやり方教えて下さい。
 
@@ -24799,7 +24799,7 @@ YouTubeが見たい
 ---
 
 ### 1137. Post 1137
-**Author:** 宇郷奏多　(^○^) (14113716)
+**Author:** 宇郷奏多　💔 (14113716)
 
 h
 
@@ -27865,7 +27865,7 @@ YouTube見せてください
 
 なう2026、7時半夜11月18日
 
-#### Comments (547)
+#### Comments (554)
 - **春巻き** (Nov 18, 2026 10:32am): やるぞ
 - **ツキヨコ** (Nov 18, 2026 10:42am): いいよ
 - **ツキヨコ** (Nov 18, 2026 11:43am): うい？
@@ -28413,6 +28413,13 @@ YouTube見せてください
 - **にしこ** (Nov 30, 2026 09:15am): [Attachment](https://padlet.com/20174373/padlet-1tycqnl33538fc6f/wish/goElQy5P6gemQ3yY) 
 - **マガド様** (Nov 30, 2026 12:11pm): やりますねえスギ
 - **いぬ大好きマン** (Dec 01, 2026 01:19am): 俺熱38度
+- **にしこ** (Dec 01, 2026 03:15am): 元気なったら来いよ
+- **にしこ** (Dec 01, 2026 03:16am): パソコン全員没収なったでー俺は隠すけどな
+- **にしこ** (Dec 01, 2026 03:18am): [Attachment](https://padlet.com/20174373/padlet-1tycqnl33538fc6f/wish/goElQy5P6gemQ3yY) ファイト！
+- **にしこ** (Dec 01, 2026 03:19am): インフル？
+- **マガド様** (Dec 01, 2026 03:22am): 泰介大丈夫？元気になったらきてな！
+- **にしこ** (Dec 01, 2026 03:23am): 俺12月7日休むは
+- **いぬ大好きマン** (Dec 01, 2026 09:20am): インフルA型やから今週は学校いけへん
 
 #### Additional Information
 - **Post color:** Green
@@ -31334,6 +31341,9 @@ w
 
 よろしくお願いします♪
 
+#### Comments (1)
+- **やっほ〜(((o(*ﾟ▽ﾟ*)o)))** (Dec 01, 2026 11:38am): このリンクタップしてお願い
+
 #### Additional Information
 - **Post color:** White
 - **Created At:** Nov 30, 2026 12:01pm
@@ -31437,5 +31447,56 @@ r
 - **Post color:** White
 - **Created At:** Dec 01, 2026 01:54am
 - **Updated At:** Dec 01, 2026 01:54am
+
+---
+
+### 1557. Post 1557
+**Author:** ノハナ
+
+ゲーム教えてあげる
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 01, 2026 05:30am
+- **Updated At:** Dec 01, 2026 05:30am
+
+---
+
+### 1558. Post 1558
+**Author:** ツキノハ
+
+Youtube
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 01, 2026 05:52am
+- **Updated At:** Dec 01, 2026 05:52am
+
+---
+
+### 1559. Post 1559
+**Author:** ハナニジ
+
+ナルト
+
+#### Comments (1)
+- **ハナニジ** (Dec 01, 2026 07:14am): https://share.google/vtS5etTaLuSwUQPFj
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 01, 2026 07:14am
+- **Updated At:** Dec 01, 2026 07:14am
+
+---
+
+### 1560. Post 1560
+**Author:** かおる
+
+こんー
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 01, 2026 08:06am
+- **Updated At:** Dec 01, 2026 08:06am
 
 ---

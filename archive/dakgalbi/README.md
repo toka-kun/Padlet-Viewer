@@ -1,4 +1,4 @@
-最終取得: 2026/12/01 12:13:09
+最終取得: 2026/12/01 21:02:24
 
 # ゲームサイト共有場
 
@@ -9,7 +9,7 @@
 - **Builder:** タッカルビ (092017038)
 - **Posts:** 1
 - **Created At:** Jul 10, 2025 05:07am
-- **Updated At:** Dec 01, 2026 03:13am
+- **Updated At:** Dec 01, 2026 10:57am
 
 ## ゲームサイト
 
@@ -18,7 +18,7 @@
 
 適当に貼ってってクレメンス
 
-#### Comments (4217)
+#### Comments (4284)
 - **タッカルビ** (Jul 11, 2025 05:34am): ↓プリーズ
 - **メロン** (Sep 10, 2025 07:59am): https://www.dailytoolz.com/cubes-2048/#google_vignette
 - **メロン** (Sep 10, 2025 08:06am): https://momo-edu.konami.net/rb/
@@ -4236,9 +4236,76 @@
 - **しそゲームズ** (Dec 01, 2026 03:12am): このさいとともだちもしってるから
 - **しそゲームズ** (Dec 01, 2026 03:13am): とりやえずおねがい
 - **うんこ** (Dec 01, 2026 03:13am): わかった
+- **うんこ** (Dec 01, 2026 03:16am): お昼ご飯食べて来る
+- **しそゲームズ** (Dec 01, 2026 03:16am): おれも
+- **しそゲームズ** (Dec 01, 2026 03:17am): 今日の給食何
+- **うんこ** (Dec 01, 2026 03:17am): みかんとパン
+- **うんこ** (Dec 01, 2026 03:17am): 何があるの
+- **しそゲームズ** (Dec 01, 2026 03:24am): みかんてゼリー？
+- **しそゲームズ** (Dec 01, 2026 03:24am): みかんゼリー？
+- **しそゲームズ** (Dec 01, 2026 03:25am): 俺みかんゼリーある
+- **kingureo** (Dec 01, 2026 03:25am): [Attachment](https://padlet.com/092017038/padlet-wmnd3onvlmt8azdm/wish/lkDVaK17XKBGZPp9) やりますんすぎ
+- **しそゲームズ** (Dec 01, 2026 03:25am): あときんぴらごぼうのしろばあじょんみたいなのある
+- **kingureo** (Dec 01, 2026 03:26am): こんにちはしそゲームズさん私はあなたのことをしっています
+- **しそゲームズ** (Dec 01, 2026 03:26am): うんここいつ俺の友達
+- **kingureo** (Dec 01, 2026 03:26am): 名前を呼ばないでください本名で
+- **しそゲームズ** (Dec 01, 2026 03:27am): おけ
+- **kingureo** (Dec 01, 2026 03:28am): 今日のご葉の美味しかったですねwwww
+- **kingureo** (Dec 01, 2026 03:28am): [Attachment](https://padlet.com/092017038/padlet-wmnd3onvlmt8azdm/wish/lkDVaK17XKBGZPp9) 
+- **しそゲームズ** (Dec 01, 2026 03:29am): 　やめろwww
+- **kingureo** (Dec 01, 2026 03:33am): [Attachment](https://padlet.com/092017038/padlet-wmnd3onvlmt8azdm/wish/lkDVaK17XKBGZPp9) 
+- **しそゲームズ** (Dec 01, 2026 03:33am): www
+- **kingureo** (Dec 01, 2026 03:33am): [Attachment](https://padlet.com/092017038/padlet-wmnd3onvlmt8azdm/wish/lkDVaK17XKBGZPp9) 誰かコメントをしてください
+- **kingureo** (Dec 01, 2026 03:34am): [Attachment](https://padlet.com/092017038/padlet-wmnd3onvlmt8azdm/wish/lkDVaK17XKBGZPp9) 
+- **kingureo** (Dec 01, 2026 03:34am): [Attachment](https://padlet.com/092017038/padlet-wmnd3onvlmt8azdm/wish/lkDVaK17XKBGZPp9) 
+- **kingureo** (Dec 01, 2026 03:35am): しそゲームズさんこんにちは
+- **kingureo** (Dec 01, 2026 03:36am): アイコン変わったけど同じですよ
+- **kingureo** (Dec 01, 2026 03:39am): お外に遊びに行ってきます。😆
+- **うんこ** (Dec 01, 2026 03:39am): やっぱ教えない
+- **kingureo** (Dec 01, 2026 03:39am): what何が
+- **kingureo** (Dec 01, 2026 03:39am): [Attachment](https://padlet.com/092017038/padlet-wmnd3onvlmt8azdm/wish/lkDVaK17XKBGZPp9) 
+- **kingureo** (Dec 01, 2026 03:39am): これ上げるよ
+- **うんこ** (Dec 01, 2026 03:40am): ごめん
+- **kingureo** (Dec 01, 2026 03:40am): なにがマジでしそゲームズ参与で来るよ
+- **しそゲームズ** (Dec 01, 2026 03:40am): なんで
+- **kingureo** (Dec 01, 2026 03:40am): お外に遊びに行ってきます😆
+- **kingureo** (Dec 01, 2026 03:40am): 😆
+- **kingureo** (Dec 01, 2026 03:41am): 😆
+- **kingureo** (Dec 01, 2026 03:41am): 😆
+- **kingureo** (Dec 01, 2026 03:41am): 😆
+- **kingureo** (Dec 01, 2026 03:41am): 😆
+- **kingureo** (Dec 01, 2026 03:41am): 😆
+- **しそゲームズ** (Dec 01, 2026 03:42am): もう教えるのがない？
+- **うんこ** (Dec 01, 2026 04:18am): うん
+- **kingureo** (Dec 01, 2026 04:36am): 僕はまだあるよ
+- **kingureo** (Dec 01, 2026 04:36am): 僕はまだあるよ
+- **kingureo** (Dec 01, 2026 04:36am): 😆
+- **kingureo** (Dec 01, 2026 04:36am): 😆
+- **kingureo** (Dec 01, 2026 04:36am): 😆
+- **kingureo** (Dec 01, 2026 04:36am): 😆
+- **kingureo** (Dec 01, 2026 04:37am): 😆😆
+- **kingureo** (Dec 01, 2026 04:37am): 😆
+- **kingureo** (Dec 01, 2026 04:37am): 😆
+- **kingureo** (Dec 01, 2026 04:37am): 😆
+- **ノハナ** (Dec 01, 2026 05:27am): ゲーム教え上げる
+- **ノハナ** (Dec 01, 2026 05:27am): ゲーム教え上げる
+- **ノハナ** (Dec 01, 2026 05:27am): ゲーム教え上げる
+- **ノハナ** (Dec 01, 2026 05:27am): ゲーム教え上げる
+- **ノハナ** (Dec 01, 2026 05:27am): ゲーム教え上げる
+- **ノハナ** (Dec 01, 2026 05:27am): ゲーム教え上げる
+- **ノハナ** (Dec 01, 2026 05:27am): ゲーム教え上げる
+- **ノハナ** (Dec 01, 2026 05:27am): ゲーム教え上げる
+- **ノハナ** (Dec 01, 2026 05:27am): ゲーム教え上げる
+- **ノハナ** (Dec 01, 2026 05:27am): ゲーム教え上げる
+- **まだ初心者** (Dec 01, 2026 05:57am): こんにちはまだ初心者ですこれからペタグーていう名前で行きます
+- **まだ初心者** (Dec 01, 2026 05:58am): スズナさんとあ．．．間違えたうんこさん
+- **まだ初心者** (Dec 01, 2026 05:58am): しそゲームズとkingureoさんとノハナさんも
+- **ツユミズ** (Dec 01, 2026 06:14am): 　
+- **スズナ** (Dec 01, 2026 08:43am): スズナでいいよ
+- **スズナ** (Dec 01, 2026 10:09am): https://scratch.mit.edu/users/tonkatu111
 
 #### Reactions
-- **Emojis:** 🔞 (92) 👎 (69) 🤝 (37) 👙 (36) 👍 (27) ❤️ (25) 👨❤👨 (20) 🥰 (18) 😆 (16) 🐐 (15) 👈 (15) 🎉 (14) 🎿 (12) 🫥 (12) 🥵 (12) 👆 (10) 🤪 (7) 🥶 (7) 😍 (7) 🫂 (6) 😉 (5) 🤗 (1)
+- **Emojis:** 🔞 (93) 👎 (70) 🤝 (37) 👙 (36) 👍 (27) ❤️ (25) 👨❤👨 (20) 🥰 (18) 😆 (16) 🐐 (15) 👈 (15) 🎉 (14) 🎿 (12) 🫥 (12) 🥵 (12) 👆 (10) 🤪 (7) 🥶 (7) 😍 (7) 🫂 (6) 😉 (5) 🤗 (1)
 
 #### Additional Information
 - **Created At:** Jul 11, 2025 05:34am

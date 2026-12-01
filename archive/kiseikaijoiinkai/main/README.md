@@ -1,10 +1,10 @@
-最終取得: 2026/12/01 12:13:09
+最終取得: 2026/12/01 21:02:24
 
 # 規制解除解除委員会
 
 ## Summary
 - **Link:** https://padlet.com/TORI_TORI2/padlet-g07iihoi22rh2q7l
-- **Builder:** とるっぷい (TORI_TORI2)
+- **Builder:** とるっぷい#超新世代 (TORI_TORI2)
 - **Posts:** 20
 - **Created At:** Apr 12, 2026 10:30am
 - **Updated At:** Dec 01, 2026 01:06am
@@ -12,7 +12,7 @@
 ## 受付
 
 ### 1. 受付部屋
-**Author:** とるっぷい (TORI_TORI2)
+**Author:** とるっぷい#超新世代 (TORI_TORI2)
 
 [Attachment 1](https://padlet.com/HONDA_Believer/padlet-5db70e80bto7rnxl)
 
@@ -44,7 +44,7 @@
 ## るーる
 
 ### 1. 〜ルール〜
-**Author:** とるっぷい (TORI_TORI2)
+**Author:** とるっぷい#超新世代 (TORI_TORI2)
 
 ・ライターになりたいなら僕のことをフォローしてください。
 
@@ -76,7 +76,7 @@
 ## 説明
 
 ### 1. 説明(部屋を消した理由)
-**Author:** とるっぷい (TORI_TORI2)
+**Author:** とるっぷい#超新世代 (TORI_TORI2)
 
 くっそ重いファイルを興味本位で前部屋に送ったら開けなくなった…。
 
@@ -107,7 +107,7 @@
 ## 連絡
 
 ### 1. 現在しあtubeがサーバダウンしています。
-**Author:** とるっぷい (TORI_TORI2)
+**Author:** とるっぷい#超新世代 (TORI_TORI2)
 
 #### Comments (8)
 - **さかな** (Apr 30, 2026 02:03am): 開けるようになったらゆってください
@@ -129,7 +129,7 @@
 ---
 
 ### 2. 元々ライターだった人も受付をお願いします。
-**Author:** とるっぷい (TORI_TORI2)
+**Author:** とるっぷい#超新世代 (TORI_TORI2)
 
 #### Comments (3)
 - **カワミ** (Jul 22, 2026 06:53am): うんち
@@ -182,7 +182,7 @@ s2000941@g.ueis.ed.jp
 [Attachment 1](https://edu-tube.netlify.app/)
 
 #### Comments (4)
-- **とるっぷい** (Oct 11, 2026 08:59am): よき
+- **とるっぷい#超新世代** (Oct 11, 2026 08:59am): よき
 - **クモノス** (Oct 13, 2026 03:23am): できない
 - **りな** (Oct 18, 2026 02:41am): できなくね？
 - **たかしま けんいちさん** (Nov 22, 2026 12:06pm): ブロックになる、改善よろ
@@ -196,7 +196,7 @@ s2000941@g.ueis.ed.jp
 ## わかめ
 
 ### 1. わかめtube
-**Author:** とるっぷい (TORI_TORI2)
+**Author:** とるっぷい#超新世代 (TORI_TORI2)
 
 〈引用元〉
 
@@ -260,7 +260,7 @@ s2000941@g.ueis.ed.jp
 ## チョコtube
 
 ### 1. チョコtube
-**Author:** とるっぷい (TORI_TORI2)
+**Author:** とるっぷい#超新世代 (TORI_TORI2)
 
 〈引用元〉
 
@@ -291,7 +291,7 @@ s2000941@g.ueis.ed.jp
 ## しあtube
 
 ### 1. しあtune
-**Author:** とるっぷい (TORI_TORI2)
+**Author:** とるっぷい#超新世代 (TORI_TORI2)
 
 〈引用元〉
 
@@ -321,7 +321,7 @@ s2000941@g.ueis.ed.jp
 ## MIN-Tube-Pro
 
 ### 1. Min-tube-pro
-**Author:** とるっぷい (TORI_TORI2)
+**Author:** とるっぷい#超新世代 (TORI_TORI2)
 
 (引用元)
 
@@ -354,7 +354,7 @@ s2000941@g.ueis.ed.jp
 ## プロキシ
 
 ### 1. プロキシ
-**Author:** とるっぷい (TORI_TORI2)
+**Author:** とるっぷい#超新世代 (TORI_TORI2)
 
 〈引用元〉
 
@@ -431,7 +431,7 @@ https[://utopia.iei---trumpet-0006.dinprima.ro/](https://utopia.iei---trumpet-00
 ## 宣伝
 
 ### 1. 江戸広場
-**Author:** とるっぷい (TORI_TORI2)
+**Author:** とるっぷい#超新世代 (TORI_TORI2)
 
 [Attachment 1](https://padlet.com/edodesu/padlet-m2mmlqn2oow93w4l)
 
@@ -449,12 +449,12 @@ https[://utopia.iei---trumpet-0006.dinprima.ro/](https://utopia.iei---trumpet-00
 ---
 
 ### 2. Post 2
-**Author:** とるっぷい (TORI_TORI2)
+**Author:** とるっぷい#超新世代 (TORI_TORI2)
 
 [Attachment 1](http://momon-ga.me/)
 
 #### Comments (2)
-- **とるっぷい** (Aug 30, 2026 08:11am): これ残しといて
+- **とるっぷい#超新世代** (Aug 30, 2026 08:11am): これ残しといて
 - **根釧台地(元いときち)** (Oct 02, 2026 10:20pm): 違法サイトやんwww
 
 #### Additional Information
@@ -464,7 +464,7 @@ https[://utopia.iei---trumpet-0006.dinprima.ro/](https://utopia.iei---trumpet-00
 ---
 
 ### 3. Post 3
-**Author:** とるっぷい (TORI_TORI2)
+**Author:** とるっぷい#超新世代 (TORI_TORI2)
 
 [Attachment 1](https://momon-ga.me/fanzine/mo2638984/)
 
@@ -475,7 +475,7 @@ https[://utopia.iei---trumpet-0006.dinprima.ro/](https://utopia.iei---trumpet-00
 ---
 
 ### 4. Post 4
-**Author:** とるっぷい (TORI_TORI2)
+**Author:** とるっぷい#超新世代 (TORI_TORI2)
 
 [Attachment 1](https://mangakoma.com/home)
 

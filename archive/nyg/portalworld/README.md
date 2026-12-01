@@ -1,4 +1,4 @@
-最終取得: 2026/12/01 12:13:09
+最終取得: 2026/12/01 21:02:24
 
 # Padletポータルワールド
 
@@ -9,7 +9,7 @@
 - **Builder:** ᏁγᎶ » Tøka_Kuŋ_ (Toka_Kun_)
 - **Posts:** 161
 - **Created At:** Aug 31, 2025 08:58am
-- **Updated At:** Dec 01, 2026 03:13am
+- **Updated At:** Dec 01, 2026 07:56am
 
 ## 部屋はこの下のセクションに投稿されます。
 
@@ -159,7 +159,7 @@
 ---
 
 ### 4. 反教育委員会
-**Author:** 𝓝𝓪𝓰𝓪𝓷𝓮𝓰𝓲＿ねぎっち🟩🧅＿＃𝓜𝓫𝓪𝓹𝓹𝓮́の1番弟子　＃くろつきの弟子19番目　＃ネギネギファミリー5代目 (manasusieru)
+**Author:** 𝓝𝓪𝓰𝓪𝓷𝓮𝓰𝓲＿ねぎっち🟩 (manasusieru)
 
 プロキシいっぱい☺️
 
@@ -387,7 +387,7 @@
 ---
 
 ### 13. 第810回帝國議会　プロキシの宝庫
-**Author:** パドレットユーザー@iフィルター破壊協会 (ifiruta0hakaikyoukai)
+**Author:** 削除済みユーザー
 
 ・楽しい楽しい雑談部屋
 
@@ -1025,7 +1025,7 @@ ISGCで使えるプロキシをまとめてます。
 ---
 
 ### 40. iフィルター破壊協会
-**Author:** パドレットユーザー@iフィルター破壊協会 (ifiruta0hakaikyoukai)
+**Author:** 削除済みユーザー
 
 プロキシ募集中〜〜〜
 
@@ -3898,7 +3898,7 @@ a
 ### 1. Post 1
 **Author:** ᏁγᎶ » Tøka_Kuŋ_ (Toka_Kun_)
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/7fe65f50e8d99dc4fcbb26cd145f7593/68747470733a2f2f73746f726167652e676f6f676c65617069732e636f6d2f7061646c65742d75706c6f6164732d757363312f323330393239393132312f66613739346235323131653832353837313039623864316263363163326532392f5f5f5f5f5f5f5f5f315f2e706e673f457870697265733d3137.png?Expires=1796699628&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=ed%2BtKvrCrAwwKxIwCKSjGRcoOkEtDvIa5u4L4DVKZFbz%2B7glE1GtO8MVB6n%2FsdGXq8GXgFcUWxL7NkMK1BkhwaoLGI7UpO2P9Kd5a%2BsQjSl6jd05vwd%2F%2FmjK4%2F0Kmi8X09B83ew03p0BiI384D9p9A%2F0pFQOYnZ0aqigRXxu53noK4ryPC0jitffYYIsvI2858KlRZb81KlZPG3poMLJXx7%2FmxwBX5BRFlXGvPXMPVqIvcHgRrjDvcpaDhMZa%2BHW8U411J7Sbuzflra9wf%2F8xQovhYlv12xMWp59ZEj3TcoUAXOWgDQBjviBipDTo50PHGDQWRqpum6UAjvZE8iB6A%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2F7fe65f50e8d99dc4fcbb26cd145f7593%2F68747470733a2f2f73746f726167652e676f6f676c65617069732e636f6d2f7061646c65742d75706c6f6164732d757363312f323330393239393132312f66613739346235323131653832353837313039623864316263363163326532392f5f5f5f5f5f5f5f5f315f2e706e673f457870697265733d3137.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/7fe65f50e8d99dc4fcbb26cd145f7593/68747470733a2f2f73746f726167652e676f6f676c65617069732e636f6d2f7061646c65742d75706c6f6164732d757363312f323330393239393132312f66613739346235323131653832353837313039623864316263363163326532392f5f5f5f5f5f5f5f5f315f2e706e673f457870697265733d3137.png?Expires=1796731381&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=SSa4AFbmpfFVLZhsByIlHyXqte5c3M%2BSztZ7Zdr9MYpc4Cwn%2Bs55zINkiMO0AbXHBJaQfDDj2dqooUduXUxsPLsDGgrmsLWj%2FMWBzURBgcQYn4YOsZNG3Sfp3bByFge%2F94D7JWIFNRWtw2nEaKJJn6GChL%2BIe6O1CwNA1RxoSQeub1gdjtw5hV5i3Wc5K2WRuT7alhau9rzCv4qjNhFcC4Lg54RJMEZLrerfU1GIjcd0yxIzljlGqBo%2B2n3tgt0fgiTHkAOO6N2uiM7hzY%2FYtQEJjoswHtT4gjtyf0GY%2Fzpvw1OVNDF%2Fswx%2BW6qWP6u%2FETye8BhUV%2BvQwWLD1%2Bv8kw%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2F7fe65f50e8d99dc4fcbb26cd145f7593%2F68747470733a2f2f73746f726167652e676f6f676c65617069732e636f6d2f7061646c65742d75706c6f6164732d757363312f323330393239393132312f66613739346235323131653832353837313039623864316263363163326532392f5f5f5f5f5f5f5f5f315f2e706e673f457870697265733d3137.png)
 
 #### Reactions
 - **Emojis:** ❤️ (4)
