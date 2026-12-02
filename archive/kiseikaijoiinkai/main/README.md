@@ -1,4 +1,4 @@
-最終取得: 2026/12/01 21:02:24
+最終取得: 2026/12/02 20:02:51
 
 # 規制解除解除委員会
 
@@ -7,7 +7,7 @@
 - **Builder:** とるっぷい#超新世代 (TORI_TORI2)
 - **Posts:** 20
 - **Created At:** Apr 12, 2026 10:30am
-- **Updated At:** Dec 01, 2026 01:06am
+- **Updated At:** Dec 02, 2026 10:42am
 
 ## 受付
 
@@ -16,7 +16,7 @@
 
 [Attachment 1](https://padlet.com/HONDA_Believer/padlet-5db70e80bto7rnxl)
 
-#### Comments (17)
+#### Comments (18)
 - **ゲーム教えて** (May 15, 2026 02:58am): 学タブでできるゲーム教えてください
 - **ｈ** (May 18, 2026 02:17am): 2048風ゲームとかテトリス風ゲームとか結構できるのはあるよ
 - **久保寺航希** (May 22, 2026 05:55am): リンクも欲しいです
@@ -34,6 +34,7 @@
 - **中居正広はイケメン。#鳥肉(ｸﾙｲﾄﾞﾘ)大好き#最近体がいたい人😭#勉強してください** (Nov 27, 2026 01:24am): https://unpkg.com/classroomduck@1.0.29/index.html#/class/gun-spin
 - **中居正広はイケメン。#鳥肉(ｸﾙｲﾄﾞﾘ)大好き#最近体がいたい人😭#勉強してください** (Nov 27, 2026 01:25am): https://sites.google.com/classroom.center/view-1/
 - **soya_508** (Nov 30, 2026 12:36pm): YouTubeが見たいです 
+- **南本卓凜** (Dec 02, 2026 10:42am): どうやるの
 
 #### Additional Information
 - **Created At:** Apr 12, 2026 10:39am
@@ -109,7 +110,7 @@
 ### 1. 現在しあtubeがサーバダウンしています。
 **Author:** とるっぷい#超新世代 (TORI_TORI2)
 
-#### Comments (8)
+#### Comments (11)
 - **さかな** (Apr 30, 2026 02:03am): 開けるようになったらゆってください
 - **マイスター** (May 05, 2026 10:41pm): いまつかえるとおもうよ
 - **タビネコ** (Nov 06, 2026 11:01am): まだ無理だ
@@ -118,6 +119,9 @@
 - **ユラビ** (Nov 11, 2026 12:48pm): え、見れるけども、、、
 - **緒方森羅** (Nov 15, 2026 11:37pm): シアチューブプラスは
 - **匿名** (Nov 20, 2026 01:58pm): さむねがみれなかった
+- **とらえもん** (Dec 02, 2026 05:46am): 見れんくなったー
+- **とらえもん** (Dec 02, 2026 05:46am): [Attachment](https://padlet.com/TORI_TORI2/padlet-g07iihoi22rh2q7l/wish/jpoxajk3bRk4QbPE) 
+- **りす** (Dec 02, 2026 06:09am): おれも
 
 #### Reactions
 - **Emojis:** 😆 (3)

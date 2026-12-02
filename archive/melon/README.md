@@ -1,13 +1,13 @@
-最終取得: 2026/12/02 00:58:33
+最終取得: 2026/12/02 20:02:51
 
 # 学タブ規制回避共有掲示板
 
 ## Summary
 - **Link:** https://padlet.com/20174373/padlet-1tycqnl33538fc6f
 - **Builder:** メロン (20174373)
-- **Posts:** 1560
+- **Posts:** 1580
 - **Created At:** Oct 22, 2025 08:22am
-- **Updated At:** Dec 01, 2026 01:01pm
+- **Updated At:** Dec 02, 2026 11:00am
 
 ### 1. Post 1
 **Author:** ばなな (20190011_28)
@@ -27865,7 +27865,7 @@ YouTube見せてください
 
 なう2026、7時半夜11月18日
 
-#### Comments (557)
+#### Comments (562)
 - **春巻き** (Nov 18, 2026 10:32am): やるぞ
 - **ツキヨコ** (Nov 18, 2026 10:42am): いいよ
 - **ツキヨコ** (Nov 18, 2026 11:43am): うい？
@@ -28423,6 +28423,11 @@ YouTube見せてください
 - **春巻** (Dec 01, 2026 12:57pm): 泰介インフルか大丈夫か俺パソコン壊れかけたから打てへんかったごめんな早く元気なれよ
 - **春巻** (Dec 01, 2026 12:58pm): [Attachment](https://padlet.com/20174373/padlet-1tycqnl33538fc6f/wish/goElQy5P6gemQ3yY) 
 - **春巻** (Dec 01, 2026 01:01pm): [Attachment](https://padlet.com/20174373/padlet-1tycqnl33538fc6f/wish/goElQy5P6gemQ3yY) 
+- **いぬ大好きマン** (Dec 01, 2026 10:58pm): もう熱はなくなった(*´ω｀*)
+- **春巻** (Dec 01, 2026 11:25pm): そうかおだいじに
+- **いぬ大好きマン** (Dec 02, 2026 12:57am): 今フォトナ何がはやってる？
+- **いぬ大好きマン** (Dec 02, 2026 01:08am): スライム牧場新しいステージ増えてる‼️
+- **いぬ大好きマン** (Dec 02, 2026 07:55am): おーいマガド春巻きにしこ喋れよ
 
 #### Additional Information
 - **Post color:** Green
@@ -30321,9 +30326,20 @@ yes
 
 解体新書読んでる?
 
-#### Comments (2)
+#### Comments (13)
 - **かおる** (Nov 26, 2026 06:14am): ごめんなさい、、、歴史嫌いです
 - **やっほ〜(((o(*ﾟ▽ﾟ*)o)))** (Nov 30, 2026 12:51pm): 売ってるところ教えてね100円なら買うよ
+- **ネギ塩タン** (Dec 02, 2026 03:05am): ヤッホー
+- **ネギ塩タン** (Dec 02, 2026 03:05am): おーい
+- **12** (Dec 02, 2026 04:15am): 読んでるよーーーーーーー
+- **杉田玄白(公式)** (Dec 02, 2026 04:23am): ワシも同一人物やで
+- **ネギ塩タン** (Dec 02, 2026 07:38am): よろしく
+- **ネギ塩タン** (Dec 02, 2026 07:39am): やっほー
+- **ネギ塩タン** (Dec 02, 2026 07:39am): 田所
+- **ネギ塩タン** (Dec 02, 2026 07:39am): 返事待ってます
+- **ネギ塩タン** (Dec 02, 2026 07:40am): ちなみに解体書物って何？
+- **ネギ塩タン** (Dec 02, 2026 07:40am): 😳
+- **杉田玄白(公式)** (Dec 02, 2026 10:05am): こんにちは！解体書物は体の構造を書いたやつだよ
 
 #### Additional Information
 - **Post color:** White
@@ -30409,6 +30425,10 @@ yes
 **Author:** ヨルハナ
 
 誰かしあチューブ以外のYouTubeみつけてない？
+
+#### Comments (2)
+- **っっっっ** (Dec 02, 2026 10:21am): 僕も探してます
+- **っっっっ** (Dec 02, 2026 10:22am): 何でブロックすんだよ
 
 #### Additional Information
 - **Post color:** White
@@ -30929,9 +30949,10 @@ iPadでjamf っていうフィルターがかかっているのですが、最�
 
 来てくださいお願いしますSwitch民、雑談したい人、特のルールは存在しません荒らしたらどうなるかは、、ね？誰でもいいからきてね暇だかあら
 
-#### Comments (2)
+#### Comments (3)
 - **やっほ〜(((o(*ﾟ▽ﾟ*)o)))** (Nov 29, 2026 11:40am): きてーー〜〜T^T
 - **ミニ四駆大好きマン** (Nov 29, 2026 01:21pm): 行きまーす
+- **ご飯ですよ** (Dec 02, 2026 01:23am): 行ってもいいですかね…？
 
 #### Additional Information
 - **Post color:** White
@@ -31501,5 +31522,270 @@ Youtube
 - **Post color:** White
 - **Created At:** Dec 01, 2026 08:06am
 - **Updated At:** Dec 01, 2026 08:06am
+
+---
+
+### 1561. Post 1561
+**Author:** シマノカ
+
+はしん
+
+#### Additional Information
+- **Post color:** Green
+- **Created At:** Dec 01, 2026 11:44pm
+- **Updated At:** Dec 01, 2026 11:44pm
+
+---
+
+### 1562. Post 1562
+**Author:** ナツノカ
+
+おうすけだよ
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 02, 2026 12:49am
+- **Updated At:** Dec 02, 2026 12:49am
+
+---
+
+### 1563. Post 1563
+**Author:** ご飯ですよ
+
+初めまして。ここに初めて来た人です。ここってどういうルールがありますか？何か禁止事項とかありますか？初めての掲示板でよくわからないんですけど、よかったら仲良くなってくれる人とかいますかね？
+
+#### Comments (1)
+- **ご飯ですよ** (Dec 02, 2026 01:18am): ここ、だいぶ荒らされていますね…
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 02, 2026 01:13am
+- **Updated At:** Dec 02, 2026 01:13am
+
+---
+
+### 1564. Post 1564
+**Author:** おぶつ
+
+ダックダックは
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 02, 2026 02:14am
+- **Updated At:** Dec 02, 2026 02:14am
+
+---
+
+### 1565. Post 1565
+**Author:** あかさたな
+
+あ
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 02, 2026 02:47am
+- **Updated At:** Dec 02, 2026 02:47am
+
+---
+
+### 1566. Post 1566
+**Author:** のんこ
+
+[https://canvasbackpackstore.com/x7k9m2p.html](https://canvasbackpackstore.com/x7k9m2p.html)
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 02, 2026 02:52am
+- **Updated At:** Dec 02, 2026 02:52am
+
+---
+
+### 1567. Post 1567
+**Author:** ネギ塩タン
+
+はろーきてぃ
+
+#### Comments (1)
+- **杉田玄白(公式)** (Dec 02, 2026 10:01am): おーいおおーい
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 02, 2026 03:10am
+- **Updated At:** Dec 02, 2026 03:10am
+
+---
+
+### 1568. Post 1568
+**Author:** ヒカリマル
+
+シアチューブ見たいーーーー
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 02, 2026 03:20am
+- **Updated At:** Dec 02, 2026 03:20am
+
+---
+
+### 1569. Post 1569
+**Author:** 杉田玄白(公式)
+
+どうも杉田玄白です。
+
+伊能忠敬と友達です。
+
+江戸時代大好きッス！！
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 02, 2026 04:20am
+- **Updated At:** Dec 02, 2026 04:20am
+
+---
+
+### 1570. Post 1570
+**Author:** ぬこ
+
+わぁおー
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 02, 2026 07:35am
+- **Updated At:** Dec 02, 2026 07:35am
+
+---
+
+### 1571. Post 1571
+**Author:** ネギ塩タン
+
+こんにちは～ネギ塩タンです。ただのネギ塩タン大好きキッズです。みんなと色々話したいなーと思っています！これから皆さんよろしくお願いいたします。タメ口でも全然OKです。これからよろしくね。LOVE
+
+#### Comments (1)
+- **杉田玄白(公式)** (Dec 02, 2026 10:02am): おーい！杉田玄白やでー
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 02, 2026 07:37am
+- **Updated At:** Dec 02, 2026 07:37am
+
+---
+
+### 1572. Post 1572
+**Author:** カルビ
+
+色々話そーよろしくね
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 02, 2026 07:52am
+- **Updated At:** Dec 02, 2026 07:52am
+
+---
+
+### 1573. Post 1573
+**Author:** あいうえお
+
+ブロスタ知ってる
+
+誰か知ってる人いない？
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 02, 2026 08:01am
+- **Updated At:** Dec 02, 2026 08:01am
+
+---
+
+### 1574. Post 1574
+**Author:** 67
+
+ねぇ、習ってる人
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 02, 2026 08:06am
+- **Updated At:** Dec 02, 2026 08:06am
+
+---
+
+### 1575. Post 1575
+**Author:** あいうええ
+
+ねぇ、学習やってる人
+
+#### Additional Information
+- **Post color:** Purple
+- **Created At:** Dec 02, 2026 08:08am
+- **Updated At:** Dec 02, 2026 08:08am
+
+---
+
+### 1576. Post 1576
+**Author:** かきくけこ
+
+ロブロックス知ってる
+
+#### Comments (2)
+- **あいうええ** (Dec 02, 2026 08:14am): 僕Roblox支払いよ。Robloxって変な人なの？  
+- **かきくけこ** (Dec 02, 2026 08:15am): 英語版って知らない知らない英語って
+
+#### Additional Information
+- **Post color:** Red
+- **Created At:** Dec 02, 2026 08:13am
+- **Updated At:** Dec 02, 2026 08:13am
+
+---
+
+### 1577. Post 1577
+**Author:** かきくけこ
+
+ブロスタって知ってる？
+
+#### Comments (1)
+- **しょーた** (Dec 02, 2026 10:56am): 知ってるーエリートから永遠に抜け出せん
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 02, 2026 08:27am
+- **Updated At:** Dec 02, 2026 08:27am
+
+---
+
+### 1578. Post 1578
+**Author:** っっっっ
+
+誰かYouTubeのURL教えてください「しあtube以外でお願いします」
+
+#### Comments (1)
+- **しょーた** (Dec 02, 2026 11:00am): https://www.google.com/goto?url=CAESXwHEIkXX0bqJnhSfUiAM-VgkXTSnMLzHc66MA4Wu8k7ktkM282rNhZ6ST25VEVivEMIj3UiigpQb1OpM4c_VqyVR5LWVvHQbjtiDzHosDs6KTq-9Rq0J4m5cW7KlHlQ2&gsessionid=3XO9N01ly8vRhyZvJWSwi4kJbNMJvcDWDQCMv9CACuCCEA1acX6-1g
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 02, 2026 10:18am
+- **Updated At:** Dec 02, 2026 10:18am
+
+---
+
+### 1579. Post 1579
+**Author:** 山崎伸太郎 (shinryyamazaki)
+
+ギャンブルサイト煮物誰か教えて
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 02, 2026 10:41am
+- **Updated At:** Dec 02, 2026 10:41am
+
+---
+
+### 1580. Post 1580
+**Author:** しょーた
+
+しあチューブのリンク貼ってください！
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 02, 2026 10:55am
+- **Updated At:** Dec 02, 2026 10:55am
 
 ---

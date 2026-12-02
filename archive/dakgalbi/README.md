@@ -1,4 +1,4 @@
-最終取得: 2026/12/02 00:58:33
+最終取得: 2026/12/02 20:02:51
 
 # ゲームサイト共有場
 
@@ -9,7 +9,7 @@
 - **Builder:** タッカルビ (092017038)
 - **Posts:** 1
 - **Created At:** Jul 10, 2025 05:07am
-- **Updated At:** Dec 01, 2026 03:49pm
+- **Updated At:** Dec 02, 2026 09:35am
 
 ## ゲームサイト
 
@@ -18,7 +18,7 @@
 
 適当に貼ってってクレメンス
 
-#### Comments (4285)
+#### Comments (4342)
 - **タッカルビ** (Jul 11, 2025 05:34am): ↓プリーズ
 - **メロン** (Sep 10, 2025 07:59am): https://www.dailytoolz.com/cubes-2048/#google_vignette
 - **メロン** (Sep 10, 2025 08:06am): https://momo-edu.konami.net/rb/
@@ -4304,9 +4304,66 @@
 - **スズナ** (Dec 01, 2026 08:43am): スズナでいいよ
 - **スズナ** (Dec 01, 2026 10:09am): https://scratch.mit.edu/users/tonkatu111
 - **カメレオン** (Dec 01, 2026 03:49pm): めっちゃカメレオンできるサイト教えて下さい
+- **スズナ** (Dec 01, 2026 10:50pm): ハロー
+- **ヒノネコ** (Dec 01, 2026 10:51pm): ハロー
+- **ヒノネコ** (Dec 01, 2026 10:51pm): ゲーム教えてあげる
+- **ヒノネコ** (Dec 01, 2026 10:51pm): 嘘
+- **ヒノネコ** (Dec 01, 2026 10:51pm): これも嘘
+- **ヒノネコ** (Dec 01, 2026 10:52pm): ゲーム教えてあげる
+- **ヒノネコ** (Dec 01, 2026 10:52pm): 応答して
+- **スズナ** (Dec 01, 2026 10:52pm): おしえて
+- **ヒノネコ** (Dec 01, 2026 10:52pm): いいよ
+- **ヒノネコ** (Dec 01, 2026 10:52pm): 少し待って
+- **ヒノネコ** (Dec 01, 2026 10:52pm): https://kisida333.tadokoro364.workers.dev/18
+- **しそゲームズ** (Dec 01, 2026 10:53pm): オデにも教えて
+- **kingureo** (Dec 01, 2026 10:53pm): オデにも教えて
+- **しそゲームズ** (Dec 01, 2026 10:53pm): 違うのない？
+- **kingureo** (Dec 01, 2026 10:53pm): oshieteageruyo
+- **しそゲームズ** (Dec 01, 2026 10:53pm): これ知ってる
+- **kingureo** (Dec 01, 2026 10:53pm): https://script.google.com/a/macros/g.izunokuni.ed.jp/s/AKfycbzYDlTmvTSa3V45kTtnKn61Tx-l5VpFYKnws2vrONAEAJF4eNYMKzowrBXDoGG0x0Obdw/exec
+- **kingureo** (Dec 01, 2026 10:55pm): https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3TvpmjdEwf4qWNE-CSWX1LkV4E-V0l-tIOQXNuq8Xxw&s=10
+- **kingureo** (Dec 01, 2026 10:55pm): これすごいよ（２個目）
+- **しそゲームズ** (Dec 01, 2026 10:56pm): ｗｗｗ
+- **kingureo** (Dec 01, 2026 10:56pm): https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3TvpmjdEwf4qWNE-CSWX1LkV4E-V0l-tIOQXNuq8Xxw&s=10
+- **kingureo** (Dec 01, 2026 10:56pm): https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3TvpmjdEwf4qWNE-CSWX1LkV4E-V0l-tIOQXNuq8Xxw&s=10
+- **kingureo** (Dec 01, 2026 10:56pm): てかさゲーム教えるわ
+- **kingureo** (Dec 01, 2026 10:57pm): https://www.gadgety.net/shin/web/games/2048.html
+- **kingureo** (Dec 01, 2026 10:57pm): https://padlet.com/092017038/padlet-wmnd3onvlmt8azdm
+- **kingureo** (Dec 01, 2026 10:58pm): https://unpkg.com/classroomduck@1.0.29/index.html#/class/super-liquid-soccer
+- **kingureo** (Dec 01, 2026 10:59pm): 誰かお話しよう
+- **kingureo** (Dec 01, 2026 10:59pm): おいこれまじぃな
+- **kingureo** (Dec 01, 2026 10:59pm): 😆
+- **kingureo** (Dec 01, 2026 10:59pm): 😆
+- **kingureo** (Dec 01, 2026 10:59pm): 😆
+- **神** (Dec 01, 2026 11:16pm): こんにちわ
+- **匿名** (Dec 01, 2026 11:38pm): youtube見れるサイト教えて
+- **ユメビヨリ** (Dec 01, 2026 11:41pm): むり
+- **ユメビヨリ** (Dec 01, 2026 11:41pm): むり
+- **ユメビヨリ** (Dec 01, 2026 11:41pm): 嘘
+- **ユメビヨリ** (Dec 01, 2026 11:45pm): 🤪
+- **ユメビヨリ** (Dec 01, 2026 11:47pm): おーい
+- **ソラモヨウ** (Dec 02, 2026 01:00am): おーい
+- **ソラモヨウ** (Dec 02, 2026 01:00am): おーい
+- **ソラモヨウ** (Dec 02, 2026 01:00am): おーい
+- **ソラモヨウ** (Dec 02, 2026 01:00am): おーい
+- **ソラモヨウ** (Dec 02, 2026 01:00am): おーい
+- **ソラモヨウ** (Dec 02, 2026 01:00am): おーい
+- **ソラモヨウ** (Dec 02, 2026 01:00am): おーい
+- **ソラモヨウ** (Dec 02, 2026 01:00am): おーい
+- **ソラモヨウ** (Dec 02, 2026 01:00am): おーい
+- **ソラモヨウ** (Dec 02, 2026 01:00am): おーい
+- **匿名** (Dec 02, 2026 01:47am): は？
+- **スズナ** (Dec 02, 2026 02:35am): やほー
+- **スズナ** (Dec 02, 2026 02:37am): はってなに
+- **匿名** (Dec 02, 2026 04:54am): a
+- **ペタグー** (Dec 02, 2026 08:01am): ヤホーよろしくね¥
+- **kingureo** (Dec 02, 2026 09:35am): youtube見れるサイト教えます。（他にもゲームやインスタXまでできるかも）
+- **kingureo** (Dec 02, 2026 09:35am): しってるかも知ってたらごめんね
+- **kingureo** (Dec 02, 2026 09:35am): https://esm.sh/gh/Mtreasur0133-bit/ArticExploration5@24b293091c5ce898ad703164357c543113dc4fef/Artic.svg
+- **kingureo** (Dec 02, 2026 09:36am): 内緒にしてね
 
 #### Reactions
-- **Emojis:** 🔞 (93) 👎 (70) 🤝 (37) 👙 (36) 👍 (27) ❤️ (25) 👨❤👨 (20) 🥰 (18) 😆 (16) 🐐 (15) 👈 (15) 🎉 (14) 🎿 (12) 🫥 (12) 🥵 (12) 👆 (10) 🤪 (7) 🥶 (7) 😍 (7) 🫂 (6) 😉 (5) 🤗 (1)
+- **Emojis:** 🔞 (94) 👎 (70) 🤝 (38) 👙 (36) 👍 (27) ❤️ (25) 👨❤👨 (20) 🥰 (18) 😆 (16) 🐐 (15) 👈 (15) 🎉 (14) 🥵 (13) 🎿 (12) 🫥 (12) 👆 (10) 🤪 (8) 🥶 (7) 😍 (7) 🫂 (6) 😉 (5) 🤗 (1)
 
 #### Additional Information
 - **Created At:** Jul 11, 2025 05:34am
