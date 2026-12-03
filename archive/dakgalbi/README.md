@@ -1,4 +1,4 @@
-最終取得: 2026/12/02 22:50:56
+最終取得: 2026/12/03 22:39:28
 
 # ゲームサイト共有場
 
@@ -9,7 +9,7 @@
 - **Builder:** タッカルビ (092017038)
 - **Posts:** 1
 - **Created At:** Jul 10, 2025 05:07am
-- **Updated At:** Dec 02, 2026 11:36am
+- **Updated At:** Dec 03, 2026 01:00pm
 
 ## ゲームサイト
 
@@ -18,7 +18,7 @@
 
 適当に貼ってってクレメンス
 
-#### Comments (4347)
+#### Comments (4448)
 - **タッカルビ** (Jul 11, 2025 05:34am): ↓プリーズ
 - **メロン** (Sep 10, 2025 07:59am): https://www.dailytoolz.com/cubes-2048/#google_vignette
 - **メロン** (Sep 10, 2025 08:06am): https://momo-edu.konami.net/rb/
@@ -4366,9 +4366,110 @@
 - **神** (Dec 02, 2026 11:36am): マジで神
 - **神** (Dec 02, 2026 11:36am): サンキュー
 - **神** (Dec 02, 2026 11:36am): また明日
+- **kingureo** (Dec 03, 2026 12:38am): おはようできたかなこの最初がesmのやつラグくてできなくてもいつかはできると思うからやってみて
+- **kingureo** (Dec 03, 2026 12:42am): 王道を征く常夏のおっさんネットの頂点に降り立つメシア喘ぎ声で命救うビースト彼こそが我らのイエスキリスト争い絶えぬ汚れきった世界 (Foo)救うために修行する女神人権侵害すべて許す包容いいよ！こいよ！ 我ら包む抱擁
+- **kingureo** (Dec 03, 2026 01:17am): [Attachment](https://padlet.com/092017038/padlet-wmnd3onvlmt8azdm/wish/lkDVaK17XKBGZPp9) 
+- **kingureo** (Dec 03, 2026 01:17am): 810野獣先輩
+- **スナカゼ** (Dec 03, 2026 02:16am): マイクラできるやつ教えてください
+- **はむかつ** (Dec 03, 2026 02:22am): https://padlet.com/hamukatu/padlet-s025zu0g3afrgjtn2z89
+- **アサギカゼ** (Dec 03, 2026 02:29am): こんにちは
+- **アサギカゼ** (Dec 03, 2026 02:29am): こんにちは
+- **kingureo** (Dec 03, 2026 02:29am): 根治は
+- **アサギカゼ** (Dec 03, 2026 02:29am): ゲーム教えてあげる
+- **kingureo** (Dec 03, 2026 02:30am): こんにちは
+- **kingureo** (Dec 03, 2026 02:30am): ありがとう
+- **kingureo** (Dec 03, 2026 02:30am): 教えてくれ
+- **アサギカゼ** (Dec 03, 2026 02:30am): いいよ
+- **アサギカゼ** (Dec 03, 2026 02:30am): 少し待って
+- **kingureo** (Dec 03, 2026 02:30am): ok
+- **kingureo** (Dec 03, 2026 02:30am): まってるよ
+- **kingureo** (Dec 03, 2026 02:31am): [Attachment](https://padlet.com/092017038/padlet-wmnd3onvlmt8azdm/wish/lkDVaK17XKBGZPp9) 
+- **kingureo** (Dec 03, 2026 02:33am): [Attachment](https://padlet.com/092017038/padlet-wmnd3onvlmt8azdm/wish/lkDVaK17XKBGZPp9) 
+- **アサギカゼ** (Dec 03, 2026 02:33am): https://script.google.com/a/macros/cgedu.cabinet-cbc.ed.jp/s/AKfycbzo0HvauIinqfzIBI73vHZy-Fw45DrG3AuAHbUXHqTQQXMem_2cs9vB7MSZKD6YGvDyTw/exec
+- **アサギカゼ** (Dec 03, 2026 02:33am): おーい
+- **アサギカゼ** (Dec 03, 2026 02:33am): 聞こえる？
+- **kingureo** (Dec 03, 2026 02:34am): iesu
+- **kingureo** (Dec 03, 2026 02:34am): ありがとう
+- **kingureo** (Dec 03, 2026 02:34am): 代わりに教えるよ
+- **アサギカゼ** (Dec 03, 2026 02:34am): おおおおおおおおおおおおおおおおおおおおおおおおおーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーいいいいいいいいいいいいいい
+- **kingureo** (Dec 03, 2026 02:34am): できるかわからんけど
+- **アサギカゼ** (Dec 03, 2026 02:35am): いけすってなに
+- **kingureo** (Dec 03, 2026 02:35am): みすっただけ
+- **kingureo** (Dec 03, 2026 02:35am): 多分これできると思う
+- **アサギカゼ** (Dec 03, 2026 02:35am): おっお
+- **アサギカゼ** (Dec 03, 2026 02:36am): おーい
+- **kingureo** (Dec 03, 2026 02:36am): できた
+- **kingureo** (Dec 03, 2026 02:36am): ？
+- **アサギカゼ** (Dec 03, 2026 02:36am): おおおおおおおおおおおおおおおおおおおおおおおおおーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーいいいいいいいいいいいいいい
+- **アサギカゼ** (Dec 03, 2026 02:36am): おおおおおおおおおおおおおおおおおおおおおおおおおーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーいいいいいいいいいいいいいい
+- **アサギカゼ** (Dec 03, 2026 02:37am): おおおおおおおおおおおおおおおおおおおおおおおおおーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーいいいいいいいいいいいいいい
+- **アサギカゼ** (Dec 03, 2026 02:36am): おおおおおおおおおおおおおおおおおおおおおおおおおーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーいいいいいいいいいいいいいい
+- **アサギカゼ** (Dec 03, 2026 02:36am): おおおおおおおおおおおおおおおおおおおおおおおおおーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーいいいいいいいいいいいいいい
+- **アサギカゼ** (Dec 03, 2026 02:37am): おおおおおおおおおおおおおおおおおおおおおおおおおーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーいいいいいいいいいいいいいい
+- **アサギカゼ** (Dec 03, 2026 02:37am): いけすってなに
+- **アサギカゼ** (Dec 03, 2026 02:37am): おおおおおおおおおおおおおおおおおおおおおおおおおーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーいいいいいいいいいいいいいい
+- **アサギカゼ** (Dec 03, 2026 02:37am): いけすってなに
+- **アサギカゼ** (Dec 03, 2026 02:37am): おおおおおおおおおおおおおおおおおおおおおおおおおーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーいいいいいいいいいいいいいい
+- **kingureo** (Dec 03, 2026 02:37am): なによ
+- **kingureo** (Dec 03, 2026 02:37am): ねえねえロブロやってる？
+- **アサギカゼ** (Dec 03, 2026 02:37am): NO
+- **kingureo** (Dec 03, 2026 02:38am): フォトナやってる？
+- **アサギカゼ** (Dec 03, 2026 02:38am): ブロー
+- **アサギカゼ** (Dec 03, 2026 02:38am): YES
+- **アサギカゼ** (Dec 03, 2026 02:38am): YGサーブ
+- **kingureo** (Dec 03, 2026 02:38am): フレンドコード送って
+- **アサギカゼ** (Dec 03, 2026 02:38am): YES
+- **kingureo** (Dec 03, 2026 02:38am): おいら今学校にいるからさ
+- **アサギカゼ** (Dec 03, 2026 02:38am): 12467852545889
+- **kingureo** (Dec 03, 2026 02:39am): おおけありがとう
+- **kingureo** (Dec 03, 2026 02:41am): おおおおおおおおおおおおおおおおおおおおおおおおおおーーーーーーーーーーーーーーーいいいいいいいいいいいいいいいいいいいいいいいいいいいいいいいいい
+- **so** (Dec 03, 2026 02:43am): aaa
+- **so** (Dec 03, 2026 02:43am): aaa
+- **匿名** (Dec 03, 2026 02:44am): そあ
+- **kingureo** (Dec 03, 2026 02:44am): hallo
+- **so** (Dec 03, 2026 02:44am): ごめん
+- **so** (Dec 03, 2026 02:44am): hello
+- **匿名** (Dec 03, 2026 02:45am): 英語おもんない
+- **so** (Dec 03, 2026 02:45am): ◯す
+- **kingureo** (Dec 03, 2026 02:46am): なんで英語のどこが悪いん
+- **kingureo** (Dec 03, 2026 02:46am): ？
+- **so** (Dec 03, 2026 02:46am): そうだよな
+- **匿名** (Dec 03, 2026 02:46am): 今英語の授業受けてるから
+- **匿名** (Dec 03, 2026 02:46am): 言った
+- **so** (Dec 03, 2026 02:47am): お、おう
+- **so** (Dec 03, 2026 02:47am): ごめん
+- **so** (Dec 03, 2026 02:47am): 冗談
+- **匿名** (Dec 03, 2026 02:49am): so
+- **匿名** (Dec 03, 2026 02:49am): s
+- **匿名** (Dec 03, 2026 02:50am): カビ
+- **kingureo** (Dec 03, 2026 02:53am): こんちは
+- **kingureo** (Dec 03, 2026 04:28am): だれかコメントしてくれ
+- **kingureo** (Dec 03, 2026 04:31am): お願いします
+- **kingureo** (Dec 03, 2026 04:31am): だれかコメントしてくれ
+- **kingureo** (Dec 03, 2026 04:31am): だれかコメントしてくれ
+- **kingureo** (Dec 03, 2026 04:31am): だれかコメントしてくれ
+- **kingureo** (Dec 03, 2026 04:31am): だれかコメントしてくれだれかコメントしてくれ
+- **kingureo** (Dec 03, 2026 04:31am): だ
+- **kingureo** (Dec 03, 2026 04:31am): だれかコメントしてくれ
+- **かみし** (Dec 03, 2026 05:01am): https://script.google.com/a/macros/kyoiku.edu.nishi.or.jp/s/AKfycbzYDlTmvTSa3V45kTtnKn61Tx-l5VpFYKnws2vrONAEAJF4eNYMKzowrBXDoGG0x0Obdw/exec
+- **かみし** (Dec 03, 2026 05:01am): https://script.google.com/a/macros/kyoiku.edu.nishi.or.jp/s/AKfycbzYDlTmvTSa3V45kTtnKn61Tx-l5VpFYKnws2vrONAEAJF4eNYMKzowrBXDoGG0x0Obdw/exec
+- **かみし** (Dec 03, 2026 05:01am): https://script.google.com/a/macros/kyoiku.edu.nishi.or.jp/s/AKfycbzYDlTmvTSa3V45kTtnKn61Tx-l5VpFYKnws2vrONAEAJF4eNYMKzowrBXDoGG0x0Obdw/exec
+- **かみし** (Dec 03, 2026 05:01am): https://script.google.com/a/macros/kyoiku.edu.nishi.or.jp/s/AKfycbzYDlTmvTSa3V45kTtnKn61Tx-l5VpFYKnws2vrONAEAJF4eNYMKzowrBXDoGG0x0Obdw/exec
+- **かみし** (Dec 03, 2026 05:01am): https://script.google.com/a/macros/kyoiku.edu.nishi.or.jp/s/AKfycbzYDlTmvTSa3V45kTtnKn61Tx-l5VpFYKnws2vrONAEAJF4eNYMKzowrBXDoGG0x0Obdw/exec
+- **かみし** (Dec 03, 2026 05:01am): https://script.google.com/a/macros/kyoiku.edu.nishi.or.jp/s/AKfycbzYDlTmvTSa3V45kTtnKn61Tx-l5VpFYKnws2vrONAEAJF4eNYMKzowrBXDoGG0x0Obdw/exec
+- **かみし** (Dec 03, 2026 05:01am): https://script.google.com/a/macros/kyoiku.edu.nishi.or.jp/s/AKfycbzYDlTmvTSa3V45kTtnKn61Tx-l5VpFYKnws2vrONAEAJF4eNYMKzowrBXDoGG0x0Obdw/exec
+- **ヨダカ** (Dec 03, 2026 05:15am): https://script.google.com/a/macros/kyoiku.edu.nishi.or.jp/s/AKfycbx7f5oH5gLm5grOhZ253-8XWs9SC8jbsFrxPdzXoZ_XYllBhsfhViZObzqlKj_GbrKR/exec
+- **ヨダカ** (Dec 03, 2026 05:17am): https://historyspot.net/g-un-spin/
+- **閑田隼人** (Dec 03, 2026 05:17am): ベリンガムってでかいよな
+- **ヨダカ** (Dec 03, 2026 05:21am): かみし、普通にすごいな
+- **kingureo** (Dec 03, 2026 06:22am): これはどういう状況だ
+- **kingureo** (Dec 03, 2026 06:45am): どういう状況でそうなった・
+- **kingureo** (Dec 03, 2026 06:51am): 😇
+- **ヨダカ** (Dec 03, 2026 07:02am): みんな必見絶対見ろ!!　　学校のタブレットYoutube見れるURLです　　　　　　https://script.google.com/a/macros/kyoiku.edu.nishi.or.jp/s/AKfycbx7f5oH5gLm5grOhZ253-8XWs9SC8jbsFrxPdzXoZ_XYllBhsfhViZObzqlKj_GbrKR/exec
+- **ヨダカ** (Dec 03, 2026 01:00pm): 誰もコメントしてくれへんやん
 
 #### Reactions
-- **Emojis:** 🔞 (94) 👎 (70) 🤝 (38) 👙 (36) 👍 (27) ❤️ (25) 👨❤👨 (20) 🥰 (18) 😆 (16) 🐐 (15) 👈 (15) 🎉 (14) 🥵 (13) 🎿 (12) 🫥 (12) 👆 (10) 🤪 (8) 🥶 (7) 😍 (7) 🫂 (6) 😉 (5) 🤗 (1)
+- **Emojis:** 🔞 (96) 👎 (70) 🤝 (38) 👙 (36) 👍 (27) ❤️ (25) 👨❤👨 (20) 🥰 (18) 😆 (16) 🐐 (15) 🎉 (15) 👈 (15) 🫥 (13) 🥵 (13) 🎿 (12) 👆 (10) 🤪 (8) 😍 (8) 🥶 (7) 🫂 (6) 😉 (5) 🤗 (1)
 
 #### Additional Information
 - **Created At:** Jul 11, 2025 05:34am
