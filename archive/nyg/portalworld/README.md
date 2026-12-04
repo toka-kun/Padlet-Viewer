@@ -1,4 +1,4 @@
-最終取得: 2026/12/04 03:31:02
+最終取得: 2026/12/04 17:03:02
 
 # Padletポータルワールド
 
@@ -9,7 +9,7 @@
 - **Builder:** ᏁγᎶ » Tøka_Kuŋ_ (Toka_Kun_)
 - **Posts:** 161
 - **Created At:** Aug 31, 2025 08:58am
-- **Updated At:** Dec 03, 2026 08:53am
+- **Updated At:** Dec 04, 2026 05:05am
 
 ## 部屋はこの下のセクションに投稿されます。
 
@@ -561,7 +561,7 @@
 [Attachment 1](https://padlet.com/padlets/s023zx0yvu8eadhhmg9j)
 
 #### Reactions
-- **Emojis:** ❤️ (2)
+- **Emojis:** ❤️ (3)
 
 #### Additional Information
 - **Post color:** White
@@ -836,6 +836,9 @@ youtubeサイトやプロキシチャットサイトGoogleで作った系のサ�
 **モデレーター数:** 非公開
 
 [Attachment 1](https://padlet.com/padlets/s024c4zxv1q7dlzhx2c5)
+
+#### Reactions
+- **Emojis:** ❤️ (1)
 
 #### Additional Information
 - **Post color:** White
@@ -2866,6 +2869,9 @@ ICFSで規制されていないサイトだけを掲載するのでほぼ確実�
 
 [Attachment 1](https://padlet.com/padlets/r77n1g55ly6jvkmx)
 
+#### Reactions
+- **Emojis:** ❤️ (1)
+
 #### Additional Information
 - **Post color:** White
 - **Created At:** Mar 19, 2026 01:52pm
@@ -3904,7 +3910,7 @@ a
 ### 1. Post 1
 **Author:** ᏁγᎶ » Tøka_Kuŋ_ (Toka_Kun_)
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/7fe65f50e8d99dc4fcbb26cd145f7593/68747470733a2f2f73746f726167652e676f6f676c65617069732e636f6d2f7061646c65742d75706c6f6164732d757363312f323330393239393132312f66613739346235323131653832353837313039623864316263363163326532392f5f5f5f5f5f5f5f5f315f2e706e673f457870697265733d3137.png?Expires=1796927479&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=hH7Rx0OysbYr1ziy6dPS3vF%2F47AMBRbNAF27eyz9vIVXkwR94YCzLilV8Dpy8uCrez0vMg%2BWTVt4zN9O1XA%2FAyu3JFlYUI3E7QnQnlv0DEjod9TKli2xxPD2Aokza%2Ba19e8Rc9Pj5d3Zc531EwyVP%2BjyqwpmNV64OjP90W1yFzjDmthWDzBT2JKVM7dxPGzCtuzC5gx7%2BHF5TRHZBw%2FXX%2Fo%2F0kGSEjofGvlXzVO6bvin1DuSBRzprVmcrxsuqyaA0%2BqHgtexOitiCuUUdfKNaZo0KB3AQsqNmMyhEj7kWNRJR4sG0wt1JFbL68HuE%2BlSlMrnIGLwYmE3BBxygRF0HQ%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2F7fe65f50e8d99dc4fcbb26cd145f7593%2F68747470733a2f2f73746f726167652e676f6f676c65617069732e636f6d2f7061646c65742d75706c6f6164732d757363312f323330393239393132312f66613739346235323131653832353837313039623864316263363163326532392f5f5f5f5f5f5f5f5f315f2e706e673f457870697265733d3137.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/7fe65f50e8d99dc4fcbb26cd145f7593/68747470733a2f2f73746f726167652e676f6f676c65617069732e636f6d2f7061646c65742d75706c6f6164732d757363312f323330393239393132312f66613739346235323131653832353837313039623864316263363163326532392f5f5f5f5f5f5f5f5f315f2e706e673f457870697265733d3137.png?Expires=1796976217&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=d5Sc3RxomdIymIXefo4W54rdyWxzyFb%2F8yMTe%2B6KnwzUvf4yTJ3QAaQrjb2v1MSd6rr93kdsAkYyf6nMd6GixqVddwnSW%2B0REvD5Tgx3RN4VuWwLbj8FLBXQcerDGPq34%2BCQhJZc%2BRlnZSGjlf0wgflR7rt0AZ8oIh8UmhhJ%2BJxBmfQ5zaXOJI6GheQ5TpM%2Fdq3pkXmTauyWHe8uLW81bZSSMvLD0u0wHP7T%2BVT78r0%2BrFr76MmkFRmEUEfwD8Krlygu%2FVo9P5A6QKYaz8UCl1P5nSQCI1NYGeMoIho%2BEybZ%2FpaL8gMcIPV84droaiePTd9ZXwQSshiPPzvyC0OOIA%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2F7fe65f50e8d99dc4fcbb26cd145f7593%2F68747470733a2f2f73746f726167652e676f6f676c65617069732e636f6d2f7061646c65742d75706c6f6164732d757363312f323330393239393132312f66613739346235323131653832353837313039623864316263363163326532392f5f5f5f5f5f5f5f5f315f2e706e673f457870697265733d3137.png)
 
 #### Reactions
 - **Emojis:** ❤️ (4)
