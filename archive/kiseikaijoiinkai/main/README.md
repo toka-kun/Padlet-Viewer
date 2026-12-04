@@ -1,4 +1,4 @@
-最終取得: 2026/12/03 22:39:28
+最終取得: 2026/12/05 02:13:39
 
 # 規制解除解除委員会
 
@@ -7,7 +7,7 @@
 - **Builder:** とるっぷい#超新世代 (TORI_TORI2)
 - **Posts:** 20
 - **Created At:** Apr 12, 2026 10:30am
-- **Updated At:** Dec 03, 2026 01:09pm
+- **Updated At:** Dec 04, 2026 11:50am
 
 ## 受付
 
@@ -35,10 +35,10 @@
 - **中居正広はイケメン。#鳥肉(ｸﾙｲﾄﾞﾘ)大好き#最近体がいたい人😭#勉強してください** (Nov 27, 2026 01:25am): https://sites.google.com/classroom.center/view-1/
 - **soya_508** (Nov 30, 2026 12:36pm): YouTubeが見たいです 
 - **南本卓凜** (Dec 02, 2026 10:42am): どうやるの
-- **リンフクマ** (Dec 03, 2026 04:13am): おはよー
+- **前田のこと好きすぎて滅** (Dec 03, 2026 04:13am): おはよー
 - **カゼアサ** (Dec 03, 2026 04:13am): こんにちわ
 - **ぐりこ** (Dec 03, 2026 04:13am): こんにちワンコ
-- **リンフクマ** (Dec 03, 2026 04:14am): ひまですわー
+- **前田のこと好きすぎて滅** (Dec 03, 2026 04:14am): ひまですわー
 - **ぐりこ** (Dec 03, 2026 04:14am): わかる
 - **キヨリハヤシ** (Dec 03, 2026 04:16am): こんにちわ
 - **ぐりこ** (Dec 03, 2026 04:17am): 🫶
@@ -458,12 +458,13 @@ https[://utopia.iei---trumpet-0006.dinprima.ro/](https://utopia.iei---trumpet-00
 
 [Attachment 1](https://padlet.com/edodesu/padlet-m2mmlqn2oow93w4l)
 
-#### Comments (5)
+#### Comments (6)
 - **Anonymous** (May 22, 2026 12:34pm): https://padlet.com/68794935/classroom-ofm6dl04v990nsoe
 - **削除済みユーザー** (Jul 16, 2026 02:15am): https://padlet.com/Hondacars1788/i-filter-pxpls5zlf5duyl8u
 - **ice** (Sep 03, 2026 12:38pm): 大量にブロックされていないゲームや、proxy、youtubeなどなど色々あるよ！https://padlet.com/a1soooo/free-unblock-math-rz97yb4g1fik8hr2
 - **りんご** (Oct 13, 2026 09:47am): https://padlet.com/51354895/padlet-s024gnpfjbxcyo3nt61r
 - **りんご** (Oct 13, 2026 09:47am): きてー
+- **かつての偽名丸** (Dec 04, 2026 11:50am): https://padlet.com/e0345aa303/padlet-s0262ix3a069cb3s135k
 
 #### Additional Information
 - **Created At:** Apr 12, 2026 11:24am
