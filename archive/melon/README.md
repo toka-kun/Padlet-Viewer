@@ -1,4 +1,4 @@
-最終取得: 2026/12/04 18:00:20
+最終取得: 2026/12/04 18:49:49
 
 # 学タブ規制回避共有掲示板
 
@@ -32204,7 +32204,7 @@ ghghghgh
 ---
 
 ### 1609. Post 1609
-**Author:** fhoooooooooooo (yheeeeeeeeee)
+**Author:** Big Tinpo (LittleTinpo)
 
 学タブで連絡できるアプリ教えてください
 
