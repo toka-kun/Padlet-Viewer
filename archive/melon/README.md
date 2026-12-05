@@ -1,4 +1,4 @@
-最終取得: 2026/12/05 09:54:23
+最終取得: 2026/12/05 10:23:47
 
 # 学タブ規制回避共有掲示板
 
@@ -7,7 +7,7 @@
 - **Builder:** メロン (20174373)
 - **Posts:** 1610
 - **Created At:** Oct 22, 2025 08:22am
-- **Updated At:** Dec 04, 2026 12:53pm
+- **Updated At:** Dec 05, 2026 01:10am
 
 ### 1. Post 1
 **Author:** ばなな (20190011_28)
@@ -31928,10 +31928,11 @@ Youtube
 
 こんにちは！
 
-#### Comments (3)
+#### Comments (4)
 - **（＾＾）** (Dec 04, 2026 07:26am): 今日はいい天気ですね！
 - **（＾＾）** (Dec 04, 2026 07:26am): 学校行きたいけど力が…
 - **88** (Dec 04, 2026 07:30am): 学校はみんないくものですよというか行かなければいけません 
+- **88やば** (Dec 05, 2026 01:09am): は？ 
 
 #### Additional Information
 - **Post color:** White
@@ -32215,11 +32216,11 @@ ghghghgh
 ### 1610. Post 1610
 **Author:** きなこ (h1422011)
 
-ぷよぷよ民は来て　どのレベルでも[https://padlet.com/h1422011/e-s0262kpkcn0aehyaahdv](https://padlet.com/h1422011/e-s0262kpkcn0aehyaahdv)
+[https://padlet.com/h1422011/padleeeeeet-s02635ivv09ifcnd47k0](https://padlet.com/h1422011/padleeeeeet-s02635ivv09ifcnd47k0)
 
 #### Additional Information
 - **Post color:** White
-- **Created At:** Dec 04, 2026 12:32pm
-- **Updated At:** Dec 04, 2026 12:32pm
+- **Created At:** Dec 05, 2026 12:57am
+- **Updated At:** Dec 05, 2026 12:57am
 
 ---
