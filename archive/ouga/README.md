@@ -1,4 +1,4 @@
-最終取得: 2026/12/07 13:14:01
+最終取得: 2026/12/07 21:23:16
 
 # みんなで協力すればアイフィルターなんて怖くない
 
@@ -9,14 +9,14 @@
 - **Builder:** おうが (18jt026)
 - **Posts:** 540
 - **Created At:** Feb 16, 2026 11:41pm
-- **Updated At:** Dec 07, 2026 02:58am
+- **Updated At:** Dec 07, 2026 05:38am
 
 ## 管理者　連絡
 
 ### 1. 久しぶりに来たけど、みんないる？
 **Author:** 時透無一郎 (r0300353)
 
-**星評価:** 5.0 / 5 ⭐ (1)
+**星評価:** 5.0 / 5 ⭐ (2)
 
 #### Comments (1)
 - **𝓝𝓪𝓰𝓪𝓷𝓮𝓰𝓲＿ねぎっち🟩** (Nov 23, 2026 10:41pm): いるよ
@@ -162,7 +162,7 @@
 **Author:** 時透無一郎 (r0300353)
 
 **選んでね:**
-- **欲しい！:** 178 votes
+- **欲しい！:** 179 votes
 - **いらん！:** 2 votes
 - **どちらでも:** 6 votes
 
@@ -176,7 +176,7 @@
 #### Additional Information
 - **Post color:** Black
 - **Created At:** Sep 19, 2026 03:33am
-- **Updated At:** Dec 07, 2026 01:29am
+- **Updated At:** Dec 07, 2026 05:18am
 
 ---
 
@@ -267,7 +267,7 @@
 ---
 
 ### 4. これに入ってほしいです
-**Author:** カラス＿ (karasu_)
+**Author:** 𝓜𝓫𝓪𝓹𝓹𝓮́ 🟩＿からす (karasu_)
 
 **星評価:** 0 / 5 ⭐
 
@@ -368,7 +368,7 @@
 **星評価:** 3.0 / 5 ⭐ (2)
 
 #### Comments (2)
-- **edamame_mc** (Oct 14, 2026 12:52am): マイクラがんばれ👍
+- **edamame_mc💧** (Oct 14, 2026 12:52am): マイクラがんばれ👍
 - **Motigome 4649** (Nov 09, 2026 01:11pm): がんば！
 
 #### Additional Information
@@ -624,7 +624,7 @@
 ---
 
 ### 25. こんにちは新参者ですよろしく
-**Author:** 藤乃七海🫧❄️　#焼き鳥小学校教師　＃フォロー希望　#低浮上 (Huzino_Nanami)
+**Author:** 藤乃七海🫧❄️💧　#焼き鳥小学校教師　＃フォロー希望　#低浮上 (Huzino_Nanami)
 
 ふぁぁ。ねみい(-\_-)zzz
 
@@ -833,7 +833,7 @@ Scratchで活動してます！
 - **むちるん** (Aug 15, 2026 01:03pm): 俺ゆあんくん推し
 - **YOASOBI** (Aug 16, 2026 11:30pm): 本名だったら変えた方がええで
 - **シャチすけ#阿呆#バカ** (Aug 17, 2026 11:41am): スクラッチなんて名前ですか？
-- **藤乃七海🫧❄️　#焼き鳥小学校教師　＃フォロー希望　#低浮上** (Sep 05, 2026 06:54am): え、うちハンターハンター34巻までもってます！めっちゃ好きです
+- **藤乃七海🫧❄️💧　#焼き鳥小学校教師　＃フォロー希望　#低浮上** (Sep 05, 2026 06:54am): え、うちハンターハンター34巻までもってます！めっちゃ好きです
 
 #### Additional Information
 - **Post color:** Black
@@ -1010,7 +1010,7 @@ Scratchで活動してます！
 ---
 
 ### 47. こんにちわ
-**Author:** ༺ 銀鏡 ༻ 　🟩🟥 (siromiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii)
+**Author:** ༺ 銀鏡 ༻ 　🟩🟥 (siromi)
 
 すずりです
 
@@ -1463,7 +1463,7 @@ Scratchで活動してます！
 
 **星評価:** 5.0 / 5 ⭐ (2)
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/5962375268/ac6ed9898afc26ce9a73ba8e19a1a481/IMG_2824.jpeg?Expires=1797221773&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=miARKEEV8%2BuWTqP%2FkURs1htY5HdKS%2FMsCaNalV8LkHAVGT3GbYAmjvMLLRj668omKxvNWH%2Bp85bFTBBnud46ukLXpbcU72WE2RSp8DNx6HMLjsXGd8WPJfh5KvllwpcZXB3lSD8Xtitw2U8gXSeshMRLOCoZbohfDRVT2I1ZZCjDhSQ%2FjAfvWQatbH1rOivd4ep03LWmJMN2iJ%2B88MwTdxynS8JgDMljh5phpxwbojsJUlbvx4lLrWiZpUV8FM01pS4GzE0jcWsSi4pDmnittuO7azDE0ZhwJv%2BFXhNmZcH2c5r88TJDKeL9JUwCp1GPG9U1iO%2FPFLJTwluFWU%2F6Hg%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F5962375268%2Fac6ed9898afc26ce9a73ba8e19a1a481%2FIMG_2824.jpeg)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/5962375268/ac6ed9898afc26ce9a73ba8e19a1a481/IMG_2824.jpeg?Expires=1797251133&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=lqsEZ8PQLCnede5I9vlSSBi35WE9AK9bNo0rNYuUdK1Ppk9beNwWQ4N5b1AQ5l%2F0Hjlt%2B%2F0dPtmQEcPVIS%2Bdfi9pw8Z2SrJ%2ByMdBhzf89nYDl0%2BgBkYGhDdlNXAQX%2FWU3zNd9oSBVLv2KDZsTu5uTfye1Xbm67v8xUeXbkxbwdd5PS8%2FRL5Q978TVRXnyVJCZoajfG4IBWaItXr4McvjUamGuvkDtAf%2FKXo6rDz%2FaXRx9Ni0aqqmPlXGjA56iSH1zQFVB8CaSVNVke4nd25wqfNWkg3R%2B5949G%2F%2BZgclWONWJjGpr5EitxA59yD1RF0bCxDjgsiK5ApaCvDXnuvJDQ%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F5962375268%2Fac6ed9898afc26ce9a73ba8e19a1a481%2FIMG_2824.jpeg)
 
 #### Comments (1)
 - **BIRUSU** (Jul 18, 2026 11:07am): うん・・・・・
@@ -1518,7 +1518,7 @@ Scratchで活動してます！
 
 **星評価:** 0 / 5 ⭐
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/5956111832/064c67d781371544e3ff7ecc6383902d/images__9_.jpeg?Expires=1797221773&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=nTs6mxKKvjV%2BZvFxi%2Fby98y0qA1ksZhDMR%2BSBO7kSDJF6cRd5LaPstxlfwWexWxeEXYPGfrwdjis9PVxYg65RoKgUnXR1BE4AHEhaXUrdfc%2FRAq7p5roZ1io7MSNoUXpc5w79BUiLqfgEuu4NCxapKaG8i4GisdV1muFewuV%2F%2Bxqim68tak9to5sS%2BXZwmrGda5teMKhGwMjDUcKAIE7NAKP4o6Ql1jBWYk793FTykRjFYPNJO1imcaprDHxNXXaW2vdxrHdKS%2F%2BRiqhCvJgrofulQkXMCG9VyiFKWDaGaNZJs%2BtHOQ8lEzejxkO%2BPvndJhUzevkl5IaKYnsz0H3Hw%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F5956111832%2F064c67d781371544e3ff7ecc6383902d%2Fimages__9_.jpeg)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/5956111832/064c67d781371544e3ff7ecc6383902d/images__9_.jpeg?Expires=1797251133&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=rcTv6125rbZqs2xsDz3%2Fo86WZvq3e%2FlaUKyPNVw1o1lZmsKyMYz18cBhaZy8cFnOyS4LLFaFnF8hG8iEHvoeQnFEyzB4SCcL%2BQ3kD3ovwDHmztO9BDrGBo5%2Fj%2FbGiOIBzqB4b7FCwg6DlEPrgG8LhB03Y%2FQnDHu5CGOyBUaOlX%2BN4X1tT5KGl678IFHP11SKt5TB3B7N8dh2OWPFA9sQsYism24vsmAmfCABGgAcLsMaNzM%2Fmv0zPQuwCbY1IKMM2xTPwtiAgD1aXneT8s4fgUTlpkmLfV87t7MGXEYvIvMkljjOli7WS2IbJlWUTBMRyWVhMjqZaXe2%2FUT1kZ%2BY%2Bw%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F5956111832%2F064c67d781371544e3ff7ecc6383902d%2Fimages__9_.jpeg)
 
 #### Additional Information
 - **Post color:** Black
@@ -1751,7 +1751,7 @@ Scratchで活動してます！
 
 **星評価:** 0 / 5 ⭐
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/5937220308/4d9e647823457c740d1c1b6a04064331/drawing.png?Expires=1797221773&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=ii90PjLEO3IVuizsQO%2BmTwvpOvruCtJQwdBCecRvp3nfiucZOa3Ed7R5ZNsY3tTdsxaItLm2bJLdR2qBeak3YizTMN6Cf8LoiB9V1voF4cnFyehX2WHcNwhwZ83EfmmxrbEtWg3F5eqTl9K4JCqrT0ypYsNUoT5cHKZDoclr0nn7G2lR0gEe1CPORmqDWsxt3qV2ipaJoqR%2FnEznGKfMXnmtdgCoeMJEyJRpwkPul79VYtEMybOKX0grDyBd%2F8vdtyTQn3O0qqinWX8V316mYoCYLSx5d67RV1xfhvcjsXbnYUTOW9wxghqlHmzGMiJj3xU44bAqh%2B0IPrUVQ%2Fb1mg%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F5937220308%2F4d9e647823457c740d1c1b6a04064331%2Fdrawing.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/5937220308/4d9e647823457c740d1c1b6a04064331/drawing.png?Expires=1797251133&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=J5wHCDFrFLZnATWYk2vd7CcLXXkrWWnYNGKYITcMO7TJfrxo%2BZpdjfKZD9o2nOGURoBO97evqW4hicMXPWYTP11dPH%2BIQ802Nc05iTvoyTsQlGXKAFokHIN2yp9m8c0%2BE%2FKhb9fYki9kk30Ah6130mk8PM5Jl2Bv%2Fg0ks8rsTVXNszZEjVWHNTiS8iep%2FX8lEXIImW7iNQWqmHb%2B2lhjS3dGUK981IHUUKT0EgDfzm0JsSxhC%2BNH3Io1GS9nO2GizxyApmfMLWha%2FK6vuLYjsNevZFH3yr9D0P8jAZeq9EZ2PHIBcTYwiwPb%2BQyh1Yk19P0kiFpxBC%2Ff53XQGedN1g%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F5937220308%2F4d9e647823457c740d1c1b6a04064331%2Fdrawing.png)
 
 #### Comments (15)
 - **R** (Jul 10, 2026 01:18am): ドラえもんやん
@@ -1782,7 +1782,7 @@ Scratchで活動してます！
 
 **星評価:** 5.0 / 5 ⭐ (2)
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/5937304859/a2455a8f93bc42284eefcf860fe5a5a1/Screenshot_2026_04_28_15_09_42.png?Expires=1797221773&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=Cw5WMCbsscKVWAZN%2BdDnm3jCr8UDdLL8t%2Fc0Ku26aTW%2FaQJ9bvDhxF8lagB4npcoFYTtiguOqkc8nHroLLZCq%2BL%2FmEK2JueWfGYvaiOEvwrHH3QgIf8C10K55xdnYnHQaqJKCNfo9%2BbT4dRmD0xsM%2BPp0K%2FF1Ymo7BUVZ6%2B5iYp3sGV7W9a8CBy19hqiJaJpa%2BWnNpeBvOSTDMOkiQS5kDuHoP83FL6voEwd9CnEZ3K3nP6uMJT7m9uC7s%2BhoKeOYbio6i6oJB%2B2I%2BRj8Nn%2FkPiYhi6zl7jua%2F0i7PH6x84Lk2iLcIWb7l9TTjQRg8FFEu66mmYTGam%2BOZOVOzVURg%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F5937304859%2Fa2455a8f93bc42284eefcf860fe5a5a1%2FScreenshot_2026_04_28_15_09_42.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/5937304859/a2455a8f93bc42284eefcf860fe5a5a1/Screenshot_2026_04_28_15_09_42.png?Expires=1797251133&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=w0dpkcaOW7cfCXYlLjgToFycNRGqa%2B2QYnDcUSpgy9haKQqFVsJfIVJ1aHoPD%2BP5dvIOkCD8FGa2BtXpi83Q1sJojJppxWPcMlw4iKsxDsosS7sipbavoDWkXcVkUwh0W61Ki35fSBkEMVxM0Yl7WkUA%2FomTpbRcO0lAe9FoTW38FD72XivPgAuMpbUsKG8hk889VkRI7byTpSyfpoRRi3jprKBrjCONyKmTRqDl7QfgN8XdrFEQMLZ1Q4W7ODX%2BhtWS1LOBZZxxkGjALlk5w83c%2BOVz23SOM8Ki7pGyXEJIXckgymlh5hXUYMiFg7xVVb%2Fwix21spG62LT3pC50%2BA%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F5937304859%2Fa2455a8f93bc42284eefcf860fe5a5a1%2FScreenshot_2026_04_28_15_09_42.png)
 
 #### Comments (7)
 - **YOASOBI** (Jul 10, 2026 12:11am): かわいい
@@ -1952,7 +1952,7 @@ Class123とは、学校のタブレットでもできるゲームなのです
 
 **星評価:** 0 / 5 ⭐
 
-[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/5928757876/70d2f96c88fce06bef7d68fd987d0482/ScreenRecording_07_08_2026_16_06_04_1.mp4?Expires=1797221773&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=rkHfffzHwg%2Bps9JWafGAh4bzSchkKwOokv%2BGRVHoCQcW9NuCWg26XF%2BXcypybF%2B%2FEiTu9ZW0XWav8pM3qNJ6k3XadP7zsQG56fX%2B8zsMnZmNXYxFzNcAhQTicspU8OoptSRP4vJ%2Bpf7GaD6wHT26rOFz0O5GkR40gKo7ShNvQBg7nn1USpXdAJcEJ%2Ft0l%2Brg2qc5%2FIHXuV1GwVM2VkQIA8rtx0pzQjaSCo357TrSE41v%2Bccsm7bABZUvcQxxIzfyCj6I5YA%2BDV0VDV6ePZ89rg5fm8NLVe2zJqLFTCH04jEIt%2FyW6A%2FojeOaTKHk44yuWCZCBQ0CtmEHUuhpfQBfOg%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F5928757876%2F70d2f96c88fce06bef7d68fd987d0482%2FScreenRecording_07_08_2026_16_06_04_1.mp4)
+[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/5928757876/70d2f96c88fce06bef7d68fd987d0482/ScreenRecording_07_08_2026_16_06_04_1.mp4?Expires=1797251133&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=LNndrugbuHIhDz8akpUuja7szZpxC4fruDPktwLk8vNCzjOsaO3g0V4h%2FNIKNpWVCURDjYnLWh5soU5lvzbaok8aeUMro4SXVpOiphDlY5qt50P9ycfij5IdSptvFNvghEGte%2BM2nM529h9Rof3P3YUIN6n0StVYDCcwvq%2F9o9B8brS4HAO3UbgW2RsOshfxPW8MRFuRmBIvQ6o5jaUVXiINIGLFaa1OjfmRrvc%2Fv7VGSUFrfnE4hauoAnZhjOdThNfj46Fjj7MuRxjFgmK%2FcxVZD4XFSEqKpVyS3mhFMTeve51bJk%2F8%2FY5UjcZntpFN8Nd%2B0T%2BsPA%2BjUxvUdqR%2BvA%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F5928757876%2F70d2f96c88fce06bef7d68fd987d0482%2FScreenRecording_07_08_2026_16_06_04_1.mp4)
 
 #### Comments (3)
 - **暇人two Time** (Jul 10, 2026 10:16am): 誰か見てるならでいいから返事ください
@@ -2051,7 +2051,7 @@ forsaken神
 
 **星評価:** 0 / 5 ⭐
 
-[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/5924508763/dba0ee3de898e373e9acbbe3af73a46d/ScreenRecording_07_01_2026_17_35_52_1.mp4?Expires=1797221773&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=rx108xrgIOS6uH1TDWm7bCJRRf7QM9zPV2A3tZQKJTPsma0mgCFkzz4HWCY2HQZprdvN2VV9zs9qZv2kgpypWuhFFz6VANsmoCP2d8GmaNppy5s1aJeJ4SqWJOD1C6%2BVLp1sqC2wErPwO31ySbQEKET5Ti%2B4zTx2MDdnT0pMfa0U1p9rPdhQGlwfcMALiuxUoEHJPbmxKB%2BD6GbBJt7VtvTBZ%2B0RkoMuyBJn1qs2drSmhwXJI8Cjwd0BtVxSzpYQqKGkGdpeTTG4cU4ooT7ApQTz8UCwzhNGa5KDjDygks7obVIOMPzmm4GFwQg5CSvfPfdJhlFjOmXJodcSlyDFQQ%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F5924508763%2Fdba0ee3de898e373e9acbbe3af73a46d%2FScreenRecording_07_01_2026_17_35_52_1.mp4)
+[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/5924508763/dba0ee3de898e373e9acbbe3af73a46d/ScreenRecording_07_01_2026_17_35_52_1.mp4?Expires=1797251133&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=Xd6RZnv66SoRzQl%2Bq%2BXWHgltvPXq9ftvpHRoLQYFVSve%2BOv8Ka9QRAkiK4SWJ51KDV%2F%2BCl0KNp%2BO6%2FpgTRs5QtqhgBGlxd3eetSeNJUu%2FXfpTQOcD4pi7QIHAyMXl%2BJoZohmbBwWWklpcQ%2FDR1aB%2FgE2mAKF38rxwhLJYFzbQaLoouscz3oiHcqpXZMzljzRFTOxxs9UbEzU%2Bn1C3%2ByKjkNBIm2HOIDkanOlClBb%2FHXbdvB2DFCE0xfl%2FnnagSQy6RFh5jkVehuQJLLfGs8hOqHgxlp6q00IRH38CvfCWdsE3DU60FmjNrAHjE0Icl0EervsS3gUbca0ZXdgWVDSqg%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F5924508763%2Fdba0ee3de898e373e9acbbe3af73a46d%2FScreenRecording_07_01_2026_17_35_52_1.mp4)
 
 #### Comments (3)
 - **暇人two Time** (Jul 07, 2026 09:29am): ごめん言い忘れた4649ね
@@ -2553,7 +2553,7 @@ forsaken神
 
 **星評価:** 0 / 5 ⭐
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/3495592382/268445bc8599a88c4b9a2def39409732/images__1_.jpeg?Expires=1797221773&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=1uQSItQTekzgZTTihllq2KB6yBxdHjjiGv0Q1R3yrXOxZnlXTTIRDZxPbuDTxQWKVGRVgSrnEd7xsxbs6r9fhGdV%2FBGi2AdzqZZQ0U%2F8tdkj1i6J%2FJ0THhrCLbW0UBA47lCrD40%2FGWg0tyi77hddZD0c5JIgBt7irsZXRrWySg6DNRU9k%2BkIEDPVxgl3iS7avK%2BltBTIyJMqHvZG3HI9HO9Cg9S5iU95veEOdB08GWhjcCCQ10NjFBmBlHafTbfEPiDG0DtCltYqqQFps1W1qfvTu%2FnWNQ3pp9NPL%2B6ea7QO2tyDVPKMFlL%2BtQ8hprnyxKn3tHk55%2FwmGydnmr%2BqJw%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F3495592382%2F268445bc8599a88c4b9a2def39409732%2Fimages__1_.jpeg)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/3495592382/268445bc8599a88c4b9a2def39409732/images__1_.jpeg?Expires=1797251133&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=X1bmCl%2B7sVyUtUJEl3VsuG2RA9fQBuih8fa3i980h3yK4dKM%2FONJNEsy0%2FUq6FmLWiDjM0W6sv3IiUBfV%2BhlpBz%2BqsggkOibcm3oAZwoRXk1XoYYQo8WEdprMRiSwlYqsdv3lPdtNHWjgWVCJr3C2BdfPuSFmav4M9X0HHR0489mcXgRu37d4KvLnLCkNgE%2Ft%2FMViPuUKZxgaj41objtMiWFhwtXyXr%2BgYUrDtrlUzj4ikgxEjyXgfjJtB%2F0dkteZ7JnaF%2BM0weo0HQTi5dLh0MYNXZubUky3tkj0klhLX3m6b2Xe7MNlDXUBqWJdlOwz%2Bg1Xou%2FeXjcw5PJrTJNnw%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F3495592382%2F268445bc8599a88c4b9a2def39409732%2Fimages__1_.jpeg)
 
 #### Comments (6)
 - **おうが** (Jul 01, 2026 01:55am): よろしくねーー
@@ -2695,8 +2695,8 @@ forsaken神
 - **らぴ　#などすた推し隊長#ミセス&M！LK好き#ボカロ好き#PB・CH推し#時々低浮上#フォロー希望** (Nov 24, 2026 04:49am): すっご、、、、
 - **Blue Walker** (Sep 16, 2026 05:42am): …「すごすぎて言葉が出ない」
 - **削除済みユーザー** (Sep 17, 2026 08:53am): ずごすぎ
-- **藤乃七海🫧❄️　#焼き鳥小学校教師　＃フォロー希望　#低浮上** (Sep 22, 2026 10:40am): えぐい
-- **edamame_mc** (Oct 29, 2026 02:52pm): すご
+- **藤乃七海🫧❄️💧　#焼き鳥小学校教師　＃フォロー希望　#低浮上** (Sep 22, 2026 10:40am): えぐい
+- **edamame_mc💧** (Oct 29, 2026 02:52pm): すご
 
 #### Additional Information
 - **Post color:** Black
@@ -2713,7 +2713,7 @@ forsaken神
 #### Comments (5)
 - **削除済みユーザー** (Sep 05, 2026 09:03am): 👏
 - **星霧　真冬** (Sep 06, 2026 06:13am): えぇ〜！すごい〜！
-- **藤乃七海🫧❄️　#焼き鳥小学校教師　＃フォロー希望　#低浮上** (Sep 06, 2026 07:26am): たった半年でこの人数はえぐい。
+- **藤乃七海🫧❄️💧　#焼き鳥小学校教師　＃フォロー希望　#低浮上** (Sep 06, 2026 07:26am): たった半年でこの人数はえぐい。
 - **時透無一郎** (Sep 06, 2026 11:35pm): 訪問者一万いってる
 - **らぴ　#などすた推し隊長#ミセス&M！LK好き#ボカロ好き#PB・CH推し#時々低浮上#フォロー希望** (Sep 09, 2026 10:17am): すご〜！
 
@@ -2969,7 +2969,7 @@ forsaken神
 ---
 
 ### 5. 逃走中
-**Author:** 藤乃七海🫧❄️　#焼き鳥小学校教師　＃フォロー希望　#低浮上 (Huzino_Nanami)
+**Author:** 藤乃七海🫧❄️💧　#焼き鳥小学校教師　＃フォロー希望　#低浮上 (Huzino_Nanami)
 
 できれば一台でみんなでできるやつ
 
@@ -3063,14 +3063,14 @@ forsaken神
 ---
 
 ### 11. ブロックブラストとか
-**Author:** 藤乃七海🫧❄️　#焼き鳥小学校教師　＃フォロー希望　#低浮上 (Huzino_Nanami)
+**Author:** 藤乃七海🫧❄️💧　#焼き鳥小学校教師　＃フォロー希望　#低浮上 (Huzino_Nanami)
 
 **星評価:** 5.0 / 5 ⭐ (1)
 
 #### Comments (3)
 - **おうが** (Sep 06, 2026 11:01pm): あーいいね
 - **YOASOBI** (Sep 07, 2026 11:35pm): 俺が投稿したゲームサイトにブロブラあるよ
-- **藤乃七海🫧❄️　#焼き鳥小学校教師　＃フォロー希望　#低浮上** (Sep 22, 2026 10:41am): まじすか
+- **藤乃七海🫧❄️💧　#焼き鳥小学校教師　＃フォロー希望　#低浮上** (Sep 22, 2026 10:41am): まじすか
 
 #### Additional Information
 - **Post color:** Black
@@ -3115,7 +3115,7 @@ s瀬drftgyふじこplきじゅhygtfrd5t67y8うい子jんhbgyvftry7ウジhgf    �
 ---
 
 ### 14. リズ天お願いします
-**Author:** 藤乃七海🫧❄️　#焼き鳥小学校教師　＃フォロー希望　#低浮上 (Huzino_Nanami)
+**Author:** 藤乃七海🫧❄️💧　#焼き鳥小学校教師　＃フォロー希望　#低浮上 (Huzino_Nanami)
 
 **星評価:** 5.0 / 5 ⭐ (1)
 
@@ -3293,7 +3293,7 @@ s瀬drftgyふじこplきじゅhygtfrd5t67y8うい子jんhbgyvftry7ウジhgf    �
 ---
 
 ### 5. 来てくれええガチ頼むhttps://padlet.com/Sato_256/padlet-s025i7vhijf8cr9ypgov
-**Author:** edamame_mc (Sato_256)
+**Author:** edamame_mc💧 (Sato_256)
 
 おねがいしますううう
 
@@ -3309,7 +3309,7 @@ s瀬drftgyふじこplきじゅhygtfrd5t67y8うい子jんhbgyvftry7ウジhgf    �
 ---
 
 ### 6. きてえええええええ
-**Author:** 藤乃七海🫧❄️　#焼き鳥小学校教師　＃フォロー希望　#低浮上 (Huzino_Nanami)
+**Author:** 藤乃七海🫧❄️💧　#焼き鳥小学校教師　＃フォロー希望　#低浮上 (Huzino_Nanami)
 
 **星評価:** 0 / 5 ⭐
 
@@ -3323,7 +3323,7 @@ s瀬drftgyふじこplきじゅhygtfrd5t67y8うい子jんhbgyvftry7ウジhgf    �
 ---
 
 ### 7. 診断
-**Author:** 藤乃七海🫧❄️　#焼き鳥小学校教師　＃フォロー希望　#低浮上 (Huzino_Nanami)
+**Author:** 藤乃七海🫧❄️💧　#焼き鳥小学校教師　＃フォロー希望　#低浮上 (Huzino_Nanami)
 
 **星評価:** 0 / 5 ⭐
 
@@ -3389,7 +3389,7 @@ s瀬drftgyふじこplきじゅhygtfrd5t67y8うい子jんhbgyvftry7ウジhgf    �
 ---
 
 ### 10. Post 10
-**Author:** 藤乃七海🫧❄️　#焼き鳥小学校教師　＃フォロー希望　#低浮上 (Huzino_Nanami)
+**Author:** 藤乃七海🫧❄️💧　#焼き鳥小学校教師　＃フォロー希望　#低浮上 (Huzino_Nanami)
 
 **星評価:** 0 / 5 ⭐
 
@@ -3445,7 +3445,7 @@ s瀬drftgyふじこplきじゅhygtfrd5t67y8うい子jんhbgyvftry7ウジhgf    �
 ---
 
 ### 14. 来て
-**Author:** edamame_mc (Sato_256)
+**Author:** edamame_mc💧 (Sato_256)
 
 楽しいよ
 
@@ -3660,7 +3660,7 @@ s瀬drftgyふじこplきじゅhygtfrd5t67y8うい子jんhbgyvftry7ウジhgf    �
 ---
 
 ### 28. はいってほしい
-**Author:** 藤乃七海🫧❄️　#焼き鳥小学校教師　＃フォロー希望　#低浮上 (Huzino_Nanami)
+**Author:** 藤乃七海🫧❄️💧　#焼き鳥小学校教師　＃フォロー希望　#低浮上 (Huzino_Nanami)
 
 ボカロ好きの方
 
@@ -4162,7 +4162,7 @@ s瀬drftgyふじこplきじゅhygtfrd5t67y8うい子jんhbgyvftry7ウジhgf    �
 
 **星評価:** 0 / 5 ⭐
 
-[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/5890775394/48af173392fbde3d723b52a5e4a74afa/videoplayback__54_.mp4?Expires=1797221774&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=LGctz9xTeCJTXYW%2Bycz5NK64MKexxerRAQ8ZyFSVQyz3VbfysOYzdsonComEqAtHMx1azCN1nvXIf%2BXHM4FzkCxp11g8OT6qF3rp1iGEiwQsI12SNvJnW7opxSaqbsVLww0s5EWnU8iByaWUgejaaiZuq3rk86z5v7WsOX%2Bw6jqK3Cb9guwFLudfLuOmitr5EsBFgXZIrni%2BSGHDwAfIEX7OI3iLjji3uNlac%2B5I%2BBAT3sdhhA3FkUW33LztjYom6hrNGc6eYVL%2FaBvzWvgi7wLEoAua1TfuYj3L8NFboBJbnS7otZP%2BiiJ%2BMw7GEE95kPIXTnIx6jz%2FQXyF3Ln82w%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F5890775394%2F48af173392fbde3d723b52a5e4a74afa%2Fvideoplayback__54_.mp4)
+[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/5890775394/48af173392fbde3d723b52a5e4a74afa/videoplayback__54_.mp4?Expires=1797251134&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=M3VSVUH%2Bbd7dgQxAYL0ZcnIIdFgZnjM0Y7%2BrqNMKHfpz966Geozcki3gcAxOapNCtZj41uFn4dovI%2FwXWnHyzA0xE6dMKpbsgGLLGXKCPSzTlFnpiYn23FDfM4jmBgiE7GLbTq%2B8z7fYt7hX9J%2BYVStafCbsvkF2noQT5z9heW00eu194sfHr%2BZsZa62uZTEZvQ0yedK6Sb3BEV6IVSz3TKx9tM%2BlQaEwaznaYYP6qTSYHwvvftaCRDpm660EPzBD3OscPBlyq55MPs8zx7z%2Be1mzX9g%2F5g%2FsPSEbWYB7w%2FeNFqKHacQAWAYsdsVs%2BtZDAMuarTNKoKV9Vpv7PAWsw%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F5890775394%2F48af173392fbde3d723b52a5e4a74afa%2Fvideoplayback__54_.mp4)
 
 #### Additional Information
 - **Post color:** Black
@@ -4190,7 +4190,7 @@ s瀬drftgyふじこplきじゅhygtfrd5t67y8うい子jんhbgyvftry7ウジhgf    �
 
 **星評価:** 0 / 5 ⭐
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/5334575452/d4f567172245eec87a1cfb74ad0abafa/images__81_.jpeg?Expires=1797221774&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=DdAjH2nDCE61BAZtRuxpUYGaIlNDVX9mi1MmVLf5On5NnWGfpt1OEFJEH2yosfRC0hitFqkhYUfxdRHSYXotuFL2tdwMwgvbhQNu7uQcsW%2B20iB2GiwCX55PiqolzsJntVFngC8A2Ijrlg6xT4NuwH86BHzH%2Bi%2FzJsoyKnlaZ7Ki7mTlJeceoXLIl6BQWB3pSemjtjVpsD%2Fjvdwb9%2BqKEAVRKm43TlKjyeFqLQw5WiG5u5MrsJZWX97ZwZE2rA8yDzNsqUoFgoayvjjXLmxwOEPMZE3ROnaLLCM3kjmPjOKnOa5oC4w6eTPMwwuL%2FF9fzmbZ4%2BPb0svERwMlIhjkaA%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F5334575452%2Fd4f567172245eec87a1cfb74ad0abafa%2Fimages__81_.jpeg)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/5334575452/d4f567172245eec87a1cfb74ad0abafa/images__81_.jpeg?Expires=1797251134&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=IwqclIqxzPEhohEuhVYVw%2BOJdVO5DenNDCdt7v0tiFV8oEKTVciKMhyD%2Ff6Gzjn45QQuO0gswYw3fARs9euPzEubIPZ%2BCZ%2FpV6VocXhK0XIBmppeujm1aggSAFGyVJsOcGxryhCvIqBF2Oa5z1M%2BgJo%2Btxgguo%2FZekAUtgoO4sX4FAICaoQFG4H1Nxogc44LsdJ%2B7NdjC0ftfC0Ci8BHMXhj9LVDaa%2BLdnZWVHctSXBRfmxhHdvMrKcJIxEcE22D5NbHnEdVQlmiuGhWarwuBkUBlbjsr%2BbEd4ITgB62VXCKEGBd28lvN9eWeBfuAQB6RCVvkeOQdzKBicl0QckqDw%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F5334575452%2Fd4f567172245eec87a1cfb74ad0abafa%2Fimages__81_.jpeg)
 
 #### Comments (1)
 - **Blue Walker** (Jul 17, 2026 07:55am): https://padlet.com/21070045_2/i-filter-ufk6i6p0phbin1u9
@@ -4284,7 +4284,7 @@ s瀬drftgyふじこplきじゅhygtfrd5t67y8うい子jんhbgyvftry7ウジhgf    �
 ## 雑談
 
 ### 1. ここ来てええ
-**Author:** edamame_mc (Sato_256)
+**Author:** edamame_mc💧 (Sato_256)
 
 頑張りたい
 
@@ -4304,8 +4304,9 @@ s瀬drftgyふじこplきじゅhygtfrd5t67y8うい子jんhbgyvftry7ウジhgf    �
 
 **星評価:** 0 / 5 ⭐
 
-#### Comments (1)
+#### Comments (2)
 - **ホシノワ** (Nov 16, 2026 02:16am): にゃあ
+- **のりのりのりへい** (Dec 07, 2026 05:38am): つばさいいね
 
 #### Additional Information
 - **Post color:** Black
@@ -4714,7 +4715,7 @@ by RONALDO（偽物）
 
 **星評価:** 0 / 5 ⭐
 
-[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/5098783411/aac01b8516c4e82b2b93dfac91195850/game_v4__1_.zip?Expires=1797221774&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=TF3W2bI0ZwiRLvk6QOCvH2flSUoJSaV11Q2vJb2M%2ByGcSyPzIeXY1pwC1TPhl5rwnyICU4qls1CSVLD0yBAiv2W1gOArpFH7OKn3Quq5QKGkrxyujfsh8JSJ5oE26rU2uwzqVFw2E9JPNgyA6SLiskWbSng%2FU6a5%2BlGJxjf1CGusxeMIFDG90KC%2BuXD167GVYqVseSfiz%2FbXjfMm9psTBpQtkmrG2hDtHSF9e6d1mcnUOfEKzWD4Prjh3zVvIKGcsI3Q%2FyX%2BSeJ6zHSBIlismTrzp9oXRNoTOjps0SgAQprkUHipUfLBQvN6byfFzIPa%2B6xxmwbZd9uZs%2BCN%2B7BeCg%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F5098783411%2Faac01b8516c4e82b2b93dfac91195850%2Fgame_v4__1_.zip)
+[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/5098783411/aac01b8516c4e82b2b93dfac91195850/game_v4__1_.zip?Expires=1797251134&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=bpxGQImxIYMyGzNDdO6UcFov74ASpSeav9gTL%2Fh%2BgOX6j9quOYo%2FIbBkyuMD9oTNvBctNEEWWE9XA0b4XQZzBcp3Ufl%2BHPgZ%2BmE3qYWBdS52dsO%2BupPWI%2BJfXT4Et8VErvQYtTxdPBptYhBTdA%2B0IjM%2F4PbPq32S9XbOzxtrDAwCPm0edBNTq44LCupbRoBIfWo97%2FTeD9sSv3UiRLbvm84LVtmctsvpO5ybGKUFqz9KRCcyqiNKGlJ2bafa5Pm04%2F4MjDqWI%2BKXo8%2BsQ%2FMEz%2BKRai%2FnJuLRGV34tX%2BOqLRZIQMjkufu7AHw2b9P7qEazDHA2h3cvVm6AbF%2FSyiW6g%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F5098783411%2Faac01b8516c4e82b2b93dfac91195850%2Fgame_v4__1_.zip)
 
 #### Comments (5)
 - **むちるん（スマホ垢）** (Aug 10, 2026 09:11pm): スマホ垢作りました！
@@ -4967,7 +4968,7 @@ ID  **M2FKP2   貼っときます**
 
 **星評価:** 5.0 / 5 ⭐ (1)
 
-[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/6029193951/3e7f6b7a0e3b459677f623643fdb56d1/video.mp4?Expires=1797221774&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=fZdYBt3IVgalCw8oMv6RKkRjjLJ3io%2F10F07gn%2FZwxjQ%2Bl3O%2BVWiFcoKKoTz4AjyquwZ5XwJC21AnJajuTFIYhmQz2Oq7%2F%2FxRQusHnsu5QJRuUkz0PvHwts2Jyb5S5PlWCl1HhCptTNjVBdpGSR4Wu127ytxSuA8DHnurDtoGYsgG0%2Bj9%2F9YL%2FMYUCyDTXW%2FE23kd8kysqMwIrxK6XVnDZMfmdk1MnNROhzdWGZOuk5CVyvEmqT3fHmKpztZBSxoKKTigcSqNMoz7jWqajBFE7%2Bw5I4b%2F7Pt3Eypxd%2FumN9J27LSTKGxBucpVK%2BJMfRs2dT9N7AYc6RmUne5AHiqDQ%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F6029193951%2F3e7f6b7a0e3b459677f623643fdb56d1%2Fvideo.mp4)
+[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/6029193951/3e7f6b7a0e3b459677f623643fdb56d1/video.mp4?Expires=1797251134&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=pD%2BIj52wG4FUCJl3LhIsmgy7vkN6aq1uw%2B%2BKf9dVb79%2B%2FxobBv5NDFnn1IYAqQ3KZrz9baYoQE9y%2Bse2ktwrE2ErZk2ELGRtA6iWhInJ1LrgbozuQDHi0KsRsAi8f89nEntbCPpmSKdGkjXu0JnNTmSukP2KdLiC7vfJaw4N3yvSummXP6bLxdGzwSh0hqKP89H3ULzULX4Rv0zJq6MyAZ0%2FmBQ0eUpBKnfAKlH81L%2B6KvYm8V8zK%2BjcwCdemnnIzrhXYcyrGKhZ2YSO%2BwuFZOTZE6pIRP51nm%2F6mzpuA3QUwUpJkTn4CEC2SFJExM8S4HruyycPgUUYw9pS0JpuOQ%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F6029193951%2F3e7f6b7a0e3b459677f623643fdb56d1%2Fvideo.mp4)
 
 #### Comments (4)
 - **モリガスミ** (Aug 03, 2026 12:35pm): 実写！？
@@ -5650,7 +5651,7 @@ ID  **M2FKP2   貼っときます**
 
 **星評価:** 0 / 5 ⭐
 
-[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/5060298995/1d1f9b4328cbf83a640cd46c00678311/super_mario_kart_rainbow_road.mp3?Expires=1797221774&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=z2%2FfgSh6ylCVBMe9CgYPNKC%2F7EyBTJi8Jrmt0uhgvATW%2B7aCAycudWz7QH2%2FlWh%2B%2B4GGLMjRr7B4AQ5OeVeEo36g86Y8qhYu4WGJg2JwWCBTFbhMK9OlvtAEy%2FnOB33OPNdGLasot6XgtTJgD%2FiQNUpocgQXRhSdg0aRdZFZjIGZc5%2FJyMG1UEN0sCcL6q6cNsHxHAOI1SVBFjh1XFvakgMS1H4iiSB7sWDB3eTfBRreWgE4kWWFc4P3v6uYnv6JyXX%2B4r6DtT7Ww3gLfEzT54udo%2FgCb9sdYMiYWgOc6miwnX0eB15Xm6XSHQL7EL0JCq2kRaVjevIm873klTPZ6A%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F5060298995%2F1d1f9b4328cbf83a640cd46c00678311%2Fsuper_mario_kart_rainbow_road.mp3)
+[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/5060298995/1d1f9b4328cbf83a640cd46c00678311/super_mario_kart_rainbow_road.mp3?Expires=1797251135&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=S2%2FcNPpeGtlZZZcefneP2LC4mYrBlRXhHk7ZRbu4RLGZG3girPVJoRW5yU2VwnOxa7HcrbN7fVGvHR%2FliLUj1I2yFNgrRg3%2BY9FWfhbfqyhhQYU5cpQoSIxgRJR6OXSu%2BYYSUoFDVPWzmCk40EuFtet%2BkNhpq%2FP321UOGLwPOdOjIlis8RYz0XpoQ9SonkshamzRD2vbhE1fuVru3zBOy7S2TGzpniB3z%2FetfxJiN%2FhAnKa975%2BjJ8VKLkKNW4NWSAUbncvut5mI1cqzbhHiZYxKK4M5szNXPUwAPOHz2rOUBp%2Bvnnd8Ezv9d6ikb6tFudMoxiApspjuD1dljiqMBQ%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F5060298995%2F1d1f9b4328cbf83a640cd46c00678311%2Fsuper_mario_kart_rainbow_road.mp3)
 
 #### Additional Information
 - **Post color:** Black
@@ -6479,7 +6480,7 @@ ID  **M2FKP2   貼っときます**
 
 **星評価:** 0 / 5 ⭐
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/5334575452/0e4ef5caa2fa907d63366816cebf35bf/_________2026_02_27T105345_007.jpeg?Expires=1797221775&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=1pmlPFS6lIHaAQpXl6MIsdz%2FYE7HobL8sCFDGOx2dVFVpuex3qxbX61a1TVdedtCDyL7lvVsGfWV0brEptDxsTQIKqYuGAWAAiw806YBUGzBtsvp2AKREbk6YvtX1A4oy9sT%2Bx2plUQn3I7Uv7eoCyEtcQubfPWwoCO1JZXPSfRRaTcfyoWTpXvOmlt794tuFMfVIqRMFMZHZsj8B16xozCmcF%2B2d0N8jplmZuvmAYw%2F%2BISeJ1zduC7dRJhkipel%2FilyA4EeEFTmkd2GzZ%2FnYAkLj35vOlYi52FAjm%2BjducaPTUKRaF3eDyRbIqf0TBLXM%2FGMP8iMh%2Fr%2FgdEgKooYA%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F5334575452%2F0e4ef5caa2fa907d63366816cebf35bf%2F_________2026_02_27T105345_007.jpeg)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/5334575452/0e4ef5caa2fa907d63366816cebf35bf/_________2026_02_27T105345_007.jpeg?Expires=1797251135&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=uXtu%2FGY4DPq%2FLt9I0wPVGahK17Vyqmlk0nZw%2Bw8ghciFcAakO9pfXu854d1NtdI1SLYlDYQcQiBjuo9E%2FW0til3cMPQV87Lrl3G4GTNR2jiAYECfpk6AzMs89z78yBej7XADRW4A43AbkkmmUWCLQ5TtlMnaglB0nOmOq2bnU5NgMHOs2IZdVnaublVg%2Fay6ot9DyRT3Y3aY2UHrjZfhOUfuPsAJl8cWhqfXr4n7%2BWYV8v%2BlbOuhyI2mId1ALyHsACc1cOrpmTzzxYRfLBivwEwJGpcBQ7sW8yz3H3QprqGXt9q8uLOcpNIEUzjy0hnHyjXcKY%2FUhJaLd4stEldtmg%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F5334575452%2F0e4ef5caa2fa907d63366816cebf35bf%2F_________2026_02_27T105345_007.jpeg)
 
 #### Comments (1)
 - **Blue Walker** (Jul 17, 2026 07:55am): https://padlet.com/21070045_2/i-filter-ufk6i6p0phbin1u9
@@ -6619,7 +6620,7 @@ ID  **M2FKP2   貼っときます**
 
 **星評価:** 0 / 5 ⭐
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/5936812725/dab533c9b8c38dfc9677622b6a269af6/IMG_0022.jpeg?Expires=1797221775&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=pYvXRjq%2FKWK8ACK8Bq3xBytKgoGCB4FSq5PpJ2oc4tVKh5Summur9etVeaSg8ivJ6pqJ2eiHUtNJUmkkbL47%2BDyhyb0AlMwfLF1x2V1r%2Fw9l7ItxXcYYM7kM2KoCA5aozqT9RGZSMhOFN26%2FYMWyIFgdlJLVDwNWOE5vLHO3simcQFxoR2OxZYWSEKTSRyfIBC3Y9cw3MV%2F%2Bu4RT5TsZMBaAbUq9myKs4PzL2Fb7yykbeviw4KljxJlJIEvWqtK3ET2isbJYzuZR8Wi%2BPNzGGvv1z%2Fd5V3jgt4pysc3xKY04bgLF2lZuVFXHFsh1p%2BfJKEebDRwaTxNJw3Xs%2FLmdVQ%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F5936812725%2Fdab533c9b8c38dfc9677622b6a269af6%2FIMG_0022.jpeg)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/5936812725/dab533c9b8c38dfc9677622b6a269af6/IMG_0022.jpeg?Expires=1797251135&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=wT7SMUt1%2BSA0kWyROJhq7%2BxNYY%2BXqDZy%2Bu6WPOvSd9F316Obekd5BiBTqsVUaSKmRbbLN0f2NnCKOOHYzgyP6j88VzEUFX3nsyBY2E154BhObBGoTj7GfA6tmd8EpoWtjySK%2BO9l1y7EY9v2no98ySJDnRlSp9qn%2FG7CXMHg%2B%2BsOQbEHYrpU%2BW4rDkChOOGrIWCwE4Bd8cnwigWSJlYtRioKQ27IOzlFy0eWN1oeDkYtGzjaEfUsapzMbykPhmFz9zmm5OqgTalCPlm%2FxEscSZ35wrSFxNvJqNabslW%2FdV5FQtxlhJ0kvqaH48Te3v7HRskH6oA483wSLDDWCFDHmw%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F5936812725%2Fdab533c9b8c38dfc9677622b6a269af6%2FIMG_0022.jpeg)
 
 #### Comments (3)
 - **R** (Jul 12, 2026 12:10am): 友達が欲しいって言っててたまたまあった笑
@@ -6706,7 +6707,7 @@ ID  **M2FKP2   貼っときます**
 
 **星評価:** 0 / 5 ⭐
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/5934303462/a664a2d9a265d397ad6b81cbebe0d029/IMG_0460.jpeg?Expires=1797221775&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=OG49PCFhvVSklwtwJviahAQjKt5pzDwwd49%2FIxI7821asJ88H6xj%2BvUU5NqYVQWhk0TjEaW4LdGAi3hRtYPfKrenJEycs5C%2FrJWqT4juD3dmYC%2Biq1wGhBKe6polgfllXIt6dzg1Z4HtDD%2FJFfiPMX8JES7qeQZrT%2FIv5GSpA13Z6NcayejTP8OagNQW4la7WZaSxEfD9myWfjeDGcOeqyc4pm8lBk8nMsijXqEC3CJhodp684auhG%2FV1QUgaJueBpIovipretaG%2FotbEb42jmpqg9mvJ1F6RY89eIlenf2HDLnKTdqGEqoZ562Q83GSS57NpTAqVjAvL9Lexe1wWg%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F5934303462%2Fa664a2d9a265d397ad6b81cbebe0d029%2FIMG_0460.jpeg)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/5934303462/a664a2d9a265d397ad6b81cbebe0d029/IMG_0460.jpeg?Expires=1797251135&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=Rr2u0eJZHjW%2ByhMXlVEG4qQuosrRNyNgcPM6YYpuaOfC0Fm%2FdKA3JsYiYCEz14lFZzA5XXAP24Kz45169yniI5p1YRCggLLGg7U5oD8wKDFmIXqMFG7jcQ%2BiI%2BHx7KxJarR8kF1A5DM9iJQDUVZbg0KsVe3rFH124iJ5hHk1DoE4APCQW6ZYjbMLjACtGHdeO3xmg3fWno2DNjo03wEOCtXy4OfLiFu73tlkU%2B5KMuCpXdfOhGhlPDKUXNd2sZM4cA4BU3A%2FqcTt8XLmnpHGzmbQjlenxMsGwrGxxCyEHWxQ9ZP%2BqwOP2LTmwuVo%2FoZS4ijp5dlZ%2F2nrzGt%2B7UM87A%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F5934303462%2Fa664a2d9a265d397ad6b81cbebe0d029%2FIMG_0460.jpeg)
 
 #### Comments (4)
 - **天才くん天才くん** (Jul 09, 2026 07:03am): なまえミスりました 
@@ -6947,7 +6948,7 @@ ID  **M2FKP2   貼っときます**
 #### Comments (3)
 - **時透無一郎** (Jul 06, 2026 05:09am): どれもあんま興味ないかも
 - **暇人two Time** (Jul 07, 2026 08:52am): AdoとYOASOBIは好きかな
-- **藤乃七海🫧❄️　#焼き鳥小学校教師　＃フォロー希望　#低浮上** (Sep 06, 2026 07:29am): YOASOBI
+- **藤乃七海🫧❄️💧　#焼き鳥小学校教師　＃フォロー希望　#低浮上** (Sep 06, 2026 07:29am): YOASOBI
 
 #### Additional Information
 - **Post color:** Black
@@ -7523,7 +7524,7 @@ ID  **M2FKP2   貼っときます**
 [Attachment 1](https://mathcordxp.github.io/play/?id=115)
 
 #### Comments (2)
-- **藤乃七海🫧❄️　#焼き鳥小学校教師　＃フォロー希望　#低浮上** (Sep 08, 2026 10:38am): ブロックされた
+- **藤乃七海🫧❄️💧　#焼き鳥小学校教師　＃フォロー希望　#低浮上** (Sep 08, 2026 10:38am): ブロックされた
 - **らぴ　#などすた推し隊長#ミセス&M！LK好き#ボカロ好き#PB・CH推し#時々低浮上#フォロー希望** (Sep 09, 2026 10:21am): ブロックされました、、、
 
 #### Additional Information
@@ -8372,7 +8373,7 @@ Pokemon Unboundができるサイトは知りませんか？
 
 **星評価:** 0 / 5 ⭐
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/5514242067/e43e826a67887ad4c7fe2d405810854d/IMG_4346.jpeg?Expires=1797221775&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=Pm%2BxBmeQxH5Qt8%2Fz8GeKPbt5QearfSaIiYGU1F7rQoP%2BzLBZDG3cYNSYvYJqAnzEn%2BioQj%2BVoXIcxbQtY7LDSKGTVpnaryVgB%2FxgEDmrElaqZMLXIhhYa23M7gukgHvGfs2VwP5CEifl9e4zG0iycvSXHwo3%2FlaBFmAj%2B1GZe9ycGIvWVYRbk%2BQbpaT%2Fmld9sADH3nW4H1J3iFeDMWKv%2BmUoVmFMhsWJ4F8R8Pv7mP4QJCZkqga4T1AMdq2fsiSHrzySiwF66ONV5Pky2z7%2B%2Fb9IVt0CvrDFvlkg2zvIf9miS2uBkUDz0%2B6fSsD8RFmLlbIVNB6fSyYWiuz8L8FgBw%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F5514242067%2Fe43e826a67887ad4c7fe2d405810854d%2FIMG_4346.jpeg)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/5514242067/e43e826a67887ad4c7fe2d405810854d/IMG_4346.jpeg?Expires=1797251136&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=saglCzfFUX2pyWBTJsnL%2FsVHFZexQdJ%2FYoHSJ95D4zgDXSNcFKeUD0DWlD58rdWEwntQKbvNTQPjjzMZAE5%2BtwrFa%2BOisfWGIY%2B%2B%2FpKzzeUkDY43mbfc5Qcqz%2BFHFaYrGEqixLAghHhpu2aBs2PFQTdMEsTDWCQflGZjDDpjdg7aj4X%2Fl9UYRpgU2pl77IAXG7E2FsQc7Vmzz5I%2BHW4C1zkodV8IdYVbJbR52OORDLU9orVt5pBk9dygrrfhIrhS0osFiranpqNGuOwV0SDVCrs3OcczluNQ0gfvbLtjjUe7QYybXcgrWyh05798H8aVzY7Wp0kH5KQzD83p%2B8lwDQ%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F5514242067%2Fe43e826a67887ad4c7fe2d405810854d%2FIMG_4346.jpeg)
 
 #### Comments (3)
 - **精賀　涼星** (Oct 02, 2026 01:50am): え
@@ -8563,10 +8564,19 @@ Pokemon Unboundができるサイトは知りませんか？
 ### 1. しあtudu直す方法てあるのかな誰か教えてくれ
 **Author:** Amane
 
-**星評価:** 0 / 5 ⭐
+**星評価:** 3.0 / 5 ⭐ (1)
 
-#### Comments (1)
+#### Comments (10)
 - **クモノハ** (Dec 07, 2026 02:58am): 9日に治るらしいです
+- **ミチノリ** (Dec 07, 2026 05:20am): しあtudu直せるのか
+- **あぼにーに** (Dec 07, 2026 05:25am): 主がサーバー落としてるっぽい
+- **アマイロ** (Dec 07, 2026 05:29am): まだだと思う
+- **ウインナー二** (Dec 07, 2026 05:30am): 僕もそのままやで
+- **ななに** (Dec 07, 2026 05:31am): 僕もです
+- **ななに** (Dec 07, 2026 05:32am): ユーチューブ見たいけど待とう
+- **ダンペイしゃん** (Dec 07, 2026 05:32am): あーそれ俺も
+- **ななに** (Dec 07, 2026 05:32am): ですよね
+- **うっす　おいらペニーっす** (Dec 07, 2026 05:34am): ガチやん
 
 #### Additional Information
 - **Post color:** Black
@@ -8580,9 +8590,9 @@ Pokemon Unboundができるサイトは知りませんか？
 
 しあtudeこの画面のまま動かない
 
-**星評価:** 0 / 5 ⭐
+**星評価:** 5.0 / 5 ⭐ (1)
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/6804898438/37d6af8a170b1ecf2de8064fd9447755/__________2026_12_04_235632.png?Expires=1797221775&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=SQjDsgwTyWZEepG8lmoA6lzXaEZGQP3WnEQ%2FoSSNjmt20vCMolBCi%2FwgQzbph%2Bu7MAkI7Z6rE6vbstHuHTXSPZqFSXLRMXy7QiDbqycz3DHKmvaC4riWq6%2FwJ43%2B3Ca%2BrRrCwa8QTppL8SY3St%2Bg5t2HvGDD69L377HUKS4uOYNBwj2%2FpkAnaknVW4%2Bhr1iMibbG4b4TSR%2F7sbA1ZX9%2BmvVYLMRPEFQ4y68V0bFhIMG5o8XclWFrlZ1HnNTw8UphpSB8N31FeYHQXRklNCsZVLaD0kLBSDPgmjHYTT%2F%2FYOyEUHc7CU2CZKm4fZVAYYy3B%2BGxykgZ4thH2dayEPgagw%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F6804898438%2F37d6af8a170b1ecf2de8064fd9447755%2F__________2026_12_04_235632.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/6804898438/37d6af8a170b1ecf2de8064fd9447755/__________2026_12_04_235632.png?Expires=1797251136&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=5hhnRw6kcmh7%2BezBlgrnb7FXJzQsi07T9iWHhOrLpZQgBmee8exox2TWKft%2Fl5u1xsHHPvKhbReznL0ig%2BFdoJ81yoTrLa8efxtVujIzLpEo5rpw33o%2Bpuj5c0nBtVW5CAPNO1Fz%2BsKEw6uS%2FmRN9uvprWSLd3akHcLgxNC%2FSTYcX3yd2EzKgcQBw8GauK8k%2F3xwaEevubg6Yn%2FLE0Plel5Aw9O%2BDKvd2gg1cPFd9lXqtCRgN8v64ujqsQWM7dU33isn81LOevWBzL7FQxgack3CKO%2F0IAbxGCQnCKZePdp0MYi7VzGMflBttvosuHgSaBnjy6ESM%2B9c9u3nkzioeA%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F6804898438%2F37d6af8a170b1ecf2de8064fd9447755%2F__________2026_12_04_235632.png)
 
 #### Comments (2)
 - **午前の紅茶** (Dec 05, 2026 02:47pm): 俺もそうなってる
@@ -8602,7 +8612,7 @@ Pokemon Unboundができるサイトは知りませんか？
 
 **星評価:** 0 / 5 ⭐
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/6791715769/4eacb6347cac67407477b757bb2f2fcc/Screenshot_2026_12_02_07_14_06.png?Expires=1797221775&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=hjj8PApJz2eid02cXDbRjyCquQgDl%2F8GUqcTY%2Fi6XhYRLJc5U94EU8EIVZce8i5ViJPyM6dq7jaVbJURTF1%2Fp9pbBEEp537hlSAcp7uo%2FmmHQ6R%2BqOAytzb%2BQ%2FSEHwlZo%2BaYye4GQKkaI%2Bn6efcfrbs2F1SqTEb0bF3Y7Vv5iNGoCfVxd%2BjvKa5x5ImVINmYg87ygZMj0mimUspaoMuYAiXgDHXcTvrFfr%2FNGrfG6Y%2BSPtZTxrdANCkRTuskdut7PT%2FmsutY5VCVkY559qRBFbUNO%2FfMfjAMofXag2fviP%2B9RjwRsIlzuzM9QxdbwwXa8pVQIMApvOxJIqYJH1IjGw%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F6791715769%2F4eacb6347cac67407477b757bb2f2fcc%2FScreenshot_2026_12_02_07_14_06.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/6791715769/4eacb6347cac67407477b757bb2f2fcc/Screenshot_2026_12_02_07_14_06.png?Expires=1797251136&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=sDXhD1w2BvWrN9KzD%2Bdd%2BEe7o91VBPxKPdWyo08G%2FXfp76FM9SWVFcG0AV2e9HZ6x8dD5Ex9s%2F8MZdYXI%2FLVS391vnba%2FbUkkCtA0HOtKRKGKL40vgn7L9uwZmj5IZ018Eo8ecO5JyrvrktPieVSnm4Sq80Lhgpbe7dnPOPiacKHDhpv9LdqQv0QmzULQMDJ3cHVb9avAh7xT5tb0pcsObyiyaqRQrvrcuqiSeZDFsqfGHWmTPS4OZV3SnnajvZQr3hSRw1KP8o%2FwtGxGl9eqI3Bgw28ZQU9MvW9LQhcQbqFQPrV1FDYj9MqMZkwlS2Yz3qDyXm7sfPL4wt%2F8EOm%2FQ%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F6791715769%2F4eacb6347cac67407477b757bb2f2fcc%2FScreenshot_2026_12_02_07_14_06.png)
 
 #### Comments (1)
 - **くろさわ** (Dec 04, 2026 04:50am): その問題は一時的なものだと思うので、安心して待ちましょう😊
@@ -8647,7 +8657,7 @@ Pokemon Unboundができるサイトは知りませんか？
 
 **星評価:** 0 / 5 ⭐
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/6640823514/32c3ffb2ac9f2926c4fcc738bef1f165/image.png?Expires=1797221775&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=ElfE%2BhGgnUmMZGznNO4N5DUQHKcaVFGtsdGvbVma5IhGacP%2FXZ844geSjFVuEi7Mua1qsGB1ed1L7Q0DIzOvm5gjIvfayrexFm1H51a4iNlEjvwqODMd%2FLs6rEcx65U%2BVlrFiFJkYWL327hq2x0zZJj951yhvOyAUMJfK592O7pr1Y6EB%2FF6bwwxGimVK6v6rmsusL7r8iVlgU7faVL%2B2FwXHDBUIqS38F8p6UU9Qvon0eY14jHpThCOfF6MN4HX1CvZHByZeqj8KcbP3GXcSMeMlvx3Rcxv6St0rgEqmz6Zv4UtK%2FJWAIh6ygpAkRKf8aiuLk%2B%2BDqhawQXMRlW1gg%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F6640823514%2F32c3ffb2ac9f2926c4fcc738bef1f165%2Fimage.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/6640823514/32c3ffb2ac9f2926c4fcc738bef1f165/image.png?Expires=1797251136&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=eh0GPySZjqNfaawGHgMzN7jysCvSQakpeftvmRcRwlSyPSfYwPKl1GkL6mrnKd2nyKb3dyBDyS%2FPCJ4u5hBX61DZE8JuCx3xfuV4LUG2hqXQdlNy6KYfIqABmmk46p8vWPUk9wi1bLnuOOxaGbZIRGwSYSB8dVK3ZXxLMEOp9dtPulrL6xalwJT7CXNk%2BSb4lYbyo7tPBB4hZ45i3FSugIrhSshmIyz3iTcN%2Bxz7y3MDxmA9kQAQ4mtxpyss28%2BYrFLgErqXqISqkoJnzFetlWj75OIrGYn8CnuZ0YkrMWJfjjXp1hbBhngZljV%2Fky2DQUkZHepNl6V7s7ByrauZaA%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F6640823514%2F32c3ffb2ac9f2926c4fcc738bef1f165%2Fimage.png)
 
 #### Comments (5)
 - **ウミツユ** (Nov 07, 2026 02:47pm): 助けてーーーーー
