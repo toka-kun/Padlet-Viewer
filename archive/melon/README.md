@@ -1,13 +1,13 @@
-最終取得: 2026/12/07 21:23:16
+最終取得: 2026/12/08 11:24:36
 
 # 学タブ規制回避共有掲示板
 
 ## Summary
 - **Link:** https://padlet.com/20174373/padlet-1tycqnl33538fc6f
 - **Builder:** メロン (20174373)
-- **Posts:** 1631
+- **Posts:** 1639
 - **Created At:** Oct 22, 2025 08:22am
-- **Updated At:** Dec 07, 2026 11:30am
+- **Updated At:** Dec 08, 2026 02:20am
 
 ### 1. Post 1
 **Author:** ばなな (20190011_28)
@@ -100,6 +100,9 @@
 
 [https://padlet.com/Yura1111100092873/padlet-s0264n3srqv861yy4ctp](https://padlet.com/Yura1111100092873/padlet-s0264n3srqv861yy4ctp)
 
+#### Comments (1)
+- **はむかつ** (Dec 08, 2026 12:31am): ぜひ入ってほしいですhttps://padlet.com/hamukatuoishii/padlet-s0265d6hrnp52fx1u0td
+
 #### Additional Information
 - **Post color:** White
 - **Created At:** Dec 06, 2026 10:43am
@@ -114,7 +117,7 @@
 
 多分プロキシの制限かかってるやつでもいけるやつ
 
-#### Comments (80)
+#### Comments (81)
 - **水無月** (Sep 20, 2026 08:32am): いる〜
 - **mmddyyyy** (Sep 20, 2026 10:38am): いーね
 - **Anonymous** (Sep 21, 2026 12:56am): 欲しい 
@@ -195,6 +198,7 @@
 - **ヒグラシ** (Nov 22, 2026 06:54am): サムネだけでキヨってわかる
 - **みぃ🎀** (Dec 02, 2026 12:46pm): 欲しいです！
 - **ピナツ** (Dec 03, 2026 04:16am): ほしい
+- **AI画像制作とミニ四駆制作とラジコン制作大好きマン** (Dec 07, 2026 10:05pm): 欲しい
 
 #### Additional Information
 - **Post color:** White
@@ -207,6 +211,9 @@
 **Author:** ミニ四駆大好きマン
 
 最近ミニ四駆やりました
+
+#### Comments (1)
+- **ミニ四駆とラジコン制作** (Dec 07, 2026 09:57pm): 🤩
 
 #### Additional Information
 - **Post color:** White
@@ -19672,6 +19679,9 @@ YouTube
 
 [https://greenlight.grupoperse.com](https://greenlight.grupoperse.com)
 
+#### Comments (1)
+- **AI画像制作とミニ四駆制作とラジコン制作大好きマン** (Dec 07, 2026 10:10pm): 欲しい
+
 #### Additional Information
 - **Post color:** White
 - **Created At:** Oct 11, 2026 07:54am
@@ -29046,7 +29056,7 @@ k
 
 有名なゲームサバはるからやりたい奴やれ
 
-#### Comments (9)
+#### Comments (10)
 - **csdc6zgwkw** (Nov 19, 2026 08:43am): https://proxy-game-integrati-jmpw.bolt.host
 - **アイウエオ** (Nov 20, 2026 02:15am): ありがとうございます
 - **アイウエオ** (Nov 20, 2026 02:16am): できなかったよ
@@ -29056,6 +29066,7 @@ k
 - **csdc6zgwkw** (Nov 23, 2026 10:26pm): これわんちゃん出来るかも？google-site-verification: google9241f97ca11723e3.html
 - **アイウエオ** (Nov 23, 2026 11:07pm): できなかった
 - **csdc6zgwkw** (Nov 23, 2026 11:08pm): 寝坊した
+- **csdc6zgwkw** (Dec 07, 2026 10:10pm): https://educational-rpg-game-a2ws.bolt.host/これ使ってみ
 
 #### Additional Information
 - **Post color:** White
@@ -32525,6 +32536,10 @@ INMU KING
 
 誰かゲームできるサイト教えてん
 
+#### Comments (2)
+- **AI画像制作とミニ四駆制作とラジコン制作大好きマン** (Dec 07, 2026 10:08pm): https://roqueos.com.br/ja/jogosゲームできるよ
+- **スプラ勢** (Dec 08, 2026 12:13am): ありがと
+
 #### Additional Information
 - **Post color:** Green
 - **Created At:** Dec 07, 2026 09:14am
@@ -32549,9 +32564,138 @@ INMU KING
 
 みんなで共有したいんです！！
 
+#### Comments (1)
+- **AI画像制作とミニ四駆制作とラジコン制作大好きマン** (Dec 07, 2026 10:13pm): これ本読むサイトだけど本読まなくても呟けるし本に関係ないこともつぶやけるよhttps://bookmeter.com/
+
 #### Additional Information
 - **Post color:** Yellow
 - **Created At:** Dec 07, 2026 10:12am
 - **Updated At:** Dec 07, 2026 10:12am
+
+---
+
+### 1632. Post 1632
+**Author:** AI画像制作とミニ四駆制作とラジコン制作大好きマン (s31785_49zk)
+
+ゲームできるサイト見つけた[https://roqueos.com.br/ja/jogos](https://roqueos.com.br/ja/jogos)
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 07, 2026 10:08pm
+- **Updated At:** Dec 07, 2026 10:08pm
+
+---
+
+### 1633. Post 1633
+**Author:** ゾウや
+
+お願いしまく
+
+#### Comments (7)
+- **ゾウや** (Dec 08, 2026 01:29am): おい
+- **ゾウや** (Dec 08, 2026 01:29am): がkい
+- **古参** (Dec 08, 2026 01:30am): 新規来たw w w w敬語使えw w 
+- **ゾウや** (Dec 08, 2026 01:31am): すいませんでた
+- **古参** (Dec 08, 2026 01:32am): 気をつけてな別に怒ってないけど
+- **古参** (Dec 08, 2026 01:33am): 古参の身からして君に伝えたいことがあるんですけれども星降る王国の伝説やりましょう 
+- **ゾウや** (Dec 08, 2026 01:34am): りりかの共有ノートこい
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 08, 2026 01:27am
+- **Updated At:** Dec 08, 2026 01:27am
+
+---
+
+### 1634. Post 1634
+**Author:** プリン
+
+プリン
+
+#### Comments (1)
+- **プリン** (Dec 08, 2026 02:02am): や孫悟空
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 08, 2026 01:46am
+- **Updated At:** Dec 08, 2026 01:46am
+
+---
+
+### 1635. Post 1635
+**Author:** 孫悟空
+
+孫悟空
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 08, 2026 02:01am
+- **Updated At:** Dec 08, 2026 02:01am
+
+---
+
+### 1636. Post 1636
+**Author:** プリン
+
+プリンかもん
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 08, 2026 02:05am
+- **Updated At:** Dec 08, 2026 02:05am
+
+---
+
+### 1637. Post 1637
+**Author:** プリン
+
+プリン
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 08, 2026 02:05am
+- **Updated At:** Dec 08, 2026 02:05am
+
+---
+
+### 1638. Post 1638
+**Author:** プリン
+
+プリンかもん
+
+#### Comments (16)
+- **プリン** (Dec 08, 2026 02:07am): うんち 
+- **孫悟空** (Dec 08, 2026 02:07am): プリン 
+- **プリン** (Dec 08, 2026 02:07am): なんだよ 
+- **プリン** (Dec 08, 2026 02:08am): ご飯食べたい
+- **孫悟空** (Dec 08, 2026 02:08am): 授業めんどくね
+- **プリン** (Dec 08, 2026 02:08am): お腹減った
+- **プリン** (Dec 08, 2026 02:08am): それな
+- **プリン** (Dec 08, 2026 02:09am): 充電ないから廊下でやるわ
+- **孫悟空** (Dec 08, 2026 02:09am): めんどい 
+- **プリン** (Dec 08, 2026 02:10am): 教えといてね 
+- **プリン** (Dec 08, 2026 02:10am): 俺そっちいくわ
+- **孫悟空** (Dec 08, 2026 02:11am): チキンバナナ
+- **まりむ** (Dec 08, 2026 02:19am): 英語ーーー
+- **プリン** (Dec 08, 2026 02:19am): https://script.google.com/macros/s/AKfycbyTGZlPFMZZGWT4E9t5ydlwjUUwChyLy7zeSK0P8TCvLfnhOSUzXdl8oo60kL-r4m3QOA/exec 
+- **まりむ** (Dec 08, 2026 02:19am): https://www.meshy.ai/ja/3d-games
+- **まりむ** (Dec 08, 2026 02:20am): ４５１９
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 08, 2026 02:06am
+- **Updated At:** Dec 08, 2026 02:06am
+
+---
+
+### 1639. Post 1639
+**Author:** きき
+
+ゲーム教えて
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 08, 2026 02:12am
+- **Updated At:** Dec 08, 2026 02:12am
 
 ---

@@ -1,4 +1,4 @@
-最終取得: 2026/12/08 01:16:02
+最終取得: 2026/12/08 11:24:36
 
 # 規制解除解除委員会
 
@@ -7,7 +7,7 @@
 - **Builder:** とるっぷい#超新世代 (TORI_TORI2)
 - **Posts:** 20
 - **Created At:** Apr 12, 2026 10:30am
-- **Updated At:** Dec 07, 2026 01:24pm
+- **Updated At:** Dec 08, 2026 02:14am
 
 ## 受付
 
@@ -16,7 +16,7 @@
 
 [Attachment 1](https://padlet.com/HONDA_Believer/padlet-5db70e80bto7rnxl)
 
-#### Comments (27)
+#### Comments (28)
 - **ゲーム教えて** (May 15, 2026 02:58am): 学タブでできるゲーム教えてください
 - **ｈ** (May 18, 2026 02:17am): 2048風ゲームとかテトリス風ゲームとか結構できるのはあるよ
 - **久保寺航希** (May 22, 2026 05:55am): リンクも欲しいです
@@ -44,6 +44,7 @@
 - **ぐりこ** (Dec 03, 2026 04:17am): 🫶
 - **ごめん** (Dec 03, 2026 01:01pm): なめてる笑笑？
 - **カゲオリ** (Dec 05, 2026 09:27am): https://padlet.com/Hondacars1788/i-filter-pxpls5zlf5duyl8u
+- **美獣後輩＿野獣協会会長** (Dec 08, 2026 01:34am): うおうお
 
 #### Additional Information
 - **Created At:** Apr 12, 2026 10:39am
@@ -73,6 +74,9 @@
 ・個人情報の投稿の投稿は禁止
 
 (投稿を確認したら即BAN&読者)
+
+#### Comments (1)
+- **unnpi** (Dec 08, 2026 02:14am): おけ
 
 #### Reactions
 - **Emojis:** ❤️ (6) 👍 (1)
@@ -163,13 +167,14 @@
 ### 1. なんでもいいよー
 **Author:** 中居正広はイケメン。#鳥肉(ｸﾙｲﾄﾞﾘ)大好き#最近体がいたい人😭#勉強してください (INMUKING1DAIME)
 
-#### Comments (6)
+#### Comments (7)
 - **ネムリコ** (Dec 03, 2026 05:21am): 誰かの規制あっても使えるai作ってください
 - **ごめん** (Dec 03, 2026 01:06pm): かっけー
 - **ごめん** (Dec 03, 2026 01:09pm): お、おう
 - **ごめん** (Dec 03, 2026 01:09pm): 🤣
 - **見知らぬ猫** (Dec 06, 2026 06:36am): YouTubeどうやって見るか誰か教えてー
 - **t c a** (Dec 06, 2026 11:12pm): https://lgbtqspace.org/#search
+- **t c a** (Dec 07, 2026 11:06pm): https://iogames.onl/
 
 #### Additional Information
 - **Created At:** Nov 18, 2026 11:27am
