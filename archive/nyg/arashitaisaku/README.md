@@ -1,4 +1,4 @@
-最終取得: 2026/12/02 20:02:51
+最終取得: 2026/12/08 14:26:00
 
 # 荒らし対策室
 
@@ -7,7 +7,7 @@
 - **Builder:** ᏁγᎶ » Tøka_Kuŋ_ (Toka_Kun_)
 - **Posts:** 23
 - **Created At:** Jan 08, 2025 05:56am
-- **Updated At:** Dec 02, 2026 09:33am
+- **Updated At:** Dec 08, 2026 04:35am
 
 ## リンク集
 
@@ -247,7 +247,7 @@
 **Author:** あんたん (Okami023)
 
 #### Reactions
-- **Emojis:** 😆 (2)
+- **Emojis:** 😆 (3)
 
 #### Additional Information
 - **Post color:** White
@@ -282,7 +282,7 @@
 **Author:** あんたん (Okami023)
 
 #### Reactions
-- **Emojis:** 😆 (1)
+- **Emojis:** 😆 (2)
 
 #### Additional Information
 - **Post color:** White

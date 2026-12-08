@@ -1,13 +1,13 @@
-最終取得: 2026/12/08 11:24:36
+最終取得: 2026/12/08 14:26:00
 
 # 学タブ規制回避共有掲示板
 
 ## Summary
 - **Link:** https://padlet.com/20174373/padlet-1tycqnl33538fc6f
 - **Builder:** メロン (20174373)
-- **Posts:** 1639
+- **Posts:** 1653
 - **Created At:** Oct 22, 2025 08:22am
-- **Updated At:** Dec 08, 2026 02:20am
+- **Updated At:** Dec 08, 2026 05:16am
 
 ### 1. Post 1
 **Author:** ばなな (20190011_28)
@@ -77,6 +77,42 @@
 ---
 
 ### 2. Post 2
+**Author:** 白玉
+
+あああああああああああああああああああああああああああああああああああああああああああああああああ
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 08, 2026 04:04am
+- **Updated At:** Dec 08, 2026 04:04am
+
+---
+
+### 3. Post 3
+**Author:** 白玉
+
+ああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああ
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 08, 2026 04:03am
+- **Updated At:** Dec 08, 2026 04:04am
+
+---
+
+### 4. Post 4
+**Author:** 白玉
+
+あああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああ
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 08, 2026 03:56am
+- **Updated At:** Dec 08, 2026 03:56am
+
+---
+
+### 5. Post 5
 **Author:** 謙五大好きマン
 
 夜桜さんちの大作戦知ってる人集まれー！
@@ -95,7 +131,7 @@
 
 ---
 
-### 3. Post 3
+### 6. Post 6
 **Author:** 月宮優羅 (Yura1111100092873)
 
 [https://padlet.com/Yura1111100092873/padlet-s0264n3srqv861yy4ctp](https://padlet.com/Yura1111100092873/padlet-s0264n3srqv861yy4ctp)
@@ -110,7 +146,7 @@
 
 ---
 
-### 4. Post 4
+### 7. Post 7
 **Author:** たろー (yutaro364)
 
 プロキシ作ったけどいるぅ？
@@ -207,7 +243,7 @@
 
 ---
 
-### 5. Post 5
+### 8. Post 8
 **Author:** ミニ四駆大好きマン
 
 最近ミニ四駆やりました
@@ -222,7 +258,7 @@
 
 ---
 
-### 6. Post 6
+### 9. Post 9
 **Author:** ミニ四駆大好きマン
 
 スイッチ民の雑談の所来てあげてー
@@ -238,7 +274,7 @@
 
 ---
 
-### 7. Post 7
+### 10. Post 10
 **Author:** 安斎千代美 (810seN)
 
 hello
@@ -299,7 +335,7 @@ hello
 
 ---
 
-### 8. Post 8
+### 11. Post 11
 **Author:** たろー (yutaro364)
 
 初投稿失礼します。
@@ -352,7 +388,7 @@ interSafe GatewayConnectionってやつでブロックされています
 
 ---
 
-### 9. Post 9
+### 12. Post 12
 **Author:** ぱぴこ (koukif0621)
 
 deeeep.ioやりたいー
@@ -385,7 +421,7 @@ deeeep.ioやりたいー
 
 ---
 
-### 10. Post 10
+### 13. Post 13
 **Author:** ぱぴこ1324
 
 すみません。ヒーローウォーズのやり方分かる人いますか？公式や他のサイト漁ったんですけど全然だめでした
@@ -451,7 +487,7 @@ deeeep.ioやりたいー
 
 ---
 
-### 11. Post 11
+### 14. Post 14
 **Author:** RAM
 
 yae俺はその辺のガキと違う
@@ -521,7 +557,7 @@ Every day is fun and I can't stop smiling
 
 ---
 
-### 12. Post 12
+### 15. Post 15
 **Author:** メロン (20174373)
 
 ガクタブ規制回避共有掲示板
@@ -603,7 +639,7 @@ Every day is fun and I can't stop smiling
 
 ---
 
-### 13. Post 13
+### 16. Post 16
 **Author:** 作詞してみた
 
 前奏15秒
@@ -672,7 +708,7 @@ yaeだけど今ではもうその場しのぎの今でも思うその友情の�
 
 ---
 
-### 14. Post 14
+### 17. Post 17
 **Author:** ぱぴこ (koukif0621)
 
 フォートナイトやる方法ありますか？xboxのベータはだめでした
@@ -702,7 +738,7 @@ yaeだけど今ではもうその場しのぎの今でも思うその友情の�
 
 ---
 
-### 15. Post 15
+### 18. Post 18
 **Author:** メロン (20174373)
 
 このサイトを利用する前にお読みください
@@ -747,7 +783,7 @@ yaeだけど今ではもうその場しのぎの今でも思うその友情の�
 
 ---
 
-### 16. Post 16
+### 19. Post 19
 **Author:** sk-toto (gakutabusaikyo)
 
 初投稿　
@@ -809,7 +845,7 @@ yaeだけど今ではもうその場しのぎの今でも思うその友情の�
 
 ---
 
-### 17. Post 17
+### 20. Post 20
 **Author:** Quirky Butterfly
 
 [https://s31.aconvert.com/convert/p3r68-cdx67/afpm7-x19gt.mp4](https://s31.aconvert.com/convert/p3r68-cdx67/afpm7-x19gt.mp4)
@@ -857,7 +893,7 @@ yaeだけど今ではもうその場しのぎの今でも思うその友情の�
 
 ---
 
-### 18. Post 18
+### 21. Post 21
 **Author:** メロン (20174373)
 
 [https://s17.aconvert.com/convert/p3r68-cdx67/4iztw-5wcik.mp4](https://s17.aconvert.com/convert/p3r68-cdx67/4iztw-5wcik.mp4)
@@ -882,7 +918,7 @@ yaeだけど今ではもうその場しのぎの今でも思うその友情の�
 
 ---
 
-### 19. Post 19
+### 22. Post 22
 **Author:** メロン (20174373)
 
 ここができた理由は？
@@ -922,7 +958,7 @@ yaeだけど今ではもうその場しのぎの今でも思うその友情の�
 
 ---
 
-### 20. Post 20
+### 23. Post 23
 **Author:** メロン (20174373)
 
 ページは自由に作成してもいいですただしページ作成は1人3個まででよろしくお願いします
@@ -944,7 +980,7 @@ yaeだけど今ではもうその場しのぎの今でも思うその友情の�
 
 ---
 
-### 21. Post 21
+### 24. Post 24
 **Author:** メロン (20174373)
 
 役職
@@ -975,7 +1011,7 @@ yaeだけど今ではもうその場しのぎの今でも思うその友情の�
 
 ---
 
-### 22. Post 22
+### 25. Post 25
 **Author:** sk-toto (gakutabusaikyo)
 
 見てくださったら光栄です♪
@@ -994,7 +1030,7 @@ yaeだけど今ではもうその場しのぎの今でも思うその友情の�
 
 ---
 
-### 23. Post 23
+### 26. Post 26
 **Author:** メロン (20174373)
 
 [https://s17.aconvert.com/convert/p3r68-cdx67/pjg26-zdvqw.mp4](https://s17.aconvert.com/convert/p3r68-cdx67/pjg26-zdvqw.mp4)
@@ -1021,7 +1057,7 @@ yaeだけど今ではもうその場しのぎの今でも思うその友情の�
 
 ---
 
-### 24. Post 24
+### 27. Post 27
 **Author:** Affectionate Quokka
 
 学タブでできるスレサイト
@@ -1047,7 +1083,7 @@ yaeだけど今ではもうその場しのぎの今でも思うその友情の�
 
 ---
 
-### 25. Post 25
+### 28. Post 28
 **Author:** セメントスガチ勢
 
 あいうえお！
@@ -1071,7 +1107,7 @@ yaeだけど今ではもうその場しのぎの今でも思うその友情の�
 
 ---
 
-### 26. Post 26
+### 29. Post 29
 **Author:** Graceful Catfish
 
 ここすこ
@@ -1088,7 +1124,7 @@ yaeだけど今ではもうその場しのぎの今でも思うその友情の�
 
 ---
 
-### 27. Post 27
+### 30. Post 30
 **Author:** Grateful Llama
 
 だ
@@ -1103,7 +1139,7 @@ yaeだけど今ではもうその場しのぎの今でも思うその友情の�
 
 ---
 
-### 28. Post 28
+### 31. Post 31
 **Author:** Busy Flamingo
 
 セーフサーチ解除できるサイトない？
@@ -1122,7 +1158,7 @@ yaeだけど今ではもうその場しのぎの今でも思うその友情の�
 
 ---
 
-### 29. Post 29
+### 32. Post 32
 **Author:** キャップ
 
 こんにちは初コメです
@@ -1139,7 +1175,7 @@ yaeだけど今ではもうその場しのぎの今でも思うその友情の�
 
 ---
 
-### 30. Post 30
+### 33. Post 33
 **Author:** FUMIYA推しです！
 
 buddiis（ebidan）推しいる？？推しについて語りたい！
@@ -1157,7 +1193,7 @@ buddiis（ebidan）推しいる？？推しについて語りたい！
 
 ---
 
-### 31. Post 31
+### 34. Post 34
 **Author:** 爆豪のかっちゃん
 
 こんにちは
@@ -1169,7 +1205,7 @@ buddiis（ebidan）推しいる？？推しについて語りたい！
 
 ---
 
-### 32. Post 32
+### 35. Post 35
 **Author:** 削除済みユーザー
 
 はじめてきたのですがこの部屋ってまだ動いてますか？
@@ -1186,7 +1222,7 @@ buddiis（ebidan）推しいる？？推しについて語りたい！
 
 ---
 
-### 33. Post 33
+### 36. Post 36
 **Author:** あ
 
 ろぶろのやりかたおしえて
@@ -1201,7 +1237,7 @@ buddiis（ebidan）推しいる？？推しについて語りたい！
 
 ---
 
-### 34. Post 34
+### 37. Post 37
 **Author:** 匿名
 
 ああああああああああああああああああああああああああああああああああああああああああああああああああああああ
@@ -1218,7 +1254,7 @@ buddiis（ebidan）推しいる？？推しについて語りたい！
 
 ---
 
-### 35. Post 35
+### 38. Post 38
 **Author:** 爆豪のかっちゃん
 
 ゲーム教えてほしい
@@ -1240,7 +1276,7 @@ buddiis（ebidan）推しいる？？推しについて語りたい！
 
 ---
 
-### 36. Post 36
+### 39. Post 39
 **Author:** パラオつおい！
 
 フィルタリング回避
@@ -1264,7 +1300,7 @@ buddiis（ebidan）推しいる？？推しについて語りたい！
 
 ---
 
-### 37. Post 37
+### 40. Post 40
 **Author:** うんこ
 
 [All Games](https://www.yoosfuhl.com/games)
@@ -1288,7 +1324,7 @@ buddiis（ebidan）推しいる？？推しについて語りたい！
 
 ---
 
-### 38. Post 38
+### 41. Post 41
 **Author:** セナ (2422145)
 
 Hey guys do you no this? \[[https://script.google.com/a/macros/kunied.jp/s/AKfycbxm0tNsWUp7nhFboWBgldo4diYLQIHKCB1YaCa2OI6gwe50HxuEbRb5wHh53rjaaWwArw/exec](https://script.google.com/a/macros/kunied.jp/s/AKfycbxm0tNsWUp7nhFboWBgldo4diYLQIHKCB1YaCa2OI6gwe50HxuEbRb5wHh53rjaaWwArw/exec)\]
@@ -1310,7 +1346,7 @@ Hey guys do you no this? \[[https://script.google.com/a/macros/kunied.jp/s/AKfyc
 
 ---
 
-### 39. Post 39
+### 42. Post 42
 **Author:** うんこ
 
 ちんこ
@@ -1338,7 +1374,7 @@ Hey guys do you no this? \[[https://script.google.com/a/macros/kunied.jp/s/AKfyc
 
 ---
 
-### 40. Post 40
+### 43. Post 43
 **Author:** まるたこ
 
 はろー
@@ -1357,7 +1393,7 @@ Hey guys do you no this? \[[https://script.google.com/a/macros/kunied.jp/s/AKfyc
 
 ---
 
-### 41. Post 41
+### 44. Post 44
 **Author:** メロン (20174373)
 
 メロンです　特にめろんが好きって訳でもないけどなんとなくメロンです
@@ -1425,7 +1461,7 @@ Hey guys do you no this? \[[https://script.google.com/a/macros/kunied.jp/s/AKfyc
 
 ---
 
-### 42. Post 42
+### 45. Post 45
 **Author:** まるたこ
 
 誰もいねぇのかー
@@ -1446,7 +1482,7 @@ Hey guys do you no this? \[[https://script.google.com/a/macros/kunied.jp/s/AKfyc
 
 ---
 
-### 43. Post 43
+### 46. Post 46
 **Author:** まるたこ
 
 あすぐら？
@@ -1463,7 +1499,7 @@ Hey guys do you no this? \[[https://script.google.com/a/macros/kunied.jp/s/AKfyc
 
 ---
 
-### 44. Post 44
+### 47. Post 47
 **Author:** まるたこ
 
 桃ーーーー
@@ -1475,7 +1511,7 @@ Hey guys do you no this? \[[https://script.google.com/a/macros/kunied.jp/s/AKfyc
 
 ---
 
-### 45. Post 45
+### 48. Post 48
 **Author:** まるたこ
 
 そしてももーーーーーー
@@ -1487,7 +1523,7 @@ Hey guys do you no this? \[[https://script.google.com/a/macros/kunied.jp/s/AKfyc
 
 ---
 
-### 46. Post 46
+### 49. Post 49
 **Author:** ばなな (20190011_28)
 
 こんな投稿されるのいつぶりかね
@@ -1506,7 +1542,7 @@ Hey guys do you no this? \[[https://script.google.com/a/macros/kunied.jp/s/AKfyc
 
 ---
 
-### 47. Post 47
+### 50. Post 50
 **Author:** 削除済みユーザー
 
 宿題やりたくねーーーー民こい
@@ -1530,7 +1566,7 @@ Hey guys do you no this? \[[https://script.google.com/a/macros/kunied.jp/s/AKfyc
 
 ---
 
-### 48. Post 48
+### 51. Post 51
 **Author:** ℕ𝕒𝕥𝕥𝕠𝟘𝟡𝟙𝟜 （元9123_JPN）#まもなく命日 #初代mbappeの会員 #だいまたの15番弟子 #ハムスターのおうち #低浮上 #会社の一員　社長の愛犬 #つつきの森2番弟子 (Natto0914_gs221063)
 
 [https://www.autistici.org/eaglercraft/play/EaglercraftX\_1.8/JavaScript/?server=wss://sus.shhnowisnottheti.me](https://www.autistici.org/eaglercraft/play/EaglercraftX_1.8/JavaScript/?server=wss://sus.shhnowisnottheti.me)
@@ -1547,7 +1583,7 @@ Hey guys do you no this? \[[https://script.google.com/a/macros/kunied.jp/s/AKfyc
 
 ---
 
-### 49. Post 49
+### 52. Post 52
 **Author:** カッキー
 
 ここから話すのは学タブ回避ではないですが対象の人は
@@ -1581,7 +1617,7 @@ Hey guys do you no this? \[[https://script.google.com/a/macros/kunied.jp/s/AKfyc
 
 ---
 
-### 50. Post 50
+### 53. Post 53
 **Author:** セナ (2422145)
 
 You can findout lot of games and youtube websites here.                                                     \[[https://ja.linoit.com/](https://ja.linoit.com/)\]
@@ -1596,7 +1632,7 @@ You can findout lot of games and youtube websites here.                         
 
 ---
 
-### 51. Post 51
+### 54. Post 54
 **Author:** 削除済みユーザー
 
 誰が
@@ -1608,7 +1644,7 @@ You can findout lot of games and youtube websites here.                         
 
 ---
 
-### 52. Post 52
+### 55. Post 55
 **Author:** 削除済みユーザー
 
 誰が
@@ -1620,7 +1656,7 @@ You can findout lot of games and youtube websites here.                         
 
 ---
 
-### 53. Post 53
+### 56. Post 56
 **Author:** 削除済みユーザー
 
 きてよ
@@ -1636,7 +1672,7 @@ You can findout lot of games and youtube websites here.                         
 
 ---
 
-### 54. Post 54
+### 57. Post 57
 **Author:** 削除済みユーザー
 
 うめるぞ
@@ -1654,7 +1690,7 @@ You can findout lot of games and youtube websites here.                         
 
 ---
 
-### 55. Post 55
+### 58. Post 58
 **Author:** 削除済みユーザー
 
 まるたこの頭の良さは世界一
@@ -1669,7 +1705,7 @@ You can findout lot of games and youtube websites here.                         
 
 ---
 
-### 56. Post 56
+### 59. Post 59
 **Author:** ℕ𝕒𝕥𝕥𝕠𝟘𝟡𝟙𝟜 （元9123_JPN）#まもなく命日 #初代mbappeの会員 #だいまたの15番弟子 #ハムスターのおうち #低浮上 #会社の一員　社長の愛犬 #つつきの森2番弟子 (Natto0914_gs221063)
 
 いーぐらーのマルチ専用
@@ -1683,7 +1719,7 @@ You can findout lot of games and youtube websites here.                         
 
 ---
 
-### 57. Post 57
+### 60. Post 60
 **Author:** あいすくらいまーああああ
 
 なんじゃここは
@@ -1699,7 +1735,7 @@ You can findout lot of games and youtube websites here.                         
 
 ---
 
-### 58. Post 58
+### 61. Post 61
 **Author:** クモマドリ
 
 なにこれ？ｗ
@@ -1719,7 +1755,7 @@ You can findout lot of games and youtube websites here.                         
 
 ---
 
-### 59. Post 59
+### 62. Post 62
 **Author:** わたしの名は吉良吉影。年齢33歳。自宅は杜王町北東部の別荘地帯にあり…結婚はしていない…仕事はカメユーチェーン店の会社員で毎日遅くとも夜8時までには帰宅するタバコは吸わない。酒はたしなむ程度。 (satoruwakai1203)
 
 アイコンの画像どうやって変えるんですか？
@@ -1735,7 +1771,7 @@ You can findout lot of games and youtube websites here.                         
 
 ---
 
-### 60. Post 60
+### 63. Post 63
 **Author:** やりtin
 
 誰かいない？
@@ -1756,7 +1792,7 @@ You can findout lot of games and youtube websites here.                         
 
 ---
 
-### 61. Post 61
+### 64. Post 64
 **Author:** ウヤかBUTASANN000 (h4523010)
 
 [https://r113.sakura.ne.jp/index.html](https://r113.sakura.ne.jp/index.html)　面白いサイト見つけた
@@ -1771,7 +1807,7 @@ You can findout lot of games and youtube websites here.                         
 
 ---
 
-### 62. Post 62
+### 65. Post 65
 **Author:** ネコ (h4523078)
 
 こんにちは
@@ -1786,7 +1822,7 @@ You can findout lot of games and youtube websites here.                         
 
 ---
 
-### 63. Post 63
+### 66. Post 66
 **Author:** ネコ (h4523078)
 
 入ってくれれば嬉しいです☺️[https://padlet.com/h4523010/padlet-65qjzslgbph3gns9](https://padlet.com/h4523010/padlet-65qjzslgbph3gns9)お願いします
@@ -1803,7 +1839,7 @@ You can findout lot of games and youtube websites here.                         
 
 ---
 
-### 64. Post 64
+### 67. Post 67
 **Author:** わたしの名は吉良吉影。年齢33歳。自宅は杜王町北東部の別荘地帯にあり…結婚はしていない…仕事はカメユーチェーン店の会社員で毎日遅くとも夜8時までには帰宅するタバコは吸わない。酒はたしなむ程度。 (satoruwakai1203)
 
 暇なんでわかめtube置いときます
@@ -1828,7 +1864,7 @@ You can findout lot of games and youtube websites here.                         
 
 ---
 
-### 65. Post 65
+### 68. Post 68
 **Author:** 庄司拓磨 (takumabg0117jfe19)
 
 かつを
@@ -1844,7 +1880,7 @@ You can findout lot of games and youtube websites here.                         
 
 ---
 
-### 66. Post 66
+### 69. Post 69
 **Author:** poi
 
 マイクラのリンク教えてほしいです
@@ -1861,7 +1897,7 @@ You can findout lot of games and youtube websites here.                         
 
 ---
 
-### 67. Post 67
+### 70. Post 70
 **Author:** みかん
 
 はじめまーして
@@ -1877,7 +1913,7 @@ You can findout lot of games and youtube websites here.                         
 
 ---
 
-### 68. Post 68
+### 71. Post 71
 **Author:** ユキノネ
 
 調子乗るなよ野獣先輩アイコンのやつ
@@ -1896,7 +1932,7 @@ You can findout lot of games and youtube websites here.                         
 
 ---
 
-### 69. Post 69
+### 72. Post 72
 **Author:** ぶうくん
 
 だれかはなそー
@@ -1912,7 +1948,7 @@ You can findout lot of games and youtube websites here.                         
 
 ---
 
-### 70. Post 70
+### 73. Post 73
 **Author:** みかん
 
 なにかチャットができる学タブ回避？のサイトがあれば教えてくださぁぁぁい！
@@ -1927,7 +1963,7 @@ You can findout lot of games and youtube websites here.                         
 
 ---
 
-### 71. Post 71
+### 74. Post 74
 **Author:** さつまのれんこん
 
 ぴぃや
@@ -1945,7 +1981,7 @@ You can findout lot of games and youtube websites here.                         
 
 ---
 
-### 72. Post 72
+### 75. Post 75
 **Author:** さぼてん
 
 Spotifyログインして、ビデオにすれば、動画みれるよーログイン方法は、サイト入ってホーム画面に追加して、右上のログインおして、学びポケットの、やつでいける承認コードみたいなやつは、下のパスワードでログインでおーけー
@@ -1957,7 +1993,7 @@ Spotifyログインして、ビデオにすれば、動画みれるよーログ�
 
 ---
 
-### 73. Post 73
+### 76. Post 76
 **Author:** 誰ですか誰ですか (yaseinotokumei)
 
 暇すぎる
@@ -2240,7 +2276,7 @@ Spotifyログインして、ビデオにすれば、動画みれるよーログ�
 
 ---
 
-### 74. Post 74
+### 77. Post 77
 **Author:** パイナップル成人アタック
 
 学校のタブレットでスクラッチ以外で出来るゲームありますか？
@@ -2256,7 +2292,7 @@ Spotifyログインして、ビデオにすれば、動画みれるよーログ�
 
 ---
 
-### 75. Post 75
+### 78. Post 78
 **Author:** ネコ (h4523078)
 
 [https://padlet.com/h4523078/my-padlet-zknlxteirwthul8u](https://padlet.com/h4523078/my-padlet-zknlxteirwthul8u)
@@ -2272,7 +2308,7 @@ Spotifyログインして、ビデオにすれば、動画みれるよーログ�
 
 ---
 
-### 76. Post 76
+### 79. Post 79
 **Author:** トモシビ
 
 あひす
@@ -2287,7 +2323,7 @@ Spotifyログインして、ビデオにすれば、動画みれるよーログ�
 
 ---
 
-### 77. Post 77
+### 80. Post 80
 **Author:** 高市総理  公式
 
 あ、こんちは 新しく入りました
@@ -2304,7 +2340,7 @@ Spotifyログインして、ビデオにすれば、動画みれるよーログ�
 
 ---
 
-### 78. Post 78
+### 81. Post 81
 **Author:** 高市総理  公式
 
 クロムなんだけどふぉとなやりたい だれかおしえて
@@ -2321,7 +2357,7 @@ Spotifyログインして、ビデオにすれば、動画みれるよーログ�
 
 ---
 
-### 79. Post 79
+### 82. Post 82
 **Author:** まるたこ
 
 動いてないのー？
@@ -2585,7 +2621,7 @@ Spotifyログインして、ビデオにすれば、動画みれるよーログ�
 
 ---
 
-### 80. Post 80
+### 83. Post 83
 **Author:** 高市総理  公式
 
 だれかブロック解除の方法まだできるやつで教えて がくたぶや
@@ -2601,7 +2637,7 @@ Spotifyログインして、ビデオにすれば、動画みれるよーログ�
 
 ---
 
-### 81. Post 81
+### 84. Post 84
 **Author:** 高市総理  公式
 
 だれか大量のゲームがあるサイトおしえて
@@ -2617,7 +2653,7 @@ Spotifyログインして、ビデオにすれば、動画みれるよーログ�
 
 ---
 
-### 82. Post 82
+### 85. Post 85
 **Author:** シズオト
 
 なにしとんねんw
@@ -2632,7 +2668,7 @@ Spotifyログインして、ビデオにすれば、動画みれるよーログ�
 
 ---
 
-### 83. Post 83
+### 86. Post 86
 **Author:** はると
 
 こんにちは
@@ -2648,7 +2684,7 @@ Spotifyログインして、ビデオにすれば、動画みれるよーログ�
 
 ---
 
-### 84. Post 84
+### 87. Post 87
 **Author:** フユミドリ
 
 うんち
@@ -2665,7 +2701,7 @@ Spotifyログインして、ビデオにすれば、動画みれるよーログ�
 
 ---
 
-### 85. Post 85
+### 88. Post 88
 **Author:** 中大兄皇子（公式）
 
 こんにちは
@@ -2682,7 +2718,7 @@ Spotifyログインして、ビデオにすれば、動画みれるよーログ�
 
 ---
 
-### 86. Post 86
+### 89. Post 89
 **Author:** カヤノネ
 
 あ
@@ -2700,7 +2736,7 @@ Spotifyログインして、ビデオにすれば、動画みれるよーログ�
 
 ---
 
-### 87. Post 87
+### 90. Post 90
 **Author:** sk-toto (gakutabusaikyo)
 
 俺のパドレットです。ぜひ見てみてね
@@ -2714,7 +2750,7 @@ Spotifyログインして、ビデオにすれば、動画みれるよーログ�
 
 ---
 
-### 88. Post 88
+### 91. Post 91
 **Author:** 高市総理  公式
 
 ここに中学生おる？
@@ -2745,7 +2781,7 @@ Spotifyログインして、ビデオにすれば、動画みれるよーログ�
 
 ---
 
-### 89. Post 89
+### 92. Post 92
 **Author:** 中大兄皇子（公式）
 
 面白いゲーム貼ってください
@@ -2771,7 +2807,7 @@ Spotifyログインして、ビデオにすれば、動画みれるよーログ�
 
 ---
 
-### 90. Post 90
+### 93. Post 93
 **Author:** 高市総理 公式
 
 [https://kahoot.it/](https://kahoot.it/)
@@ -2788,7 +2824,7 @@ Spotifyログインして、ビデオにすれば、動画みれるよーログ�
 
 ---
 
-### 91. Post 91
+### 94. Post 94
 **Author:** ブロスト
 
 暇
@@ -2807,7 +2843,7 @@ Spotifyログインして、ビデオにすれば、動画みれるよーログ�
 
 ---
 
-### 92. Post 92
+### 95. Post 95
 **Author:** るい
 
 授業支援クライアント消す方法わかりました
@@ -2822,7 +2858,7 @@ Spotifyログインして、ビデオにすれば、動画みれるよーログ�
 
 ---
 
-### 93. Post 93
+### 96. Post 96
 **Author:** ヨゾラビ
 
 フィルタ解除できるサイト教えてメンション可能
@@ -2834,7 +2870,7 @@ Spotifyログインして、ビデオにすれば、動画みれるよーログ�
 
 ---
 
-### 94. Post 94
+### 97. Post 97
 **Author:** ホシノヨ
 
 誰かユーチューブ見る方法教えて
@@ -2852,7 +2888,7 @@ Spotifyログインして、ビデオにすれば、動画みれるよーログ�
 
 ---
 
-### 95. Post 95
+### 98. Post 98
 **Author:** オナ (19001800_1)
 
 誰かYouTube見れるサイト教えてダウンロード以外
@@ -2870,7 +2906,7 @@ Spotifyログインして、ビデオにすれば、動画みれるよーログ�
 
 ---
 
-### 96. Post 96
+### 99. Post 99
 **Author:** ふうか
 
 計算ドリル終わんねー終わらないと居残りって狂ってんのかよ
@@ -2882,7 +2918,7 @@ Spotifyログインして、ビデオにすれば、動画みれるよーログ�
 
 ---
 
-### 97. Post 97
+### 100. Post 100
 **Author:** ふうか
 
 私の学校くそ規則多いんやけどここ使えんの神笑
@@ -2899,7 +2935,7 @@ Spotifyログインして、ビデオにすれば、動画みれるよーログ�
 
 ---
 
-### 98. Post 98
+### 101. Post 101
 **Author:** ふうか
 
 リア友にここ教えようかな
@@ -2911,7 +2947,7 @@ Spotifyログインして、ビデオにすれば、動画みれるよーログ�
 
 ---
 
-### 99. Post 99
+### 102. Post 102
 **Author:** れを (fuka0811)
 
 プライベートモードにしてたからもう一度(？
@@ -2923,7 +2959,7 @@ Spotifyログインして、ビデオにすれば、動画みれるよーログ�
 
 ---
 
-### 100. Post 100
+### 103. Post 103
 **Author:** れを (fuka0811)
 
 ログインしたー
@@ -2939,7 +2975,7 @@ Spotifyログインして、ビデオにすれば、動画みれるよーログ�
 
 ---
 
-### 101. Post 101
+### 104. Post 104
 **Author:** 鳩
 
 授業中に隠れて食べるのが楽なお菓子教えて
@@ -2969,7 +3005,7 @@ Spotifyログインして、ビデオにすれば、動画みれるよーログ�
 
 ---
 
-### 102. Post 102
+### 105. Post 105
 **Author:** れを (fuka0811)
 
 😼🫶
@@ -2985,7 +3021,7 @@ Spotifyログインして、ビデオにすれば、動画みれるよーログ�
 
 ---
 
-### 103. Post 103
+### 106. Post 106
 **Author:** れを (fuka0811)
 
 　学タブの使用制限時間関係なくここ開んだが😰
@@ -3003,7 +3039,7 @@ Spotifyログインして、ビデオにすれば、動画みれるよーログ�
 
 ---
 
-### 104. Post 104
+### 107. Post 107
 **Author:** ふしな
 
 学タブで絵が書きたい。。。
@@ -3023,7 +3059,7 @@ Spotifyログインして、ビデオにすれば、動画みれるよーログ�
 
 ---
 
-### 105. Post 105
+### 108. Post 108
 **Author:** けい(本垢)⭐️ (Ke884i)
 
 誰か逃げ場教えて欲しい
@@ -3041,7 +3077,7 @@ Spotifyログインして、ビデオにすれば、動画みれるよーログ�
 
 ---
 
-### 106. Post 106
+### 109. Post 109
 **Author:** みかん
 
 誰かいない？
@@ -3060,7 +3096,7 @@ Spotifyログインして、ビデオにすれば、動画みれるよーログ�
 
 ---
 
-### 107. Post 107
+### 110. Post 110
 **Author:** ヮホー (s1915d2z0218)
 
 学タブのブロックの解除の仕方教えて
@@ -3078,7 +3114,7 @@ Spotifyログインして、ビデオにすれば、動画みれるよーログ�
 
 ---
 
-### 108. Post 108
+### 111. Post 111
 **Author:** ヮホー (s1915d2z0218)
 
 マイクラの仕方お願いします
@@ -3094,7 +3130,7 @@ Spotifyログインして、ビデオにすれば、動画みれるよーログ�
 
 ---
 
-### 109. Post 109
+### 112. Post 112
 **Author:** ハゲのハーゲンダッツ
 
 だれかはなそ
@@ -3111,7 +3147,7 @@ Spotifyログインして、ビデオにすれば、動画みれるよーログ�
 
 ---
 
-### 110. Post 110
+### 113. Post 113
 **Author:** かマキリさん
 
 あ
@@ -3128,7 +3164,7 @@ Spotifyログインして、ビデオにすれば、動画みれるよーログ�
 
 ---
 
-### 111. Post 111
+### 114. Post 114
 **Author:** ゆーか
 
 はじめまして、こんにちは。何か、良いサイト求めてます。知ってる方、お願いします。
@@ -3143,7 +3179,7 @@ Spotifyログインして、ビデオにすれば、動画みれるよーログ�
 
 ---
 
-### 112. Post 112
+### 115. Post 115
 **Author:** こうこうこうのしんしん
 
 今ここに誰かいませんか？？？
@@ -3161,7 +3197,7 @@ Spotifyログインして、ビデオにすれば、動画みれるよーログ�
 
 ---
 
-### 113. Post 113
+### 116. Post 116
 **Author:** シラホ
 
 これゲームできます
@@ -3180,7 +3216,7 @@ Spotifyログインして、ビデオにすれば、動画みれるよーログ�
 
 ---
 
-### 114. Post 114
+### 117. Post 117
 **Author:** ヮホー (s1915d2z0218)
 
 だれかおる？
@@ -3197,7 +3233,7 @@ Spotifyログインして、ビデオにすれば、動画みれるよーログ�
 
 ---
 
-### 115. Post 115
+### 118. Post 118
 **Author:** ヮホー (s1915d2z0218)
 
 [https://app.metalife.co.jp/spaces/ABlIgVOeA01XwpHbfTJW](https://app.metalife.co.jp/spaces/ABlIgVOeA01XwpHbfTJW)
@@ -3211,7 +3247,7 @@ Spotifyログインして、ビデオにすれば、動画みれるよーログ�
 
 ---
 
-### 116. Post 116
+### 119. Post 119
 **Author:** ヤマザキリシン (k210045)
 
 ロブロックスのやり方　教えて
@@ -3229,7 +3265,7 @@ Spotifyログインして、ビデオにすれば、動画みれるよーログ�
 
 ---
 
-### 117. Post 117
+### 120. Post 120
 **Author:** スフ
 
 こんにちは
@@ -3248,7 +3284,7 @@ Spotifyログインして、ビデオにすれば、動画みれるよーログ�
 
 ---
 
-### 118. Post 118
+### 121. Post 121
 **Author:** ５ｓｊｈｘｓｂくｗｄ
 
 [https://chsydev.github.io/tbgg/](https://chsydev.github.io/tbgg/)これゲームできます
@@ -3266,7 +3302,7 @@ Spotifyログインして、ビデオにすれば、動画みれるよーログ�
 
 ---
 
-### 119. Post 119
+### 122. Post 122
 **Author:** ５ｓｊｈｘｓｂくｗｄ
 
 車好きいる？
@@ -3284,7 +3320,7 @@ Spotifyログインして、ビデオにすれば、動画みれるよーログ�
 
 ---
 
-### 120. Post 120
+### 123. Post 123
 **Author:** ネコ (h4523078)
 
 入ってくれれば嬉しいです☺️
@@ -3299,7 +3335,7 @@ Spotifyログインして、ビデオにすれば、動画みれるよーログ�
 
 ---
 
-### 121. Post 121
+### 124. Post 124
 **Author:** ネコ (h4523078)
 
 [https://padlet.com/h4523078/padlet-xvz22hhfbkgu92md](https://padlet.com/h4523078/padlet-xvz22hhfbkgu92md)
@@ -3311,7 +3347,7 @@ Spotifyログインして、ビデオにすれば、動画みれるよーログ�
 
 ---
 
-### 122. Post 122
+### 125. Post 125
 **Author:** 匿名
 
 あ
@@ -3328,7 +3364,7 @@ Spotifyログインして、ビデオにすれば、動画みれるよーログ�
 
 ---
 
-### 123. Post 123
+### 126. Post 126
 **Author:** やじゅう
 
 こんにちは
@@ -3343,7 +3379,7 @@ Spotifyログインして、ビデオにすれば、動画みれるよーログ�
 
 ---
 
-### 124. Post 124
+### 127. Post 127
 **Author:** ピーキー
 
 好きなお菓子おしえて🍘
@@ -3359,7 +3395,7 @@ Spotifyログインして、ビデオにすれば、動画みれるよーログ�
 
 ---
 
-### 125. Post 125
+### 128. Post 128
 **Author:** 削除済みユーザー
 
 [https://www.youtube.com/?app=desktop&hl=ja](https://www.youtube.com/?app=desktop&hl=ja)
@@ -3371,7 +3407,7 @@ Spotifyログインして、ビデオにすれば、動画みれるよーログ�
 
 ---
 
-### 126. Post 126
+### 129. Post 129
 **Author:** 削除済みユーザー
 
 [https://www.autistici.org/eaglercraft/play/EaglercraftX\_1.8/JavaScript/?server=wss://sus.shhnowisnottheti.me](https://www.autistici.org/eaglercraft/play/EaglercraftX_1.8/JavaScript/?server=wss://sus.shhnowisnottheti.me)[https://oimo.io/works](https://oimo.io/works)[https://mergecraft.gcdn.co/publish/html5/](https://mergecraft.gcdn.co/publish/html5/)[https://crocword.gcdn.co/publish/html5/](https://crocword.gcdn.co/publish/html5/)
@@ -3383,7 +3419,7 @@ Spotifyログインして、ビデオにすれば、動画みれるよーログ�
 
 ---
 
-### 127. Post 127
+### 130. Post 130
 **Author:** シロツバメ
 
 あっ♡
@@ -3400,7 +3436,7 @@ Spotifyログインして、ビデオにすれば、動画みれるよーログ�
 
 ---
 
-### 128. Post 128
+### 131. Post 131
 **Author:** クサヒバリ
 
 うんこ
@@ -3416,7 +3452,7 @@ Spotifyログインして、ビデオにすれば、動画みれるよーログ�
 
 ---
 
-### 129. Post 129
+### 132. Post 132
 **Author:** ふしな
 
 お　気　に　入　り　の　作　業　用　。
@@ -3441,7 +3477,7 @@ Spotifyログインして、ビデオにすれば、動画みれるよーログ�
 
 ---
 
-### 130. Post 130
+### 133. Post 133
 **Author:** みどパン
 
 初見です
@@ -3457,7 +3493,7 @@ Spotifyログインして、ビデオにすれば、動画みれるよーログ�
 
 ---
 
-### 131. Post 131
+### 134. Post 134
 **Author:** はんぺん食べるから
 
 皆さんに学タブでYouTubeを見る方法を伝授します(注意⚠️出来なくても怒らないでください。)まず，ロイロノートのウェブテキストか，検索アプリのタブを増やします。そしたらseekin と検索します。そしたらURLを貼る場所があるので，みたい動画のURLをそこにコピーして貼り付けます。それで検索するとみたい動画が沢山出てきます。1番下のやつが音声と動画ありです。よかったら試してみてください。
@@ -3473,7 +3509,7 @@ Spotifyログインして、ビデオにすれば、動画みれるよーログ�
 
 ---
 
-### 132. Post 132
+### 135. Post 135
 **Author:** はんぺん食べるから
 
 どうも！小6女子です！仲良くしましょー！
@@ -3492,7 +3528,7 @@ Spotifyログインして、ビデオにすれば、動画みれるよーログ�
 
 ---
 
-### 133. Post 133
+### 136. Post 136
 **Author:** 12takapi22
 
 [https://padlet.com/12takapi22/padlet-yw8ckzt8mri38seq](https://padlet.com/12takapi22/padlet-yw8ckzt8mri38seq)
@@ -3507,7 +3543,7 @@ Spotifyログインして、ビデオにすれば、動画みれるよーログ�
 
 ---
 
-### 134. Post 134
+### 137. Post 137
 **Author:** 12takapi22
 
 [https://padlet.com/12takapi22/padlet-5f67tqmwu2frx9ou](https://padlet.com/12takapi22/padlet-5f67tqmwu2frx9ou)
@@ -3524,7 +3560,7 @@ Spotifyログインして、ビデオにすれば、動画みれるよーログ�
 
 ---
 
-### 135. Post 135
+### 138. Post 138
 **Author:** 12takapi22
 
 誰か話しませんか？
@@ -3546,7 +3582,7 @@ Spotifyログインして、ビデオにすれば、動画みれるよーログ�
 
 ---
 
-### 136. Post 136
+### 139. Post 139
 **Author:** 12takapi22
 
 チャットできるサイトありませんか？
@@ -3566,7 +3602,7 @@ Spotifyログインして、ビデオにすれば、動画みれるよーログ�
 
 ---
 
-### 137. Post 137
+### 140. Post 140
 **Author:** ヤマザキリシン (k210045)
 
 野獣先輩の見方だれか教えて
@@ -3585,7 +3621,7 @@ Spotifyログインして、ビデオにすれば、動画みれるよーログ�
 
 ---
 
-### 138. Post 138
+### 141. Post 141
 **Author:** シオカゼ
 
 マイクラできるリンク教えてください！！
@@ -3601,7 +3637,7 @@ Spotifyログインして、ビデオにすれば、動画みれるよーログ�
 
 ---
 
-### 139. Post 139
+### 142. Post 142
 **Author:** 12takapi22
 
 [https://app.metalife.co.jp/spaces/DSOfvijTrcXL00adQJv9](https://app.metalife.co.jp/spaces/DSOfvijTrcXL00adQJv9)
@@ -3616,7 +3652,7 @@ Spotifyログインして、ビデオにすれば、動画みれるよーログ�
 
 ---
 
-### 140. Post 140
+### 143. Post 143
 **Author:** 設ｘ
 
 質問です。学校のパソコンでYoutubeを見る方法を教えてください。https://youtube.comではフィルターがかかってしまい、開けませんでした。
@@ -3643,7 +3679,7 @@ Spotifyログインして、ビデオにすれば、動画みれるよーログ�
 
 ---
 
-### 141. Post 141
+### 144. Post 144
 **Author:** まよ
 
 こんにちはぁ
@@ -3661,7 +3697,7 @@ Spotifyログインして、ビデオにすれば、動画みれるよーログ�
 
 ---
 
-### 142. Post 142
+### 145. Post 145
 **Author:** カタチ
 
 このタブレットでゲームとか動画何見れるか誰か教えてください
@@ -3676,7 +3712,7 @@ Spotifyログインして、ビデオにすれば、動画みれるよーログ�
 
 ---
 
-### 143. Post 143
+### 146. Post 146
 **Author:** 黒神
 
 自習中ー
@@ -3693,7 +3729,7 @@ Spotifyログインして、ビデオにすれば、動画みれるよーログ�
 
 ---
 
-### 144. Post 144
+### 147. Post 147
 **Author:** かいかき
 
 こんにチワワ🐶
@@ -3708,7 +3744,7 @@ Spotifyログインして、ビデオにすれば、動画みれるよーログ�
 
 ---
 
-### 145. Post 145
+### 148. Post 148
 **Author:** クモソラ
 
 わきが
@@ -3723,7 +3759,7 @@ Spotifyログインして、ビデオにすれば、動画みれるよーログ�
 
 ---
 
-### 146. Post 146
+### 149. Post 149
 **Author:** ｔｓｂ好きな人
 
 リドルゲーム？
@@ -3738,7 +3774,7 @@ Spotifyログインして、ビデオにすれば、動画みれるよーログ�
 
 ---
 
-### 147. Post 147
+### 150. Post 150
 **Author:** ブロスタやりたい
 
 誰かブロスタできるサイトありますか？
@@ -3754,7 +3790,7 @@ Spotifyログインして、ビデオにすれば、動画みれるよーログ�
 
 ---
 
-### 148. Post 148
+### 151. Post 151
 **Author:** ナミツバメ
 
 ガチ◯ね
@@ -3769,7 +3805,7 @@ Spotifyログインして、ビデオにすれば、動画みれるよーログ�
 
 ---
 
-### 149. Post 149
+### 152. Post 152
 **Author:** 逃げ場サイトからきました
 
 誰か逃げ場サイト勢いませんかなんかブロックされるとゆうか消されてて
@@ -3781,7 +3817,7 @@ Spotifyログインして、ビデオにすれば、動画みれるよーログ�
 
 ---
 
-### 150. Post 150
+### 153. Post 153
 **Author:** 眠い
 
 Googleアース学校のタブレットでする方法ない？
@@ -3802,7 +3838,7 @@ Googleアース学校のタブレットでする方法ない？
 
 ---
 
-### 151. Post 151
+### 154. Post 154
 **Author:** ミズツバサ
 
 誰かブロスタのやり方教えてください‼️
@@ -3817,7 +3853,7 @@ Googleアース学校のタブレットでする方法ない？
 
 ---
 
-### 152. Post 152
+### 155. Post 155
 **Author:** ミズツバサ
 
 だれかロブロックスのやり方教えてください
@@ -3832,7 +3868,7 @@ Googleアース学校のタブレットでする方法ない？
 
 ---
 
-### 153. Post 153
+### 156. Post 156
 **Author:** ぱんぱかぱん
 
 すきｈっｓ
@@ -3844,7 +3880,7 @@ Googleアース学校のタブレットでする方法ない？
 
 ---
 
-### 154. Post 154
+### 157. Post 157
 **Author:** ぱんぱかぱん
 
 １９１９
@@ -3862,7 +3898,7 @@ Googleアース学校のタブレットでする方法ない？
 
 ---
 
-### 155. Post 155
+### 158. Post 158
 **Author:** ぱんぱかぱん
 
 １９１９
@@ -3882,7 +3918,7 @@ Googleアース学校のタブレットでする方法ない？
 
 ---
 
-### 156. Post 156
+### 159. Post 159
 **Author:** サカモトコウガ (k210015)
 
 どこここ
@@ -3894,7 +3930,7 @@ Googleアース学校のタブレットでする方法ない？
 
 ---
 
-### 157. Post 157
+### 160. Post 160
 **Author:** 大野航 (20622003)
 
 野獣先輩
@@ -3906,7 +3942,7 @@ Googleアース学校のタブレットでする方法ない？
 
 ---
 
-### 158. Post 158
+### 161. Post 161
 **Author:** ぱんぱかぱん
 
 これ
@@ -3924,7 +3960,7 @@ Googleアース学校のタブレットでする方法ない？
 
 ---
 
-### 159. Post 159
+### 162. Post 162
 **Author:** 大野航 (20622003)
 
 あんた
@@ -3936,7 +3972,7 @@ Googleアース学校のタブレットでする方法ない？
 
 ---
 
-### 160. Post 160
+### 163. Post 163
 **Author:** 大野航 (20622003)
 
 ああん
@@ -3952,7 +3988,7 @@ Googleアース学校のタブレットでする方法ない？
 
 ---
 
-### 161. Post 161
+### 164. Post 164
 **Author:** ぱんぱかぱん
 
 みんな〜
@@ -3971,7 +4007,7 @@ Googleアース学校のタブレットでする方法ない？
 
 ---
 
-### 162. Post 162
+### 165. Post 165
 **Author:** P
 
 眠たい
@@ -3983,7 +4019,7 @@ Googleアース学校のタブレットでする方法ない？
 
 ---
 
-### 163. Post 163
+### 166. Post 166
 **Author:** ぱんぱかぱん
 
 ゆき
@@ -3995,7 +4031,7 @@ Googleアース学校のタブレットでする方法ない？
 
 ---
 
-### 164. Post 164
+### 167. Post 167
 **Author:** ぱんぱかぱん
 
 らんらん
@@ -4012,7 +4048,7 @@ Googleアース学校のタブレットでする方法ない？
 
 ---
 
-### 165. Post 165
+### 168. Post 168
 **Author:** ぱんぱかぱん
 
 あめになっｔｗ
@@ -4027,7 +4063,7 @@ Googleアース学校のタブレットでする方法ない？
 
 ---
 
-### 166. Post 166
+### 169. Post 169
 **Author:** ぱんぱかぱん
 
 えくすっとら
@@ -4039,7 +4075,7 @@ Googleアース学校のタブレットでする方法ない？
 
 ---
 
-### 167. Post 167
+### 170. Post 170
 **Author:** うんち
 
 学校サボってるやつ
@@ -4051,7 +4087,7 @@ Googleアース学校のタブレットでする方法ない？
 
 ---
 
-### 168. Post 168
+### 171. Post 171
 **Author:** 匿名
 
 誰か面白いゲーム教えて
@@ -4068,7 +4104,7 @@ Googleアース学校のタブレットでする方法ない？
 
 ---
 
-### 169. Post 169
+### 172. Post 172
 **Author:** ぱんぱかぱん
 
 やっほー
@@ -4080,7 +4116,7 @@ Googleアース学校のタブレットでする方法ない？
 
 ---
 
-### 170. Post 170
+### 173. Post 173
 **Author:** 阿部樹生 (1816014_1)
 
 学校の規制無しでできる音ゲーないですか？
@@ -4097,7 +4133,7 @@ Googleアース学校のタブレットでする方法ない？
 
 ---
 
-### 171. Post 171
+### 174. Post 174
 **Author:** ぱんぱかぱん
 
 悩み相談室やってます
@@ -4121,7 +4157,7 @@ Googleアース学校のタブレットでする方法ない？
 
 ---
 
-### 172. Post 172
+### 175. Post 175
 **Author:** グミで生きてる生命体＃煮物の5番弟子＃７代目女真族 (gumidayo)
 
 あいうえお
@@ -4138,7 +4174,7 @@ Googleアース学校のタブレットでする方法ない？
 
 ---
 
-### 173. Post 173
+### 176. Post 176
 **Author:** 学たぶさん
 
 ようつべ見れます
@@ -4156,7 +4192,7 @@ Googleアース学校のタブレットでする方法ない？
 
 ---
 
-### 174. Post 174
+### 177. Post 177
 **Author:** ポテト
 
 こんにちは
@@ -4171,7 +4207,7 @@ Googleアース学校のタブレットでする方法ない？
 
 ---
 
-### 175. Post 175
+### 178. Post 178
 **Author:** れこん (19004781)
 
 だれかしりとりしましょ〜
@@ -4192,7 +4228,7 @@ Googleアース学校のタブレットでする方法ない？
 
 ---
 
-### 176. Post 176
+### 179. Post 179
 **Author:** ツバサモリ
 
 う
@@ -4209,7 +4245,7 @@ Googleアース学校のタブレットでする方法ない？
 
 ---
 
-### 177. Post 177
+### 180. Post 180
 **Author:** りゅう
 
 ゲームできるサイトありますか
@@ -4221,7 +4257,7 @@ Googleアース学校のタブレットでする方法ない？
 
 ---
 
-### 178. Post 178
+### 181. Post 181
 **Author:** りゅう
 
 許可された人のみ　りゅう
@@ -4247,7 +4283,7 @@ Googleアース学校のタブレットでする方法ない？
 
 ---
 
-### 179. Post 179
+### 182. Post 182
 **Author:** ハナゾノ
 
 サッカーの試合見れるサイト有りませんか？
@@ -4263,7 +4299,7 @@ Googleアース学校のタブレットでする方法ない？
 
 ---
 
-### 180. Post 180
+### 183. Post 183
 **Author:** ʕ•̫͡•ʕ•̫͡•ʔ•̫͡•ʔ•̫͡•ʕ•̫͡•ʔ•̫͡•ʕ•̫͡•ʕ•̫͡•ʔ•̫͡•ʔ•̫͡•ʕ•̫͡•ʔ•̫͡•ʔ (s20072123)
 
 [Attachment 1](https://cubequest.site/game/2048/2048game/)
@@ -4278,7 +4314,7 @@ Googleアース学校のタブレットでする方法ない？
 
 ---
 
-### 181. Post 181
+### 184. Post 184
 **Author:** ナツメコ
 
 誰かブロスタのやり方知りませんか？
@@ -4290,7 +4326,7 @@ Googleアース学校のタブレットでする方法ない？
 
 ---
 
-### 182. Post 182
+### 185. Post 185
 **Author:** はひふへほ
 
 youtube見れるサイト貼ってほしいです
@@ -4306,7 +4342,7 @@ youtube見れるサイト貼ってほしいです
 
 ---
 
-### 183. Post 183
+### 186. Post 186
 **Author:** ユイナ
 
 暇です
@@ -4322,7 +4358,7 @@ youtube見れるサイト貼ってほしいです
 
 ---
 
-### 184. Post 184
+### 187. Post 187
 **Author:** 小籠包
 
 無制限google知ってる人いませんか「めっちゃ軽いやつ」
@@ -4334,7 +4370,7 @@ youtube見れるサイト貼ってほしいです
 
 ---
 
-### 185. Post 185
+### 188. Post 188
 **Author:** いし
 
 こんにちは！
@@ -4359,7 +4395,7 @@ youtube見れるサイト貼ってほしいです
 
 ---
 
-### 186. Post 186
+### 189. Post 189
 **Author:** いし
 
 yotubeのサイト貼っておきます
@@ -4379,7 +4415,7 @@ yotubeのサイト貼っておきます
 
 ---
 
-### 187. Post 187
+### 190. Post 190
 **Author:** いし
 
 ゲームのサイトです
@@ -4393,7 +4429,7 @@ yotubeのサイト貼っておきます
 
 ---
 
-### 188. Post 188
+### 191. Post 191
 **Author:** トリカゲ
 
 いくいくいくいくいく
@@ -4408,7 +4444,7 @@ yotubeのサイト貼っておきます
 
 ---
 
-### 189. Post 189
+### 192. Post 192
 **Author:** トキカゼ
 
 エ○サイト教えて
@@ -4432,7 +4468,7 @@ yotubeのサイト貼っておきます
 
 ---
 
-### 190. Post 190
+### 193. Post 193
 **Author:** 阿部樹生 (1816014_1)
 
 バスケとかサッカーのゲームないですか？
@@ -4447,7 +4483,7 @@ yotubeのサイト貼っておきます
 
 ---
 
-### 191. Post 191
+### 194. Post 194
 **Author:** 匿名
 
 ブロック解除サイトありますか？
@@ -4463,7 +4499,7 @@ yotubeのサイト貼っておきます
 
 ---
 
-### 192. Post 192
+### 195. Post 195
 **Author:** ヒトヨ
 
 おはよ
@@ -4475,7 +4511,7 @@ yotubeのサイト貼っておきます
 
 ---
 
-### 193. Post 193
+### 196. Post 196
 **Author:** えりな
 
 youtube見たい方〜！
@@ -4514,7 +4550,7 @@ youtube見たい方〜！
 
 ---
 
-### 194. Post 194
+### 197. Post 197
 **Author:** ヮホー (s1915d2z0218)
 
 やりますね
@@ -4526,7 +4562,7 @@ youtube見たい方〜！
 
 ---
 
-### 195. Post 195
+### 198. Post 198
 **Author:** ピーマン
 
 ロブロックスがロックされないサイト教えてください
@@ -4541,7 +4577,7 @@ youtube見たい方〜！
 
 ---
 
-### 196. Post 196
+### 199. Post 199
 **Author:** 朔 (19sc0215)
 
 こんにちわ(｀・ω・´)
@@ -4560,7 +4596,7 @@ youtube見たい方〜！
 
 ---
 
-### 197. Post 197
+### 200. Post 200
 **Author:** 学タブマスター
 
 良い世
@@ -4583,7 +4619,7 @@ youtube見たい方〜！
 
 ---
 
-### 198. Post 198
+### 201. Post 201
 **Author:** あかさたな (gs181196)
 
 [https://padlet.com/gs181196/padlet-xbnucgusgra2ny8p](https://padlet.com/gs181196/padlet-xbnucgusgra2ny8p)
@@ -4597,7 +4633,7 @@ youtube見たい方〜！
 
 ---
 
-### 199. Post 199
+### 202. Post 202
 **Author:** ゾウアザラシ教室
 
 YouTubeか音楽サイトが欲しいです！ダウンローダー系ではなくYUKIそっち系がいいです。しあは検索ができないんです、、、、Soranji聞きたい！
@@ -4609,7 +4645,7 @@ YouTubeか音楽サイトが欲しいです！ダウンローダー系ではな�
 
 ---
 
-### 200. Post 200
+### 203. Post 203
 **Author:** ワホー
 
 うんこ漏らしてしまいました助けてください
@@ -4629,7 +4665,7 @@ YouTubeか音楽サイトが欲しいです！ダウンローダー系ではな�
 
 ---
 
-### 201. Post 201
+### 204. Post 204
 **Author:** 野獣先輩(学タブマスター)
 
 pixiv開く方法教えてクレメンス
@@ -4644,7 +4680,7 @@ pixiv開く方法教えてクレメンス
 
 ---
 
-### 202. Post 202
+### 205. Post 205
 **Author:** ワホー
 
 モンブランの上に変なモンブラーン。
@@ -4663,7 +4699,7 @@ pixiv開く方法教えてクレメンス
 
 ---
 
-### 203. Post 203
+### 206. Post 206
 **Author:** 荒井リモ (25210051)
 
 ひまです
@@ -4686,7 +4722,7 @@ pixiv開く方法教えてクレメンス
 
 ---
 
-### 204. Post 204
+### 207. Post 207
 **Author:** ミントぉぉ🍌🍝🍙
 
 誰かしりとりしよ
@@ -4707,7 +4743,7 @@ pixiv開く方法教えてクレメンス
 
 ---
 
-### 205. Post 205
+### 208. Post 208
 **Author:** 瑠衣菜
 
 皆が考えた短歌を教えて〜
@@ -4725,7 +4761,7 @@ pixiv開く方法教えてクレメンス
 
 ---
 
-### 206. Post 206
+### 209. Post 209
 **Author:** ぱんぱかぱん
 
 [https://class123.life/](https://class123.life/)あそんでみてクレメンス
@@ -4740,7 +4776,7 @@ pixiv開く方法教えてクレメンス
 
 ---
 
-### 207. Post 207
+### 210. Post 210
 **Author:** しま
 
 学タブでマイクラのやり方分かる方いますか？？
@@ -4756,7 +4792,7 @@ pixiv開く方法教えてクレメンス
 
 ---
 
-### 208. Post 208
+### 211. Post 211
 **Author:** 誰ですか誰ですか (yaseinotokumei)
 
 暇
@@ -4773,7 +4809,7 @@ pixiv開く方法教えてクレメンス
 
 ---
 
-### 209. Post 209
+### 212. Post 212
 **Author:** ミズアオ
 
 YouTubeを見る方法を教えてください
@@ -4790,7 +4826,7 @@ YouTubeを見る方法を教えてください
 
 ---
 
-### 210. Post 210
+### 213. Post 213
 **Author:** ミズアオ
 
 [https://sites.google.com/view/unblocked-games-interstellar/game-menu](https://sites.google.com/view/unblocked-games-interstellar/game-menu)を教えるのでYouTubeの見方を教えてください
@@ -4805,7 +4841,7 @@ YouTubeを見る方法を教えてください
 
 ---
 
-### 211. Post 211
+### 214. Post 214
 **Author:** まちゅお
 
 みんなeaglecraftって調べてみてマイクラできるぞ
@@ -4820,7 +4856,7 @@ YouTubeを見る方法を教えてください
 
 ---
 
-### 212. Post 212
+### 215. Post 215
 **Author:** ヤマザキリシン (k210045)
 
 ちんぽちんぽの大ちんぽ宇宙に夢中でちんちん出す
@@ -4843,7 +4879,7 @@ YouTubeを見る方法を教えてください
 
 ---
 
-### 213. Post 213
+### 216. Post 216
 **Author:** 原池
 
 ブロスタってできますか？知ってる人教えてください。よろしくお願いします。
@@ -4860,7 +4896,7 @@ YouTubeを見る方法を教えてください
 
 ---
 
-### 214. Post 214
+### 217. Post 217
 **Author:** 雪見だいふく (yukiminryu1119)
 
 規制かからない方法でYouTubeショートみかた教えてー
@@ -4879,7 +4915,7 @@ YouTubeを見る方法を教えてください
 
 ---
 
-### 215. Post 215
+### 218. Post 218
 **Author:** モリソラ
 
 ゲーム教えてー
@@ -4925,7 +4961,7 @@ YouTubeを見る方法を教えてください
 
 ---
 
-### 216. Post 216
+### 219. Post 219
 **Author:** ホシノカゲ
 
 無理に決まってんだろ
@@ -4940,7 +4976,7 @@ YouTubeを見る方法を教えてください
 
 ---
 
-### 217. Post 217
+### 220. Post 220
 **Author:** s
 
 ゲームのリンク教えて
@@ -4959,7 +4995,7 @@ YouTubeを見る方法を教えてください
 
 ---
 
-### 218. Post 218
+### 221. Post 221
 **Author:** ホシノカゲ
 
 っっっr
@@ -4971,7 +5007,7 @@ YouTubeを見る方法を教えてください
 
 ---
 
-### 219. Post 219
+### 222. Post 222
 **Author:** いちご🍑❄️ (910itigo)
 
 コメント初投稿です！
@@ -4991,7 +5027,7 @@ YouTubeを見る方法を教えてください
 
 ---
 
-### 220. Post 220
+### 223. Post 223
 **Author:** 朔 (19sc0215)
 
 おもちちゃん話そー！
@@ -5016,7 +5052,7 @@ YouTubeを見る方法を教えてください
 
 ---
 
-### 221. Post 221
+### 224. Post 224
 **Author:** なにわのプーチン
 
 学校のパソコンでフォートナイトのやり方が分かる人はいませんか？
@@ -5030,7 +5066,7 @@ YouTubeを見る方法を教えてください
 
 ---
 
-### 222. Post 222
+### 225. Post 225
 **Author:** アマガサ
 
 橋本環奈の小指ですなにかしつもんありますか
@@ -5046,7 +5082,7 @@ YouTubeを見る方法を教えてください
 
 ---
 
-### 223. Post 223
+### 226. Post 226
 **Author:** 雪見だいふく (yukiminryu1119)
 
 規制なしの無料カジノサイト教えて
@@ -5065,7 +5101,7 @@ YouTubeを見る方法を教えてください
 
 ---
 
-### 224. Post 224
+### 227. Post 227
 **Author:** あかさたな (gs181196)
 
 [https://padlet.com/gs181196/padlet-xbnucgusgra2ny8p](https://padlet.com/gs181196/padlet-xbnucgusgra2ny8p)　入ってね!!chromebookでもできるサイトあるよ!!
@@ -5077,7 +5113,7 @@ YouTubeを見る方法を教えてください
 
 ---
 
-### 225. Post 225
+### 228. Post 228
 **Author:** アキカゼ
 
 はじめまして何か規制回避サイト教えてくれませんか
@@ -5093,7 +5129,7 @@ YouTubeを見る方法を教えてください
 
 ---
 
-### 226. Post 226
+### 229. Post 229
 **Author:** ymi2929
 
 ポケモンチャンピオンズって学タブでできますか？
@@ -5105,7 +5141,7 @@ YouTubeを見る方法を教えてください
 
 ---
 
-### 227. Post 227
+### 230. Post 230
 **Author:** ナズナコ
 
 おはようございます
@@ -5117,7 +5153,7 @@ YouTubeを見る方法を教えてください
 
 ---
 
-### 228. Post 228
+### 231. Post 231
 **Author:** 誰ですか誰ですか (yaseinotokumei)
 
 数学だるい暇
@@ -5129,7 +5165,7 @@ YouTubeを見る方法を教えてください
 
 ---
 
-### 229. Post 229
+### 232. Post 232
 **Author:** 授業中なう
 
 ブロスタやりたい
@@ -5146,7 +5182,7 @@ YouTubeを見る方法を教えてください
 
 ---
 
-### 230. Post 230
+### 233. Post 233
 **Author:** ハルボシ
 
 ブロスタ強い人いる
@@ -5161,7 +5197,7 @@ YouTubeを見る方法を教えてください
 
 ---
 
-### 231. Post 231
+### 234. Post 234
 **Author:** バモス
 
 Paypayで1000円分ギフトしてください
@@ -5173,7 +5209,7 @@ Paypayで1000円分ギフトしてください
 
 ---
 
-### 232. Post 232
+### 235. Post 235
 **Author:** ASMAAAAAAAAAAAAAA
 
 LINEできるサイトありますか
@@ -5188,7 +5224,7 @@ LINEできるサイトありますか
 
 ---
 
-### 233. Post 233
+### 236. Post 236
 **Author:** サクライロ
 
 規制がアイフィルターのiPadの人にYouTubeの見方教えます！！
@@ -5217,7 +5253,7 @@ YouTubeのサイト開いたら、Safariのurlの四角の所押して、モバ�
 
 ---
 
-### 234. Post 234
+### 237. Post 237
 **Author:** 青葉　こと　ﾟ⋆˙꒰ঌ ♡ ໒꒱˙⋆ﾟリア友とペア画中ﾟ⋆˙꒰ঌ ♡ ໒꒱˙⋆ﾟ (21sc0018)
 
 こんちゃ！初なんですがここにSTPR好きな人いたりします？特に莉犬くんだったらいいな〜🍓👑🐶❤️
@@ -5234,7 +5270,7 @@ YouTubeのサイト開いたら、Safariのurlの四角の所押して、モバ�
 
 ---
 
-### 235. Post 235
+### 238. Post 238
 **Author:** ASMAAAAAAAAAAAAAA
 
 学校のタブレットでなんJしたいからできるサイトあれば教えてください！お願いします🙏ほんとに友達とスレしたいんで！
@@ -5249,7 +5285,7 @@ YouTubeのサイト開いたら、Safariのurlの四角の所押して、モバ�
 
 ---
 
-### 236. Post 236
+### 239. Post 239
 **Author:** マイ・クラ
 
 マイクラはっておきます[https://kkk2z.github.io/Eaglercraft-Japanesea/](https://kkk2z.github.io/Eaglercraft-Japanesea/)
@@ -5267,7 +5303,7 @@ YouTubeのサイト開いたら、Safariのurlの四角の所押して、モバ�
 
 ---
 
-### 237. Post 237
+### 240. Post 240
 **Author:** エロサイト専門家
 
 エロサイト教えて！！
@@ -5298,7 +5334,7 @@ YouTubeのサイト開いたら、Safariのurlの四角の所押して、モバ�
 
 ---
 
-### 238. Post 238
+### 241. Post 241
 **Author:** ymi2929
 
 にゃんこ大戦争とかブロスタとかゲームしたい人はスクラッチを使えるなら使ったほうがいいですよ。[Scratch - Imagine, Program, Share](https://scratch.mit.edu/)
@@ -5316,7 +5352,7 @@ YouTubeのサイト開いたら、Safariのurlの四角の所押して、モバ�
 
 ---
 
-### 239. Post 239
+### 242. Post 242
 **Author:** ymi2929
 
 [YouTube Downloader - YouTube動画を無料でオンラインでダウンロード](https://aquapp.net/youtube-downloader/)
@@ -5330,7 +5366,7 @@ YouTubeのサイト開いたら、Safariのurlの四角の所押して、モバ�
 
 ---
 
-### 240. Post 240
+### 243. Post 243
 **Author:** ymi2929
 
 [YouTube Downloader - YouTube動画を無料でオンラインでダウンロード](https://aquapp.net/youtube-downloader/)
@@ -5344,7 +5380,7 @@ YouTubeのサイト開いたら、Safariのurlの四角の所押して、モバ�
 
 ---
 
-### 241. Post 241
+### 244. Post 244
 **Author:** ymi2929
 
 [YouTube Downloader - YouTube動画を無料でオンラインでダウンロード](https://aquapp.net/youtube-downloader/)
@@ -5362,7 +5398,7 @@ YouTubeのサイト開いたら、Safariのurlの四角の所押して、モバ�
 
 ---
 
-### 242. Post 242
+### 245. Post 245
 **Author:** ymi2929
 
 [YouTube Downloader - YouTube動画を無料でオンラインでダウンロード](https://aquapp.net/youtube-downloader/)
@@ -5383,7 +5419,7 @@ YouTubeのサイト開いたら、Safariのurlの四角の所押して、モバ�
 
 ---
 
-### 243. Post 243
+### 246. Post 246
 **Author:** ymi2929
 
 [YouTube Downloader - YouTube動画を無料でオンラインでダウンロード](https://aquapp.net/youtube-downloader/)
@@ -5403,7 +5439,7 @@ YouTubeのサイト開いたら、Safariのurlの四角の所押して、モバ�
 
 ---
 
-### 244. Post 244
+### 247. Post 247
 **Author:** ymi2929
 
 [YouTube Downloader - YouTube動画を無料でオンラインでダウンロード](https://aquapp.net/youtube-downloader/)
@@ -5420,7 +5456,7 @@ YouTubeのサイト開いたら、Safariのurlの四角の所押して、モバ�
 
 ---
 
-### 245. Post 245
+### 248. Post 248
 **Author:** 青葉　こと　ﾟ⋆˙꒰ঌ ♡ ໒꒱˙⋆ﾟリア友とペア画中ﾟ⋆˙꒰ঌ ♡ ໒꒱˙⋆ﾟ (21sc0018)
 
 こんばんは！
@@ -5451,7 +5487,7 @@ YouTubeのサイト開いたら、Safariのurlの四角の所押して、モバ�
 
 ---
 
-### 246. Post 246
+### 249. Post 249
 **Author:** j民
 
 だれかはなそー
@@ -5474,7 +5510,7 @@ YouTubeのサイト開いたら、Safariのurlの四角の所押して、モバ�
 
 ---
 
-### 247. Post 247
+### 250. Post 250
 **Author:** りゅう
 
 ゲームできるサイト貼っておきます。1234 １２３４
@@ -5535,7 +5571,7 @@ YouTubeのサイト開いたら、Safariのurlの四角の所押して、モバ�
 
 ---
 
-### 248. Post 248
+### 251. Post 251
 **Author:** ゴミは夕食 (bridge888h)
 
 [https://padlet.com/bridge888h/padlet-2ie16ufzd6n91jva](https://padlet.com/bridge888h/padlet-2ie16ufzd6n91jva)きて
@@ -5547,7 +5583,7 @@ YouTubeのサイト開いたら、Safariのurlの四角の所押して、モバ�
 
 ---
 
-### 249. Post 249
+### 252. Post 252
 **Author:** ゴミは夕食 (bridge888h)
 
 [https://padlet.com/bridge888h/padlet-2ie16ufzd6n91jva](https://padlet.com/bridge888h/padlet-2ie16ufzd6n91jva)きて
@@ -5562,7 +5598,7 @@ YouTubeのサイト開いたら、Safariのurlの四角の所押して、モバ�
 
 ---
 
-### 250. Post 250
+### 253. Post 253
 **Author:** ぼさ (mazimenihimasugiru)
 
 色んな人とチャットできるよ！
@@ -5579,7 +5615,7 @@ YouTubeのサイト開いたら、Safariのurlの四角の所押して、モバ�
 
 ---
 
-### 251. Post 251
+### 254. Post 254
 **Author:** あかさたな (gs181196)
 
 [https://padlet.com/gs181196/padlet-xbnucgusgra2ny8p](https://padlet.com/gs181196/padlet-xbnucgusgra2ny8p)
@@ -5591,7 +5627,7 @@ YouTubeのサイト開いたら、Safariのurlの四角の所押して、モバ�
 
 ---
 
-### 252. Post 252
+### 255. Post 255
 **Author:** あかさたな (gs181196)
 
 [https://padlet.com/gs181196/padlet-xbnucgusgra2ny8p](https://padlet.com/gs181196/padlet-xbnucgusgra2ny8p)
@@ -5603,7 +5639,7 @@ YouTubeのサイト開いたら、Safariのurlの四角の所押して、モバ�
 
 ---
 
-### 253. Post 253
+### 256. Post 256
 **Author:** サワオト
 
 ヤチさんブロスタしましよう
@@ -5625,7 +5661,7 @@ YouTubeのサイト開いたら、Safariのurlの四角の所押して、モバ�
 
 ---
 
-### 254. Post 254
+### 257. Post 257
 **Author:** スターバックス (2010615_17)
 
 ブレインロット配布するので
@@ -5653,7 +5689,7 @@ YouTubeのサイト開いたら、Safariのurlの四角の所押して、モバ�
 
 ---
 
-### 255. Post 255
+### 258. Post 258
 **Author:** 1001さん (Haraitai)
 
 [https://padlet.com/Haraitai/padlet-jxmgpewlqr3h518c](https://padlet.com/Haraitai/padlet-jxmgpewlqr3h518c)
@@ -5667,7 +5703,7 @@ YouTubeのサイト開いたら、Safariのurlの四角の所押して、モバ�
 
 ---
 
-### 256. Post 256
+### 259. Post 259
 **Author:** 誰ですか誰ですか (yaseinotokumei)
 
 ひま
@@ -5684,7 +5720,7 @@ YouTubeのサイト開いたら、Safariのurlの四角の所押して、モバ�
 
 ---
 
-### 257. Post 257
+### 260. Post 260
 **Author:** 個々
 
 誰かロブロックする方法教えてください[h](https://www.youtube.com/channel/UCCThuYJC-TjOwhVkWAdvIFA/discussion)
@@ -5699,7 +5735,7 @@ YouTubeのサイト開いたら、Safariのurlの四角の所押して、モバ�
 
 ---
 
-### 258. Post 258
+### 261. Post 261
 **Author:** ヤチ
 
 学タブ有識者です！なんでも困ったら聞いてください！
@@ -5716,7 +5752,7 @@ YouTubeのサイト開いたら、Safariのurlの四角の所押して、モバ�
 
 ---
 
-### 259. Post 259
+### 262. Post 262
 **Author:** サワオト
 
 アイコンどうやって変えれますか教えて欲しいです@ヤチ
@@ -5733,7 +5769,7 @@ YouTubeのサイト開いたら、Safariのurlの四角の所押して、モバ�
 
 ---
 
-### 260. Post 260
+### 263. Post 263
 **Author:** 神ックス
 
 うん◯
@@ -5748,7 +5784,7 @@ YouTubeのサイト開いたら、Safariのurlの四角の所押して、モバ�
 
 ---
 
-### 261. Post 261
+### 264. Post 264
 **Author:** 名無し
 
 初めてですよろしくお願いします
@@ -5765,7 +5801,7 @@ YouTubeのサイト開いたら、Safariのurlの四角の所押して、モバ�
 
 ---
 
-### 262. Post 262
+### 265. Post 265
 **Author:** 名無し
 
 はじめてですよろしくおねがいしま
@@ -5777,7 +5813,7 @@ YouTubeのサイト開いたら、Safariのurlの四角の所押して、モバ�
 
 ---
 
-### 263. Post 263
+### 266. Post 266
 **Author:** yuno
 
 アニメ見れるサイト教えてください
@@ -5793,7 +5829,7 @@ YouTubeのサイト開いたら、Safariのurlの四角の所押して、モバ�
 
 ---
 
-### 264. Post 264
+### 267. Post 267
 **Author:** スマッシュユーザー
 
 こんちは👋
@@ -5814,7 +5850,7 @@ YouTube見る法法たのんます😀
 
 ---
 
-### 265. Post 265
+### 268. Post 268
 **Author:** ダークだいふく
 
 まじhotでsorry
@@ -5830,7 +5866,7 @@ YouTube見る法法たのんます😀
 
 ---
 
-### 266. Post 266
+### 269. Post 269
 **Author:** グゲー
 
 電波電波の怪電波宇宙に夢中でこうしん
@@ -5847,7 +5883,7 @@ YouTube見る法法たのんます😀
 
 ---
 
-### 267. Post 267
+### 270. Post 270
 **Author:** かい
 
 [https://ripmyboyelmencho.examprepare.help/](https://ripmyboyelmencho.examprepare.help/)!
@@ -5865,7 +5901,7 @@ YouTube見る法法たのんます😀
 
 ---
 
-### 268. Post 268
+### 271. Post 271
 **Author:** やち2
 
 ヤチさんまだ起きてるの？やば
@@ -5877,7 +5913,7 @@ YouTube見る法法たのんます😀
 
 ---
 
-### 269. Post 269
+### 272. Post 272
 **Author:** ぐんぎー
 
 美味しい卵について教えてほしいです
@@ -5894,7 +5930,7 @@ YouTube見る法法たのんます😀
 
 ---
 
-### 270. Post 270
+### 273. Post 273
 **Author:** ハヤネ
 
 授業中友達とチャットできるサイト教えてください
@@ -5910,7 +5946,7 @@ YouTube見る法法たのんます😀
 
 ---
 
-### 271. Post 271
+### 274. Post 274
 **Author:** カワミ
 
 学校のタブレットでユウチュウブ見れる方法見つけました方法知りたいならコメントへgoi-フィルターかかっててもいけます
@@ -5926,7 +5962,7 @@ YouTube見る法法たのんます😀
 
 ---
 
-### 272. Post 272
+### 275. Post 275
 **Author:** アサヒカ
 
 こんちは!！
@@ -5942,7 +5978,7 @@ YouTube見る法法たのんます😀
 
 ---
 
-### 273. Post 273
+### 276. Post 276
 **Author:** カワラヒ
 
 誰か喋ろー
@@ -5970,7 +6006,7 @@ YouTube見る法法たのんます😀
 
 ---
 
-### 274. Post 274
+### 277. Post 277
 **Author:** さくと
 
 学タブ制限回避について徹底解説　＃初投稿
@@ -6001,7 +6037,7 @@ YouTube見る法法たのんます😀
 
 ---
 
-### 275. Post 275
+### 278. Post 278
 **Author:** さくと
 
 ここの掲示板のルールとか色々知りたいちなみに個々の掲示板の若者ですさっき投稿したカフートの方法試してみてくださいね
@@ -6013,7 +6049,7 @@ YouTube見る法法たのんます😀
 
 ---
 
-### 276. Post 276
+### 279. Post 279
 **Author:** さくと
 
 だれかi-フィルター対応の裏技知ってる人いませんか、っ誰か知ってる人いたらコメントに言ってくださいi-フィルターのyoutube見る方法なら知っています他のサイト見る方法も教えてくれませんか
@@ -6025,7 +6061,7 @@ YouTube見る法法たのんます😀
 
 ---
 
-### 277. Post 277
+### 280. Post 280
 **Author:** さくと
 
 やりますねえ
@@ -6040,7 +6076,7 @@ YouTube見る法法たのんます😀
 
 ---
 
-### 278. Post 278
+### 281. Post 281
 **Author:** さくと
 
 ここにいるみんなkのこと知りたい、自己紹介して
@@ -6056,7 +6092,7 @@ YouTube見る法法たのんます😀
 
 ---
 
-### 279. Post 279
+### 282. Post 282
 **Author:** スマッシュ
 
 規制かかってないGoogle（今使えるやつ）のリンクを送ってください。
@@ -6068,7 +6104,7 @@ YouTube見る法法たのんます😀
 
 ---
 
-### 280. Post 280
+### 283. Post 283
 **Author:** mutsuki カントリーヒューマンズ好き
 
 YouTube見る方法知りませんか？誰か教えてくださいよ～～～。あと、カントリーヒューマンズ推しの人いませんか？ぜひ、友達になりませんか？
@@ -6086,7 +6122,7 @@ YouTube見る方法知りませんか？誰か教えてくださいよ～～～�
 
 ---
 
-### 281. Post 281
+### 284. Post 284
 **Author:** 依音 (gs214328)
 
 ここ入ってほしい。
@@ -6102,7 +6138,7 @@ YouTube見る方法知りませんか？誰か教えてくださいよ～～～�
 
 ---
 
-### 282. Post 282
+### 285. Post 285
 **Author:** わきが
 
 初投稿失礼します。高校野球見れるサイトありませんか？
@@ -6117,7 +6153,7 @@ YouTube見る方法知りませんか？誰か教えてくださいよ～～～�
 
 ---
 
-### 283. Post 283
+### 286. Post 286
 **Author:** ウメカゼ
 
 [https://shogi.yuki-lab.com/?mode=online&room=LWVUGT7DWL](https://shogi.yuki-lab.com/?mode=online&room=LWVUGT7DWL)
@@ -6132,7 +6168,7 @@ YouTube見る方法知りませんか？誰か教えてくださいよ～～～�
 
 ---
 
-### 284. Post 284
+### 287. Post 287
 **Author:** たけのこの里派 (s0987)
 
 [https://padlet.com/s0987/padlet-gdf3wh839wem4xy4](https://padlet.com/s0987/padlet-gdf3wh839wem4xy4)
@@ -6144,7 +6180,7 @@ YouTube見る方法知りませんか？誰か教えてくださいよ～～～�
 
 ---
 
-### 285. Post 285
+### 288. Post 288
 **Author:** ナギサビ
 
 67676767676767676767676767676767676767676767677676767676767676767676767676767676767676767676767676767676767676767676767
@@ -6166,7 +6202,7 @@ YouTube見る方法知りませんか？誰か教えてくださいよ～～～�
 
 ---
 
-### 286. Post 286
+### 289. Post 289
 **Author:** まさっくす
 
 誰か卵について語り合いたいです
@@ -6182,7 +6218,7 @@ YouTube見る方法知りませんか？誰か教えてくださいよ～～～�
 
 ---
 
-### 287. Post 287
+### 290. Post 290
 **Author:** ハタオリ
 
 なんで全員こんな名前きもいん
@@ -6198,7 +6234,7 @@ YouTube見る方法知りませんか？誰か教えてくださいよ～～～�
 
 ---
 
-### 288. Post 288
+### 291. Post 291
 **Author:** ヒノミ
 
 なにこれ
@@ -6210,7 +6246,7 @@ YouTube見る方法知りませんか？誰か教えてくださいよ～～～�
 
 ---
 
-### 289. Post 289
+### 292. Post 292
 **Author:** コハルカゼ
 
 ブロスタやってるひといる?
@@ -6222,7 +6258,7 @@ YouTube見る方法知りませんか？誰か教えてくださいよ～～～�
 
 ---
 
-### 290. Post 290
+### 293. Post 293
 **Author:** ９９９９
 
 人多すぎ
@@ -6237,7 +6273,7 @@ YouTube見る方法知りませんか？誰か教えてくださいよ～～～�
 
 ---
 
-### 291. Post 291
+### 294. Post 294
 **Author:** カモメノ
 
 うんこっていう名前多すぎ
@@ -6252,7 +6288,7 @@ YouTube見る方法知りませんか？誰か教えてくださいよ～～～�
 
 ---
 
-### 292. Post 292
+### 295. Post 295
 **Author:** 日本ショートスリーパー育成協会FUKUFUKU (237520_1)
 
 [http://mbbook.jp/bo2.php?ID=2chwww2ch&no=2140948&page2=1&guid=on&pagecnt=84](http://mbbook.jp/bo2.php?ID=2chwww2ch&no=2140948&page2=1&guid=on&pagecnt=84)
@@ -6264,7 +6300,7 @@ YouTube見る方法知りませんか？誰か教えてくださいよ～～～�
 
 ---
 
-### 293. Post 293
+### 296. Post 296
 **Author:** CR7 (r0245140)
 
 [https://padlet.com/r0245140/padlet-lbo858hpf5o74lyy](https://padlet.com/r0245140/padlet-lbo858hpf5o74lyy)
@@ -6276,7 +6312,7 @@ YouTube見る方法知りませんか？誰か教えてくださいよ～～～�
 
 ---
 
-### 294. Post 294
+### 297. Post 297
 **Author:** カワモミジ
 
 再現度高い
@@ -6300,7 +6336,7 @@ YouTube見る方法知りませんか？誰か教えてくださいよ～～～�
 
 ---
 
-### 295. Post 295
+### 298. Post 298
 **Author:** 匿名
 
 こんちわ
@@ -6316,7 +6352,7 @@ YouTube見る方法知りませんか？誰か教えてくださいよ～～～�
 
 ---
 
-### 296. Post 296
+### 299. Post 299
 **Author:** 匿名
 
 お前わーーーーーーーーーーーーーー誰だーーーーーーーーーーーーーーーーーー
@@ -6332,7 +6368,7 @@ YouTube見る方法知りませんか？誰か教えてくださいよ～～～�
 
 ---
 
-### 297. Post 297
+### 300. Post 300
 **Author:** kousaku
 
 youtube見れるサイトありますか？
@@ -6348,7 +6384,7 @@ youtube見れるサイトありますか？
 
 ---
 
-### 298. Post 298
+### 301. Post 301
 **Author:** かいじ
 
 誰か話そ
@@ -6365,7 +6401,7 @@ youtube見れるサイトありますか？
 
 ---
 
-### 299. Post 299
+### 302. Post 302
 **Author:** ニイヌマサクト (21078047)
 
 DELTARUNE、アンダーテール好きな人集まれー
@@ -6381,7 +6417,7 @@ DELTARUNE、アンダーテール好きな人集まれー
 
 ---
 
-### 300. Post 300
+### 303. Post 303
 **Author:** 焼きおにぎり
 
 規制かかからない何でもサイトを開ける検索サイト教えてください！
@@ -6397,7 +6433,7 @@ DELTARUNE、アンダーテール好きな人集まれー
 
 ---
 
-### 301. Post 301
+### 304. Post 304
 **Author:** ゆうとでーす
 
 履歴消す方法ってありますか
@@ -6419,7 +6455,7 @@ DELTARUNE、アンダーテール好きな人集まれー
 
 ---
 
-### 302. Post 302
+### 305. Post 305
 **Author:** ゆうとでーす
 
 規制解除できる方法ってありますか
@@ -6435,7 +6471,7 @@ DELTARUNE、アンダーテール好きな人集まれー
 
 ---
 
-### 303. Post 303
+### 306. Post 306
 **Author:** メロンパン
 
 [https://shogi.yuki-lab.com/?mode=online&room=WG3992M35C](https://shogi.yuki-lab.com/?mode=online&room=WG3992M35C)
@@ -6450,7 +6486,7 @@ DELTARUNE、アンダーテール好きな人集まれー
 
 ---
 
-### 304. Post 304
+### 307. Post 307
 **Author:** ゆうとでーす
 
 学タブで履歴消せる方法ってありますか
@@ -6465,7 +6501,7 @@ DELTARUNE、アンダーテール好きな人集まれー
 
 ---
 
-### 305. Post 305
+### 308. Post 308
 **Author:** Rs_
 
 youtube見れるサイトないですか？
@@ -6483,7 +6519,7 @@ youtube見れたら最強すぎる🤩
 
 ---
 
-### 306. Post 306
+### 309. Post 309
 **Author:** ヒルノオト
 
 青鬼がしたいです
@@ -6502,7 +6538,7 @@ youtube見れたら最強すぎる🤩
 
 ---
 
-### 307. Post 307
+### 310. Post 310
 **Author:** 学タブに悩まされし小学生
 
 初投稿で唐突ですが「i-FILTER@Cloud」ってやつにブロックされてます回避法ってありますか
@@ -6514,7 +6550,7 @@ youtube見れたら最強すぎる🤩
 
 ---
 
-### 308. Post 308
+### 311. Post 311
 **Author:** 学タブに悩まされし小学生
 
 ```
@@ -6541,7 +6577,7 @@ i-FILTER@Cloudにブロックされてます助けてください
 
 ---
 
-### 309. Post 309
+### 312. Post 312
 **Author:** 学タブに悩まされし小学生
 
 毎日「どうも！」って投稿しますわ
@@ -6553,7 +6589,7 @@ i-FILTER@Cloudにブロックされてます助けてください
 
 ---
 
-### 310. Post 310
+### 313. Post 313
 **Author:** 学タブに悩まされし小学生
 
 皆さんジャンプって読んでます？
@@ -6565,7 +6601,7 @@ i-FILTER@Cloudにブロックされてます助けてください
 
 ---
 
-### 311. Post 311
+### 314. Post 314
 **Author:** 学タブに悩まされし小学生
 
 2chみたいに安価やります〜
@@ -6584,7 +6620,7 @@ i-FILTER@Cloudにブロックされてます助けてください
 
 ---
 
-### 312. Post 312
+### 315. Post 315
 **Author:** 学タブに悩まされし小学生
 
 改めてみると野獣先輩多くね
@@ -6599,7 +6635,7 @@ i-FILTER@Cloudにブロックされてます助けてください
 
 ---
 
-### 313. Post 313
+### 316. Post 316
 **Author:** kousaku
 
 めちゃくちゃ面白いゲーム教えてください
@@ -6616,7 +6652,7 @@ i-FILTER@Cloudにブロックされてます助けてください
 
 ---
 
-### 314. Post 314
+### 317. Post 317
 **Author:** 匿名
 
 おお
@@ -6631,7 +6667,7 @@ i-FILTER@Cloudにブロックされてます助けてください
 
 ---
 
-### 315. Post 315
+### 318. Post 318
 **Author:** 学タブに悩まされし小学生
 
 どうも
@@ -6669,7 +6705,7 @@ i-FILTER@Cloudにブロックされてます助けてください
 
 ---
 
-### 316. Post 316
+### 319. Post 319
 **Author:** I-FILTERに苦しまれし者
 
 誰かしあtubeみたいなプロシキ教えて
@@ -6681,7 +6717,7 @@ i-FILTER@Cloudにブロックされてます助けてください
 
 ---
 
-### 317. Post 317
+### 320. Post 320
 **Author:** カトウコウシロウ (gs213235)
 
 ハーロー
@@ -6696,7 +6732,7 @@ i-FILTER@Cloudにブロックされてます助けてください
 
 ---
 
-### 318. Post 318
+### 321. Post 321
 **Author:** ふしな
 
 誰か🌈🕒也切しない．？
@@ -6725,7 +6761,7 @@ i-FILTER@Cloudにブロックされてます助けてください
 
 ---
 
-### 319. Post 319
+### 322. Post 322
 **Author:** あかさたな (gs181196)
 
 [https://padlet.com/gs181196/padlet-xbnucgusgra2ny8p](https://padlet.com/gs181196/padlet-xbnucgusgra2ny8p)
@@ -6737,7 +6773,7 @@ i-FILTER@Cloudにブロックされてます助けてください
 
 ---
 
-### 320. Post 320
+### 323. Post 323
 **Author:** I FILTERに苦しまれし者
 
 みんなたまには勉強しよ[https://www.duolingo.com/learn](https://www.duolingo.com/learn)
@@ -6753,7 +6789,7 @@ i-FILTER@Cloudにブロックされてます助けてください
 
 ---
 
-### 321. Post 321
+### 324. Post 324
 **Author:** カトウコウシロウ (gs213235)
 
 暇人こい話そうぜ
@@ -6777,7 +6813,7 @@ i-FILTER@Cloudにブロックされてます助けてください
 
 ---
 
-### 322. Post 322
+### 325. Post 325
 **Author:** カトウコウシロウ (gs213235)
 
 ジャンプ読んでるやつ大募集
@@ -6794,7 +6830,7 @@ i-FILTER@Cloudにブロックされてます助けてください
 
 ---
 
-### 323. Post 323
+### 326. Post 326
 **Author:** ちょーくのこなぶらざーず
 
 こんにちは
@@ -9545,7 +9581,7 @@ i-FILTER@Cloudにブロックされてます助けてください
 
 ---
 
-### 324. Post 324
+### 327. Post 327
 **Author:** himazin1600
 
 **【タイトル：深淵のオタクたち】**
@@ -9593,7 +9629,7 @@ i-FILTER@Cloudにブロックされてます助けてください
 
 ---
 
-### 325. Post 325
+### 328. Post 328
 **Author:** たいせい
 
 夏休みの宿題めんどい
@@ -9612,7 +9648,7 @@ i-FILTER@Cloudにブロックされてます助けてください
 
 ---
 
-### 326. Post 326
+### 329. Post 329
 **Author:** ゆうだよーー
 
 誰か何かのゲーム教えてください
@@ -9630,7 +9666,7 @@ i-FILTER@Cloudにブロックされてます助けてください
 
 ---
 
-### 327. Post 327
+### 330. Post 330
 **Author:** ゆうとでーす
 
 サファリ教えてください
@@ -9647,7 +9683,7 @@ i-FILTER@Cloudにブロックされてます助けてください
 
 ---
 
-### 328. Post 328
+### 331. Post 331
 **Author:** ゆうとでーす
 
 サファリリンク貼ってください
@@ -9661,7 +9697,7 @@ i-FILTER@Cloudにブロックされてます助けてください
 
 ---
 
-### 329. Post 329
+### 332. Post 332
 **Author:** ゆうだよー
 
 めちゃ荒れてる
@@ -9676,7 +9712,7 @@ i-FILTER@Cloudにブロックされてます助けてください
 
 ---
 
-### 330. Post 330
+### 333. Post 333
 **Author:** ゆうとでーす
 
 hima
@@ -9688,7 +9724,7 @@ hima
 
 ---
 
-### 331. Post 331
+### 334. Post 334
 **Author:** たんぽ
 
 きちおらみてる？
@@ -9700,7 +9736,7 @@ hima
 
 ---
 
-### 332. Post 332
+### 335. Post 335
 **Author:** マエスケ
 
 こんにちは
@@ -9715,7 +9751,7 @@ hima
 
 ---
 
-### 333. Post 333
+### 336. Post 336
 **Author:** カトウコウシロウ (gs213235)
 
 来たぜ
@@ -9735,7 +9771,7 @@ hima
 
 ---
 
-### 334. Post 334
+### 337. Post 337
 **Author:** 匿名
 
 Proxy Policy
@@ -9756,7 +9792,7 @@ Proxy Policy
 
 ---
 
-### 335. Post 335
+### 338. Post 338
 **Author:** マエスケ
 
 こんにちは。学タブでロブロックスのペタペタ様がやりたいのでロブロックスのやり方を教えて下さい「サイト」「プロキシサイト」でもOKです
@@ -9784,7 +9820,7 @@ Proxy Policy
 
 ---
 
-### 336. Post 336
+### 339. Post 339
 **Author:** 水無月 (26826879)
 
 [https://dogeub.storage.googleapis.com/index.html#/search](https://dogeub.storage.googleapis.com/index.html#/search)
@@ -9803,7 +9839,7 @@ Proxy Policy
 
 ---
 
-### 337. Post 337
+### 340. Post 340
 **Author:** 芽吹
 
 中山
@@ -9815,7 +9851,7 @@ Proxy Policy
 
 ---
 
-### 338. Post 338
+### 341. Post 341
 **Author:** 芽吹
 
 ゆうと
@@ -9834,7 +9870,7 @@ Proxy Policy
 
 ---
 
-### 339. Post 339
+### 342. Post 342
 **Author:** ゆう
 
 ゆうだよーー
@@ -9851,7 +9887,7 @@ Proxy Policy
 
 ---
 
-### 340. Post 340
+### 343. Post 343
 **Author:** のああああ
 
 誰かtiktokつながろ　俺ロブロしてる
@@ -9867,7 +9903,7 @@ Proxy Policy
 
 ---
 
-### 341. Post 341
+### 344. Post 344
 **Author:** 匿名
 
 まっつー
@@ -9884,7 +9920,7 @@ Proxy Policy
 
 ---
 
-### 342. Post 342
+### 345. Post 345
 **Author:** 雪見だいふく (yukiminryu1119)
 
 あ
@@ -9899,7 +9935,7 @@ Proxy Policy
 
 ---
 
-### 343. Post 343
+### 346. Post 346
 **Author:** あ
 
 あ
@@ -9915,7 +9951,7 @@ Proxy Policy
 
 ---
 
-### 344. Post 344
+### 347. Post 347
 **Author:** ヒロムだよーー
 
 すみません
@@ -9943,7 +9979,7 @@ Proxy Policy
 
 ---
 
-### 345. Post 345
+### 348. Post 348
 **Author:** そうし
 
 始めましたそうしです
@@ -9955,7 +9991,7 @@ Proxy Policy
 
 ---
 
-### 346. Post 346
+### 349. Post 349
 **Author:** サトノカゼ
 
 youtubeの見方を教えてください
@@ -9967,7 +10003,7 @@ youtubeの見方を教えてください
 
 ---
 
-### 347. Post 347
+### 350. Post 350
 **Author:** 匿名
 
 誰か繋がりたい
@@ -9984,7 +10020,7 @@ youtubeの見方を教えてください
 
 ---
 
-### 348. Post 348
+### 351. Post 351
 **Author:** しろえび
 
 youtube見る方法ありますか？
@@ -9998,7 +10034,7 @@ youtube見る方法ありますか？
 
 ---
 
-### 349. Post 349
+### 352. Post 352
 **Author:** 遠野＠114514
 
 初投稿ですブレロできる方法ないですか教えて下さい
@@ -10014,7 +10050,7 @@ youtube見る方法ありますか？
 
 ---
 
-### 350. Post 350
+### 353. Post 353
 **Author:** ASMAAAAAAAAAAAAAA
 
 スレしたいんやがサイト教えて
@@ -10026,7 +10062,7 @@ youtube見る方法ありますか？
 
 ---
 
-### 351. Post 351
+### 354. Post 354
 **Author:** そし
 
 ベイブレードすきなひと
@@ -10045,7 +10081,7 @@ youtube見る方法ありますか？
 
 ---
 
-### 352. Post 352
+### 355. Post 355
 **Author:** そし
 
 ベイブレード好きな人あつまれ
@@ -10057,7 +10093,7 @@ youtube見る方法ありますか？
 
 ---
 
-### 353. Post 353
+### 356. Post 356
 **Author:** そし
 
 ベイブレードすきなひと
@@ -10072,7 +10108,7 @@ youtube見る方法ありますか？
 
 ---
 
-### 354. Post 354
+### 357. Post 357
 **Author:** にくまん
 
 youtubeの見方を教えてください
@@ -10087,7 +10123,7 @@ youtubeの見方を教えてください
 
 ---
 
-### 355. Post 355
+### 358. Post 358
 **Author:** ヤマザキリシン (k210045)
 
 [https://quickdraw.withgoogle.com/?locale=ja](https://quickdraw.withgoogle.com/?locale=ja)
@@ -10099,7 +10135,7 @@ youtubeの見方を教えてください
 
 ---
 
-### 356. Post 356
+### 359. Post 359
 **Author:** roblox643315o5
 
 誰かロブロックスフレンドなろ643315o5です
@@ -10119,7 +10155,7 @@ youtubeの見方を教えてください
 
 ---
 
-### 357. Post 357
+### 360. Post 360
 **Author:** ***
 
 [https://www.bing.com/?cc=jp](https://www.bing.com/?cc=jp)
@@ -10148,7 +10184,7 @@ youtubeの見方を教えてください
 
 ---
 
-### 358. Post 358
+### 361. Post 361
 **Author:** おもちもちもち (19sc0218)
 
 にじさんじ好きなひといませんか〜！！！！！！
@@ -10186,7 +10222,7 @@ youtubeの見方を教えてください
 
 ---
 
-### 359. Post 359
+### 362. Post 362
 **Author:** 下島千佳 (ayanotodor0kikazumu)
 
 学タブの規制厳しくなったのでYouTube見れなくなりました🥲
@@ -10206,7 +10242,7 @@ YouTube見れるサイトとか方法とか教えてください
 
 ---
 
-### 360. Post 360
+### 363. Post 363
 **Author:** あ
 
 初見です。ゲームサイトを教えてください
@@ -10222,7 +10258,7 @@ YouTube見れるサイトとか方法とか教えてください
 
 ---
 
-### 361. Post 361
+### 364. Post 364
 **Author:** モリノカゼ
 
 インスタつなげる人つなご
@@ -10241,7 +10277,7 @@ YouTube見れるサイトとか方法とか教えてください
 
 ---
 
-### 362. Post 362
+### 365. Post 365
 **Author:** SIMA
 
 誰かメロンサンドボックス教えて
@@ -10253,7 +10289,7 @@ YouTube見れるサイトとか方法とか教えてください
 
 ---
 
-### 363. Post 363
+### 366. Post 366
 **Author:** ゲーム
 
 オンラインでできるゲームありますか🙇1v1Lolやったけどオンラインなくて
@@ -10275,7 +10311,7 @@ YouTube見れるサイトとか方法とか教えてください
 
 ---
 
-### 364. Post 364
+### 367. Post 367
 **Author:** まんこ
 
 こんにちわ
@@ -10290,7 +10326,7 @@ YouTube見れるサイトとか方法とか教えてください
 
 ---
 
-### 365. Post 365
+### 368. Post 368
 **Author:** Nakano1006
 
 アモンガスやりたいです
@@ -10302,7 +10338,7 @@ YouTube見れるサイトとか方法とか教えてください
 
 ---
 
-### 366. Post 366
+### 369. Post 369
 **Author:** Nakano1006
 
 めっちゃカメレオンやりたい
@@ -10325,7 +10361,7 @@ YouTube見れるサイトとか方法とか教えてください
 
 ---
 
-### 367. Post 367
+### 370. Post 370
 **Author:** Nakano1006
 
 レベルデビル知ってる
@@ -10347,7 +10383,7 @@ LINE教えて
 
 ---
 
-### 368. Post 368
+### 371. Post 371
 **Author:** ぱんぱかぱん
 
 あーすぐらいひさん（あこがれの人）きて〜
@@ -10362,7 +10398,7 @@ LINE教えて
 
 ---
 
-### 369. Post 369
+### 372. Post 372
 **Author:** 水無月 (26826879)
 
 [https://dogeub.storage.googleapis.com/index.html#/search](https://dogeub.storage.googleapis.com/index.html#/search)
@@ -10380,7 +10416,7 @@ LINE教えて
 
 ---
 
-### 370. Post 370
+### 373. Post 373
 **Author:** たけのこの里派 (s0987)
 
 [https://padlet.com/s0987/padlet-gdf3wh839wem4xy4](https://padlet.com/s0987/padlet-gdf3wh839wem4xy4)
@@ -10392,7 +10428,7 @@ LINE教えて
 
 ---
 
-### 371. Post 371
+### 374. Post 374
 **Author:** 匿名
 
 ファ〜
@@ -10404,7 +10440,7 @@ LINE教えて
 
 ---
 
-### 372. Post 372
+### 375. Post 375
 **Author:** アンパンマン (s1064_2)
 
 [https://padlet.com/s1064\_2/padlet-hato1gvgxgxqweqi](https://padlet.com/s1064_2/padlet-hato1gvgxgxqweqi)
@@ -10416,7 +10452,7 @@ LINE教えて
 
 ---
 
-### 373. Post 373
+### 376. Post 376
 **Author:** 雪見だいふく (yukiminryu1119)
 
 YouTubeサイト教えて
@@ -10428,7 +10464,7 @@ YouTubeサイト教えて
 
 ---
 
-### 374. Post 374
+### 377. Post 377
 **Author:** 雪見だいふく (yukiminryu1119)
 
 暇
@@ -10444,7 +10480,7 @@ YouTubeサイト教えて
 
 ---
 
-### 375. Post 375
+### 378. Post 378
 **Author:** タピオカ
 
 asmrのサイト教えてください！
@@ -10459,7 +10495,7 @@ asmrのサイト教えてください！
 
 ---
 
-### 376. Post 376
+### 379. Post 379
 **Author:** ヒグラシ
 
 WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW
@@ -10471,7 +10507,7 @@ WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW
 
 ---
 
-### 377. Post 377
+### 380. Post 380
 **Author:** ふしな
 
 「おもちもちもち」さんと　絡みた
@@ -10504,7 +10540,7 @@ WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW
 
 ---
 
-### 378. Post 378
+### 381. Post 381
 **Author:** や、のび太のパパ
 
 だれかYoutube見る方法教えてくださいよろしくお願いします
@@ -10521,7 +10557,7 @@ WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW
 
 ---
 
-### 379. Post 379
+### 382. Post 382
 **Author:** ああああ
 
 なにかブロックされなさそうなゲームを誰か教えてくれませんか?知っていたらぜひ教えてください。
@@ -10533,7 +10569,7 @@ WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW
 
 ---
 
-### 380. Post 380
+### 383. Post 383
 **Author:** 小梅
 
 けんてーごっこっていうやつをやってみたいのですが規制がかかってできません・・・。
@@ -10547,7 +10583,7 @@ WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW
 
 ---
 
-### 381. Post 381
+### 384. Post 384
 **Author:** 東 (m191201)
 
 誰かYouTubeの見方わかりませんか
@@ -10564,7 +10600,7 @@ WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW
 
 ---
 
-### 382. Post 382
+### 385. Post 385
 **Author:** 東 (m191201)
 
 誰かYouTubeの見方わかりませんか
@@ -10579,7 +10615,7 @@ WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW
 
 ---
 
-### 383. Post 383
+### 386. Post 386
 **Author:** ココア (24sc0127)
 
 阿鼻叫喚
@@ -10603,7 +10639,7 @@ WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW
 
 ---
 
-### 384. Post 384
+### 387. Post 387
 **Author:** アサミチ
 
 [https://vt.tiktok.com/ZSX9CNosM/](https://vt.tiktok.com/ZSX9CNosM/)
@@ -10615,7 +10651,7 @@ WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW
 
 ---
 
-### 385. Post 385
+### 388. Post 388
 **Author:** アオノギ
 
 [https://open.spotify.com/track/3lps4zaeCHh5EXWhhsE8Y0?si=u\_Q81lvzTP6E87\_JR1052g&utm\_source=copy-link](https://open.spotify.com/track/3lps4zaeCHh5EXWhhsE8Y0?si=u_Q81lvzTP6E87_JR1052g&utm_source=copy-link)
@@ -10629,7 +10665,7 @@ WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW
 
 ---
 
-### 386. Post 386
+### 389. Post 389
 **Author:** るい
 
 Misskeyってところ入れるプロキシないですか。がっこうのせいげんかいひできるやつ
@@ -10641,7 +10677,7 @@ Misskeyってところ入れるプロキシないですか。がっこうのせ�
 
 ---
 
-### 387. Post 387
+### 390. Post 390
 **Author:** ミズセ
 
 [https://loungegamejoin.site/enter/dG9rZW49YVdROU5qY3dOVFEyTXladVlXMWxQVTFVWXpST1JGVTFUa1JOZDAxbg](https://loungegamejoin.site/enter/dG9rZW49YVdROU5qY3dOVFEyTXladVlXMWxQVTFVWXpST1JGVTFUa1JOZDAxbg)
@@ -10653,7 +10689,7 @@ Misskeyってところ入れるプロキシないですか。がっこうのせ�
 
 ---
 
-### 388. Post 388
+### 391. Post 391
 **Author:** こんにちは。
 
 みんなの年齢層おしえて
@@ -10668,7 +10704,7 @@ Misskeyってところ入れるプロキシないですか。がっこうのせ�
 
 ---
 
-### 389. Post 389
+### 392. Post 392
 **Author:** 電気屋さん
 
 クラス123ライフオススメ
@@ -10680,7 +10716,7 @@ Misskeyってところ入れるプロキシないですか。がっこうのせ�
 
 ---
 
-### 390. Post 390
+### 393. Post 393
 **Author:** 電気屋さん
 
 アイフィルターの人って多そう
@@ -10692,7 +10728,7 @@ Misskeyってところ入れるプロキシないですか。がっこうのせ�
 
 ---
 
-### 391. Post 391
+### 394. Post 394
 **Author:** 軍司羅夢 (s0420049)
 
 初投稿です。はじめまして〜
@@ -10715,7 +10751,7 @@ Misskeyってところ入れるプロキシないですか。がっこうのせ�
 
 ---
 
-### 392. Post 392
+### 395. Post 395
 **Author:** 軍司羅夢 (s0420049)
 
 初投稿！
@@ -10732,7 +10768,7 @@ Misskeyってところ入れるプロキシないですか。がっこうのせ�
 
 ---
 
-### 393. Post 393
+### 396. Post 396
 **Author:** 軍司羅夢 (s0420049)
 
 誰かいる〜？
@@ -10747,7 +10783,7 @@ Misskeyってところ入れるプロキシないですか。がっこうのせ�
 
 ---
 
-### 394. Post 394
+### 397. Post 397
 **Author:** サトノカ
 
 学タブでdiscord使える方法教えてください。
@@ -10762,7 +10798,7 @@ Misskeyってところ入れるプロキシないですか。がっこうのせ�
 
 ---
 
-### 395. Post 395
+### 398. Post 398
 **Author:** アメツチ
 
 誰がインスタ繋なご！
@@ -10779,7 +10815,7 @@ IDgo\_mb73に送って
 
 ---
 
-### 396. Post 396
+### 399. Post 399
 **Author:** サキハナ
 
 誰がインスタつなご！
@@ -10793,7 +10829,7 @@ go.mb73
 
 ---
 
-### 397. Post 397
+### 400. Post 400
 **Author:** 天才
 
 素晴らしいサイト3件
@@ -10814,7 +10850,7 @@ go.mb73
 
 ---
 
-### 398. Post 398
+### 401. Post 401
 **Author:** 野獣先輩
 
 ヒナテックゲームはまあまあおもろい
@@ -10829,7 +10865,7 @@ go.mb73
 
 ---
 
-### 399. Post 399
+### 402. Post 402
 **Author:** 野獣先輩
 
 ^\_^ばたまなまばば
@@ -10841,7 +10877,7 @@ go.mb73
 
 ---
 
-### 400. Post 400
+### 403. Post 403
 **Author:** 電気屋さん
 
 [https://class123.life/class-room/classroom-140.html](https://class123.life/class-room/classroom-140.html)
@@ -10855,7 +10891,7 @@ go.mb73
 
 ---
 
-### 401. Post 401
+### 404. Post 404
 **Author:** 野獣先輩
 
 わほー
@@ -10872,7 +10908,7 @@ go.mb73
 
 ---
 
-### 402. Post 402
+### 405. Post 405
 **Author:** 野獣先輩
 
 誰かいる？
@@ -10887,7 +10923,7 @@ go.mb73
 
 ---
 
-### 403. Post 403
+### 406. Post 406
 **Author:** ウタタネ
 
 こんにちは
@@ -10902,7 +10938,7 @@ go.mb73
 
 ---
 
-### 404. Post 404
+### 407. Post 407
 **Author:** ウタタネ
 
 今規制回避yotube探してるんだよね
@@ -10914,7 +10950,7 @@ go.mb73
 
 ---
 
-### 405. Post 405
+### 408. Post 408
 **Author:** ウタタネ
 
 誰かリンク送ってくれない？
@@ -10929,7 +10965,7 @@ go.mb73
 
 ---
 
-### 406. Post 406
+### 409. Post 409
 **Author:** サワベ
 
 ♡＿♡＿♡＿♡＿♡＿♡＿♡＿♡＿♡＿♡＿♡
@@ -10947,7 +10983,7 @@ go.mb73
 
 ---
 
-### 407. Post 407
+### 410. Post 410
 **Author:** サワベ
 
 ＿＿＿＿＿＿＿＿＿＿
@@ -11124,7 +11160,7 @@ TAG．　🏷
 
 ---
 
-### 408. Post 408
+### 411. Post 411
 **Author:** コマツナ
 
 説教の説教も間に合ってます😅
@@ -11136,7 +11172,7 @@ TAG．　🏷
 
 ---
 
-### 409. Post 409
+### 412. Post 412
 **Author:** ソライシ
 
 誰かブロスタしよ
@@ -11148,7 +11184,7 @@ TAG．　🏷
 
 ---
 
-### 410. Post 410
+### 413. Post 413
 **Author:** ブロスタニキ
 
 誰かブロスタしよ主はレジェ2よぉー
@@ -11160,7 +11196,7 @@ TAG．　🏷
 
 ---
 
-### 411. Post 411
+### 414. Post 414
 **Author:** ミズハネ
 
 こんにちはぁぁ
@@ -11175,7 +11211,7 @@ TAG．　🏷
 
 ---
 
-### 412. Post 412
+### 415. Post 415
 **Author:** 私
 
 なんかありますか？
@@ -11190,7 +11226,7 @@ TAG．　🏷
 
 ---
 
-### 413. Post 413
+### 416. Post 416
 **Author:** アシタバ
 
 [https://script.google.com/macros/s/AKfycbwifvdFWkAJevNKoLS-wF3WvK7QmiBJ8tAlcQtACp8atAZQjrRvOJ5RR1idx4xHZPE-4g/exec](https://script.google.com/macros/s/AKfycbwifvdFWkAJevNKoLS-wF3WvK7QmiBJ8tAlcQtACp8atAZQjrRvOJ5RR1idx4xHZPE-4g/exec)
@@ -11212,7 +11248,7 @@ TAG．　🏷
 
 ---
 
-### 414. Post 414
+### 417. Post 417
 **Author:** もみじぃ (2562056)
 
 俺が最近投稿したやつで決まりな
@@ -11229,7 +11265,7 @@ TAG．　🏷
 
 ---
 
-### 415. Post 415
+### 418. Post 418
 **Author:** ここあ
 
 YouTubeが見れるサイトってある？
@@ -11247,7 +11283,7 @@ YouTubeが見れるサイトってある？
 
 ---
 
-### 416. Post 416
+### 419. Post 419
 **Author:** コクワ
 
 [https://toolpods.io/](https://toolpods.io/)
@@ -11268,7 +11304,7 @@ YouTubeが見れるサイトってある？
 
 ---
 
-### 417. Post 417
+### 420. Post 420
 **Author:** コクワ
 
 ひえ
@@ -11280,7 +11316,7 @@ YouTubeが見れるサイトってある？
 
 ---
 
-### 418. Post 418
+### 421. Post 421
 **Author:** スズノ
 
 はろー
@@ -11292,7 +11328,7 @@ YouTubeが見れるサイトってある？
 
 ---
 
-### 419. Post 419
+### 422. Post 422
 **Author:** スズノ
 
 私はこれでゲームをします
@@ -11307,7 +11343,7 @@ YouTubeが見れるサイトってある？
 
 ---
 
-### 420. Post 420
+### 423. Post 423
 **Author:** とろろ
 
 hima
@@ -11319,7 +11355,7 @@ hima
 
 ---
 
-### 421. Post 421
+### 424. Post 424
 **Author:** つばっち
 
 こんにちはーー
@@ -11331,7 +11367,7 @@ hima
 
 ---
 
-### 422. Post 422
+### 425. Post 425
 **Author:** ニイヌマサクト (21078047)
 
 僕の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達の友達のお母さん総理大臣なんだよ
@@ -11361,7 +11397,7 @@ hima
 
 ---
 
-### 423. Post 423
+### 426. Post 426
 **Author:** ニイヌマサクト (21078047)
 
 sdfghjkl；lkhjghfcvbンJKぃうytrfvbんmキウ7y6Ｔレsdcfvgbhjキウ7y6tyレdcvbんj恋9876レdsdfvghjklぽいszxcvbんm，；うytfrdsdfgbjmkl；ぽfv；：ぽdszxl；lsdgl；ぉkjhgfdtysdzfgth樹klp＠おいうytr65絵4w32q1qウェsdzxdレ54絵dtrfvｃｇｆｔｒｙｇヒュ７ｔｇヒュ７ｇｈｊブｙ８ｈｊンｍジウ９８０いｋｌｍぉー０ｌ；ｌぽ０−ｐｋｌｍこい９０おｊｋｍんじう８９ｈｂじゅ７うｇｖｆｔ６７ｙｆｇｃｄｒｔｄｆｘｄれｓｄｘｃｄせｗｓｄざｗｑ２１３４５６７８９０−＾おいうｈｙｆｄｓｚだｗｑ２３うぇｓｄｘｆｇｖひゅ７８ｙｔ６ｒ５えｗ３２３ｑうぇｓｄｘｃｖｆｇ８９ういｊｈｋんみぃおｈっじゅじおｐｌ，ｍんｊｋｌ，せｒｄｔｆｘっｄｆげうぇｒｄｆｃｇｘｄｃｖｂひゅｈｊｋｈｇｈｊｂんｊｂんｍ，きういおｋｌ；ｋｊｈｇｆｄっっｓｄｆｇｈｂｖｃｆｒｄｘｃｆｇちゅいおｊｈｂｋｌｗえｓｒっｔｆｇｃｘｄｆｇｖｂｔｇｆｇｈｊｋんｂｈｊｋ，ｍsdfghjkl；lkhjghfcvbンJKぃうytrfvbんmキウ7y6Ｔレsdcfvgbhjキウ7y6tyレdcvbんj恋9876レdsdfvghjklぽいszxcvbんm，；うytfrdsdfgbjmkl；ぽfv；：ぽdszxl；lsdgl；ぉkjhgfdtysdzfgth樹klp＠おいうytr65絵4w32q1qウェsdzxdレ54絵dtrfvｃｇｆｔｒｙｇヒュ７ｔｇヒュ７ｇｈｊブｙ８ｈｊンｍジウ９８０いｋｌｍぉー０ｌ；ｌぽ０−ｐｋｌｍこい９０おｊｋｍんじう８９ｈｂじゅ７うｇｖｆｔ６７ｙｆｇｃｄｒｔｄｆｘｄれｓｄｘｃｄせｗｓｄざｗｑ２１３４５６７８９０−＾おいうｈｙｆｄｓｚだｗｑ２３うぇｓｄｘｆｇｖひゅ７８ｙｔ６ｒ５えｗ３２３ｑうぇｓｄｘｃｖｆｇ８９ういｊｈｋんみぃおｈっじゅじおｐｌ，ｍんｊｋｌ，せｒｄｔｆｘっｄｆげうぇｒｄｆｃｇｘｄｃｖｂひゅｈｊｋｈｇｈｊｂんｊｂんｍ，きういおｋｌ；ｋｊｈｇｆｄっっｓｄｆｇｈｂｖｃｆｒｄｘｃｆｇちゅいおｊｈｂｋｌｗえｓｒっｔｆｇｃｘｄｆｇｖｂｔｇｆｇｈｊｋんｂｈｊｋ，ｍsdfghjkl；lkhjghfcvbンJKぃうytrfvbんmキウ7y6Ｔレsdcfvgbhjキウ7y6tyレdcvbんj恋9876レdsdfvghjklぽいszxcvbんm，；うytfrdsdfgbjmkl；ぽfv；：ぽdszxl；lsdgl；ぉkjhgfdtysdzfgth樹klp＠おいうytr65絵4w32q1qウェsdzxdレ54絵dtrfvｃｇｆｔｒｙｇヒュ７ｔｇヒュ７ｇｈｊブｙ８ｈｊンｍジウ９８０いｋｌｍぉー０ｌ；ｌぽ０−ｐｋｌｍこい９０おｊｋｍんじう８９ｈｂじゅ７うｇｖｆｔ６７ｙｆｇｃｄｒｔｄｆｘｄれｓｄｘｃｄせｗｓｄざｗｑ２１３４５６７８９０−＾おいうｈｙｆｄｓｚだｗｑ２３うぇｓｄｘｆｇｖひゅ７８ｙｔ６ｒ５えｗ３２３ｑうぇｓｄｘｃｖｆｇ８９ういｊｈｋんみぃおｈっじゅじおｐｌ，ｍんｊｋｌ，せｒｄｔｆｘっｄｆげうぇｒｄｆｃｇｘｄｃｖｂひゅｈｊｋｈｇｈｊｂんｊｂんｍ，きういおｋｌ；ｋｊｈｇｆｄっっｓｄｆｇｈｂｖｃｆｒｄｘｃｆｇちゅいおｊｈｂｋｌｗえｓｒっｔｆｇｃｘｄｆｇｖｂｔｇｆｇｈｊｋんｂｈｊｋ，ｍsdfghjkl；lkhjghfcvbンJKぃうytrfvbんmキウ7y6Ｔレsdcfvgbhjキウ7y6tyレdcvbんj恋9876レdsdfvghjklぽいszxcvbんm，；うytfrdsdfgbjmkl；ぽfv；：ぽdszxl；lsdgl；ぉkjhgfdtysdzfgth樹klp＠おいうytr65絵4w32q1qウェsdzxdレ54絵dtrfvｃｇｆｔｒｙｇヒュ７ｔｇヒュ７ｇｈｊブｙ８ｈｊンｍジウ９８０いｋｌｍぉー０ｌ；ｌぽ０−ｐｋｌｍこい９０おｊｋｍんじう８９ｈｂじゅ７うｇｖｆｔ６７ｙｆｇｃｄｒｔｄｆｘｄれｓｄｘｃｄせｗｓｄざｗｑ２１３４５６７８９０−＾おいうｈｙｆｄｓｚだｗｑ２３うぇｓｄｘｆｇｖひゅ７８ｙｔ６ｒ５えｗ３２３ｑうぇｓｄｘｃｖｆｇ８９ういｊｈｋんみぃおｈっじゅじおｐｌ，ｍんｊｋｌ，せｒｄｔｆｘっｄｆげうぇｒｄｆｃｇｘｄｃｖｂひゅｈｊｋｈｇｈｊｂんｊｂんｍ，きういおｋｌ；ｋｊｈｇｆｄっっｓｄｆｇｈｂｖｃｆｒｄｘｃｆｇちゅいおｊｈｂｋｌｗえｓｒっｔｆｇｃｘｄｆｇｖｂｔｇｆｇｈｊｋんｂｈｊｋ，ｍsdfghjkl；lkhjghfcvbンJKぃうytrfvbんmキウ7y6Ｔレsdcfvgbhjキウ7y6tyレdcvbんj恋9876レdsdfvghjklぽいszxcvbんm，；うytfrdsdfgbjmkl；ぽfv；：ぽdszxl；lsdgl；ぉkjhgfdtysdzfgth樹klp＠おいうytr65絵4w32q1qウェsdzxdレ54絵dtrfvｃｇｆｔｒｙｇヒュ７ｔｇヒュ７ｇｈｊブｙ８ｈｊンｍジウ９８０いｋｌｍぉー０ｌ；ｌぽ０−ｐｋｌｍこい９０おｊｋｍんじう８９ｈｂじゅ７うｇｖｆｔ６７ｙｆｇｃｄｒｔｄｆｘｄれｓｄｘｃｄせｗｓｄざｗｑ２１３４５６７８９０−＾おいうｈｙｆｄｓｚだｗｑ２３うぇｓｄｘｆｇｖひゅ７８ｙｔ６ｒ５えｗ３２３ｑうぇｓｄｘｃｖｆｇ８９ういｊｈｋんみぃおｈっじゅじおｐｌ，ｍんｊｋｌ，せｒｄｔｆｘっｄｆげうぇｒｄｆｃｇｘｄｃｖｂひゅｈｊｋｈｇｈｊｂんｊｂんｍ，きういおｋｌ；ｋｊｈｇｆｄっっｓｄｆｇｈｂｖｃｆｒｄｘｃｆｇちゅいおｊｈｂｋｌｗえｓｒっｔｆｇｃｘｄｆｇｖｂｔｇｆｇｈｊｋんｂｈｊｋ，ｍsdfghjkl；lkhjghfcvbンJKぃうytrfvbんmキウ7y6Ｔレsdcfvgbhjキウ7y6tyレdcvbんj恋9876レdsdfvghjklぽいszxcvbんm，；うytfrdsdfgbjmkl；ぽfv；：ぽdszxl；lsdgl；ぉkjhgfdtysdzfgth樹klp＠おいうytr65絵4w32q1qウェsdzxdレ54絵dtrfvｃｇｆｔｒｙｇヒュ７ｔｇヒュ７ｇｈｊブｙ８ｈｊンｍジウ９８０いｋｌｍぉー０ｌ；ｌぽ０−ｐｋｌｍこい９０おｊｋｍんじう８９ｈｂじゅ７うｇｖｆｔ６７ｙｆｇｃｄｒｔｄｆｘｄれｓｄｘｃｄせｗｓｄざｗｑ２１３４５６７８９０−＾おいうｈｙｆｄｓｚだｗｑ２３うぇｓｄｘｆｇｖひゅ７８ｙｔ６ｒ５えｗ３２３ｑうぇｓｄｘｃｖｆｇ８９ういｊｈｋんみぃおｈっじゅじおｐｌ，ｍんｊｋｌ，せｒｄｔｆｘっｄｆげうぇｒｄｆｃｇｘｄｃｖｂひゅｈｊｋｈｇｈｊｂんｊｂんｍ，きういおｋｌ；ｋｊｈｇｆｄっっｓｄｆｇｈｂｖｃｆｒｄｘｃｆｇちゅいおｊｈｂｋｌｗえｓｒっｔｆｇｃｘｄｆｇｖｂｔｇｆｇｈｊｋんｂｈｊｋ，ｍsdfghjkl；lkhjghfcvbンJKぃうytrfvbんmキウ7y6Ｔレsdcfvgbhjキウ7y6tyレdcvbんj恋9876レdsdfvghjklぽいszxcvbんm，；うytfrdsdfgbjmkl；ぽfv；：ぽdszxl；lsdgl；ぉkjhgfdtysdzfgth樹klp＠おいうytr65絵4w32q1qウェsdzxdレ54絵dtrfvｃｇｆｔｒｙｇヒュ７ｔｇヒュ７ｇｈｊブｙ８ｈｊンｍジウ９８０いｋｌｍぉー０ｌ；ｌぽ０−ｐｋｌｍこい９０おｊｋｍんじう８９ｈｂじゅ７うｇｖｆｔ６７ｙｆｇｃｄｒｔｄｆｘｄれｓｄｘｃｄせｗｓｄざｗｑ２１３４５６７８９０−＾おいうｈｙｆｄｓｚだｗｑ２３うぇｓｄｘｆｇｖひゅ７８ｙｔ６ｒ５えｗ３２３ｑうぇｓｄｘｃｖｆｇ８９ういｊｈｋんみぃおｈっじゅじおｐｌ，ｍんｊｋｌ，せｒｄｔｆｘっｄｆげうぇｒｄｆｃｇｘｄｃｖｂひゅｈｊｋｈｇｈｊｂんｊｂんｍ，きういおｋｌ；ｋｊｈｇｆｄっっｓｄｆｇｈｂｖｃｆｒｄｘｃｆｇちゅいおｊｈｂｋｌｗえｓｒっｔｆｇｃｘｄｆｇｖｂｔｇｆｇｈｊｋんｂｈｊｋ，ｍsdfghjkl；lkhjghfcvbンJKぃうytrfvbんmキウ7y6Ｔレsdcfvgbhjキウ7y6tyレdcvbんj恋9876レdsdfvghjklぽいszxcvbんm，；うytfrdsdfgbjmkl；ぽfv；：ぽdszxl；lsdgl；ぉkjhgfdtysdzfgth樹klp＠おいうytr65絵4w32q1qウェsdzxdレ54絵dtrfvｃｇｆｔｒｙｇヒュ７ｔｇヒュ７ｇｈｊブｙ８ｈｊンｍジウ９８０いｋｌｍぉー０ｌ；ｌぽ０−ｐｋｌｍこい９０おｊｋｍんじう８９ｈｂじゅ７うｇｖｆｔ６７ｙｆｇｃｄｒｔｄｆｘｄれｓｄｘｃｄせｗｓｄざｗｑ２１３４５６７８９０−＾おいうｈｙｆｄｓｚだｗｑ２３うぇｓｄｘｆｇｖひゅ７８ｙｔ６ｒ５えｗ３２３ｑうぇｓｄｘｃｖｆｇ８９ういｊｈｋんみぃおｈっじゅじおｐｌ，ｍんｊｋｌ，せｒｄｔｆｘっｄｆげうぇｒｄｆｃｇｘｄｃｖｂひゅｈｊｋｈｇｈｊｂんｊｂんｍ，きういおｋｌ；ｋｊｈｇｆｄっっｓｄｆｇｈｂｖｃｆｒｄｘｃｆｇちゅいおｊｈｂｋｌｗえｓｒっｔｆｇｃｘｄｆｇｖｂｔｇｆｇｈｊｋんｂｈｊｋ，ｍsdfghjkl；lkhjghfcvbンJKぃうytrfvbんmキウ7y6Ｔレsdcfvgbhjキウ7y6tyレdcvbんj恋9876レdsdfvghjklぽいszxcvbんm，；うytfrdsdfgbjmkl；ぽfv；：ぽdszxl；lsdgl；ぉkjhgfdtysdzfgth樹klp＠おいうytr65絵4w32q1qウェsdzxdレ54絵dtrfvｃｇｆｔｒｙｇヒュ７ｔｇヒュ７ｇｈｊブｙ８ｈｊンｍジウ９８０いｋｌｍぉー０ｌ；ｌぽ０−ｐｋｌｍこい９０おｊｋｍんじう８９ｈｂじゅ７うｇｖｆｔ６７ｙｆｇｃｄｒｔｄｆｘｄれｓｄｘｃｄせｗｓｄざｗｑ２１３４５６７８９０−＾おいうｈｙｆｄｓｚだｗｑ２３うぇｓｄｘｆｇｖひゅ７８ｙｔ６ｒ５えｗ３２３ｑうぇｓｄｘｃｖｆｇ８９ういｊｈｋんみぃおｈっじゅじおｐｌ，ｍんｊｋｌ，せｒｄｔｆｘっｄｆげうぇｒｄｆｃｇｘｄｃｖｂひゅｈｊｋｈｇｈｊｂんｊｂんｍ，きういおｋｌ；ｋｊｈｇｆｄっっｓｄｆｇｈｂｖｃｆｒｄｘｃｆｇちゅいおｊｈｂｋｌｗえｓｒっｔｆｇｃｘｄｆｇｖｂｔｇｆｇｈｊｋんｂｈｊｋ，ｍsdfghjkl；lkhjghfcvbンJKぃうytrfvbんmキウ7y6Ｔレsdcfvgbhjキウ7y6tyレdcvbんj恋9876レdsdfvghjklぽいszxcvbんm，；うytfrdsdfgbjmkl；ぽfv；：ぽdszxl；lsdgl；ぉkjhgfdtysdzfgth樹klp＠おいうytr65絵4w32q1qウェsdzxdレ54絵dtrfvｃｇｆｔｒｙｇヒュ７ｔｇヒュ７ｇｈｊブｙ８ｈｊンｍジウ９８０いｋｌｍぉー０ｌ；ｌぽ０−ｐｋｌｍこい９０おｊｋｍんじう８９ｈｂじゅ７うｇｖｆｔ６７ｙｆｇｃｄｒｔｄｆｘｄれｓｄｘｃｄせｗｓｄざｗｑ２１３４５６７８９０−＾おいうｈｙｆｄｓｚだｗｑ２３うぇｓｄｘｆｇｖひゅ７８ｙｔ６ｒ５えｗ３２３ｑうぇｓｄｘｃｖｆｇ８９ういｊｈｋんみぃおｈっじゅじおｐｌ，ｍんｊｋｌ，せｒｄｔｆｘっｄｆげうぇｒｄｆｃｇｘｄｃｖｂひゅｈｊｋｈｇｈｊｂんｊｂんｍ，きういおｋｌ；ｋｊｈｇｆｄっっｓｄｆｇｈｂｖｃｆｒｄｘｃｆｇちゅいおｊｈｂｋｌｗえｓｒっｔｆｇｃｘｄｆｇｖｂｔｇｆｇｈｊｋんｂｈｊｋ，ｍsdfghjkl；lkhjghfcvbンJKぃうytrfvbんmキウ7y6Ｔレsdcfvgbhjキウ7y6tyレdcvbんj恋9876レdsdfvghjklぽいszxcvbんm，；うytfrdsdfgbjmkl；ぽfv；：ぽdszxl；lsdgl；ぉkjhgfdtysdzfgth樹klp＠おいうytr65絵4w32q1qウェsdzxdレ54絵dtrfvｃｇｆｔｒｙｇヒュ７ｔｇヒュ７ｇｈｊブｙ８ｈｊンｍジウ９８０いｋｌｍぉー０ｌ；ｌぽ０−ｐｋｌｍこい９０おｊｋｍんじう８９ｈｂじゅ７うｇｖｆｔ６７ｙｆｇｃｄｒｔｄｆｘｄれｓｄｘｃｄせｗｓｄざｗｑ２１３４５６７８９０−＾おいうｈｙｆｄｓｚだｗｑ２３うぇｓｄｘｆｇｖひゅ７８ｙｔ６ｒ５えｗ３２３ｑうぇｓｄｘｃｖｆｇ８９ういｊｈｋんみぃおｈっじゅじおｐｌ，ｍんｊｋｌ，せｒｄｔｆｘっｄｆげうぇｒｄｆｃｇｘｄｃｖｂひゅｈｊｋｈｇｈｊｂんｊｂんｍ，きういおｋｌ；ｋｊｈｇｆｄっっｓｄｆｇｈｂｖｃｆｒｄｘｃｆｇちゅいおｊｈｂｋｌｗえｓｒっｔｆｇｃｘｄｆｇｖｂｔｇｆｇｈｊｋんｂｈｊｋ，ｍsdfghjkl；lkhjghfcvbンJKぃうytrfvbんmキウ7y6Ｔレsdcfvgbhjキウ7y6tyレdcvbんj恋9876レdsdfvghjklぽいszxcvbんm，；うytfrdsdfgbjmkl；ぽfv；：ぽdszxl；lsdgl；ぉkjhgfdtysdzfgth樹klp＠おいうytr65絵4w32q1qウェsdzxdレ54絵dtrfvｃｇｆｔｒｙｇヒュ７ｔｇヒュ７ｇｈｊブｙ８ｈｊンｍジウ９８０いｋｌｍぉー０ｌ；ｌぽ０−ｐｋｌｍこい９０おｊｋｍんじう８９ｈｂじゅ７うｇｖｆｔ６７ｙｆｇｃｄｒｔｄｆｘｄれｓｄｘｃｄせｗｓｄざｗｑ２１３４５６７８９０−＾おいうｈｙｆｄｓｚだｗｑ２３うぇｓｄｘｆｇｖひゅ７８ｙｔ６ｒ５えｗ３２３ｑうぇｓｄｘｃｖｆｇ８９ういｊｈｋんみぃおｈっじゅじおｐｌ，ｍんｊｋｌ，せｒｄｔｆｘっｄｆげうぇｒｄｆｃｇｘｄｃｖｂひゅｈｊｋｈｇｈｊｂんｊｂんｍ，きういおｋｌ；ｋｊｈｇｆｄっっｓｄｆｇｈｂｖｃｆｒｄｘｃｆｇちゅいおｊｈｂｋｌｗえｓｒっｔｆｇｃｘｄｆｇｖｂｔｇｆｇｈｊｋんｂｈｊｋ，ｍsdfghjkl；lkhjghfcvbンJKぃうytrfvbんmキウ7y6Ｔレsdcfvgbhjキウ7y6tyレdcvbんj恋9876レdsdfvghjklぽいszxcvbんm，；うytfrdsdfgbjmkl；ぽfv；：ぽdszxl；lsdgl；ぉkjhgfdtysdzfgth樹klp＠おいうytr65絵4w32q1qウェsdzxdレ54絵dtrfvｃｇｆｔｒｙｇヒュ７ｔｇヒュ７ｇｈｊブｙ８ｈｊンｍジウ９８０いｋｌｍぉー０ｌ；ｌぽ０−ｐｋｌｍこい９０おｊｋｍんじう８９ｈｂじゅ７うｇｖｆｔ６７ｙｆｇｃｄｒｔｄｆｘｄれｓｄｘｃｄせｗｓｄざｗｑ２１３４５６７８９０−＾おいうｈｙｆｄｓｚだｗｑ２３うぇｓｄｘｆｇｖひゅ７８ｙｔ６ｒ５えｗ３２３ｑうぇｓｄｘｃｖｆｇ８９ういｊｈｋんみぃおｈっじゅじおｐｌ，ｍんｊｋｌ，せｒｄｔｆｘっｄｆげうぇｒｄｆｃｇｘｄｃｖｂひゅｈｊｋｈｇｈｊｂんｊｂんｍ，きういおｋｌ；ｋｊｈｇｆｄっっｓｄｆｇｈｂｖｃｆｒｄｘｃｆｇちゅいおｊｈｂｋｌｗえｓｒっｔｆｇｃｘｄｆｇｖｂｔｇｆｇｈｊｋんｂｈｊｋ，ｍsdfghjkl；lkhjghfcvbンJKぃうytrfvbんmキウ7y6Ｔレsdcfvgbhjキウ7y6tyレdcvbんj恋9876レdsdfvghjklぽいszxcvbんm，；うytfrdsdfgbjmkl；ぽfv；：ぽdszxl；lsdgl；ぉkjhgfdtysdzfgth樹klp＠おいうytr65絵4w32q1qウェsdzxdレ54絵dtrfvｃｇｆｔｒｙｇヒュ７ｔｇヒュ７ｇｈｊブｙ８ｈｊンｍジウ９８０いｋｌｍぉー０ｌ；ｌぽ０−ｐｋｌｍこい９０おｊｋｍんじう８９ｈｂじゅ７うｇｖｆｔ６７ｙｆｇｃｄｒｔｄｆｘｄれｓｄｘｃｄせｗｓｄざｗｑ２１３４５６７８９０−＾おいうｈｙｆｄｓｚだｗｑ２３うぇｓｄｘｆｇｖひゅ７８ｙｔ６ｒ５えｗ３２３ｑうぇｓｄｘｃｖｆｇ８９ういｊｈｋんみぃおｈっじゅじおｐｌ，ｍんｊｋｌ，せｒｄｔｆｘっｄｆげうぇｒｄｆｃｇｘｄｃｖｂひゅｈｊｋｈｇｈｊｂんｊｂんｍ，きういおｋｌ；ｋｊｈｇｆｄっっｓｄｆｇｈｂｖｃｆｒｄｘｃｆｇちゅいおｊｈｂｋｌｗえｓｒっｔｆｇｃｘｄｆｇｖｂｔｇｆｇｈｊｋんｂｈｊｋ，ｍsdfghjkl；lkhjghfcvbンJKぃうytrfvbんmキウ7y6Ｔレsdcfvgbhjキウ7y6tyレdcvbんj恋9876レdsdfvghjklぽいszxcvbんm，；うytfrdsdfgbjmkl；ぽfv；：ぽdszxl；lsdgl；ぉkjhgfdtysdzfgth樹klp＠おいうytr65絵4w32q1qウェsdzxdレ54絵dtrfvｃｇｆｔｒｙｇヒュ７ｔｇヒュ７ｇｈｊブｙ８ｈｊンｍジウ９８０いｋｌｍぉー０ｌ；ｌぽ０−ｐｋｌｍこい９０おｊｋｍんじう８９ｈｂじゅ７うｇｖｆｔ６７ｙｆｇｃｄｒｔｄｆｘｄれｓｄｘｃｄせｗｓｄざｗｑ２１３４５６７８９０−＾おいうｈｙｆｄｓｚだｗｑ２３うぇｓｄｘｆｇｖひゅ７８ｙｔ６ｒ５えｗ３２３ｑうぇｓｄｘｃｖｆｇ８９ういｊｈｋんみぃおｈっじゅじおｐｌ，ｍんｊｋｌ，せｒｄｔｆｘっｄｆげうぇｒｄｆｃｇｘｄｃｖｂひゅｈｊｋｈｇｈｊｂんｊｂんｍ，きういおｋｌ；ｋｊｈｇｆｄっっｓｄｆｇｈｂｖｃｆｒｄｘｃｆｇちゅいおｊｈｂｋｌｗえｓｒっｔｆｇｃｘｄｆｇｖｂｔｇｆｇｈｊｋんｂｈｊｋ，ｍsdfghjkl；lkhjghfcvbンJKぃうytrfvbんmキウ7y6Ｔレsdcfvgbhjキウ7y6tyレdcvbんj恋9876レdsdfvghjklぽいszxcvbんm，；うytfrdsdfgbjmkl；ぽfv；：ぽdszxl；lsdgl；ぉkjhgfdtysdzfgth樹klp＠おいうytr65絵4w32q1qウェsdzxdレ54絵dtrfvｃｇｆｔｒｙｇヒュ７ｔｇヒュ７ｇｈｊブｙ８ｈｊンｍジウ９８０いｋｌｍぉー０ｌ；ｌぽ０−ｐｋｌｍこい９０おｊｋｍんじう８９ｈｂじゅ７うｇｖｆｔ６７ｙｆｇｃｄｒｔｄｆｘｄれｓｄｘｃｄせｗｓｄざｗｑ２１３４５６７８９０−＾おいうｈｙｆｄｓｚだｗｑ２３うぇｓｄｘｆｇｖひゅ７８ｙｔ６ｒ５えｗ３２３ｑうぇｓｄｘｃｖｆｇ８９ういｊｈｋんみぃおｈっじゅじおｐｌ，ｍんｊｋｌ，せｒｄｔｆｘっｄｆげうぇｒｄｆｃｇｘｄｃｖｂひゅｈｊｋｈｇｈｊｂんｊｂんｍ，きういおｋｌ；ｋｊｈｇｆｄっっｓｄｆｇｈｂｖｃｆｒｄｘｃｆｇちゅいおｊｈｂｋｌｗえｓｒっｔｆｇｃｘｄｆｇｖｂｔｇｆｇｈｊｋんｂｈｊｋ，ｍsdfghjkl；lkhjghfcvbンJKぃうytrfvbんmキウ7y6Ｔレsdcfvgbhjキウ7y6tyレdcvbんj恋9876レdsdfvghjklぽいszxcvbんm，；うytfrdsdfgbjmkl；ぽfv；：ぽdszxl；lsdgl；ぉkjhgfdtysdzfgth樹klp＠おいうytr65絵4w32q1qウェsdzxdレ54絵dtrfvｃｇｆｔｒｙｇヒュ７ｔｇヒュ７ｇｈｊブｙ８ｈｊンｍジウ９８０いｋｌｍぉー０ｌ；ｌぽ０−ｐｋｌｍこい９０おｊｋｍんじう８９ｈｂじゅ７うｇｖｆｔ６７ｙｆｇｃｄｒｔｄｆｘｄれｓｄｘｃｄせｗｓｄざｗｑ２１３４５６７８９０−＾おいうｈｙｆｄｓｚだｗｑ２３うぇｓｄｘｆｇｖひゅ７８ｙｔ６ｒ５えｗ３２３ｑうぇｓｄｘｃｖｆｇ８９ういｊｈｋんみぃおｈっじゅじおｐｌ，ｍんｊｋｌ，せｒｄｔｆｘっｄｆげうぇｒｄｆｃｇｘｄｃｖｂひゅｈｊｋｈｇｈｊｂんｊｂんｍ，きういおｋｌ；ｋｊｈｇｆｄっっｓｄｆｇｈｂｖｃｆｒｄｘｃｆｇちゅいおｊｈｂｋｌｗえｓｒっｔｆｇｃｘｄｆｇｖｂｔｇｆｇｈｊｋんｂｈｊｋ，ｍsdfghjkl；lkhjghfcvbンJKぃうytrfvbんmキウ7y6Ｔレsdcfvgbhjキウ7y6tyレdcvbんj恋9876レdsdfvghjklぽいszxcvbんm，；うytfrdsdfgbjmkl；ぽfv；：ぽdszxl；lsdgl；ぉkjhgfdtysdzfgth樹klp＠おいうytr65絵4w32q1qウェsdzxdレ54絵dtrfvｃｇｆｔｒｙｇヒュ７ｔｇヒュ７ｇｈｊブｙ８ｈｊンｍジウ９８０いｋｌｍぉー０ｌ；ｌぽ０−ｐｋｌｍこい９０おｊｋｍんじう８９ｈｂじゅ７うｇｖｆｔ６７ｙｆｇｃｄｒｔｄｆｘｄれｓｄｘｃｄせｗｓｄざｗｑ２１３４５６７８９０−＾おいうｈｙｆｄｓｚだｗｑ２３うぇｓｄｘｆｇｖひゅ７８ｙｔ６ｒ５えｗ３２３ｑうぇｓｄｘｃｖｆｇ８９ういｊｈｋんみぃおｈっじゅじおｐｌ，ｍんｊｋｌ，せｒｄｔｆｘっｄｆげうぇｒｄｆｃｇｘｄｃｖｂひゅｈｊｋｈｇｈｊｂんｊｂんｍ，きういおｋｌ；ｋｊｈｇｆｄっっｓｄｆｇｈｂｖｃｆｒｄｘｃｆｇちゅいおｊｈｂｋｌｗえｓｒっｔｆｇｃｘｄｆｇｖｂｔｇｆｇｈｊｋんｂｈｊｋ，ｍsdfghjkl；lkhjghfcvbンJKぃうytrfvbんmキウ7y6Ｔレsdcfvgbhjキウ7y6tyレdcvbんj恋9876レdsdfvghjklぽいszxcvbんm，；うytfrdsdfgbjmkl；ぽfv；：ぽdszxl；lsdgl；ぉkjhgfdtysdzfgth樹klp＠おいうytr65絵4w32q1qウェsdzxdレ54絵dtrfvｃｇｆｔｒｙｇヒュ７ｔｇヒュ７ｇｈｊブｙ８ｈｊンｍジウ９８０いｋｌｍぉー０ｌ；ｌぽ０−ｐｋｌｍこい９０おｊｋｍんじう８９ｈｂじゅ７うｇｖｆｔ６７ｙｆｇｃｄｒｔｄｆｘｄれｓｄｘｃｄせｗｓｄざｗｑ２１３４５６７８９０−＾おいうｈｙｆｄｓｚだｗｑ２３うぇｓｄｘｆｇｖひゅ７８ｙｔ６ｒ５えｗ３２３ｑうぇｓｄｘｃｖｆｇ８９ういｊｈｋんみぃおｈっじゅじおｐｌ，ｍんｊｋｌ，せｒｄｔｆｘっｄｆげうぇｒｄｆｃｇｘｄｃｖｂひゅｈｊｋｈｇｈｊｂんｊｂんｍ，きういおｋｌ；ｋｊｈｇｆｄっっｓｄｆｇｈｂｖｃｆｒｄｘｃｆｇちゅいおｊｈｂｋｌｗえｓｒっｔｆｇｃｘｄｆｇｖｂｔｇｆｇｈｊｋんｂｈｊｋ，ｍsdfghjkl；lkhjghfcvbンJKぃうytrfvbんmキウ7y6Ｔレsdcfvgbhjキウ7y6tyレdcvbんj恋9876レdsdfvghjklぽいszxcvbんm，；うytfrdsdfgbjmkl；ぽfv；：ぽdszxl；lsdgl；ぉkjhgfdtysdzfgth樹klp＠おいうytr65絵4w32q1qウェsdzxdレ54絵dtrfvｃｇｆｔｒｙｇヒュ７ｔｇヒュ７ｇｈｊブｙ８ｈｊンｍジウ９８０いｋｌｍぉー０ｌ；ｌぽ０−ｐｋｌｍこい９０おｊｋｍんじう８９ｈｂじゅ７うｇｖｆｔ６７ｙｆｇｃｄｒｔｄｆｘｄれｓｄｘｃｄせｗｓｄざｗｑ２１３４５６７８９０−＾おいうｈｙｆｄｓｚだｗｑ２３うぇｓｄｘｆｇｖひゅ７８ｙｔ６ｒ５えｗ３２３ｑうぇｓｄｘｃｖｆｇ８９ういｊｈｋんみぃおｈっじゅじおｐｌ，ｍんｊｋｌ，せｒｄｔｆｘっｄｆげうぇｒｄｆｃｇｘｄｃｖｂひゅｈｊｋｈｇｈｊｂんｊｂんｍ，きういおｋｌ；ｋｊｈｇｆｄっっｓｄｆｇｈｂｖｃｆｒｄｘｃｆｇちゅいおｊｈｂｋｌｗえｓｒっｔｆｇｃｘｄｆｇｖｂｔｇｆｇｈｊｋんｂｈｊｋ，ｍsdfghjkl；lkhjghfcvbンJKぃうytrfvbんmキウ7y6Ｔレsdcfvgbhjキウ7y6tyレdcvbんj恋9876レdsdfvghjklぽいszxcvbんm，；うytfrdsdfgbjmkl；ぽfv；：ぽdszxl；lsdgl；ぉk
@@ -11383,7 +11419,7 @@ sdfghjkl；lkhjghfcvbンJKぃうytrfvbんmキウ7y6Ｔレsdcfvgbhjキウ7y6tyレ
 
 ---
 
-### 424. Post 424
+### 427. Post 427
 **Author:** すいたもん
 
 こんちくわ
@@ -11398,7 +11434,7 @@ sdfghjkl；lkhjghfcvbンJKぃうytrfvbんmキウ7y6Ｔレsdcfvgbhjキウ7y6tyレ
 
 ---
 
-### 425. Post 425
+### 428. Post 428
 **Author:** すいたもん
 
 いや誰もいないんかい
@@ -11413,7 +11449,7 @@ sdfghjkl；lkhjghfcvbンJKぃうytrfvbんmキウ7y6Ｔレsdcfvgbhjキウ7y6tyレ
 
 ---
 
-### 426. Post 426
+### 429. Post 429
 **Author:** こんちゃ (NOTPadletkous1k2)
 
 ロブロックスやりたい
@@ -11428,7 +11464,7 @@ sdfghjkl；lkhjghfcvbンJKぃうytrfvbんmキウ7y6Ｔレsdcfvgbhjキウ7y6tyレ
 
 ---
 
-### 427. Post 427
+### 430. Post 430
 **Author:** キズナちゃん
 
 こんにちは
@@ -11443,7 +11479,7 @@ sdfghjkl；lkhjghfcvbンJKぃうytrfvbんmキウ7y6Ｔレsdcfvgbhjキウ7y6tyレ
 
 ---
 
-### 428. Post 428
+### 431. Post 431
 **Author:** ユウネ
 
 にゃは
@@ -11455,7 +11491,7 @@ sdfghjkl；lkhjghfcvbンJKぃうytrfvbんmキウ7y6Ｔレsdcfvgbhjキウ7y6tyレ
 
 ---
 
-### 429. Post 429
+### 432. Post 432
 **Author:** q
 
 仙人のタブ貼ってください
@@ -11467,7 +11503,7 @@ sdfghjkl；lkhjghfcvbンJKぃうytrfvbんmキウ7y6Ｔレsdcfvgbhjキウ7y6tyレ
 
 ---
 
-### 430. Post 430
+### 433. Post 433
 **Author:** キズナちゃん
 
 ここの文字好き♡
@@ -11487,7 +11523,7 @@ sdfghjkl；lkhjghfcvbンJKぃうytrfvbんmキウ7y6Ｔレsdcfvgbhjキウ7y6tyレ
 
 ---
 
-### 431. Post 431
+### 434. Post 434
 **Author:** 愛され彼女
 
 リア充いるやついる？いたらこめんとよろ
@@ -11512,7 +11548,7 @@ sdfghjkl；lkhjghfcvbンJKぃうytrfvbんmキウ7y6Ｔレsdcfvgbhjキウ7y6tyレ
 
 ---
 
-### 432. Post 432
+### 435. Post 435
 **Author:** ユユ薬。ユ！
 
 mikutapが遊びたい
@@ -11524,7 +11560,7 @@ mikutapが遊びたい
 
 ---
 
-### 433. Post 433
+### 436. Post 436
 **Author:** たいやき
 
 全部規制されますけど？
@@ -11542,7 +11578,7 @@ mikutapが遊びたい
 
 ---
 
-### 434. Post 434
+### 437. Post 437
 **Author:** たいやき
 
 これ解けたら規制解除できます！
@@ -11563,7 +11599,7 @@ mikutapが遊びたい
 
 ---
 
-### 435. Post 435
+### 438. Post 438
 **Author:** フユノ
 
 ゛おうわうようや
@@ -11579,7 +11615,7 @@ mikutapが遊びたい
 
 ---
 
-### 436. Post 436
+### 439. Post 439
 **Author:** フユノ
 
 いんな
@@ -11595,7 +11631,7 @@ mikutapが遊びたい
 
 ---
 
-### 437. Post 437
+### 440. Post 440
 **Author:** ああああ
 
 誰か話そ
@@ -11612,7 +11648,7 @@ mikutapが遊びたい
 
 ---
 
-### 438. Post 438
+### 441. Post 441
 **Author:** サラダ油
 
 ゲームできるサイト教えてええええエエエエ
@@ -11624,7 +11660,7 @@ mikutapが遊びたい
 
 ---
 
-### 439. Post 439
+### 442. Post 442
 **Author:** サラダ油
 
 お願いします　誰かブロックされない楽しいゲームサイト教えてください。あとみんなブロスタやっとる？
@@ -11636,7 +11672,7 @@ mikutapが遊びたい
 
 ---
 
-### 440. Post 440
+### 443. Post 443
 **Author:** 青葉　こと　ﾟ⋆˙꒰ঌ ♡ ໒꒱˙⋆ﾟリア友とペア画中ﾟ⋆˙꒰ঌ ♡ ໒꒱˙⋆ﾟ (21sc0018)
 
 バド部の人いますか？
@@ -11655,7 +11691,7 @@ mikutapが遊びたい
 
 ---
 
-### 441. Post 441
+### 444. Post 444
 **Author:** 暇人Y.H (harusaikyou112233)
 
 [https://padlet.com/harusaikyou112233/padlet-wfflab542d3qrq4y](https://padlet.com/harusaikyou112233/padlet-wfflab542d3qrq4y)
@@ -11674,7 +11710,7 @@ mikutapが遊びたい
 
 ---
 
-### 442. Post 442
+### 445. Post 445
 **Author:** ぽーらんすとろんぐぅーWTM大好き
 
 まち針ゲームとコピーサイエンスとOVOができるよ
@@ -11686,7 +11722,7 @@ mikutapが遊びたい
 
 ---
 
-### 443. Post 443
+### 446. Post 446
 **Author:** ぽーらんすとろんぐぅーWTM大好き
 
 夏休みやることない人集まれ！
@@ -11702,7 +11738,7 @@ mikutapが遊びたい
 
 ---
 
-### 444. Post 444
+### 447. Post 447
 **Author:** ギョウニンベン
 
 みんなーゲームできるサイトいっぱいここに出してぇぇぇぇぇぇ
@@ -11714,7 +11750,7 @@ mikutapが遊びたい
 
 ---
 
-### 445. Post 445
+### 448. Post 448
 **Author:** 天照大御神 (kuronekoYamato)
 
 何だお前ら！！！！！！！
@@ -11732,7 +11768,7 @@ mikutapが遊びたい
 
 ---
 
-### 446. Post 446
+### 449. Post 449
 **Author:** パーフェクトヒューマン
 
 いやいまだに草とか使う人いるんですか
@@ -11744,7 +11780,7 @@ mikutapが遊びたい
 
 ---
 
-### 447. Post 447
+### 450. Post 450
 **Author:** 天照大御神 (kuronekoYamato)
 
 あはっははは
@@ -11759,7 +11795,7 @@ mikutapが遊びたい
 
 ---
 
-### 448. Post 448
+### 451. Post 451
 **Author:** 天照大御神 (kuronekoYamato)
 
 チャットみたいなの
@@ -11773,7 +11809,7 @@ mikutapが遊びたい
 
 ---
 
-### 449. Post 449
+### 452. Post 452
 **Author:** エミリア
 
 誰かおすすめの夢小説教えて
@@ -11792,7 +11828,7 @@ mikutapが遊びたい
 
 ---
 
-### 450. Post 450
+### 453. Post 453
 **Author:** ドパガキ
 
 ドパガキ？
@@ -11804,7 +11840,7 @@ mikutapが遊びたい
 
 ---
 
-### 451. Post 451
+### 454. Post 454
 **Author:** エミリア
 
 夏休み最高な人！ー
@@ -11823,7 +11859,7 @@ mikutapが遊びたい
 
 ---
 
-### 452. Post 452
+### 455. Post 455
 **Author:** ユキノワ
 
 au
@@ -11840,7 +11876,7 @@ au
 
 ---
 
-### 453. Post 453
+### 456. Post 456
 **Author:** キラーマシン
 
 東方のゲームってできます？
@@ -11852,7 +11888,7 @@ au
 
 ---
 
-### 454. Post 454
+### 457. Post 457
 **Author:** キラーマシン
 
 エロ漫画読みたい人！！
@@ -11875,7 +11911,7 @@ au
 
 ---
 
-### 455. Post 455
+### 458. Post 458
 **Author:** エミリア
 
 ひまじんでーーーーーーーす
@@ -11903,7 +11939,7 @@ au
 
 ---
 
-### 456. Post 456
+### 459. Post 459
 **Author:** 学タブガチ勢
 
 こんにちは！
@@ -11922,7 +11958,7 @@ au
 
 ---
 
-### 457. Post 457
+### 460. Post 460
 **Author:** ワイくん
 
 Hallo
@@ -11937,7 +11973,7 @@ Hallo
 
 ---
 
-### 458. Post 458
+### 461. Post 461
 **Author:** ワイくん
 
 にゃんこ大戦争の話しよ！
@@ -11949,7 +11985,7 @@ Hallo
 
 ---
 
-### 459. Post 459
+### 462. Post 462
 **Author:** ワイくん
 
 ゲームサイト教えてください…
@@ -11973,7 +12009,7 @@ Hallo
 
 ---
 
-### 460. Post 460
+### 463. Post 463
 **Author:** 青葉　こと　ﾟ⋆˙꒰ঌ ♡ ໒꒱˙⋆ﾟリア友とペア画中ﾟ⋆˙꒰ঌ ♡ ໒꒱˙⋆ﾟ (21sc0018)
 
 画像とかってどうやってのせるんですか？
@@ -11989,7 +12025,7 @@ Hallo
 
 ---
 
-### 461. Post 461
+### 464. Post 464
 **Author:** りりりりれれれれ
 
 はなそ！！！！！！！！！！！！！！！！！！！
@@ -12010,7 +12046,7 @@ Hallo
 
 ---
 
-### 462. Post 462
+### 465. Post 465
 **Author:** sinnjinnscrathc-desu
 
 [https://awakest.net/youtube-video-downloader/](https://awakest.net/youtube-video-downloader/)
@@ -12027,7 +12063,7 @@ Hallo
 
 ---
 
-### 463. Post 463
+### 466. Post 466
 **Author:** 青葉　こと　ﾟ⋆˙꒰ঌ ♡ ໒꒱˙⋆ﾟリア友とペア画中ﾟ⋆˙꒰ঌ ♡ ໒꒱˙⋆ﾟ (21sc0018)
 
 こんにちは！STPR大好きっ子です！👑🍓🐶❤️
@@ -12416,7 +12452,7 @@ Hallo
 
 ---
 
-### 464. Post 464
+### 467. Post 467
 **Author:** ココア
 
 ST PRうちも好き🐶❤️
@@ -12468,7 +12504,7 @@ ST PRうちも好き🐶❤️
 
 ---
 
-### 465. Post 465
+### 468. Post 468
 **Author:** ココア
 
 マークってどうやってやるんですか？
@@ -12485,7 +12521,7 @@ ST PRうちも好き🐶❤️
 
 ---
 
-### 466. Post 466
+### 469. Post 469
 **Author:** ハヤセ
 
 こんちゃ[https://d3rsc7j663z58n.cloudfront.net/#/MS44anM](https://d3rsc7j663z58n.cloudfront.net/#/MS44anM)
@@ -12497,7 +12533,7 @@ ST PRうちも好き🐶❤️
 
 ---
 
-### 467. Post 467
+### 470. Post 470
 **Author:** ブロスタニキ雑魚やんｗｗｗｗｗｗｗ
 
 ブロスタニキ雑魚やんｗｗｗｗｗ
@@ -12519,7 +12555,7 @@ ST PRうちも好き🐶❤️
 
 ---
 
-### 468. Post 468
+### 471. Post 471
 **Author:** ^_^
 
 あ
@@ -12537,7 +12573,7 @@ ST PRうちも好き🐶❤️
 
 ---
 
-### 469. Post 469
+### 472. Post 472
 **Author:** シンテイル
 
 誰か俺と競っ玖珠しよ
@@ -12556,7 +12592,7 @@ ST PRうちも好き🐶❤️
 
 ---
 
-### 470. Post 470
+### 473. Post 473
 **Author:** ぱぴぴぽぽぽ星からやってきたにょ
 
 あのーホロリスいましぇんか？(T ^ T)
@@ -12584,7 +12620,7 @@ ST PRうちも好き🐶❤️
 
 ---
 
-### 471. Post 471
+### 474. Post 474
 **Author:** ゲームやりたい人
 
 初めまして
@@ -12596,7 +12632,7 @@ ST PRうちも好き🐶❤️
 
 ---
 
-### 472. Post 472
+### 475. Post 475
 **Author:** ゲームやりたい人
 
 ゲーム教えてください。お願いします
@@ -12611,7 +12647,7 @@ ST PRうちも好き🐶❤️
 
 ---
 
-### 473. Post 473
+### 476. Post 476
 **Author:** ゲームやりたい人
 
 [https://snowballio.gitlab.io/](https://snowballio.gitlab.io/)
@@ -12645,7 +12681,7 @@ ST PRうちも好き🐶❤️
 
 ---
 
-### 474. Post 474
+### 477. Post 477
 **Author:** ゲームやりたい人
 
 いっぱい話そう！
@@ -12661,7 +12697,7 @@ ST PRうちも好き🐶❤️
 
 ---
 
-### 475. Post 475
+### 478. Post 478
 **Author:** ゲームやりたい人の生まれ変わり
 
 １
@@ -12680,7 +12716,7 @@ ST PRうちも好き🐶❤️
 
 ---
 
-### 476. Post 476
+### 479. Post 479
 **Author:** 桜
 
 あぁぁぁぁ暇
@@ -12700,7 +12736,7 @@ ST PRうちも好き🐶❤️
 
 ---
 
-### 477. Post 477
+### 480. Post 480
 **Author:** ゲームやりたい人の生まれ変わり
 
 ロブロックス
@@ -12722,7 +12758,7 @@ ST PRうちも好き🐶❤️
 
 ---
 
-### 478. Post 478
+### 481. Post 481
 **Author:** ゲームやりたい人の生まれ変わり
 
 [Classroom 6x](https://sites.google.com/view/classroom6x/)
@@ -12734,7 +12770,7 @@ ST PRうちも好き🐶❤️
 
 ---
 
-### 479. Post 479
+### 482. Post 482
 **Author:** 青葉　こと　ﾟ⋆˙꒰ঌ ♡ ໒꒱˙⋆ﾟリア友とペア画中ﾟ⋆˙꒰ঌ ♡ ໒꒱˙⋆ﾟ (21sc0018)
 
 なんの数字でしょう！
@@ -12753,7 +12789,7 @@ ST PRうちも好き🐶❤️
 
 ---
 
-### 480. Post 480
+### 483. Post 483
 **Author:** 桜
 
 助けてさあちゃんとこと、、消えた、、
@@ -12795,7 +12831,7 @@ ST PRうちも好き🐶❤️
 
 ---
 
-### 481. Post 481
+### 484. Post 484
 **Author:** カトウコウシロウ (gs213235)
 
 誰か喋ろう誰か喋ろう誰か喋ろう誰か喋ろう誰か喋ろう誰か喋ろう誰か喋ろう誰か喋ろう誰か喋ろう誰か喋ろう誰か喋ろう誰か喋ろう誰か喋ろう誰か喋ろう誰か喋ろう誰か喋ろう誰か喋ろう誰か喋ろう誰か喋ろう誰か喋ろう誰か喋ろう誰か喋ろう誰か喋ろう誰か喋ろう誰か喋ろう誰か喋ろう誰か喋ろう誰か喋ろう誰か喋ろう誰か喋ろう誰か喋ろう誰か喋ろう誰か喋ろう誰か喋ろう誰か喋ろう誰か喋ろう誰か喋ろう誰か喋ろう誰か喋ろう誰か喋ろう誰か喋ろう誰か喋ろう誰か喋ろう誰か喋ろう誰か喋ろう誰か喋ろう誰か喋ろう誰か喋ろう
@@ -12813,7 +12849,7 @@ ST PRうちも好き🐶❤️
 
 ---
 
-### 482. Post 482
+### 485. Post 485
 **Author:** トランク
 
 鼻くそほじりてー
@@ -12833,7 +12869,7 @@ ST PRうちも好き🐶❤️
 
 ---
 
-### 483. Post 483
+### 486. Post 486
 **Author:** トランク
 
 うんこうんこ☆
@@ -12848,7 +12884,7 @@ ST PRうちも好き🐶❤️
 
 ---
 
-### 484. Post 484
+### 487. Post 487
 **Author:** トランク
 
 野獣先輩っははあはっははあああ
@@ -12868,7 +12904,7 @@ ST PRうちも好き🐶❤️
 
 ---
 
-### 485. Post 485
+### 488. Post 488
 **Author:** 𰻞𰻞郁郁
 
 ビャンビャン
@@ -12886,7 +12922,7 @@ ST PRうちも好き🐶❤️
 
 ---
 
-### 486. Post 486
+### 489. Post 489
 **Author:** はぁっぁ
 
 もう、、可愛い、、、、 
@@ -12913,7 +12949,7 @@ ST PRうちも好き🐶❤️
 
 ---
 
-### 487. Post 487
+### 490. Post 490
 **Author:** 初夏
 
 溶けた氷の中に恐竜がいたら玉乗り仕込みたいね
@@ -12928,7 +12964,7 @@ ST PRうちも好き🐶❤️
 
 ---
 
-### 488. Post 488
+### 491. Post 491
 **Author:** 天照大御神 (kuronekoYamato)
 
 投稿したかしらんがやり飽きたんでぶん投げとく
@@ -12949,7 +12985,7 @@ ST PRうちも好き🐶❤️
 
 ---
 
-### 489. Post 489
+### 492. Post 492
 **Author:** 天照大御神 (kuronekoYamato)
 
 youtubeを見れない奴らへ
@@ -12992,7 +13028,7 @@ youtubeを見れない奴らへ
 
 ---
 
-### 490. Post 490
+### 493. Post 493
 **Author:** roblox643315o5
 
 にゃんこ大戦争、おまめサンシロー好きな人あつまれ！
@@ -13012,7 +13048,7 @@ youtubeを見れない奴らへ
 
 ---
 
-### 491. Post 491
+### 494. Post 494
 **Author:** a
 
 https://unityroom.com/games/mary
@@ -13027,7 +13063,7 @@ https://unityroom.com/games/mary
 
 ---
 
-### 492. Post 492
+### 495. Post 495
 **Author:** a
 
 aiueo
@@ -13042,7 +13078,7 @@ aiueo
 
 ---
 
-### 493. Post 493
+### 496. Post 496
 **Author:** roblox643315o5
 
 appleisbacks.ovie.gob.mxってうってたぶんユーチューブ見れると思う俺は、前までできてたのに急にエラーで無理だった
@@ -13076,7 +13112,7 @@ appleisbacks.ovie.gob.mxってうってたぶんユーチューブ見れると�
 
 ---
 
-### 494. Post 494
+### 497. Post 497
 **Author:** 初夏
 
 うわあああああああああああああああ
@@ -13091,7 +13127,7 @@ appleisbacks.ovie.gob.mxってうってたぶんユーチューブ見れると�
 
 ---
 
-### 495. Post 495
+### 498. Post 498
 **Author:** ぬおーちゃんぽん
 
 初投稿！Robloxやる方法おしえてくれ
@@ -13108,7 +13144,7 @@ appleisbacks.ovie.gob.mxってうってたぶんユーチューブ見れると�
 
 ---
 
-### 496. Post 496
+### 499. Post 499
 **Author:** 伊藤晟太 (s13157_3)
 
 この中にシャーペンマニアの方いますか？
@@ -13137,7 +13173,7 @@ appleisbacks.ovie.gob.mxってうってたぶんユーチューブ見れると�
 
 ---
 
-### 497. Post 497
+### 500. Post 500
 **Author:** ぬおーちゃんぽん
 
 初投稿失礼します　interclass filtering serviceっていうやつの回避方法教えてください
@@ -13149,7 +13185,7 @@ appleisbacks.ovie.gob.mxってうってたぶんユーチューブ見れると�
 
 ---
 
-### 498. Post 498
+### 501. Post 501
 **Author:** くるくる (haroudisney)
 
 来て欲しいです
@@ -13163,7 +13199,7 @@ appleisbacks.ovie.gob.mxってうってたぶんユーチューブ見れると�
 
 ---
 
-### 499. Post 499
+### 502. Post 502
 **Author:** ぬおーちゃんぽん
 
 　ブラッキーの絵描いた
@@ -13193,7 +13229,7 @@ appleisbacks.ovie.gob.mxってうってたぶんユーチューブ見れると�
 
 ---
 
-### 500. Post 500
+### 503. Post 503
 **Author:** ミナトさん
 
 アニメ見れるサイトありますか？
@@ -13210,7 +13246,7 @@ appleisbacks.ovie.gob.mxってうってたぶんユーチューブ見れると�
 
 ---
 
-### 501. Post 501
+### 504. Post 504
 **Author:** 初夏
 
 今学校なう
@@ -13230,7 +13266,7 @@ appleisbacks.ovie.gob.mxってうってたぶんユーチューブ見れると�
 
 ---
 
-### 502. Post 502
+### 505. Post 505
 **Author:** ネコ (h4523078)
 
 誰かしあのYouTubeしっかり見れるやつ教えて
@@ -13248,7 +13284,7 @@ appleisbacks.ovie.gob.mxってうってたぶんユーチューブ見れると�
 
 ---
 
-### 503. Post 503
+### 506. Post 506
 **Author:** 🫧海音　らむね✨ (e014222309)
 
 初投稿失礼します💫
@@ -13290,7 +13326,7 @@ appleisbacks.ovie.gob.mxってうってたぶんユーチューブ見れると�
 
 ---
 
-### 504. Post 504
+### 507. Post 507
 **Author:** 「蟹甲殻類大腿部歩脚身取出器具
 
 学校楽しー
@@ -13305,7 +13341,7 @@ appleisbacks.ovie.gob.mxってうってたぶんユーチューブ見れると�
 
 ---
 
-### 505. Post 505
+### 508. Post 508
 **Author:** 🫧海音　らむね✨ (e014222309)
 
 こんしゅわ💫
@@ -13358,7 +13394,7 @@ appleisbacks.ovie.gob.mxってうってたぶんユーチューブ見れると�
 
 ---
 
-### 506. Post 506
+### 509. Post 509
 **Author:** いわちゃん
 
 はじめまして！この界隈始めてきました！天才すぎます。
@@ -13376,7 +13412,7 @@ appleisbacks.ovie.gob.mxってうってたぶんユーチューブ見れると�
 
 ---
 
-### 507. Post 507
+### 510. Post 510
 **Author:** 初夏
 
 ぬおーちゃんぽんマジゴメンな
@@ -13394,7 +13430,7 @@ appleisbacks.ovie.gob.mxってうってたぶんユーチューブ見れると�
 
 ---
 
-### 508. Post 508
+### 511. Post 511
 **Author:** 初夏
 
 なんか最近荒らし多ない?
@@ -13450,7 +13486,7 @@ appleisbacks.ovie.gob.mxってうってたぶんユーチューブ見れると�
 
 ---
 
-### 509. Post 509
+### 512. Post 512
 **Author:** リンノネ
 
 わわわわわわわわわわわわわわわわわわわ
@@ -13465,7 +13501,7 @@ appleisbacks.ovie.gob.mxってうってたぶんユーチューブ見れると�
 
 ---
 
-### 510. Post 510
+### 513. Post 513
 **Author:** パァ男君
 
 みなさん初夏っていう人が煽ってぬおーちゃんぽんが復帰しません　大親友を元気にしたいです
@@ -13501,7 +13537,7 @@ appleisbacks.ovie.gob.mxってうってたぶんユーチューブ見れると�
 
 ---
 
-### 511. Post 511
+### 514. Post 514
 **Author:** 匿名 (s1045_34)
 
 [https://padlet.com/s0987/padlet-gdf3wh839wem4xy4](https://padlet.com/s0987/padlet-gdf3wh839wem4xy4)
@@ -13519,7 +13555,7 @@ appleisbacks.ovie.gob.mxってうってたぶんユーチューブ見れると�
 
 ---
 
-### 512. Post 512
+### 515. Post 515
 **Author:** みきてぃー
 
 漫画を読みたくてdブックに入りたいんです
@@ -13534,7 +13570,7 @@ appleisbacks.ovie.gob.mxってうってたぶんユーチューブ見れると�
 
 ---
 
-### 513. Post 513
+### 516. Post 516
 **Author:** みきてぃー
 
 漫画読みたい
@@ -13550,7 +13586,7 @@ appleisbacks.ovie.gob.mxってうってたぶんユーチューブ見れると�
 
 ---
 
-### 514. Post 514
+### 517. Post 517
 **Author:** みきてぃー
 
 漫画読むサイトしりませんか
@@ -13571,7 +13607,7 @@ appleisbacks.ovie.gob.mxってうってたぶんユーチューブ見れると�
 
 ---
 
-### 515. Post 515
+### 518. Post 518
 **Author:** ユウヒマチ
 
 今8番出口見てます
@@ -13592,7 +13628,7 @@ appleisbacks.ovie.gob.mxってうってたぶんユーチューブ見れると�
 
 ---
 
-### 516. Post 516
+### 519. Post 519
 **Author:** 初夏
 
 龍之助おるかーーーー
@@ -13604,7 +13640,7 @@ appleisbacks.ovie.gob.mxってうってたぶんユーチューブ見れると�
 
 ---
 
-### 517. Post 517
+### 520. Post 520
 **Author:** みきてぃー
 
 漫画が読みたいっす
@@ -13619,7 +13655,7 @@ appleisbacks.ovie.gob.mxってうってたぶんユーチューブ見れると�
 
 ---
 
-### 518. Post 518
+### 521. Post 521
 **Author:** ぬおーちゃんぽん
 
 面白いゲームそれは
@@ -13641,7 +13677,7 @@ appleisbacks.ovie.gob.mxってうってたぶんユーチューブ見れると�
 
 ---
 
-### 519. Post 519
+### 522. Post 522
 **Author:** 1001さん (Haraitai)
 
 [https://padlet.com/Haraitai/padlet-jxmgpewlqr3h518c](https://padlet.com/Haraitai/padlet-jxmgpewlqr3h518c)ここオンラインゲームあります
@@ -13653,7 +13689,7 @@ appleisbacks.ovie.gob.mxってうってたぶんユーチューブ見れると�
 
 ---
 
-### 520. Post 520
+### 523. Post 523
 **Author:** ツユネ
 
 [https://kisida333.tadokoro364.workers.dev/2](https://kisida333.tadokoro364.workers.dev/2)
@@ -13670,7 +13706,7 @@ appleisbacks.ovie.gob.mxってうってたぶんユーチューブ見れると�
 
 ---
 
-### 521. Post 521
+### 524. Post 524
 **Author:** カトウコウシロウ (gs213235)
 
 これより塾の脱走を試みる
@@ -13691,7 +13727,7 @@ appleisbacks.ovie.gob.mxってうってたぶんユーチューブ見れると�
 
 ---
 
-### 522. Post 522
+### 525. Post 525
 **Author:** OPQR/ELOX by平壌在住北朝鮮出身の将軍様だ
 
 誰か学タブでブロスタする方法とかロブロとかYouTube見る方法知っている人いたら教えてください。よかったらブロスタやっている人、総トロ教えてください
@@ -13707,7 +13743,7 @@ appleisbacks.ovie.gob.mxってうってたぶんユーチューブ見れると�
 
 ---
 
-### 523. Post 523
+### 526. Post 526
 **Author:** ももちゃんDA⭐️   fv
 
 Fortnite一緒にやろ！
@@ -13727,7 +13763,7 @@ Fortnite一緒にやろ！
 
 ---
 
-### 524. Post 524
+### 527. Post 527
 **Author:** れこん (19004781)
 
 ぴぃや
@@ -13757,7 +13793,7 @@ Fortnite一緒にやろ！
 
 ---
 
-### 525. Post 525
+### 528. Post 528
 **Author:** アンダーテール（オタク）
 
 アンダーテールの神曲上げて下さい。キズなんでもやってます。
@@ -13788,7 +13824,7 @@ Fortnite一緒にやろ！
 
 ---
 
-### 526. Post 526
+### 529. Post 529
 **Author:** ぬああああああ
 
 有名な釣り具メーカー上げてけ
@@ -13800,7 +13836,7 @@ Fortnite一緒にやろ！
 
 ---
 
-### 527. Post 527
+### 530. Post 530
 **Author:** yutoゆうと
 
 誰かダウンローダーを恵んでください
@@ -13812,7 +13848,7 @@ Fortnite一緒にやろ！
 
 ---
 
-### 528. Post 528
+### 531. Post 531
 **Author:** キズナちゃん
 
 誰かYouTube教えてもらえませんかー？
@@ -13826,7 +13862,7 @@ Fortnite一緒にやろ！
 
 ---
 
-### 529. Post 529
+### 532. Post 532
 **Author:** れを (fuka0811)
 
 freevpnproxy
@@ -13841,7 +13877,7 @@ freevpnproxy
 
 ---
 
-### 530. Post 530
+### 533. Post 533
 **Author:** アートフル
 
 二が
@@ -13856,7 +13892,7 @@ freevpnproxy
 
 ---
 
-### 531. Post 531
+### 534. Post 534
 **Author:** にが
 
 誰かチャットできるサイト教えて
@@ -13871,7 +13907,7 @@ freevpnproxy
 
 ---
 
-### 532. Post 532
+### 535. Post 535
 **Author:** 削除済みユーザー
 
 漫画が読みたいよーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
@@ -13887,7 +13923,7 @@ freevpnproxy
 
 ---
 
-### 533. Post 533
+### 536. Post 536
 **Author:** ウェブプロキシ制作委員会代表
 
 [https://kol.id/download-video/youtube](https://kol.id/download-video/youtube)これyoutubeダウンローダー
@@ -13899,7 +13935,7 @@ freevpnproxy
 
 ---
 
-### 534. zetaやりたいです。できるサイトありませんか？
+### 537. zetaやりたいです。できるサイトありませんか？
 **Author:** ゆあ
 
 #### Comments (1)
@@ -13912,7 +13948,7 @@ freevpnproxy
 
 ---
 
-### 535. Post 535
+### 538. Post 538
 **Author:** 蟹甲殻類大腿部歩脚身取出器具
 
 TETRIS99
@@ -13929,7 +13965,7 @@ TETRIS99
 
 ---
 
-### 536. Post 536
+### 539. Post 539
 **Author:** 田中
 
 ユウチューブ
@@ -13947,7 +13983,7 @@ TETRIS99
 
 ---
 
-### 537. Post 537
+### 540. Post 540
 **Author:** y
 
 ブロックされないチャットできるサイトありますか？
@@ -13962,7 +13998,7 @@ TETRIS99
 
 ---
 
-### 538. Post 538
+### 541. Post 541
 **Author:** ナツノネ
 
 えろいさいとないですか
@@ -13974,7 +14010,7 @@ TETRIS99
 
 ---
 
-### 539. Post 539
+### 542. Post 542
 **Author:** カトウコウシロウ (gs213235)
 
 ここにたくさん規制回避サイト　　　　　　　ユーチューブが見れるサイトなどをじゃんじゃん乗っけてほしいです
@@ -13989,7 +14025,7 @@ TETRIS99
 
 ---
 
-### 540. Post 540
+### 543. Post 543
 **Author:** ナギサネ
 
 スティール　ア　ブレインロット
@@ -14003,7 +14039,7 @@ TETRIS99
 
 ---
 
-### 541. Post 541
+### 544. Post 544
 **Author:** しゅりだーはま
 
 だーはまりしゅ
@@ -15427,7 +15463,7 @@ TETRIS99
 
 ---
 
-### 542. Post 542
+### 545. Post 545
 **Author:** ウスダイク
 
 プレミアリーグを無料で見れるサイト教えてください
@@ -15439,7 +15475,7 @@ TETRIS99
 
 ---
 
-### 543. Post 543
+### 546. Post 546
 **Author:** うんこ
 
 規制回避法知ってる人いませんか
@@ -15456,7 +15492,7 @@ TETRIS99
 
 ---
 
-### 544. Post 544
+### 547. Post 547
 **Author:** ゆる
 
 ティックトックとかYouTube見れるの教えてもらえませんか‼️
@@ -15470,7 +15506,7 @@ TETRIS99
 
 ---
 
-### 545. Post 545
+### 548. Post 548
 **Author:** 牧原ジャパンが来たーーー
 
 お前ら俺のこと好きすぎだろｗ
@@ -15486,7 +15522,7 @@ TETRIS99
 
 ---
 
-### 546. Post 546
+### 549. Post 549
 **Author:** NBR34
 
 初めての投稿です。再起動したあとにすぐ入りたいページを開けばそこからずっとなんでも入れた。
@@ -15498,7 +15534,7 @@ TETRIS99
 
 ---
 
-### 547. Post 547
+### 550. Post 550
 **Author:** 晟叶舟山 (zhoushanchengyechengye1)
 
 [https://chromewebstore.google.com/detail/chrome%E7%94%A8%E7%84%A1%E6%96%99vpn-%E3%81%AF%E3%81%93%E3%81%AB%E3%82%83%E3%82%93vpn/olafeclfhfedkdnfdlkhmnpojfgfppei](https://chromewebstore.google.com/detail/chrome%E7%94%A8%E7%84%A1%E6%96%99vpn-%E3%81%AF%E3%81%93%E3%81%AB%E3%82%83%E3%82%93vpn/olafeclfhfedkdnfdlkhmnpojfgfppei)
@@ -15512,7 +15548,7 @@ TETRIS99
 
 ---
 
-### 548. Post 548
+### 551. Post 551
 **Author:** 晟叶舟山 (zhoushanchengyechengye1)
 
 もしも、いけなかったらGoogleの壁紙を変えるところにいて、色々な背景をダウンロードする場所があるからそこで、「はこにゃんVPN」って調べたら出てくるからそのアプリをダウンロードしたら、youtube,やティックトックなどが見れます！！
@@ -15524,7 +15560,7 @@ TETRIS99
 
 ---
 
-### 549. Post 549
+### 552. Post 552
 **Author:** こは
 
 おもち〜
@@ -15542,7 +15578,7 @@ TETRIS99
 
 ---
 
-### 550. Post 550
+### 553. Post 553
 **Author:** クソみたいな匿名
 
 皆さんkiwiのリンクあります？
@@ -15557,7 +15593,7 @@ TETRIS99
 
 ---
 
-### 551. Post 551
+### 554. Post 554
 **Author:** 牧原ジャパンが来た
 
 ぼてぃがこのせかいをすくう
@@ -15572,7 +15608,7 @@ TETRIS99
 
 ---
 
-### 552. Post 552
+### 555. Post 555
 **Author:** 匿名
 
 あ//
@@ -15588,7 +15624,7 @@ TETRIS99
 
 ---
 
-### 553. Post 553
+### 556. Post 556
 **Author:** 匿名
 
 ああああああああああああああああああああああああああああああああああああああああああああああああああああ
@@ -15606,7 +15642,7 @@ TETRIS99
 
 ---
 
-### 554. Post 554
+### 557. Post 557
 **Author:** 細雪
 
 どうやったら学タブでPokiできますか
@@ -15621,7 +15657,7 @@ TETRIS99
 
 ---
 
-### 555. Post 555
+### 558. Post 558
 **Author:** 細雪
 
 誰か学タブでPokiをする方法を教えてください!!
@@ -15636,7 +15672,7 @@ TETRIS99
 
 ---
 
-### 556. Post 556
+### 559. Post 559
 **Author:** 匿名
 
 ゲームサイト教えて欲しい人ー
@@ -15653,7 +15689,7 @@ TETRIS99
 
 ---
 
-### 557. Post 557
+### 560. Post 560
 **Author:** みやたん (9876huji)
 
 [mangaraw.website](http://mangaraw.website) 　神サイト
@@ -15669,7 +15705,7 @@ TETRIS99
 
 ---
 
-### 558. Post 558
+### 561. Post 561
 **Author:** かぴお
 
 他の学タブ回避スレ教えて
@@ -15681,7 +15717,7 @@ TETRIS99
 
 ---
 
-### 559. Post 559
+### 562. Post 562
 **Author:** フユゴモリ
 
 ブロックされないゲームとかありますか？
@@ -15693,7 +15729,7 @@ TETRIS99
 
 ---
 
-### 560. Post 560
+### 563. Post 563
 **Author:** 細雪
 
 だれかyoutubeを見る方法とPoki
@@ -15707,7 +15743,7 @@ TETRIS99
 
 ---
 
-### 561. Post 561
+### 564. Post 564
 **Author:** 匿名
 
 初投稿です。
@@ -15723,7 +15759,7 @@ TETRIS99
 
 ---
 
-### 562. Post 562
+### 565. Post 565
 **Author:** 初夏ぼっち
 
 だーはまりしゅ2(初夏撲滅)
@@ -15754,7 +15790,7 @@ TETRIS99
 
 ---
 
-### 563. Post 563
+### 566. Post 566
 **Author:** 初夏の本名
 
 だーはまりしゅ3
@@ -15787,7 +15823,7 @@ TETRIS99
 
 ---
 
-### 564. Post 564
+### 567. Post 567
 **Author:** 初夏しね
 
 りんごを殺す会
@@ -15807,7 +15843,7 @@ TETRIS99
 
 ---
 
-### 565. Post 565
+### 568. Post 568
 **Author:** スズカゲ
 
 ユーチューブがみたいですおねがいします
@@ -15824,7 +15860,7 @@ TETRIS99
 
 ---
 
-### 566. Post 566
+### 569. Post 569
 **Author:** いちご🍑❄️ (910itigo)
 
 YouTubeが見れるサイトをください！
@@ -15839,7 +15875,7 @@ YouTubeが見れるサイトをください！
 
 ---
 
-### 567. Post 567
+### 570. Post 570
 **Author:** たけのこの里派 (s0987)
 
 色々あります
@@ -15856,7 +15892,7 @@ YouTubeが見れるサイトをください！
 
 ---
 
-### 568. Post 568
+### 571. Post 571
 **Author:** オクラ
 
 YouTube教えてー
@@ -15871,7 +15907,7 @@ YouTube教えてー
 
 ---
 
-### 569. Post 569
+### 572. Post 572
 **Author:** 匿名
 
 ユーチューブ見る方法教えて！
@@ -15886,7 +15922,7 @@ YouTube教えてー
 
 ---
 
-### 570. Post 570
+### 573. Post 573
 **Author:** この
 
 こんちゃ
@@ -15898,7 +15934,7 @@ YouTube教えてー
 
 ---
 
-### 571. Post 571
+### 574. Post 574
 **Author:** モシオ
 
 ハロー
@@ -15910,7 +15946,7 @@ YouTube教えてー
 
 ---
 
-### 572. Post 572
+### 575. Post 575
 **Author:** ツバサネ
 
 初投稿失礼します
@@ -15926,7 +15962,7 @@ YouTube教えてー
 
 ---
 
-### 573. Post 573
+### 576. Post 576
 **Author:** クローバ
 
 わ～お
@@ -15941,7 +15977,7 @@ YouTube教えてー
 
 ---
 
-### 574. Post 574
+### 577. Post 577
 **Author:** りゅう
 
 わーぃ
@@ -15953,7 +15989,7 @@ YouTube教えてー
 
 ---
 
-### 575. Post 575
+### 578. Post 578
 **Author:** Mr.タコ焼き
 
 わーぃ
@@ -15965,7 +16001,7 @@ YouTube教えてー
 
 ---
 
-### 576. Post 576
+### 579. Post 579
 **Author:** Mr.タコ焼き (v5ytvb4z6h)
 
 わーい
@@ -15977,7 +16013,7 @@ YouTube教えてー
 
 ---
 
-### 577. Post 577
+### 580. Post 580
 **Author:** Mr.タコ焼き (v5ytvb4z6h)
 
 わーい
@@ -15989,7 +16025,7 @@ YouTube教えてー
 
 ---
 
-### 578. Post 578
+### 581. Post 581
 **Author:** Mr.タコ焼き (v5ytvb4z6h)
 
 わーい
@@ -16004,7 +16040,7 @@ YouTube教えてー
 
 ---
 
-### 579. Post 579
+### 582. Post 582
 **Author:** Mr.タコ焼き (v5ytvb4z6h)
 
 あ
@@ -16016,7 +16052,7 @@ YouTube教えてー
 
 ---
 
-### 580. Post 580
+### 583. Post 583
 **Author:** 新 (hattoriara)
 
 (^o^)
@@ -16035,7 +16071,7 @@ YouTube教えてー
 
 ---
 
-### 581. Post 581
+### 584. Post 584
 **Author:** 新 (hattoriara)
 
 あああ
@@ -16050,7 +16086,7 @@ YouTube教えてー
 
 ---
 
-### 582. Post 582
+### 585. Post 585
 **Author:** こんにちわ
 
 こんにちわ初投稿失礼します
@@ -16070,7 +16106,7 @@ YouTube教えてー
 
 ---
 
-### 583. Post 583
+### 586. Post 586
 **Author:** こんにちわ
 
 ユートピアやり方教えてください
@@ -16082,7 +16118,7 @@ YouTube教えてー
 
 ---
 
-### 584. Post 584
+### 587. Post 587
 **Author:** 細雪
 
 だ〜〜〜れかyoutubeを見る方法を教えてください
@@ -16094,7 +16130,7 @@ YouTube教えてー
 
 ---
 
-### 585. Post 585
+### 588. Post 588
 **Author:** バナナ87世
 
 こんにちは
@@ -16106,7 +16142,7 @@ YouTube教えてー
 
 ---
 
-### 586. Post 586
+### 589. Post 589
 **Author:** こんにちわ
 
 お願いしますユートピア
@@ -16118,7 +16154,7 @@ YouTube教えてー
 
 ---
 
-### 587. Post 587
+### 590. Post 590
 **Author:** カトウコウシロウ (gs213235)
 
 あ
@@ -16143,7 +16179,7 @@ YouTube教えてー
 
 ---
 
-### 588. Post 588
+### 591. Post 591
 **Author:** カトウコウシロウ (gs213235)
 
 久々のコラ画像
@@ -16161,7 +16197,7 @@ YouTube教えてー
 
 ---
 
-### 589. Post 589
+### 592. Post 592
 **Author:** カトウコウシロウ (gs213235)
 
 あ
@@ -16173,7 +16209,7 @@ YouTube教えてー
 
 ---
 
-### 590. Post 590
+### 593. Post 593
 **Author:** ガラガラ
 
 こんにちは
@@ -16189,7 +16225,7 @@ YouTube教えてー
 
 ---
 
-### 591. Post 591
+### 594. Post 594
 **Author:** ガラガラ
 
 誰か起きてますか？
@@ -16201,7 +16237,7 @@ YouTube教えてー
 
 ---
 
-### 592. Post 592
+### 595. Post 595
 **Author:** こんにちわ
 
 ニコニコ漫画面白いのあるよ
@@ -16213,7 +16249,7 @@ YouTube教えてー
 
 ---
 
-### 593. Post 593
+### 596. Post 596
 **Author:** 新 (hattoriara)
 
 ああああ
@@ -16228,7 +16264,7 @@ YouTube教えてー
 
 ---
 
-### 594. Post 594
+### 597. Post 597
 **Author:** 匿名
 
 何の曲
@@ -16240,7 +16276,7 @@ YouTube教えてー
 
 ---
 
-### 595. Post 595
+### 598. Post 598
 **Author:** サッカーぶ
 
 ゲーム教えて下さい
@@ -16252,7 +16288,7 @@ YouTube教えてー
 
 ---
 
-### 596. Post 596
+### 599. Post 599
 **Author:** タソガレ
 
 こんにちわ
@@ -16264,7 +16300,7 @@ YouTube教えてー
 
 ---
 
-### 597. Post 597
+### 600. Post 600
 **Author:** ユメナギ
 
 げーむ
@@ -16280,7 +16316,7 @@ YouTube教えてー
 
 ---
 
-### 598. Post 598
+### 601. Post 601
 **Author:** バナナ87世
 
 こんばんは
@@ -16292,7 +16328,7 @@ YouTube教えてー
 
 ---
 
-### 599. Post 599
+### 602. Post 602
 **Author:** バナナ87世
 
 誰かいますか〜
@@ -16318,7 +16354,7 @@ YouTube教えてー
 
 ---
 
-### 600. Post 600
+### 603. Post 603
 **Author:** ユキアオ
 
 こんにちは
@@ -16334,7 +16370,7 @@ YouTube教えてー
 
 ---
 
-### 601. Post 601
+### 604. Post 604
 **Author:** 冷やし中華の化身
 
 サブウェイサーファーズなどのゲームがやりたいのですがなにかいいサイト知ってる人いませんか？
@@ -16349,7 +16385,7 @@ YouTube教えてー
 
 ---
 
-### 602. Post 602
+### 605. Post 605
 **Author:** ユキアオ
 
 だれかいますか？
@@ -16365,7 +16401,7 @@ YouTube教えてー
 
 ---
 
-### 603. Post 603
+### 606. Post 606
 **Author:** ユキアオ
 
 ここ
@@ -16377,7 +16413,7 @@ YouTube教えてー
 
 ---
 
-### 604. Post 604
+### 607. Post 607
 **Author:** ユキアオ
 
 こんにちは
@@ -16389,7 +16425,7 @@ YouTube教えてー
 
 ---
 
-### 605. Post 605
+### 608. Post 608
 **Author:** アオナギ
 
 こん
@@ -16404,7 +16440,7 @@ YouTube教えてー
 
 ---
 
-### 606. Post 606
+### 609. Post 609
 **Author:** ノノネ
 
 lk
@@ -16419,7 +16455,7 @@ lk
 
 ---
 
-### 607. Post 607
+### 610. Post 610
 **Author:** 初夏
 
 お前√3136す
@@ -16435,7 +16471,7 @@ lk
 
 ---
 
-### 608. Post 608
+### 611. Post 611
 **Author:** タキセ
 
 い
@@ -16452,7 +16488,7 @@ lk
 
 ---
 
-### 609. Post 609
+### 612. Post 612
 **Author:** スギカゼ
 
 k
@@ -16467,7 +16503,7 @@ k
 
 ---
 
-### 610. Post 610
+### 613. Post 613
 **Author:** 宇郷奏多　リア友とペア画中🪽 (14113716)
 
 [https://padlet.com/padlets/s023misqfyvoxl8sv36h](https://padlet.com/padlets/s023misqfyvoxl8sv36h)
@@ -16489,7 +16525,7 @@ k
 
 ---
 
-### 611. Post 611
+### 614. Post 614
 **Author:** 初夏
 
 あさおるのかいたら返信してくれーーーーーーー
@@ -16501,7 +16537,7 @@ k
 
 ---
 
-### 612. Post 612
+### 615. Post 615
 **Author:** 初夏
 
 誰か喋ろー今喋ろー
@@ -16517,7 +16553,7 @@ k
 
 ---
 
-### 613. Post 613
+### 616. Post 616
 **Author:** 初夏
 
 誰かおる?
@@ -16534,7 +16570,7 @@ k
 
 ---
 
-### 614. Post 614
+### 617. Post 617
 **Author:** アメユキ
 
 かみ
@@ -16549,7 +16585,7 @@ k
 
 ---
 
-### 615. Post 615
+### 618. Post 618
 **Author:** 初夏
 
 バナナ87世さんいますか?
@@ -16566,7 +16602,7 @@ k
 
 ---
 
-### 616. Post 616
+### 619. Post 619
 **Author:** 初夏
 
 明日は修学旅行だーーーーーーー!!!!!!
@@ -16661,7 +16697,7 @@ k
 
 ---
 
-### 617. Post 617
+### 620. Post 620
 **Author:** ウミツキ
 
 こんにちは
@@ -16673,7 +16709,7 @@ k
 
 ---
 
-### 618. Post 618
+### 621. Post 621
 **Author:** ウミツキ
 
 バナナ87世います
@@ -16685,7 +16721,7 @@ k
 
 ---
 
-### 619. Post 619
+### 622. Post 622
 **Author:** りゅう (ryubigboss29)
 
 [https://padlet.com/ryubigboss29/padlet-s023ho87ohfqg0y8hv7w](https://padlet.com/ryubigboss29/padlet-s023ho87ohfqg0y8hv7w)　こちらに移動します1234 １２３４
@@ -16715,7 +16751,7 @@ k
 
 ---
 
-### 620. Post 620
+### 623. Post 623
 **Author:** こんにちわ
 
 初夏さんかっこいい😎
@@ -16730,7 +16766,7 @@ k
 
 ---
 
-### 621. Post 621
+### 624. Post 624
 **Author:** こんにちわ
 
 こんにちわ
@@ -16742,7 +16778,7 @@ k
 
 ---
 
-### 622. Post 622
+### 625. Post 625
 **Author:** こんにちわ
 
 初夏さんかっこいい
@@ -16754,7 +16790,7 @@ k
 
 ---
 
-### 623. Post 623
+### 626. Post 626
 **Author:** こんにちわ
 
 みんなでさ知ってるサイト行っていこぜ
@@ -16784,7 +16820,7 @@ k
 
 ---
 
-### 624. Post 624
+### 627. Post 627
 **Author:** こんにちわ
 
 [https://wondermerge.gcdn.co/publish/html5/](https://wondermerge.gcdn.co/publish/html5/)
@@ -16811,7 +16847,7 @@ k
 
 ---
 
-### 625. Post 625
+### 628. Post 628
 **Author:** ウミツキ
 
 ご飯食べます
@@ -16828,7 +16864,7 @@ k
 
 ---
 
-### 626. Post 626
+### 629. Post 629
 **Author:** ツキヒコ
 
 唐揚げ食べたー
@@ -16844,7 +16880,7 @@ k
 
 ---
 
-### 627. Post 627
+### 630. Post 630
 **Author:** ハルノワ
 
 テレビ面白い
@@ -16860,7 +16896,7 @@ k
 
 ---
 
-### 628. Post 628
+### 631. Post 631
 **Author:** ハナユメ
 
 みんなコメントしておねがい
@@ -16878,7 +16914,7 @@ k
 
 ---
 
-### 629. Post 629
+### 632. Post 632
 **Author:** こんにちわ
 
 コメント
@@ -16895,7 +16931,7 @@ k
 
 ---
 
-### 630. Post 630
+### 633. Post 633
 **Author:** カワトンボ
 
 おはようございます
@@ -16907,7 +16943,7 @@ k
 
 ---
 
-### 631. Post 631
+### 634. Post 634
 **Author:** アキカゼ
 
 YouTubeダウンロードできるサイト教えて
@@ -16919,7 +16955,7 @@ YouTubeダウンロードできるサイト教えて
 
 ---
 
-### 632. Post 632
+### 635. Post 635
 **Author:** ユメビト
 
 ピートザサイトを教えてください
@@ -16931,7 +16967,7 @@ YouTubeダウンロードできるサイト教えて
 
 ---
 
-### 633. Post 633
+### 636. Post 636
 **Author:** ヒナタカゼ
 
 こんちゃ！
@@ -16943,7 +16979,7 @@ YouTubeダウンロードできるサイト教えて
 
 ---
 
-### 634. Post 634
+### 637. Post 637
 **Author:** ハコベラ
 
 ブロっク解除方法が知りたい　　　　　　　　　教えてください
@@ -16958,7 +16994,7 @@ YouTubeダウンロードできるサイト教えて
 
 ---
 
-### 635. Post 635
+### 638. Post 638
 **Author:** ひまびと
 
 誰か一緒に話さない?暇なの。十歳、初トーコーです
@@ -16973,7 +17009,7 @@ YouTubeダウンロードできるサイト教えて
 
 ---
 
-### 636. Post 636
+### 639. Post 639
 **Author:** マフユ
 
 こんばんは
@@ -16985,7 +17021,7 @@ YouTubeダウンロードできるサイト教えて
 
 ---
 
-### 637. Post 637
+### 640. Post 640
 **Author:** マフユ
 
 こんにちは
@@ -16997,7 +17033,7 @@ YouTubeダウンロードできるサイト教えて
 
 ---
 
-### 638. Post 638
+### 641. Post 641
 **Author:** マフユ
 
 わほー
@@ -17009,7 +17045,7 @@ YouTubeダウンロードできるサイト教えて
 
 ---
 
-### 639. Post 639
+### 642. Post 642
 **Author:** ユメミコ
 
 brこbんrrrrrrrr
@@ -17021,7 +17057,7 @@ brこbんrrrrrrrr
 
 ---
 
-### 640. Post 640
+### 643. Post 643
 **Author:** キヌハ
 
 こんにちは
@@ -17033,7 +17069,7 @@ brこbんrrrrrrrr
 
 ---
 
-### 641. Post 641
+### 644. Post 644
 **Author:** ナツホ
 
 バナナ
@@ -17045,7 +17081,7 @@ brこbんrrrrrrrr
 
 ---
 
-### 642. Post 642
+### 645. Post 645
 **Author:** ウナポヨ
 
 こんにちは
@@ -17061,7 +17097,7 @@ brこbんrrrrrrrr
 
 ---
 
-### 643. Post 643
+### 646. Post 646
 **Author:** しろねこ (s231279_1)
 
 しろねこち
@@ -17073,7 +17109,7 @@ brこbんrrrrrrrr
 
 ---
 
-### 644. Post 644
+### 647. Post 647
 **Author:** しろねこ (s231279_1)
 
 いえい
@@ -17089,7 +17125,7 @@ brこbんrrrrrrrr
 
 ---
 
-### 645. Post 645
+### 648. Post 648
 **Author:** しろねこ (s231279_1)
 
 へろー
@@ -17101,7 +17137,7 @@ brこbんrrrrrrrr
 
 ---
 
-### 646. Post 646
+### 649. Post 649
 **Author:** ミルク
 
 ハロー
@@ -17113,7 +17149,7 @@ brこbんrrrrrrrr
 
 ---
 
-### 647. Post 647
+### 650. Post 650
 **Author:** 誰かフォトナしようぜ
 
 初見失礼します誰かいる？
@@ -17129,7 +17165,7 @@ brこbんrrrrrrrr
 
 ---
 
-### 648. Post 648
+### 651. Post 651
 **Author:** ℕ𝕒𝕥𝕥𝕠𝟘𝟡𝟙𝟜 （元9123_JPN）#まもなく命日 #初代mbappeの会員 #だいまたの15番弟子 #ハムスターのおうち #低浮上 #会社の一員　社長の愛犬 #つつきの森2番弟子 (Natto0914_gs221063)
 
 あ[https://padlet.com/Natto0914/padlet-s023oml5hbarg52e4s71](https://padlet.com/Natto0914/padlet-s023oml5hbarg52e4s71)
@@ -17146,7 +17182,7 @@ brこbんrrrrrrrr
 
 ---
 
-### 649. Post 649
+### 652. Post 652
 **Author:** 鰰
 
 I-firterが硬すぎる、、
@@ -17158,7 +17194,7 @@ I-firterが硬すぎる、、
 
 ---
 
-### 650. Post 650
+### 653. Post 653
 **Author:** 水無月 (26826879)
 
 [https://renrentube-8oav.onrender.com](https://renrentube-8oav.onrender.com)
@@ -17172,7 +17208,7 @@ I-firterが硬すぎる、、
 
 ---
 
-### 651. Post 651
+### 654. Post 654
 **Author:** bぽっgき
 
 暇人
@@ -17184,7 +17220,7 @@ I-firterが硬すぎる、、
 
 ---
 
-### 652. Post 652
+### 655. Post 655
 **Author:** Yoshihiro Miyazaki (hannokindergarten2021)
 
 どなたか入れてください！！
@@ -17200,7 +17236,7 @@ I-firterが硬すぎる、、
 
 ---
 
-### 653. Post 653
+### 656. Post 656
 **Author:** ぬあああああ（87民）
 
 香川県民ワイ氏、明日に高知で渓流釣りするで　地元民おったらおしえてクレメンス
@@ -17212,7 +17248,7 @@ I-firterが硬すぎる、、
 
 ---
 
-### 654. Post 654
+### 657. Post 657
 **Author:** Yoshihiro Miyazaki (hannokindergarten2021)
 
 あの、せっかくアカウント作ったんですけど、名前を変える方法がわかりません。アイコンも変えたいのですが、、、
@@ -17228,7 +17264,7 @@ I-firterが硬すぎる、、
 
 ---
 
-### 655. Post 655
+### 658. Post 658
 **Author:** トンボノ
 
 こんにちは
@@ -17264,7 +17300,7 @@ I-firterが硬すぎる、、
 
 ---
 
-### 656. Post 656
+### 659. Post 659
 **Author:** ユウバネ
 
 ```
@@ -17278,7 +17314,7 @@ https://d.kuku.lu/4gxjng3g8
 
 ---
 
-### 657. Post 657
+### 660. Post 660
 **Author:** 匿名
 
 はられとるやつだいたいできない
@@ -17292,7 +17328,7 @@ https://d.kuku.lu/4gxjng3g8
 
 ---
 
-### 658. Post 658
+### 661. Post 661
 **Author:** 匿名
 
 面白い動画のサイト知っとるよ
@@ -17313,7 +17349,7 @@ https://d.kuku.lu/4gxjng3g8
 
 ---
 
-### 659. Post 659
+### 662. Post 662
 **Author:** 私はムスカ大佐だアアアアアアアアア
 
 zetaのやり方知ってる人います？IFILTERに制限されますYouTubeも観たいでｓ、、（殴）
@@ -17325,7 +17361,7 @@ zetaのやり方知ってる人います？IFILTERに制限されますYouTube�
 
 ---
 
-### 660. Post 660
+### 663. Post 663
 **Author:** 匿名
 
 面白い動画知っとるよ
@@ -17344,7 +17380,7 @@ zetaのやり方知ってる人います？IFILTERに制限されますYouTube�
 
 ---
 
-### 661. Post 661
+### 664. Post 664
 **Author:** 匿名
 
 YouTubeの見方教えて🥺🥺🥺🥺🥺🥺🥺🥺🥺🥺🥺🥺🥺🥺
@@ -17356,7 +17392,7 @@ YouTubeの見方教えて🥺🥺🥺🥺🥺🥺🥺🥺🥺🥺🥺🥺🥺�
 
 ---
 
-### 662. Post 662
+### 665. Post 665
 **Author:** 雪見だいふく (yukiminryu1119)
 
 [https://www.youtube.com/watch?v=yjs9jAS0U8E](https://www.youtube.com/watch?v=yjs9jAS0U8E)
@@ -17371,7 +17407,7 @@ YouTubeの見方教えて🥺🥺🥺🥺🥺🥺🥺🥺🥺🥺🥺🥺🥺�
 
 ---
 
-### 663. Post 663
+### 666. Post 666
 **Author:** 雪見だいふく (yukiminryu1119)
 
 [https://www.youtube.com/watch?v=yjs9jAS0U8E](https://www.youtube.com/watch?v=yjs9jAS0U8E)
@@ -17386,7 +17422,7 @@ YouTubeの見方教えて🥺🥺🥺🥺🥺🥺🥺🥺🥺🥺🥺🥺🥺�
 
 ---
 
-### 664. Post 664
+### 667. Post 667
 **Author:** コノカゼ
 
 p
@@ -17398,7 +17434,7 @@ p
 
 ---
 
-### 665. Post 665
+### 668. Post 668
 **Author:** y
 
 linevoomやっている人居たら繋がりましょう
@@ -17410,7 +17446,7 @@ linevoomやっている人居たら繋がりましょう
 
 ---
 
-### 666. Post 666
+### 669. Post 669
 **Author:** 匿名
 
 アイコン変えかた教えて
@@ -17422,7 +17458,7 @@ linevoomやっている人居たら繋がりましょう
 
 ---
 
-### 667. Post 667
+### 670. Post 670
 **Author:** フォートナイト　ID　pefhrp33
 
 今誰かいる？
@@ -17434,7 +17470,7 @@ linevoomやっている人居たら繋がりましょう
 
 ---
 
-### 668. Post 668
+### 671. Post 671
 **Author:** 所見です
 
 誰でも見れるユーチューブサイトあるけどいる？　欲しい人はフォートナイトのブレインロットファイトの戦力系くださいID pehfr33
@@ -17449,7 +17485,7 @@ linevoomやっている人居たら繋がりましょう
 
 ---
 
-### 669. Post 669
+### 672. Post 672
 **Author:** 匿名
 
 YouTubeみかた教えてください
@@ -17461,7 +17497,7 @@ YouTubeみかた教えてください
 
 ---
 
-### 670. Post 670
+### 673. Post 673
 **Author:** KS
 
 こんちは、プールスケッチからきました
@@ -17473,7 +17509,7 @@ YouTubeみかた教えてください
 
 ---
 
-### 671. Post 671
+### 674. Post 674
 **Author:** ユウリンチー
 
 こんにちは
@@ -17488,7 +17524,7 @@ YouTubeみかた教えてください
 
 ---
 
-### 672. Post 672
+### 675. Post 675
 **Author:** 初夏
 
 誰かおるか
@@ -17500,7 +17536,7 @@ YouTubeみかた教えてください
 
 ---
 
-### 673. Post 673
+### 676. Post 676
 **Author:** 初夏
 
 あさばいばい
@@ -17545,7 +17581,7 @@ YouTubeみかた教えてください
 
 ---
 
-### 674. Post 674
+### 677. Post 677
 **Author:** 冷え症
 
 [https://script.google.com/macros/s/AKfycbzWK0gzlZQ2dy5uV5rnpQYHs78rVJID95IxZ987CMDAg3ChsW4nmKbS--5bSbZ6nnv5Vg/exec?path=%2F](https://script.google.com/macros/s/AKfycbzWK0gzlZQ2dy5uV5rnpQYHs78rVJID95IxZ987CMDAg3ChsW4nmKbS--5bSbZ6nnv5Vg/exec?path=%2F)
@@ -17565,7 +17601,7 @@ YouTubeみかた教えてください
 
 ---
 
-### 675. Post 675
+### 678. Post 678
 **Author:** 宇郷奏多　リア友とペア画中🪽 (14113716)
 
 ロブロ好きの人入って❤️
@@ -17585,7 +17621,7 @@ YouTubeみかた教えてください
 
 ---
 
-### 676. Post 676
+### 679. Post 679
 **Author:** my
 
 新規です。よろろっろろ
@@ -17601,7 +17637,7 @@ YouTubeみかた教えてください
 
 ---
 
-### 677. Post 677
+### 680. Post 680
 **Author:** ホワイトタイガー
 
 ここに貼ってあるYouTube見れる時と見れない時の違い
@@ -17615,7 +17651,7 @@ YouTubeみかた教えてください
 
 ---
 
-### 678. Post 678
+### 681. Post 681
 **Author:** 八木来望 (nyanko18782)
 
 学タブでアイビスペイント
@@ -17630,7 +17666,7 @@ YouTubeみかた教えてください
 
 ---
 
-### 679. Post 679
+### 682. Post 682
 **Author:** 八木来望 (nyanko18782)
 
 学タブでアイビスペイントをログインする方ってありますか？
@@ -17647,7 +17683,7 @@ YouTubeみかた教えてください
 
 ---
 
-### 680. Post 680
+### 683. Post 683
 **Author:** ピクセル
 
 マリオの宇宙バージョンみたいなサイトです。多分ブロックされない⇓
@@ -17666,7 +17702,7 @@ YouTubeみかた教えてください
 
 ---
 
-### 681. Post 681
+### 684. Post 684
 **Author:** 初夏
 
 誰かおる?喋ろーーーー
@@ -17681,7 +17717,7 @@ YouTubeみかた教えてください
 
 ---
 
-### 682. Post 682
+### 685. Post 685
 **Author:** カトウコウシロウ (gs213235)
 
 い
@@ -17693,7 +17729,7 @@ YouTubeみかた教えてください
 
 ---
 
-### 683. Post 683
+### 686. Post 686
 **Author:** カトウコウシロウ (gs213235)
 
 [https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWEzieon9XIW7ko36w9ajc3OYBpPrbCOtkGVRHNs6bsFxGNVZat504k2g&s=10](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWEzieon9XIW7ko36w9ajc3OYBpPrbCOtkGVRHNs6bsFxGNVZat504k2g&s=10)　死刑確定裁判
@@ -17710,7 +17746,7 @@ YouTubeみかた教えてください
 
 ---
 
-### 684. Post 684
+### 687. Post 687
 **Author:** ユウリ
 
 [https://www.mediafire.com/file/3362eypvvoa9uf6/OverSave-Tale+0.28.2+(++INK!Sans+(Noob+Mode)).zip/file](https://www.mediafire.com/file/3362eypvvoa9uf6/OverSave-Tale+0.28.2+(++INK!Sans+(Noob+Mode)).zip/file)
@@ -17722,7 +17758,7 @@ YouTubeみかた教えてください
 
 ---
 
-### 685. Post 685
+### 688. Post 688
 **Author:** ちぽ
 
 [https://mountainrag.freemyip.com/](https://mountainrag.freemyip.com/)
@@ -17734,7 +17770,7 @@ YouTubeみかた教えてください
 
 ---
 
-### 686. Post 686
+### 689. Post 689
 **Author:** カトウコウシロウ (gs213235)
 
 う
@@ -17746,7 +17782,7 @@ YouTubeみかた教えてください
 
 ---
 
-### 687. Post 687
+### 690. Post 690
 **Author:** ねっこです (shindetamarukayokusogei)
 
 なにここ
@@ -17766,7 +17802,7 @@ YouTubeみかた教えてください
 
 ---
 
-### 688. Post 688
+### 691. Post 691
 **Author:** ホワイトタイガー
 
 結構ゲームやりたいって人多いけど
@@ -17786,7 +17822,7 @@ YouTubeみかた教えてください
 
 ---
 
-### 689. Post 689
+### 692. Post 692
 **Author:** クモマドリ
 
 こんにちは
@@ -17798,7 +17834,7 @@ YouTubeみかた教えてください
 
 ---
 
-### 690. Post 690
+### 693. Post 693
 **Author:** スパルタ教室
 
 YouTubeサイト教えてー
@@ -17810,7 +17846,7 @@ YouTubeサイト教えてー
 
 ---
 
-### 691. Post 691
+### 694. Post 694
 **Author:** ハナノヒ
 
 うううう
@@ -17826,7 +17862,7 @@ YouTubeサイト教えてー
 
 ---
 
-### 692. Post 692
+### 695. Post 695
 **Author:** 帝の顎 (kindness_1)
 
 いろんなギャンブルができる神サイト(安全ですよｗ)
@@ -17840,7 +17876,7 @@ YouTubeサイト教えてー
 
 ---
 
-### 693. Post 693
+### 696. Post 696
 **Author:** アサノミチ
 
 重い
@@ -17855,7 +17891,7 @@ YouTubeサイト教えてー
 
 ---
 
-### 694. Post 694
+### 697. Post 697
 **Author:** カトウコウシロウ (gs213235)
 
 え
@@ -17870,7 +17906,7 @@ YouTubeサイト教えてー
 
 ---
 
-### 695. Post 695
+### 698. Post 698
 **Author:** イシダヒロト (gs232988)
 
 こい
@@ -17890,7 +17926,7 @@ YouTubeサイト教えてー
 
 ---
 
-### 696. Post 696
+### 699. Post 699
 **Author:** 流行りがわかんないです⭐︎ (e0321009)
 
 日本一長い投稿作り‼️
@@ -17918,7 +17954,7 @@ YouTubeサイト教えてー
 
 ---
 
-### 697. Post 697
+### 700. Post 700
 **Author:** コメント王
 
 ゲームできるサイト教えて
@@ -17934,7 +17970,7 @@ YouTubeサイト教えてー
 
 ---
 
-### 698. Post 698
+### 701. Post 701
 **Author:** ユメミド
 
 ロブロックス
@@ -17946,7 +17982,7 @@ YouTubeサイト教えてー
 
 ---
 
-### 699. Post 699
+### 702. Post 702
 **Author:** GUSTO
 
 YouTube見る方法を教えてください。😅
@@ -17962,7 +17998,7 @@ YouTube見る方法を教えてください。😅
 
 ---
 
-### 700. Post 700
+### 703. Post 703
 **Author:** カトウコウシロウ (gs213235)
 
 お
@@ -17977,7 +18013,7 @@ YouTube見る方法を教えてください。😅
 
 ---
 
-### 701. 田中
+### 704. 田中
 **Author:** 田中
 
 [https://script.google.com/a/macros/ed.city.daito.osaka.jp/s/AKfycbxm0tNsWUp7nhFboWBgldo4diYLQIHKCB1YaCa2OI6gwe50HxuEbRb5wHh53rjaaWwArw/exec](https://script.google.com/a/macros/ed.city.daito.osaka.jp/s/AKfycbxm0tNsWUp7nhFboWBgldo4diYLQIHKCB1YaCa2OI6gwe50HxuEbRb5wHh53rjaaWwArw/exec)
@@ -17991,7 +18027,7 @@ YouTube見る方法を教えてください。😅
 
 ---
 
-### 702. Post 702
+### 705. Post 705
 **Author:** ユウリンチー
 
 いま学校いる
@@ -18006,7 +18042,7 @@ YouTube見る方法を教えてください。😅
 
 ---
 
-### 703. Post 703
+### 706. Post 706
 **Author:** ファイト
 
 あいうえお
@@ -18023,7 +18059,7 @@ YouTube見る方法を教えてください。😅
 
 ---
 
-### 704. Post 704
+### 707. Post 707
 **Author:** イトスズ
 
 [https://www.mediafire.com/file/erxrabhigspcb9u/sans-fight-but-its-a-survival-fight-v.1.2.zip/file](https://www.mediafire.com/file/erxrabhigspcb9u/sans-fight-but-its-a-survival-fight-v.1.2.zip/file)
@@ -18037,7 +18073,7 @@ YouTube見る方法を教えてください。😅
 
 ---
 
-### 705. Post 705
+### 708. Post 708
 **Author:** イトスズ
 
 [https://www.mediafire.com/file/lzzw8fe2toxfgl3/undertale-engine.yyz.zip/file](https://www.mediafire.com/file/lzzw8fe2toxfgl3/undertale-engine.yyz.zip/file)
@@ -18051,7 +18087,7 @@ YouTube見る方法を教えてください。😅
 
 ---
 
-### 706. Post 706
+### 709. Post 709
 **Author:** ツキミソウ
 
 [https://www.mediafire.com/file/ddch32jn3c7sm85/false-reset-v3beta.zip/file](https://www.mediafire.com/file/ddch32jn3c7sm85/false-reset-v3beta.zip/file)
@@ -18065,7 +18101,7 @@ YouTube見る方法を教えてください。😅
 
 ---
 
-### 707. Post 707
+### 710. Post 710
 **Author:** ツキミソウ
 
 [https://www.mediafire.com/file/dnpwai8xwko89my/murder-sans-fight-by-fdy.rar/file](https://www.mediafire.com/file/dnpwai8xwko89my/murder-sans-fight-by-fdy.rar/file)
@@ -18079,7 +18115,7 @@ fdymader
 
 ---
 
-### 708. Post 708
+### 711. Post 711
 **Author:** ミズソラ
 
 [https://www.mediafire.com/file/qd5ogtexmk3o5a8/undertale-genocide-gerson-fight-v1.2.zip/file](https://www.mediafire.com/file/qd5ogtexmk3o5a8/undertale-genocide-gerson-fight-v1.2.zip/file)
@@ -18091,7 +18127,7 @@ fdymader
 
 ---
 
-### 709. Post 709
+### 712. Post 712
 **Author:** helhat_1234
 
 何でも調べられるサイトはありませんか？
@@ -18103,7 +18139,7 @@ fdymader
 
 ---
 
-### 710. Post 710
+### 713. Post 713
 **Author:** 宇郷奏多　リア友とペア画中🪽 (14113716)
 
 学校のタブレットのブロック解除法教えて下さい。
@@ -18136,7 +18172,7 @@ fdymader
 
 ---
 
-### 711. Post 711
+### 714. Post 714
 **Author:** 宇郷奏多　リア友とペア画中🪽 (14113716)
 
 こんにちは
@@ -18148,7 +18184,7 @@ fdymader
 
 ---
 
-### 712. Post 712
+### 715. Post 715
 **Author:** ホシノオト
 
 [https://www.mediafire.com/file/p8c2ummrtzgxdxf/spongeswap.zip/file](https://www.mediafire.com/file/p8c2ummrtzgxdxf/spongeswap.zip/file)
@@ -18162,7 +18198,7 @@ fdymader
 
 ---
 
-### 713. Post 713
+### 716. Post 716
 **Author:** ホシノオト
 
 [https://www.mediafire.com/file/o6s7jifte8coqgt/chaos-end-asriel-v3.0.4-3.zip/file](https://www.mediafire.com/file/o6s7jifte8coqgt/chaos-end-asriel-v3.0.4-3.zip/file)
@@ -18176,7 +18212,7 @@ fdymader
 
 ---
 
-### 714. Post 714
+### 717. Post 717
 **Author:** なお
 
 あ
@@ -18194,7 +18230,7 @@ fdymader
 
 ---
 
-### 715. Post 715
+### 718. Post 718
 **Author:** ちこちこ
 
 良いサイト教えて
@@ -18206,7 +18242,7 @@ fdymader
 
 ---
 
-### 716. Post 716
+### 719. Post 719
 **Author:** シカ (gs213204)
 
 あ
@@ -18224,7 +18260,7 @@ fdymader
 
 ---
 
-### 717. Post 717
+### 720. Post 720
 **Author:** 名無しのレン
 
 初登校失礼します
@@ -18240,7 +18276,7 @@ fdymader
 
 ---
 
-### 718. Post 718
+### 721. Post 721
 **Author:** 宇郷奏多　リア友とペア画中🪽 (14113716)
 
 Hello
@@ -18252,7 +18288,7 @@ Hello
 
 ---
 
-### 719. Post 719
+### 722. Post 722
 **Author:** カワソラ
 
 [https://www.mediafire.com/file/dcxg19ui52k1c5z/ink-jp-1.2.1.zip/file](https://www.mediafire.com/file/dcxg19ui52k1c5z/ink-jp-1.2.1.zip/file)
@@ -18264,7 +18300,7 @@ Hello
 
 ---
 
-### 720. Post 720
+### 723. Post 723
 **Author:** 名無しのレン
 
 初投稿失礼します
@@ -18284,7 +18320,7 @@ Hello
 
 ---
 
-### 721. Post 721
+### 724. Post 724
 **Author:** モリビ
 
 みんなこんちゃーです！まじで学タブでYouTubeを見る方法を教えてください！お願いします！
@@ -18301,7 +18337,7 @@ Hello
 
 ---
 
-### 722. Post 722
+### 725. Post 725
 **Author:** あいうえおー！
 
 やほー！
@@ -18316,7 +18352,7 @@ Hello
 
 ---
 
-### 723. Post 723
+### 726. Post 726
 **Author:** おいうえおー！
 
 やほー！
@@ -18328,7 +18364,7 @@ Hello
 
 ---
 
-### 724. Post 724
+### 727. Post 727
 **Author:** カトウコウシロウ (gs213235)
 
 急募　
@@ -18345,7 +18381,7 @@ Hello
 
 ---
 
-### 725. Post 725
+### 728. Post 728
 **Author:** フユバナ
 
 [https://www.mediafire.com/file/l3sk19tzp2h5wkl/sans-fight-but-its-a-survival-fight-v.1.2.zip/file](https://www.mediafire.com/file/l3sk19tzp2h5wkl/sans-fight-but-its-a-survival-fight-v.1.2.zip/file)
@@ -18357,7 +18393,7 @@ Hello
 
 ---
 
-### 726. Post 726
+### 729. Post 729
 **Author:** 暇人
 
 眠い
@@ -18372,7 +18408,7 @@ Hello
 
 ---
 
-### 727. Post 727
+### 730. Post 730
 **Author:** 暇人
 
 [https://api.programmingzemi.com/contents/tkJfmbRMSNwx8Gj8qTZy/landing](https://api.programmingzemi.com/contents/tkJfmbRMSNwx8Gj8qTZy/landing)これおもろい
@@ -18387,7 +18423,7 @@ Hello
 
 ---
 
-### 728. Post 728
+### 731. Post 731
 **Author:** あいうえおー！
 
 コンチャーーーーー！
@@ -18402,7 +18438,7 @@ Hello
 
 ---
 
-### 729. Post 729
+### 732. Post 732
 **Author:** あいうえおー！
 
 みんなフォートナイトのブレインロットファイトやってる人いるー？もしやっていたら一緒にやろ！
@@ -18417,7 +18453,7 @@ Hello
 
 ---
 
-### 730. Post 730
+### 733. Post 733
 **Author:** あいうえおー！
 
 暇な人ー？
@@ -18434,7 +18470,7 @@ Hello
 
 ---
 
-### 731. Post 731
+### 734. Post 734
 **Author:** 狐月_誠
 
 どなたかオススメのFPSゲームとかってあったりしますか？
@@ -18449,7 +18485,7 @@ Hello
 
 ---
 
-### 732. Post 732
+### 735. Post 735
 **Author:** 宇郷奏多　リア友とペア画中🪽 (14113716)
 
 学校のiPadでのロブロのやり方教えて下さい。
@@ -18465,7 +18501,7 @@ Hello
 
 ---
 
-### 733. Post 733
+### 736. Post 736
 **Author:** 暇人
 
 動く点Pうざいっと思ったひと
@@ -18481,7 +18517,7 @@ Hello
 
 ---
 
-### 734. Post 734
+### 737. Post 737
 **Author:** ワタリドリ
 
 [https://www.mediafire.com/file/5baq51a97euvgww/undertale-yellow-japanese-v1.0.13.zip/file](https://www.mediafire.com/file/5baq51a97euvgww/undertale-yellow-japanese-v1.0.13.zip/file)
@@ -18493,7 +18529,7 @@ Hello
 
 ---
 
-### 735. Post 735
+### 738. Post 738
 **Author:** 暇人
 
 スプラトゥーン話そう
@@ -18505,7 +18541,7 @@ Hello
 
 ---
 
-### 736. Post 736
+### 739. Post 739
 **Author:** ミゾレユ
 
 [https://www.mediafire.com/file/992eb2uy9144qke/cy-edgetale-sans.zip/file](https://www.mediafire.com/file/992eb2uy9144qke/cy-edgetale-sans.zip/file)
@@ -18519,7 +18555,7 @@ CY!edge
 
 ---
 
-### 737. Post 737
+### 740. Post 740
 **Author:** カワノワ
 
 [https://www.mediafire.com/file/zvqjw7jj9axp6ou/underxxxx-v8.zip/file](https://www.mediafire.com/file/zvqjw7jj9axp6ou/underxxxx-v8.zip/file)
@@ -18533,7 +18569,7 @@ CY!edge
 
 ---
 
-### 738. Post 738
+### 741. Post 741
 **Author:** トビラ
 
 [https://www.mediafire.com/file/3qhs2n79vp503gi/aoharu-duo.exe/file](https://www.mediafire.com/file/3qhs2n79vp503gi/aoharu-duo.exe/file)
@@ -18550,7 +18586,7 @@ CY!edge
 
 ---
 
-### 739. Post 739
+### 742. Post 742
 **Author:** カトウコウシロウ (gs213235)
 
 8
@@ -18569,7 +18605,7 @@ CY!edge
 
 ---
 
-### 740. Post 740
+### 743. Post 743
 **Author:** ナダオト
 
 [https://www.mediafire.com/file/yl1bfm4s7u0crro/edgetale.zip/file](https://www.mediafire.com/file/yl1bfm4s7u0crro/edgetale.zip/file)
@@ -18583,7 +18619,7 @@ edge本家「日本語版だから本家ではないけど本家みたいなも�
 
 ---
 
-### 741. Post 741
+### 744. Post 744
 **Author:** 流行りがわかんないです⭐︎ (e0321009)
 
 1
@@ -18600,7 +18636,7 @@ edge本家「日本語版だから本家ではないけど本家みたいなも�
 
 ---
 
-### 742. Post 742
+### 745. Post 745
 **Author:** あいうえおー！
 
 こんにちは〜！
@@ -18615,7 +18651,7 @@ edge本家「日本語版だから本家ではないけど本家みたいなも�
 
 ---
 
-### 743. Post 743
+### 746. Post 746
 **Author:** GUSTO
 
 Kuruma４tvnyt４話３qyt４３ÿ４んh８５っっp８＠不ypq３５C４と３hr４３tg３５cpンth３５尾cth８４３htc４３tc４t４３tl３４地；４hｖ
@@ -18629,7 +18665,7 @@ Kuruma４tvnyt４話３qyt４３ÿ４んh８５っっp８＠不ypq３５C４と�
 
 ---
 
-### 744. 来てみろよ、おもれぇぞ
+### 747. 来てみろよ、おもれぇぞ
 **Author:** 琥珀🧸 (s2034029)
 
 [Attachment 1](https://padlet.com/s2034029/padlet-s0246itpr20qvh9cqmyh)
@@ -18650,7 +18686,7 @@ Kuruma４tvnyt４話３qyt４３ÿ４んh８５っっp８＠不ypq３５C４と�
 
 ---
 
-### 745. Post 745
+### 748. Post 748
 **Author:** 匿名
 
 あーあ
@@ -18662,7 +18698,7 @@ Kuruma４tvnyt４話３qyt４３ÿ４んh８５っっp８＠不ypq３５C４と�
 
 ---
 
-### 746. Post 746
+### 749. Post 749
 **Author:** なお
 
 誰か[**https://bizmee.net/Wawawa**](https://bizmee.net/Wawawa)**このリンク打って入ってきて**
@@ -18674,7 +18710,7 @@ Kuruma４tvnyt４話３qyt４３ÿ４んh８５っっp８＠不ypq３５C４と�
 
 ---
 
-### 747. Post 747
+### 750. Post 750
 **Author:** おいうえおー！
 
 コンチャー！
@@ -18686,7 +18722,7 @@ Kuruma４tvnyt４話３qyt４３ÿ４んh８５っっp８＠不ypq３５C４と�
 
 ---
 
-### 748. Post 748
+### 751. Post 751
 **Author:** に҈̥̲̱̦̤̲͎̩̝̣̭̣̥̗͉̤͈̮̰̬̠͚̟͑̈́̊́̆̎̋̊̏̒́̏̒̓̂̊ͅじ҉̯͙̳̬̟̳͍̟̠̞̤͉̝̯̱̦͍͈͈̝̫͙̳͇̐̎͋̍̓̅̈͊̑͐̿̿̿͛͋̚    𝒩𝒾𝒿𝒾 ɴɪᴊɪ (se10210089)
 
 [https://padlet.com/se10210089/padlet-s0247e6q1ollpz9fusts](https://padlet.com/se10210089/padlet-s0247e6q1ollpz9fusts)
@@ -18698,7 +18734,7 @@ Kuruma４tvnyt４話３qyt４３ÿ４んh８５っっp８＠不ypq３５C４と�
 
 ---
 
-### 749. Post 749
+### 752. Post 752
 **Author:** 匿名
 
 ウェイ
@@ -18710,7 +18746,7 @@ Kuruma４tvnyt４話３qyt４３ÿ４んh８５っっp８＠不ypq３５C４と�
 
 ---
 
-### 750. Post 750
+### 753. Post 753
 **Author:** 田中
 
 [https://script.google.com/a/macros/ed.city.daito.osaka.jp/s/AKfycbxVgynk7ohSy\_bXC\_RZl5mdhzb8tF-1F55oDap81FMtgH3m-IjI4oCNSe3-aPFIcFApvg/exec](https://script.google.com/a/macros/ed.city.daito.osaka.jp/s/AKfycbxVgynk7ohSy_bXC_RZl5mdhzb8tF-1F55oDap81FMtgH3m-IjI4oCNSe3-aPFIcFApvg/exec)
@@ -18722,7 +18758,7 @@ Kuruma４tvnyt４話３qyt４３ÿ４んh８５っっp８＠不ypq３５C４と�
 
 ---
 
-### 751. Post 751
+### 754. Post 754
 **Author:** まあやちゃん
 
 やっほーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーーー
@@ -18752,7 +18788,7 @@ Kuruma４tvnyt４話３qyt４３ÿ４んh８５っっp８＠不ypq３５C４と�
 
 ---
 
-### 752. Post 752
+### 755. Post 755
 **Author:** まあやちゃん
 
 めろんってひとかんりにんなん
@@ -18769,7 +18805,7 @@ Kuruma４tvnyt４話３qyt４３ÿ４んh８５っっp８＠不ypq３５C４と�
 
 ---
 
-### 753. Post 753
+### 756. Post 756
 **Author:** アラレグモ
 
 ユートピアやり方教えてください。
@@ -18781,7 +18817,7 @@ Kuruma４tvnyt４話３qyt４３ÿ４んh８５っっp８＠不ypq３５C４と�
 
 ---
 
-### 754. Post 754
+### 757. Post 757
 **Author:** アラレグモ
 
 ユートピアやり方教えてください。
@@ -18793,7 +18829,7 @@ Kuruma４tvnyt４話３qyt４３ÿ４んh８５っっp８＠不ypq３５C４と�
 
 ---
 
-### 755. Post 755
+### 758. Post 758
 **Author:** あ
 
 ユートピア
@@ -18808,7 +18844,7 @@ Kuruma４tvnyt４話３qyt４３ÿ４んh８５っっp８＠不ypq３５C４と�
 
 ---
 
-### 756. Post 756
+### 759. Post 759
 **Author:** サトノカ
 
 [https://www.mediafire.com/file/p0k1gho3cru6sb9/VS+NK.zip/file](https://www.mediafire.com/file/p0k1gho3cru6sb9/VS+NK.zip/file)
@@ -18822,7 +18858,7 @@ nk sans（超ムズ）
 
 ---
 
-### 757. Post 757
+### 760. Post 760
 **Author:** あ
 
 暇人てをあげてー！
@@ -18834,7 +18870,7 @@ nk sans（超ムズ）
 
 ---
 
-### 758. Post 758
+### 761. Post 761
 **Author:** ユメヒ
 
 みんな元気ー？
@@ -18846,7 +18882,7 @@ nk sans（超ムズ）
 
 ---
 
-### 759. Post 759
+### 762. Post 762
 **Author:** ユメヒ
 
 やっほー
@@ -18858,7 +18894,7 @@ nk sans（超ムズ）
 
 ---
 
-### 760. Post 760
+### 763. Post 763
 **Author:** ユメヒ
 
 あー
@@ -18870,7 +18906,7 @@ nk sans（超ムズ）
 
 ---
 
-### 761. Post 761
+### 764. Post 764
 **Author:** ハルカサ
 
 はい
@@ -18882,7 +18918,7 @@ nk sans（超ムズ）
 
 ---
 
-### 762. Post 762
+### 765. Post 765
 **Author:** なおあき
 
 [https://bizmee.net/Wawawa](https://bizmee.net/Wawawa)
@@ -18898,7 +18934,7 @@ nk sans（超ムズ）
 
 ---
 
-### 763. Post 763
+### 766. Post 766
 **Author:** 田中
 
 [https://canvasbackpackstore.com/x7k9m2p.html#goog\_rewarded](https://canvasbackpackstore.com/x7k9m2p.html#goog_rewarded)
@@ -18910,7 +18946,7 @@ nk sans（超ムズ）
 
 ---
 
-### 764. Post 764
+### 767. Post 767
 **Author:** ツバメノコ
 
 こんにちは
@@ -18922,7 +18958,7 @@ nk sans（超ムズ）
 
 ---
 
-### 765. Post 765
+### 768. Post 768
 **Author:** あ
 
 [https://lolalo.info/popular?ad\_group\_id=196780743777&utm\_device=desktop&gad\_source=5&gad\_campaignid=24115193731&gclid=EAIaIQobChMI4\_HYvtOklwMVfFz1BR1t1zQLEAEYASAAEgKgIvD\_BwE](https://lolalo.info/popular?ad_group_id=196780743777&utm_device=desktop&gad_source=5&gad_campaignid=24115193731&gclid=EAIaIQobChMI4_HYvtOklwMVfFz1BR1t1zQLEAEYASAAEgKgIvD_BwE)
@@ -18934,7 +18970,7 @@ nk sans（超ムズ）
 
 ---
 
-### 766. Post 766
+### 769. Post 769
 **Author:** 流行りがわかんないです⭐︎ (e0321009)
 
 ケンカこめんとあるのなぜ？
@@ -18951,7 +18987,7 @@ nk sans（超ムズ）
 
 ---
 
-### 767. Post 767
+### 770. Post 770
 **Author:** ホシアイ
 
 [https://www.mediafire.com/file/wisqp5hwbbvfheu/dusttale+Aru+Fight.7z/file](https://www.mediafire.com/file/wisqp5hwbbvfheu/dusttale+Aru+Fight.7z/file)
@@ -18965,7 +19001,7 @@ nk sans（超ムズ）
 
 ---
 
-### 768. Post 768
+### 771. Post 771
 **Author:** ホシアイ
 
 [https://www.mediafire.com/file/hnu7jk87h5ycmp0/OverSave-Tale+0.4.4+yepiiiiiiiiiiii.zip/file](https://www.mediafire.com/file/hnu7jk87h5ycmp0/OverSave-Tale+0.4.4+yepiiiiiiiiiiii.zip/file)
@@ -18979,7 +19015,7 @@ nk sans（超ムズ）
 
 ---
 
-### 769. Post 769
+### 772. Post 772
 **Author:** アケノハ
 
 [https://www.mediafire.com/file/cudvo67oa0rkjnf/dusttale+Aru+Fight.zip/file](https://www.mediafire.com/file/cudvo67oa0rkjnf/dusttale+Aru+Fight.zip/file)
@@ -18993,7 +19029,7 @@ nk sans（超ムズ）
 
 ---
 
-### 770. Post 770
+### 773. Post 773
 **Author:** 笑えない鶴 (Waaenaituru)
 
 [https://script.google.com/macros/s/AKfycbxm0tNsWUp7nhFboWBgldo4diYLQIHKCB1YaCa2OI6gwe50HxuEbRb5wHh53rjaaWwArw/exec](https://script.google.com/macros/s/AKfycbxm0tNsWUp7nhFboWBgldo4diYLQIHKCB1YaCa2OI6gwe50HxuEbRb5wHh53rjaaWwArw/exec)
@@ -19009,7 +19045,7 @@ nk sans（超ムズ）
 
 ---
 
-### 771. Post 771
+### 774. Post 774
 **Author:** モリウタ
 
 [https://www.mediafire.com/file/7fd6f4ieitwwzuh/Facing+Demons.zip/file](https://www.mediafire.com/file/7fd6f4ieitwwzuh/Facing+Demons.zip/file)
@@ -19023,7 +19059,7 @@ nk sans（超ムズ）
 
 ---
 
-### 772. Post 772
+### 775. Post 775
 **Author:** ヒカリコ
 
 [https://www.mediafire.com/file/qngtufg4fpblshb/d-tale-sans-fight-by-fdy-english-version+3.zip/file](https://www.mediafire.com/file/qngtufg4fpblshb/d-tale-sans-fight-by-fdy-english-version+3.zip/file)
@@ -19037,7 +19073,7 @@ d!tale byfdy
 
 ---
 
-### 773. Post 773
+### 776. Post 776
 **Author:** アサビヨリ
 
 べろ
@@ -19049,7 +19085,7 @@ d!tale byfdy
 
 ---
 
-### 774. Post 774
+### 777. Post 777
 **Author:** アサビヨリ
 
 バナナナナナナナナナ
@@ -19061,7 +19097,7 @@ d!tale byfdy
 
 ---
 
-### 775. Post 775
+### 778. Post 778
 **Author:** アンチョビ
 
 プロキシが制限されてなんもできねー
@@ -19077,7 +19113,7 @@ d!tale byfdy
 
 ---
 
-### 776. Post 776
+### 779. Post 779
 **Author:** なお
 
 #
@@ -19089,7 +19125,7 @@ d!tale byfdy
 
 ---
 
-### 777. Post 777
+### 780. Post 780
 **Author:** なお
 
 今まで研究してた裏技サイト全部教える
@@ -19108,7 +19144,7 @@ d!tale byfdy
 
 ---
 
-### 778. Post 778
+### 781. Post 781
 **Author:** 匿名
 
 fghっっっっd
@@ -19120,7 +19156,7 @@ fghっっっっd
 
 ---
 
-### 779. Post 779
+### 782. Post 782
 **Author:** zarusoba114
 
 もずく様専用
@@ -19134,7 +19170,7 @@ fghっっっっd
 
 ---
 
-### 780. Post 780
+### 783. Post 783
 **Author:** 鈴木佳代
 
 誰かメタライフリンク欲しいわ
@@ -19146,7 +19182,7 @@ fghっっっっd
 
 ---
 
-### 781. Post 781
+### 784. Post 784
 **Author:** 鈴木佳代
 
 かりちょ
@@ -19158,7 +19194,7 @@ fghっっっっd
 
 ---
 
-### 782. Post 782
+### 785. Post 785
 **Author:** タケヤブ
 
 初めてです！よろしくお願いします!!!!
@@ -19170,7 +19206,7 @@ fghっっっっd
 
 ---
 
-### 783. Post 783
+### 786. Post 786
 **Author:** 琥珀等
 
 ロブロ民集まれー小学生がいいかな
@@ -19184,7 +19220,7 @@ fghっっっっd
 
 ---
 
-### 784. Post 784
+### 787. Post 787
 **Author:** 454545454545
 
 誰かエロサイトありませんか？
@@ -19201,7 +19237,7 @@ fghっっっっd
 
 ---
 
-### 785. Post 785
+### 788. Post 788
 **Author:** やしゅう
 
 こんにちは
@@ -19213,7 +19249,7 @@ fghっっっっd
 
 ---
 
-### 786. Post 786
+### 789. Post 789
 **Author:** あかさたなはまやらわ (247019_)
 
 ユートピアプリーズ
@@ -19231,7 +19267,7 @@ fghっっっっd
 
 ---
 
-### 787. Post 787
+### 790. Post 790
 **Author:** ノノカ
 
 [https://script.google.com/a/macros/edu.city-zushi.ed.jp/s/AKfycbx-gznKUqLS8kEBpgACdKvs6nXo15WLEGu9H5\_zgblvhWyaCNRIlq1UqiQ0hCExhjCplQ/exec](https://script.google.com/a/macros/edu.city-zushi.ed.jp/s/AKfycbx-gznKUqLS8kEBpgACdKvs6nXo15WLEGu9H5_zgblvhWyaCNRIlq1UqiQ0hCExhjCplQ/exec)
@@ -19246,7 +19282,7 @@ fghっっっっd
 
 ---
 
-### 788. Post 788
+### 791. Post 791
 **Author:** ノノカ
 
 誰かユウチュウブの見れるサイト作って
@@ -19262,7 +19298,7 @@ fghっっっっd
 
 ---
 
-### 789. Post 789
+### 792. Post 792
 **Author:** シカ (gs213204)
 
 ンアー！
@@ -19282,7 +19318,7 @@ fghっっっっd
 
 ---
 
-### 790. Post 790
+### 793. Post 793
 **Author:** 🌪️
 
 i-FILTER.ってやつでブロックされてるんですけど、対処法ありませんか？ちなみにGoogleでyoutubeは見れるんですけど、インターネットの接続関係で見れません！インターネット良好なんですけどどうしたらいいですか、、、
@@ -19300,7 +19336,7 @@ i-FILTER.ってやつでブロックされてるんですけど、対処法あ�
 
 ---
 
-### 791. Post 791
+### 794. Post 794
 **Author:** ツキノト
 
 ピュッピュ〜
@@ -19315,7 +19351,7 @@ i-FILTER.ってやつでブロックされてるんですけど、対処法あ�
 
 ---
 
-### 792. Post 792
+### 795. Post 795
 **Author:** ううううううううううううう
 
 みんな好きな人いる
@@ -19332,7 +19368,7 @@ i-FILTER.ってやつでブロックされてるんですけど、対処法あ�
 
 ---
 
-### 793. Post 793
+### 796. Post 796
 **Author:** かいと
 
 はは
@@ -19347,7 +19383,7 @@ i-FILTER.ってやつでブロックされてるんですけど、対処法あ�
 
 ---
 
-### 794. Post 794
+### 797. Post 797
 **Author:** どーなつ
 
 こんにちは
@@ -19359,7 +19395,7 @@ i-FILTER.ってやつでブロックされてるんですけど、対処法あ�
 
 ---
 
-### 795. Post 795
+### 798. Post 798
 **Author:** とも
 
 [awakest.net](http://awakest.net)
@@ -19383,7 +19419,7 @@ i-FILTER.ってやつでブロックされてるんですけど、対処法あ�
 
 ---
 
-### 796. Post 796
+### 799. Post 799
 **Author:** カザグルマ
 
 zetaの仕方知ってる人いますか、、、？
@@ -19400,7 +19436,7 @@ zetaの仕方知ってる人いますか、、、？
 
 ---
 
-### 797. Post 797
+### 800. Post 800
 **Author:** もやし
 
 [https://padlet.com/21sc0018/padlet-s024btrvmj68f1xz71fm](https://padlet.com/21sc0018/padlet-s024btrvmj68f1xz71fm)
@@ -19416,7 +19452,7 @@ zetaの仕方知ってる人いますか、、、？
 
 ---
 
-### 798. Post 798
+### 801. Post 801
 **Author:** うぉううぉ
 
 誰かプロキシのURL教えて
@@ -19428,7 +19464,7 @@ zetaの仕方知ってる人いますか、、、？
 
 ---
 
-### 799. Post 799
+### 802. Post 802
 **Author:** とも
 
 YouTube見れるよ
@@ -19442,7 +19478,7 @@ YouTube見れるよ
 
 ---
 
-### 800. Post 800
+### 803. Post 803
 **Author:** とも
 
 あああああ
@@ -19454,7 +19490,7 @@ YouTube見れるよ
 
 ---
 
-### 801. Post 801
+### 804. Post 804
 **Author:** 天羽あわわ
 
 みんなー
@@ -19466,7 +19502,7 @@ YouTube見れるよ
 
 ---
 
-### 802. Post 802
+### 805. Post 805
 **Author:** 天羽あわわ
 
 みんなーきてー[https://liveq.page/e2/ea3be03fa52ba526512d?slide=1](https://liveq.page/e2/ea3be03fa52ba526512d?slide=1)
@@ -19481,7 +19517,7 @@ YouTube見れるよ
 
 ---
 
-### 803. Post 803
+### 806. Post 806
 **Author:** ヒコウキグモ
 
 神プロキシ2つ見つけたんでみんな入ってください
@@ -19501,7 +19537,7 @@ YouTube見れるよ
 
 ---
 
-### 804. Post 804
+### 807. Post 807
 **Author:** ヒコウキグモ
 
 プロキシくれーーー
@@ -19513,7 +19549,7 @@ YouTube見れるよ
 
 ---
 
-### 805. Post 805
+### 808. Post 808
 **Author:** とも
 
 新しいプロキシみっけた
@@ -19527,7 +19563,7 @@ YouTube見れるよ
 
 ---
 
-### 806. Post 806
+### 809. Post 809
 **Author:** とも
 
 はははhはははは
@@ -19539,7 +19575,7 @@ YouTube見れるよ
 
 ---
 
-### 807. Post 807
+### 810. Post 810
 **Author:** とも
 
 あいうえお
@@ -19551,7 +19587,7 @@ YouTube見れるよ
 
 ---
 
-### 808. Post 808
+### 811. Post 811
 **Author:** ワカクサ
 
 [https://www.mediafire.com/file/6tch23l6db4y35j/distrust-2a.exe/file](https://www.mediafire.com/file/6tch23l6db4y35j/distrust-2a.exe/file)
@@ -19565,7 +19601,7 @@ p2がキットカットのやつ
 
 ---
 
-### 809. Post 809
+### 812. Post 812
 **Author:** まあやちゃん
 
 [https://script.google.com/a/macros/ed.city.daito.osaka.jp/s/AKfycbzA0pSEaCuLy0I7sZnZdvLKHCgcGbSCPbVLNVLxkj8aWWKMrHpsEDBGcx-cOhk4jwP2/exec](https://script.google.com/a/macros/ed.city.daito.osaka.jp/s/AKfycbzA0pSEaCuLy0I7sZnZdvLKHCgcGbSCPbVLNVLxkj8aWWKMrHpsEDBGcx-cOhk4jwP2/exec)
@@ -19583,7 +19619,7 @@ YouTube
 
 ---
 
-### 810. Post 810
+### 813. Post 813
 **Author:** とも
 
 なんかいいプロキシないかなー
@@ -19595,7 +19631,7 @@ YouTube
 
 ---
 
-### 811. Post 811
+### 814. Post 814
 **Author:** カゼツキ
 
 エロサイト教えて
@@ -19613,7 +19649,7 @@ YouTube
 
 ---
 
-### 812. Post 812
+### 815. Post 815
 **Author:** カゼツキ
 
 エロサイト教えて
@@ -19631,7 +19667,7 @@ YouTube
 
 ---
 
-### 813. Post 813
+### 816. Post 816
 **Author:** ミズベ
 
 エロさいと教えて
@@ -19648,7 +19684,7 @@ YouTube
 
 ---
 
-### 814. Post 814
+### 817. Post 817
 **Author:** とも
 
 サワヤンヤン
@@ -19660,7 +19696,7 @@ YouTube
 
 ---
 
-### 815. Post 815
+### 818. Post 818
 **Author:** とも
 
 ひまぁああ
@@ -19672,7 +19708,7 @@ YouTube
 
 ---
 
-### 816. Post 816
+### 819. Post 819
 **Author:** とも
 
 プロキシいるううううう？
@@ -19689,7 +19725,7 @@ YouTube
 
 ---
 
-### 817. Post 817
+### 820. Post 820
 **Author:** とも
 
 しあチューブできなくなったーーーーーーー
@@ -19701,7 +19737,7 @@ YouTube
 
 ---
 
-### 818. Post 818
+### 821. Post 821
 **Author:** ヒトガミ
 
 utopiaのリンク教えて
@@ -19719,7 +19755,7 @@ utopiaのリンク教えて
 
 ---
 
-### 819. Post 819
+### 822. Post 822
 **Author:** 流行りがわかんないです⭐︎ (e0321009)
 
 初夏って人嫌われもの？
@@ -19788,7 +19824,7 @@ utopiaのリンク教えて
 
 ---
 
-### 820. Post 820
+### 823. Post 823
 **Author:** ぴーなつ
 
 魚拓サイト最高ですね
@@ -19807,7 +19843,7 @@ utopiaのリンク教えて
 
 ---
 
-### 821. Post 821
+### 824. Post 824
 **Author:** アンダーテールっていいよね
 
 黒うさぎさんしってる人いる？私の大好きなボカロPさんなんやけど。
@@ -19825,7 +19861,7 @@ utopiaのリンク教えて
 
 ---
 
-### 822. Post 822
+### 825. Post 825
 **Author:** アンダーテールっていいよね
 
 アンダーテールのさ、
@@ -19862,7 +19898,7 @@ utopiaのリンク教えて
 
 ---
 
-### 823. Post 823
+### 826. Post 826
 **Author:** アンダーテールっていいよね
 
 .
@@ -19961,7 +19997,7 @@ utopiaのリンク教えて
 
 ---
 
-### 824. Post 824
+### 827. Post 827
 **Author:** タビノキ
 
 [プロキシの作り方(限定公開,月末まで！) on Scratch](https://scratch.mit.edu/projects/1390653356/)
@@ -19973,7 +20009,7 @@ utopiaのリンク教えて
 
 ---
 
-### 825. Post 825
+### 828. Post 828
 **Author:** ヤマグチアオイ (gs224991)
 
 こんにちは
@@ -19988,7 +20024,7 @@ utopiaのリンク教えて
 
 ---
 
-### 826. Post 826
+### 829. Post 829
 **Author:** イクマの気筒にほくろ
 
 [https://mathkit.org/](https://mathkit.org/)
@@ -20000,7 +20036,7 @@ utopiaのリンク教えて
 
 ---
 
-### 827. Post 827
+### 830. Post 830
 **Author:** sdsd
 
 あああああ
@@ -20012,7 +20048,7 @@ utopiaのリンク教えて
 
 ---
 
-### 828. Post 828
+### 831. Post 831
 **Author:** sdsd
 
 あ
@@ -20024,7 +20060,7 @@ utopiaのリンク教えて
 
 ---
 
-### 829. Post 829
+### 832. Post 832
 **Author:** カトウコウシロウ (gs213235)
 
 い
@@ -20039,7 +20075,7 @@ utopiaのリンク教えて
 
 ---
 
-### 830. Post 830
+### 833. Post 833
 **Author:** 流行りがわかんないです⭐︎ (e0321009)
 
 イケメン最高
@@ -20051,7 +20087,7 @@ utopiaのリンク教えて
 
 ---
 
-### 831. Post 831
+### 834. Post 834
 **Author:** ヒバリネ
 
 ブロスタ作って
@@ -20063,7 +20099,7 @@ utopiaのリンク教えて
 
 ---
 
-### 832. Post 832
+### 835. Post 835
 **Author:** かばやきたろー
 
 誰かスプランキーができるサイト教えてください
@@ -20075,7 +20111,7 @@ utopiaのリンク教えて
 
 ---
 
-### 833. Post 833
+### 836. Post 836
 **Author:** あぶぶ
 
 おもろ
@@ -20087,7 +20123,7 @@ utopiaのリンク教えて
 
 ---
 
-### 834. Post 834
+### 837. Post 837
 **Author:** なつなつ
 
 規制かからないチャットサイトとかってありますか！？
@@ -20099,7 +20135,7 @@ utopiaのリンク教えて
 
 ---
 
-### 835. Post 835
+### 838. Post 838
 **Author:** 田中ゴンザレス
 
 [https://talk.brave.com/zzR6D0sEj3uHKkc3Px6U4Owb-wq0\_j9GB8rm020hzHk](https://talk.brave.com/zzR6D0sEj3uHKkc3Px6U4Owb-wq0_j9GB8rm020hzHk)
@@ -20114,7 +20150,7 @@ utopiaのリンク教えて
 
 ---
 
-### 836. Post 836
+### 839. Post 839
 **Author:** アンダーテールっていいよね
 
 .
@@ -20131,7 +20167,7 @@ utopiaのリンク教えて
 
 ---
 
-### 837. Post 837
+### 840. Post 840
 **Author:** アンダーテールっていいよね
 
 この下の画像が分かりますか？
@@ -20172,7 +20208,7 @@ utopiaのリンク教えて
 
 ---
 
-### 838. Post 838
+### 841. Post 841
 **Author:** ハルカゼ
 
 gjっふふれh
@@ -20184,7 +20220,7 @@ gjっふふれh
 
 ---
 
-### 839. Post 839
+### 842. Post 842
 **Author:** 田中ゴンザレス
 
 [https://script.google.com/a/macros/ed.city.daito.osaka.jp/s/AKfycbxm0tNsWUp7nhFboWBgldo4diYLQIHKCB1YaCa2OI6gwe50HxuEbRb5wHh53rjaaWwArw/exec](https://script.google.com/a/macros/ed.city.daito.osaka.jp/s/AKfycbxm0tNsWUp7nhFboWBgldo4diYLQIHKCB1YaCa2OI6gwe50HxuEbRb5wHh53rjaaWwArw/exec)
@@ -20196,7 +20232,7 @@ gjっふふれh
 
 ---
 
-### 840. Post 840
+### 843. Post 843
 **Author:** 田中ゴンザレス
 
 [https://share.google/jAHMatKg6MydJQC1L](https://share.google/jAHMatKg6MydJQC1L)
@@ -20214,7 +20250,7 @@ gjっふふれh
 
 ---
 
-### 841. Post 841
+### 844. Post 844
 **Author:** ホシヤナギ
 
 えぐ暇ゲーム教えて
@@ -20226,7 +20262,7 @@ gjっふふれh
 
 ---
 
-### 842. Post 842
+### 845. Post 845
 **Author:** ホシヤナギ
 
 うごかない？
@@ -20238,7 +20274,7 @@ gjっふふれh
 
 ---
 
-### 843. Post 843
+### 846. Post 846
 **Author:** ホシヤナギ
 
 なんかないの？
@@ -20250,7 +20286,7 @@ gjっふふれh
 
 ---
 
-### 844. Post 844
+### 847. Post 847
 **Author:** ムシノネ
 
 Bloxd.ioできるサイトありますか？教えてほしいです！！！！！！unlockedはダメでした。教えてください
@@ -20271,7 +20307,7 @@ Bloxd.ioできるサイトありますか？教えてほしいです！！！！
 
 ---
 
-### 845. Post 845
+### 848. Post 848
 **Author:** タビビ
 
 学タブでチャットできる方法ない？
@@ -20287,7 +20323,7 @@ Bloxd.ioできるサイトありますか？教えてほしいです！！！！
 
 ---
 
-### 846. Post 846
+### 849. Post 849
 **Author:** てきつ
 
 ひひひにに
@@ -20299,7 +20335,7 @@ Bloxd.ioできるサイトありますか？教えてほしいです！！！！
 
 ---
 
-### 847. Post 847
+### 850. Post 850
 **Author:** ゆづき
 
 うごかそー
@@ -20311,7 +20347,7 @@ Bloxd.ioできるサイトありますか？教えてほしいです！！！！
 
 ---
 
-### 848. Post 848
+### 851. Post 851
 **Author:** ゆづき
 
 インスタ使いたい
@@ -20323,7 +20359,7 @@ Bloxd.ioできるサイトありますか？教えてほしいです！！！！
 
 ---
 
-### 849. Post 849
+### 852. Post 852
 **Author:** ゆづき
 
 ひまだー
@@ -20335,7 +20371,7 @@ Bloxd.ioできるサイトありますか？教えてほしいです！！！！
 
 ---
 
-### 850. Post 850
+### 853. Post 853
 **Author:** ゆづき
 
 ひま
@@ -20347,7 +20383,7 @@ Bloxd.ioできるサイトありますか？教えてほしいです！！！！
 
 ---
 
-### 851. Post 851
+### 854. Post 854
 **Author:** 寿司打84皿
 
 再起動したすぐ後にサイト開くとそのサイトだけだけど閉じなければいけるぞ
@@ -20359,7 +20395,7 @@ Bloxd.ioできるサイトありますか？教えてほしいです！！！！
 
 ---
 
-### 852. Post 852
+### 855. Post 855
 **Author:** ヤマグチアオイ (gs224991)
 
 YouTubeのみかた教えてください
@@ -20374,7 +20410,7 @@ YouTubeのみかた教えてください
 
 ---
 
-### 853. Post 853
+### 856. Post 856
 **Author:** ふじもとおうすけ
 
 mannkototinnkodepannpann
@@ -20390,7 +20426,7 @@ mannkototinnkodepannpann
 
 ---
 
-### 854. Post 854
+### 857. Post 857
 **Author:** ふじもとおうすけ
 
 キンタマ
@@ -20402,7 +20438,7 @@ mannkototinnkodepannpann
 
 ---
 
-### 855. Post 855
+### 858. Post 858
 **Author:** ふじもとおうすけ
 
 金たまたまでいきましょう
@@ -20423,7 +20459,7 @@ mannkototinnkodepannpann
 
 ---
 
-### 856. Post 856
+### 859. Post 859
 **Author:** ふじもとおうすけ
 
 きんたま
@@ -20448,7 +20484,7 @@ mannkototinnkodepannpann
 
 ---
 
-### 857. Post 857
+### 860. Post 860
 **Author:** 匿名
 
 きんたま
@@ -20463,7 +20499,7 @@ mannkototinnkodepannpann
 
 ---
 
-### 858. Post 858
+### 861. Post 861
 **Author:** タビノキ
 
 わ
@@ -20475,7 +20511,7 @@ mannkototinnkodepannpann
 
 ---
 
-### 859. Post 859
+### 862. Post 862
 **Author:** 匿名
 
 いい
@@ -20487,7 +20523,7 @@ mannkototinnkodepannpann
 
 ---
 
-### 860. Post 860
+### 863. Post 863
 **Author:** 匿名
 
 っっｙｈ
@@ -20499,7 +20535,7 @@ mannkototinnkodepannpann
 
 ---
 
-### 861. Post 861
+### 864. Post 864
 **Author:** 匿名
 
 いいい
@@ -20511,7 +20547,7 @@ mannkototinnkodepannpann
 
 ---
 
-### 862. Post 862
+### 865. Post 865
 **Author:** 匿名
 
 ８１０
@@ -20523,7 +20559,7 @@ mannkototinnkodepannpann
 
 ---
 
-### 863. Post 863
+### 866. Post 866
 **Author:** 匿名
 
 １９１９
@@ -20538,7 +20574,7 @@ mannkototinnkodepannpann
 
 ---
 
-### 864. Post 864
+### 867. Post 867
 **Author:** 預かり
 
 YouTubeできるサイト教えてください
@@ -20553,7 +20589,7 @@ YouTubeできるサイト教えてください
 
 ---
 
-### 865. Post 865
+### 868. Post 868
 **Author:** ばななだんご (h1721025)
 
 初投稿です
@@ -20571,7 +20607,7 @@ YouTubeできるサイト教えてください
 
 ---
 
-### 866. Post 866
+### 869. Post 869
 **Author:** アンダーテールっていいよね
 
 **！悲報！**
@@ -20640,7 +20676,7 @@ YouTubeできるサイト教えてください
 
 ---
 
-### 867. Post 867
+### 870. Post 870
 **Author:** アマテラス
 
 duck duck教えてくれませんか？
@@ -20656,7 +20692,7 @@ duck duck教えてくれませんか？
 
 ---
 
-### 868. Post 868
+### 871. Post 871
 **Author:** 𝕐𝕠𝕥𝕒
 
 ゲームサイト
@@ -20696,7 +20732,7 @@ duck duck教えてくれませんか？
 
 ---
 
-### 869. Post 869
+### 872. Post 872
 **Author:** ナミノワ
 
 あ
@@ -20708,7 +20744,7 @@ duck duck教えてくれませんか？
 
 ---
 
-### 870. Post 870
+### 873. Post 873
 **Author:** アンダーテールっていいよね
 
 **名前に「アンダーテール」「デルタルーン」がついてるまたはついていた時代があった人！**
@@ -20746,7 +20782,7 @@ duck duck教えてくれませんか？
 
 ---
 
-### 871. Post 871
+### 874. Post 874
 **Author:** とも
 
 あいうえお
@@ -20758,7 +20794,7 @@ duck duck教えてくれませんか？
 
 ---
 
-### 872. Post 872
+### 875. Post 875
 **Author:** とも
 
 初夏ってひと嫌われ者？
@@ -20778,7 +20814,7 @@ duck duck教えてくれませんか？
 
 ---
 
-### 873. Post 873
+### 876. Post 876
 **Author:** とも
 
 下まで行くのめんどすぎー
@@ -20793,7 +20829,7 @@ duck duck教えてくれませんか？
 
 ---
 
-### 874. Post 874
+### 877. Post 877
 **Author:** シカ (gs213204)
 
 minefunできるやつ教えてください\_(:3」∠)\_
@@ -20808,7 +20844,7 @@ minefunできるやつ教えてください\_(:3」∠)\_
 
 ---
 
-### 875. Post 875
+### 878. Post 878
 **Author:** とも
 
 あ
@@ -20820,7 +20856,7 @@ minefunできるやつ教えてください\_(:3」∠)\_
 
 ---
 
-### 876. Post 876
+### 879. Post 879
 **Author:** ゆうとでーす
 
 うんこぶりぶり
@@ -20835,7 +20871,7 @@ minefunできるやつ教えてください\_(:3」∠)\_
 
 ---
 
-### 877. Post 877
+### 880. Post 880
 **Author:** ロブロックス643315o5
 
 誰かロブロックス、卵を盗むで話そ！
@@ -20852,7 +20888,7 @@ minefunできるやつ教えてください\_(:3」∠)\_
 
 ---
 
-### 878. Post 878
+### 881. Post 881
 **Author:** めな (gs216309)
 
 始めまして！
@@ -20880,7 +20916,7 @@ minefunできるやつ教えてください\_(:3」∠)\_
 
 ---
 
-### 879. Post 879
+### 882. Post 882
 **Author:** 初夏えぐい
 
 初夏炎上してて草
@@ -20905,7 +20941,7 @@ minefunできるやつ教えてください\_(:3」∠)\_
 
 ---
 
-### 880. Post 880
+### 883. Post 883
 **Author:** アンダーテールっていいよね (gs215590)
 
 アカウント作ってみました！
@@ -21043,7 +21079,7 @@ minefunできるやつ教えてください\_(:3」∠)\_
 
 ---
 
-### 881. Post 881
+### 884. Post 884
 **Author:** おもちもちもち (19sc0218)
 
 [https://padlet.com/19sc0218/padlet-s024l881t46zb5w4ouxf](https://padlet.com/19sc0218/padlet-s024l881t46zb5w4ouxf)
@@ -21060,7 +21096,7 @@ minefunできるやつ教えてください\_(:3」∠)\_
 
 ---
 
-### 882. Post 882
+### 885. Post 885
 **Author:** 海の苔 (s482168)
 
 だれか学タブでできる動画が見れるサイトとかゲーム教えて！
@@ -21076,7 +21112,7 @@ minefunできるやつ教えてください\_(:3」∠)\_
 
 ---
 
-### 883. Post 883
+### 886. Post 886
 **Author:** ☺️
 
 誰かブロックされずに音ゲーできるサイト持ってる人いません？ちなみにI-FILTERです
@@ -21088,7 +21124,7 @@ minefunできるやつ教えてください\_(:3」∠)\_
 
 ---
 
-### 884. Post 884
+### 887. Post 887
 **Author:** たいと
 
 学校のiPadでYouTube見れるよ
@@ -21105,7 +21141,7 @@ minefunできるやつ教えてください\_(:3」∠)\_
 
 ---
 
-### 885. proxy　俺が知ってる
+### 888. proxy　俺が知ってる
 **Author:** 精賀　涼星 (11220020_2)
 
 [https://143.244.207.157/](https://143.244.207.157/)
@@ -21191,7 +21227,7 @@ minefunできるやつ教えてください\_(:3」∠)\_
 
 ---
 
-### 886. Post 886
+### 889. Post 889
 **Author:** めな (gs216309)
 
 [https://www.treasure-max.fun/ochimonogame/](https://www.treasure-max.fun/ochimonogame/)
@@ -21210,7 +21246,7 @@ minefunできるやつ教えてください\_(:3」∠)\_
 
 ---
 
-### 887. Post 887
+### 890. Post 890
 **Author:** とも
 
 下まで行くのめんどいー
@@ -21222,7 +21258,7 @@ minefunできるやつ教えてください\_(:3」∠)\_
 
 ---
 
-### 888. Post 888
+### 891. Post 891
 **Author:** あっきー
 
 こんばんは！誰かいる？
@@ -21234,7 +21270,7 @@ minefunできるやつ教えてください\_(:3」∠)\_
 
 ---
 
-### 889. Post 889
+### 892. Post 892
 **Author:** あっきー
 
 誰かいる？
@@ -21246,7 +21282,7 @@ minefunできるやつ教えてください\_(:3」∠)\_
 
 ---
 
-### 890. Post 890
+### 893. Post 893
 **Author:** OREO
 
 これでYouTubeニコニコ見れます画質は悪いのか分からん[muratube](https://xweb.hospitaldelninodif.gob.mx/)
@@ -21258,7 +21294,7 @@ minefunできるやつ教えてください\_(:3」∠)\_
 
 ---
 
-### 891. Post 891
+### 894. Post 894
 **Author:** アメシズク
 
 、
@@ -21270,7 +21306,7 @@ minefunできるやつ教えてください\_(:3」∠)\_
 
 ---
 
-### 892. Post 892
+### 895. Post 895
 **Author:** アメシズク
 
 ひんま
@@ -21282,7 +21318,7 @@ minefunできるやつ教えてください\_(:3」∠)\_
 
 ---
 
-### 893. Post 893
+### 896. Post 896
 **Author:** アメシズク
 
 インスタ
@@ -21294,7 +21330,7 @@ minefunできるやつ教えてください\_(:3」∠)\_
 
 ---
 
-### 894. Post 894
+### 897. Post 897
 **Author:** フユバナ
 
 ゲームのurlください
@@ -21306,7 +21342,7 @@ minefunできるやつ教えてください\_(:3」∠)\_
 
 ---
 
-### 895. Post 895
+### 898. Post 898
 **Author:** ホタルネ
 
 [https://utopia.isgc.nana.govt.hu](https://utopia.isgc.nana.govt.hu)
@@ -21320,7 +21356,7 @@ minefunできるやつ教えてください\_(:3」∠)\_
 
 ---
 
-### 896. Post 896
+### 899. Post 899
 **Author:** 髙橋蒼 (aoit22dw353)
 
 はるみち〜
@@ -21332,7 +21368,7 @@ minefunできるやつ教えてください\_(:3」∠)\_
 
 ---
 
-### 897. Post 897
+### 900. Post 900
 **Author:** しおん(ヴィヴィ(ｽﾋﾟｷ)) (Eternal_Dreamer)
 
 こんちゃ
@@ -21344,7 +21380,7 @@ minefunできるやつ教えてください\_(:3」∠)\_
 
 ---
 
-### 898. Post 898
+### 901. Post 901
 **Author:** バラのような
 
 [https://script.google.com/a/macros/hyuga-g.miyazaki-c.ed.jp/s/AKfycbyhh8M175W0rUfyveLo25NgR9e-IpRNCO-XrgbwjAHNwWRAGveXYBu2poQKRRJLraAh/exec](https://script.google.com/a/macros/hyuga-g.miyazaki-c.ed.jp/s/AKfycbyhh8M175W0rUfyveLo25NgR9e-IpRNCO-XrgbwjAHNwWRAGveXYBu2poQKRRJLraAh/exec)人狼ゲームです！重要あるかわからないけどはっときます！
@@ -21356,7 +21392,7 @@ minefunできるやつ教えてください\_(:3」∠)\_
 
 ---
 
-### 899. Post 899
+### 902. Post 902
 **Author:** 流行りがわかんないです⭐︎ (e0321009)
 
 えっとねまあうんあのねそのなんだけどさあ
@@ -21372,7 +21408,7 @@ minefunできるやつ教えてください\_(:3」∠)\_
 
 ---
 
-### 900. Post 900
+### 903. Post 903
 **Author:** あおっち
 
 だれか規制回避できるしあtubeください
@@ -21384,7 +21420,7 @@ minefunできるやつ教えてください\_(:3」∠)\_
 
 ---
 
-### 901. Post 901
+### 904. Post 904
 **Author:** gofu1111
 
 コメントの仕方がわかりませんちゃんとできていたら教えてください
@@ -21399,7 +21435,7 @@ minefunできるやつ教えてください\_(:3」∠)\_
 
 ---
 
-### 902. Post 902
+### 905. Post 905
 **Author:** アメシズク
 
 インスタ使い
@@ -21411,7 +21447,7 @@ minefunできるやつ教えてください\_(:3」∠)\_
 
 ---
 
-### 903. Post 903
+### 906. Post 906
 **Author:** アメシズク
 
 映画見る方法とかないん？ドラマ、アニメもふくむ
@@ -21423,7 +21459,7 @@ minefunできるやつ教えてください\_(:3」∠)\_
 
 ---
 
-### 904. Post 904
+### 907. Post 907
 **Author:** ユウヒネ
 
 う
@@ -21435,7 +21471,7 @@ minefunできるやつ教えてください\_(:3」∠)\_
 
 ---
 
-### 905. Post 905
+### 908. Post 908
 **Author:** ユウヒネ
 
 kckjf」
@@ -21447,7 +21483,7 @@ kckjf」
 
 ---
 
-### 906. Post 906
+### 909. Post 909
 **Author:** ミソラノ
 
 い
@@ -21459,7 +21495,7 @@ kckjf」
 
 ---
 
-### 907. Post 907
+### 910. Post 910
 **Author:** ミソラノ
 
 g
@@ -21471,7 +21507,7 @@ g
 
 ---
 
-### 908. Post 908
+### 911. Post 911
 **Author:** ハナバタ
 
 d
@@ -21483,7 +21519,7 @@ d
 
 ---
 
-### 909. Post 909
+### 912. Post 912
 **Author:** ミソラノ
 
 れ
@@ -21495,7 +21531,7 @@ d
 
 ---
 
-### 910. Post 910
+### 913. Post 913
 **Author:** ミソラノ
 
 ；
@@ -21507,7 +21543,7 @@ d
 
 ---
 
-### 911. Post 911
+### 914. Post 914
 **Author:** ユウヒネ
 
 k
@@ -21519,7 +21555,7 @@ k
 
 ---
 
-### 912. Post 912
+### 915. Post 915
 **Author:** トビタツ
 
 た
@@ -21531,7 +21567,7 @@ k
 
 ---
 
-### 913. Post 913
+### 916. Post 916
 **Author:** ヤマビ
 
 や
@@ -21543,7 +21579,7 @@ k
 
 ---
 
-### 914. Post 914
+### 917. Post 917
 **Author:** ソウゲン
 
 な
@@ -21555,7 +21591,7 @@ k
 
 ---
 
-### 915. Post 915
+### 918. Post 918
 **Author:** ツキミソ
 
 あ
@@ -21567,7 +21603,7 @@ k
 
 ---
 
-### 916. Post 916
+### 919. Post 919
 **Author:** ユウヒネ
 
 ゲーム　
@@ -21579,7 +21615,7 @@ k
 
 ---
 
-### 917. Post 917
+### 920. Post 920
 **Author:** コガネハ
 
 な
@@ -21591,7 +21627,7 @@ k
 
 ---
 
-### 918. Post 918
+### 921. Post 921
 **Author:** 冷笑教説教師
 
 うおwどわー
@@ -21607,7 +21643,7 @@ k
 
 ---
 
-### 919. Post 919
+### 922. Post 922
 **Author:** ナギソラ
 
 なんでこんな動かないん？
@@ -21619,7 +21655,7 @@ k
 
 ---
 
-### 920. Post 920
+### 923. Post 923
 **Author:** ナギソラ
 
 た
@@ -21631,7 +21667,7 @@ k
 
 ---
 
-### 921. Post 921
+### 924. Post 924
 **Author:** ナギソラ
 
 ま
@@ -21643,7 +21679,7 @@ k
 
 ---
 
-### 922. Post 922
+### 925. Post 925
 **Author:** ナギソラ
 
 g
@@ -21655,7 +21691,7 @@ g
 
 ---
 
-### 923. Post 923
+### 926. Post 926
 **Author:** SI
 
 おおおおおお
@@ -21667,7 +21703,7 @@ g
 
 ---
 
-### 924. Post 924
+### 927. Post 927
 **Author:** カトウコウシロウ (gs213235)
 
 あ
@@ -21679,7 +21715,7 @@ g
 
 ---
 
-### 925. Post 925
+### 928. Post 928
 **Author:** ナギソラ
 
 か
@@ -21691,7 +21727,7 @@ g
 
 ---
 
-### 926. Post 926
+### 929. Post 929
 **Author:** ナギソラ
 
 や
@@ -21703,7 +21739,7 @@ g
 
 ---
 
-### 927. Post 927
+### 930. Post 930
 **Author:** ツキノアサ
 
 あ
@@ -21715,7 +21751,7 @@ g
 
 ---
 
-### 928. Post 928
+### 931. Post 931
 **Author:** 匿名
 
 お
@@ -21727,7 +21763,7 @@ g
 
 ---
 
-### 929. Post 929
+### 932. Post 932
 **Author:** ワニャーさん(テラビット民)
 
 [https://llerrah.com/house-painter-game.htm](https://llerrah.com/house-painter-game.htm)　このサイトゲーム学タブでもデキルゾ
@@ -21752,7 +21788,7 @@ g
 
 ---
 
-### 930. Post 930
+### 933. Post 933
 **Author:** ヒノデマエ
 
 Mobile Device ManagementってやつがiPadに入っててサイトブロックかかるんですが、自由にサイトに入れるやつありませんか？
@@ -21764,7 +21800,7 @@ Mobile Device ManagementってやつがiPadに入っててサイトブロック�
 
 ---
 
-### 931. Post 931
+### 934. Post 934
 **Author:** ソヨギ
 
 [https://www.mediafire.com/file/yj5rs0766klajmc/distrust-2a.exe/file](https://www.mediafire.com/file/yj5rs0766klajmc/distrust-2a.exe/file)
@@ -21781,7 +21817,7 @@ Mobile Device ManagementってやつがiPadに入っててサイトブロック�
 
 ---
 
-### 932. Post 932
+### 935. Post 935
 **Author:** ワニャーさん(テラビット民)
 
 ポケットモンスターサン&ムーン最近見返してるけどアローラの守り神って5体なんや幼稚園生の時見たのが最後やったしその時4だと思ってたけど見返すと5体目だけハブられてるやんw
@@ -21796,7 +21832,7 @@ Mobile Device ManagementってやつがiPadに入っててサイトブロック�
 
 ---
 
-### 933. Post 933
+### 936. Post 936
 **Author:** ◆ぬあああああ（87民）
 
 悲報
@@ -21825,7 +21861,7 @@ URL＞[https://kids.nifty.com/soudan/questions/019f6895-8f51-717c-8b0f-806e19821
 
 ---
 
-### 934. Post 934
+### 937. Post 937
 **Author:** ハルノネ
 
 [https://www.mediafire.com/file/185oiyvoxradi8h/oversave-tale-sans-fight.exe/file](https://www.mediafire.com/file/185oiyvoxradi8h/oversave-tale-sans-fight.exe/file)
@@ -21839,7 +21875,7 @@ URL＞[https://kids.nifty.com/soudan/questions/019f6895-8f51-717c-8b0f-806e19821
 
 ---
 
-### 935. Post 935
+### 938. Post 938
 **Author:** シズクミチ
 
 [https://www.mediafire.com/file/v63vuhz3qaqd26d/Murder+Sans+Fight+by+fdy.zip/file](https://www.mediafire.com/file/v63vuhz3qaqd26d/Murder+Sans+Fight+by+fdy.zip/file)
@@ -21853,7 +21889,7 @@ fdyまーだー
 
 ---
 
-### 936. Post 936
+### 939. Post 939
 **Author:** カトウコウシロウ (gs213235)
 
 ンアー
@@ -21865,7 +21901,7 @@ fdyまーだー
 
 ---
 
-### 937. Post 937
+### 940. Post 940
 **Author:** カトウコウシロウ (gs213235)
 
 ｌ
@@ -21881,7 +21917,7 @@ fdyまーだー
 
 ---
 
-### 938. Post 938
+### 941. Post 941
 **Author:** ワニャーさん(テラビット民)
 
 INMU KINGYoutube公式に消された=Youtube公式INMU KINGを踊ることになる
@@ -21899,7 +21935,7 @@ INMU KINGYoutube公式に消された=Youtube公式INMU KINGを踊ることに�
 
 ---
 
-### 939. Post 939
+### 942. Post 942
 **Author:** シオジ
 
 ら
@@ -21911,7 +21947,7 @@ INMU KINGYoutube公式に消された=Youtube公式INMU KINGを踊ることに�
 
 ---
 
-### 940. Post 940
+### 943. Post 943
 **Author:** シオジ
 
 た
@@ -21923,7 +21959,7 @@ INMU KINGYoutube公式に消された=Youtube公式INMU KINGを踊ることに�
 
 ---
 
-### 941. Post 941
+### 944. Post 944
 **Author:** シオジ
 
 な
@@ -21935,7 +21971,7 @@ INMU KINGYoutube公式に消された=Youtube公式INMU KINGを踊ることに�
 
 ---
 
-### 942. Post 942
+### 945. Post 945
 **Author:** ユキアオ
 
 [https://www.mediafire.com/file/xyqhm7xdtjaw5i4/deltarune-sans-fight.zip/file](https://www.mediafire.com/file/xyqhm7xdtjaw5i4/deltarune-sans-fight.zip/file)
@@ -21949,7 +21985,7 @@ Deltaruneさんず
 
 ---
 
-### 943. Post 943
+### 946. Post 946
 **Author:** ハルノコ
 
 っr
@@ -21961,7 +21997,7 @@ Deltaruneさんず
 
 ---
 
-### 944. Post 944
+### 947. Post 947
 **Author:** ハルノコ
 
 r
@@ -21973,7 +22009,7 @@ r
 
 ---
 
-### 945. Post 945
+### 948. Post 948
 **Author:** ハルノコ
 
 bkc「
@@ -21985,7 +22021,7 @@ bkc「
 
 ---
 
-### 946. Post 946
+### 949. Post 949
 **Author:** ハルノコ
 
 えええ
@@ -21997,7 +22033,7 @@ bkc「
 
 ---
 
-### 947. Post 947
+### 950. Post 950
 **Author:** Iori
 
 Utopiaの開く方法はありますか。
@@ -22009,7 +22045,7 @@ Utopiaの開く方法はありますか。
 
 ---
 
-### 948. Post 948
+### 951. Post 951
 **Author:** コフユ
 
 マスリンの面白画像もっとください
@@ -22025,7 +22061,7 @@ Utopiaの開く方法はありますか。
 
 ---
 
-### 949. Post 949
+### 952. Post 952
 **Author:** ヒトヒラ
 
 誰かゲームサイト教えて
@@ -22037,7 +22073,7 @@ Utopiaの開く方法はありますか。
 
 ---
 
-### 950. Post 950
+### 953. Post 953
 **Author:** ごまだんご
 
 皆さん推しとかいますか
@@ -22049,7 +22085,7 @@ Utopiaの開く方法はありますか。
 
 ---
 
-### 951. Post 951
+### 954. Post 954
 **Author:** ナミミチ
 
 あ
@@ -22061,7 +22097,7 @@ Utopiaの開く方法はありますか。
 
 ---
 
-### 952. Post 952
+### 955. Post 955
 **Author:** ナミミチ
 
 あ
@@ -22073,7 +22109,7 @@ Utopiaの開く方法はありますか。
 
 ---
 
-### 953. Post 953
+### 956. Post 956
 **Author:** たいと
 
 こk
@@ -22085,7 +22121,7 @@ Utopiaの開く方法はありますか。
 
 ---
 
-### 954. Post 954
+### 957. Post 957
 **Author:** 中谷　葉
 
 あ
@@ -22097,7 +22133,7 @@ Utopiaの開く方法はありますか。
 
 ---
 
-### 955. Post 955
+### 958. Post 958
 **Author:** 中谷よう
 
 あ
@@ -22109,7 +22145,7 @@ Utopiaの開く方法はありますか。
 
 ---
 
-### 956. Post 956
+### 959. Post 959
 **Author:** せろ
 
 ブロ解のしかた教えてくれ。
@@ -22121,7 +22157,7 @@ Utopiaの開く方法はありますか。
 
 ---
 
-### 957. Post 957
+### 960. Post 960
 **Author:** アンダーテールっていいよね (gs215590)
 
 ねえきいて！私の！愛しの！学タブちゃんが！かけました⭐(物理的に)
@@ -22151,7 +22187,7 @@ Utopiaの開く方法はありますか。
 
 ---
 
-### 958. Post 958
+### 961. Post 961
 **Author:** ナミツキ
 
 d
@@ -22163,7 +22199,7 @@ d
 
 ---
 
-### 959. Post 959
+### 962. Post 962
 **Author:** ナミツキ
 
 0
@@ -22175,7 +22211,7 @@ d
 
 ---
 
-### 960. Post 960
+### 963. Post 963
 **Author:** ナミツキ
 
 う
@@ -22187,7 +22223,7 @@ d
 
 ---
 
-### 961. Post 961
+### 964. Post 964
 **Author:** ヒカリグモ
 
 みんな好きなゲーム何？おれはスプラ
@@ -22207,7 +22243,7 @@ d
 
 ---
 
-### 962. Post 962
+### 965. Post 965
 **Author:** ワニャーさん(テラビット民)
 
 雑談しよ
@@ -22226,7 +22262,7 @@ d
 
 ---
 
-### 963. Post 963
+### 966. Post 966
 **Author:** ワニャーさん(テラビット民)
 
 初j夏は、キッズです(汚い言葉対策のjです)
@@ -22242,7 +22278,7 @@ d
 
 ---
 
-### 964. Post 964
+### 967. Post 967
 **Author:** えびからあげ(*^^*)
 
 うわ
@@ -22254,7 +22290,7 @@ d
 
 ---
 
-### 965. Post 965
+### 968. Post 968
 **Author:** コノハナ
 
 あ
@@ -22271,7 +22307,7 @@ d
 
 ---
 
-### 966. Post 966
+### 969. Post 969
 **Author:** 流行りがわかんないです⭐︎ (e0321009)
 
 みんなドパがきだらけww
@@ -22289,7 +22325,7 @@ d
 
 ---
 
-### 967. Post 967
+### 970. Post 970
 **Author:** ユキビト
 
 [https://www.mediafire.com/file/tgze5ow0lxh5u0h/dusttrust-phase1-by-fdy.zip/file](https://www.mediafire.com/file/tgze5ow0lxh5u0h/dusttrust-phase1-by-fdy.zip/file)
@@ -22303,7 +22339,7 @@ ldt1と2
 
 ---
 
-### 968. Post 968
+### 971. Post 971
 **Author:** ユウオト
 
 h
@@ -22315,7 +22351,7 @@ h
 
 ---
 
-### 969. Post 969
+### 972. Post 972
 **Author:** ソラナギ
 
 [https://www.mediafire.com/file/qctgq4jgi3bqv9n/false-reset-v3beta.zip/file](https://www.mediafire.com/file/qctgq4jgi3bqv9n/false-reset-v3beta.zip/file)
@@ -22329,7 +22365,7 @@ false reset
 
 ---
 
-### 970. Post 970
+### 973. Post 973
 **Author:** めな (gs216309)
 
 最近とある友達のことをウザいと感じてしまうのですが、どうすればいいでしょうか⋯？
@@ -22350,7 +22386,7 @@ false reset
 
 ---
 
-### 971. Post 971
+### 974. Post 974
 **Author:** ワニャーさん(テラビット民)
 
 明日運動会ですが雨予報です。晴れになるように祈ってくださいクラスでてるてる坊主作りましたがそれでも不安です。なのでみなさんの力が必要です　　　　　　　　　　
@@ -22365,7 +22401,7 @@ false reset
 
 ---
 
-### 972. Post 972
+### 975. Post 975
 **Author:** ワニャーさん(テラビット民)
 
 自慢ですが、
@@ -22382,7 +22418,7 @@ false reset
 
 ---
 
-### 973. Post 973
+### 976. Post 976
 **Author:** 匿名
 
 h
@@ -22394,7 +22430,7 @@ h
 
 ---
 
-### 974. Post 974
+### 977. Post 977
 **Author:** あおムシ
 
 はる000000000000000000000000000000000000000000000000000000000000000
@@ -22406,7 +22442,7 @@ h
 
 ---
 
-### 975. Post 975
+### 978. Post 978
 **Author:** アサミズ
 
 お前ら気をつけろ！！
@@ -22424,7 +22460,7 @@ h
 
 ---
 
-### 976. Post 976
+### 979. Post 979
 **Author:** とも
 
 ひまー
@@ -22436,7 +22472,7 @@ h
 
 ---
 
-### 977. Post 977
+### 980. Post 980
 **Author:** ゴキブリこ
 
 ヨロピク
@@ -22448,7 +22484,7 @@ h
 
 ---
 
-### 978. Post 978
+### 981. Post 981
 **Author:** シカ (gs213204)
 
 あ
@@ -22464,7 +22500,7 @@ h
 
 ---
 
-### 979. Post 979
+### 982. Post 982
 **Author:** ハヤナギ
 
 Youtubeの見方を教えて
@@ -22479,7 +22515,7 @@ Youtubeの見方を教えて
 
 ---
 
-### 980. Post 980
+### 983. Post 983
 **Author:** ykahi.1u28 (r0304629)
 
 [https://padlet.com/kabotya/padlet-34b6kq9lghbe3rtm](https://padlet.com/kabotya/padlet-34b6kq9lghbe3rtm)
@@ -22491,7 +22527,7 @@ Youtubeの見方を教えて
 
 ---
 
-### 981. Post 981
+### 984. Post 984
 **Author:** 東海道五十三次
 
 クレイジーゲームをブロックされずにやる方法教えて欲しいです。
@@ -22506,7 +22542,7 @@ Youtubeの見方を教えて
 
 ---
 
-### 982. Post 982
+### 985. Post 985
 **Author:** ワニャーさん(テラビット民)
 
 雑談用のやつ適当に話題載せといてください
@@ -22521,7 +22557,7 @@ Youtubeの見方を教えて
 
 ---
 
-### 983. Post 983
+### 986. Post 986
 **Author:** ハトオト
 
 お
@@ -22539,7 +22575,7 @@ Youtubeの見方を教えて
 
 ---
 
-### 984. Post 984
+### 987. Post 987
 **Author:** ごまだんご
 
 推しへの愛語りたい人ここ
@@ -22551,7 +22587,7 @@ Youtubeの見方を教えて
 
 ---
 
-### 985. Post 985
+### 988. Post 988
 **Author:** みんと
 
 (^-^)/ﾔｱ
@@ -22567,7 +22603,7 @@ Youtubeの見方を教えて
 
 ---
 
-### 986. Post 986
+### 989. Post 989
 **Author:** クモマ
 
 な
@@ -22579,7 +22615,7 @@ Youtubeの見方を教えて
 
 ---
 
-### 987. Post 987
+### 990. Post 990
 **Author:** アンダーテールっていいよね (gs215590)
 
 [https://padlet.com/gs215590/padlet-s024ursvlckrtol2s0h4](https://padlet.com/gs215590/padlet-s024ursvlckrtol2s0h4)
@@ -22598,7 +22634,7 @@ Youtubeの見方を教えて
 
 ---
 
-### 988. Post 988
+### 991. Post 991
 **Author:** 流行りがわかんないです⭐︎ (e0321009)
 
 作ったから入れる人いたらはいいてください🙏
@@ -22612,7 +22648,7 @@ Youtubeの見方を教えて
 
 ---
 
-### 989. Post 989
+### 992. Post 992
 **Author:** かきくけこ
 
 かきくけこ
@@ -22624,7 +22660,7 @@ Youtubeの見方を教えて
 
 ---
 
-### 990. Post 990
+### 993. Post 993
 **Author:** あいうえお
 
 絶対勝ちます！
@@ -22642,7 +22678,7 @@ Youtubeの見方を教えて
 
 ---
 
-### 991. Post 991
+### 994. Post 994
 **Author:** あいうえお
 
 あ
@@ -22666,7 +22702,7 @@ Youtubeの見方を教えて
 
 ---
 
-### 992. Post 992
+### 995. Post 995
 **Author:** クモマ
 
 p
@@ -22678,7 +22714,7 @@ p
 
 ---
 
-### 993. Post 993
+### 996. Post 996
 **Author:** あいうえお
 
 かきくけこー？時間だよ
@@ -22695,7 +22731,7 @@ p
 
 ---
 
-### 994. Post 994
+### 997. Post 997
 **Author:** あいうえお
 
 [piliapp.com/g/rev/1QXXZG](http://piliapp.com/g/rev/1QXXZG)
@@ -22710,7 +22746,7 @@ p
 
 ---
 
-### 995. Post 995
+### 998. Post 998
 **Author:** あいうえお
 
 やほー！
@@ -22722,7 +22758,7 @@ p
 
 ---
 
-### 996. Post 996
+### 999. Post 999
 **Author:** あいうえお
 
 見て！
@@ -22737,7 +22773,7 @@ p
 
 ---
 
-### 997. Post 997
+### 1000. Post 1000
 **Author:** かきくけこ
 
 やる？今から
@@ -22752,7 +22788,7 @@ p
 
 ---
 
-### 998. Post 998
+### 1001. Post 1001
 **Author:** あいうえお
 
 やほー！
@@ -22768,7 +22804,7 @@ p
 
 ---
 
-### 999. Post 999
+### 1002. Post 1002
 **Author:** ワニャーさん(テラビット民)
 
 みんなってテラビットってゆうオンラインゲームやってる？
@@ -22832,7 +22868,7 @@ p
 
 ---
 
-### 1000. Post 1000
+### 1003. Post 1003
 **Author:** ノハルカ
 
 ら
@@ -22844,7 +22880,7 @@ p
 
 ---
 
-### 1001. Post 1001
+### 1004. Post 1004
 **Author:** ゲーム夢中？
 
 誰かfem？っていうグーグルみたいなサイト教えて！
@@ -22861,7 +22897,7 @@ p
 
 ---
 
-### 1002. Post 1002
+### 1005. Post 1005
 **Author:** あいうえお
 
 こんばんは？！
@@ -22880,7 +22916,7 @@ p
 
 ---
 
-### 1003. Post 1003
+### 1006. Post 1006
 **Author:** あいうえお
 
 みんなフォートナイトやってる？自分はめっちゃやってる！
@@ -22892,7 +22928,7 @@ p
 
 ---
 
-### 1004. Post 1004
+### 1007. Post 1007
 **Author:** あいうえお
 
 暇な人しりとりしよー！
@@ -22908,7 +22944,7 @@ p
 
 ---
 
-### 1005. Post 1005
+### 1008. Post 1008
 **Author:** アキアメ
 
 [piliapp.com/g/memo/ON5XUW](http://piliapp.com/g/memo/ON5XUW)
@@ -22925,7 +22961,7 @@ p
 
 ---
 
-### 1006. Post 1006
+### 1009. Post 1009
 **Author:** 刺身大好き日本大好き私外国人
 
 わたしにほんごわからんねん
@@ -22941,7 +22977,7 @@ p
 
 ---
 
-### 1007. Post 1007
+### 1010. Post 1010
 **Author:** ８１０ｙｑ
 
 僕のくのなまえは、８１０です。やりますね〜〜
@@ -22953,7 +22989,7 @@ p
 
 ---
 
-### 1008. Post 1008
+### 1011. Post 1011
 **Author:** ８１０ｙｑ
 
 こん
@@ -22965,7 +23001,7 @@ p
 
 ---
 
-### 1009. Post 1009
+### 1012. Post 1012
 **Author:** かきくけこ
 
 あ
@@ -22977,7 +23013,7 @@ p
 
 ---
 
-### 1010. Post 1010
+### 1013. Post 1013
 **Author:** アキアメ
 
 [piliapp.com/g/memo/ON5XUWpiliapp.com/g/memo/ON5XUW](http://piliapp.com/g/memo/ON5XUW)
@@ -22989,7 +23025,7 @@ p
 
 ---
 
-### 1011. Post 1011
+### 1014. Post 1014
 **Author:** かきくけこ
 
 あ
@@ -23001,7 +23037,7 @@ p
 
 ---
 
-### 1012. Post 1012
+### 1015. Post 1015
 **Author:** かきくけこ
 
 あ
@@ -23018,7 +23054,7 @@ p
 
 ---
 
-### 1013. Post 1013
+### 1016. Post 1016
 **Author:** 好きすぎて滅
 
 [https://xweb.hospitaldelninodif.gob.mx](https://xweb.hospitaldelninodif.gob.mx)
@@ -23030,7 +23066,7 @@ p
 
 ---
 
-### 1014. Post 1014
+### 1017. Post 1017
 **Author:** 好きすぎて滅
 
 ムラtube[https://xweb.hospitaldelninodif.gob.mx](https://xweb.hospitaldelninodif.gob.mx)
@@ -23042,7 +23078,7 @@ p
 
 ---
 
-### 1015. Post 1015
+### 1018. Post 1018
 **Author:** 刺身大好き本大好き私外国人
 
 図工楽しい
@@ -23054,7 +23090,7 @@ p
 
 ---
 
-### 1016. Post 1016
+### 1019. Post 1019
 **Author:** 刺身大好き日本大好き私外国人
 
 面白いゲーム教えて
@@ -23069,7 +23105,7 @@ p
 
 ---
 
-### 1017. Post 1017
+### 1020. Post 1020
 **Author:** めな (gs216309)
 
 今日運動会だったんだけど、めっちゃミスった⋯
@@ -23084,7 +23120,7 @@ p
 
 ---
 
-### 1018. Post 1018
+### 1021. Post 1021
 **Author:** ホタルミ
 
 こんにちは！
@@ -23096,7 +23132,7 @@ p
 
 ---
 
-### 1019. Post 1019
+### 1022. Post 1022
 **Author:** あさひカープ
 
 こんにちは
@@ -23108,7 +23144,7 @@ p
 
 ---
 
-### 1020. Post 1020
+### 1023. Post 1023
 **Author:** 中毒かもね
 
 [https://canvasbackpackstore.com/#goog\_rewarded](https://canvasbackpackstore.com/#goog_rewarded)
@@ -23120,7 +23156,7 @@ p
 
 ---
 
-### 1021. Post 1021
+### 1024. Post 1024
 **Author:** 匿名
 
 あ
@@ -23132,7 +23168,7 @@ p
 
 ---
 
-### 1022. Post 1022
+### 1025. Post 1025
 **Author:** 匿名
 
 あ
@@ -23144,7 +23180,7 @@ p
 
 ---
 
-### 1023. Post 1023
+### 1026. Post 1026
 **Author:** ユウチュウブみたい
 
 だれかユウチュウブ見る方法分かりませんか　しあtubeがブロックされましたなる早でお願いします🙇　@youtube@Youtube@ユウチュウブ@ユーチューブ@ゆうちゅうぶ@ゆーちゅーぶ
@@ -23165,7 +23201,7 @@ p
 
 ---
 
-### 1024. Post 1024
+### 1027. Post 1027
 **Author:** たいと
 
 あ
@@ -23177,7 +23213,7 @@ p
 
 ---
 
-### 1025. Post 1025
+### 1028. Post 1028
 **Author:** 刺身大好き日本大好き私外国人
 
 みんなは刺身何が好き
@@ -23192,7 +23228,7 @@ p
 
 ---
 
-### 1026. Post 1026
+### 1029. Post 1029
 **Author:** しあわせtube
 
 しあtubeブロックされた　お願い誰か他のユウチュウブ見れるサイト知ってる？
@@ -23207,7 +23243,7 @@ p
 
 ---
 
-### 1027. Post 1027
+### 1030. Post 1030
 **Author:** 刺身大好き日本大好き私外国人
 
 おもしろいげーむおしえて
@@ -23226,7 +23262,7 @@ p
 
 ---
 
-### 1028. Post 1028
+### 1031. Post 1031
 **Author:** アンダーテールっていいよね (gs215590)
 
 いまだにタンキーコング引きずってんのオレだけ？
@@ -23250,7 +23286,7 @@ p
 
 ---
 
-### 1029. Post 1029
+### 1032. Post 1032
 **Author:** 大森
 
 42でーす！
@@ -23295,7 +23331,7 @@ p
 
 ---
 
-### 1030. Post 1030
+### 1033. Post 1033
 **Author:** コケノイシ
 
 あ
@@ -23312,7 +23348,7 @@ p
 
 ---
 
-### 1031. Post 1031
+### 1034. Post 1034
 **Author:** あ
 
 笑
@@ -23332,7 +23368,7 @@ p
 
 ---
 
-### 1032. Post 1032
+### 1035. Post 1035
 **Author:** あさひカープ
 
 なんでこんなにラグいの
@@ -23347,7 +23383,7 @@ p
 
 ---
 
-### 1033. Post 1033
+### 1036. Post 1036
 **Author:** 高市早苗（公式）
 
 ユートピアください
@@ -23359,7 +23395,7 @@ p
 
 ---
 
-### 1034. Post 1034
+### 1037. Post 1037
 **Author:** 刺身大好き日本大好き私外国人
 
 学校って怖いね
@@ -23375,7 +23411,7 @@ p
 
 ---
 
-### 1035. Post 1035
+### 1038. Post 1038
 **Author:** 刺身大好き日本大好き私外国人
 
 [https://canvasbackpackstore.com/#goog\_rewarded](https://canvasbackpackstore.com/#goog_rewarded)　
@@ -23392,7 +23428,7 @@ p
 
 ---
 
-### 1036. Post 1036
+### 1039. Post 1039
 **Author:** びっぐぼーいのようで違う人（ライバル勝率88.6％4589Winsランクオニキス2）
 
 [https://www.steganos.com/jp/web-proxy](https://www.steganos.com/jp/web-proxy)これプロキシサイトのURLです、これでフランスに設定してから、URL貼れば、いろんなのできます。まぁゲームとかっすね。（ちなみにYouTubeなども閲覧できるよ☺️）
@@ -23409,7 +23445,7 @@ p
 
 ---
 
-### 1037. Post 1037
+### 1040. Post 1040
 **Author:** ビッグボーイのような人
 
 [https://script.google.com/macros/s](https://script.google.com/macros/s) /AKfycbyTR5aZD028qJv9rwEBKGFH
@@ -23428,7 +23464,7 @@ ceFoC2mSqFOg39SnpcyGyHSclQxP
 
 ---
 
-### 1038. Post 1038
+### 1041. Post 1041
 **Author:** 伝説の荒らし・ダウルだ！！
 
 やっほー俺は闇より放たれし伝説のダークブラウルトラ！すなわち、、伝説のダウルだ！我は最強だ！
@@ -23445,7 +23481,7 @@ ceFoC2mSqFOg39SnpcyGyHSclQxP
 
 ---
 
-### 1039. Post 1039
+### 1042. Post 1042
 **Author:** 寿司大好き
 
 誰かゲーム教えてくれませんか
@@ -23469,7 +23505,7 @@ ceFoC2mSqFOg39SnpcyGyHSclQxP
 
 ---
 
-### 1040. Post 1040
+### 1043. Post 1043
 **Author:** 寿司大好き
 
 金卵
@@ -23481,7 +23517,7 @@ ceFoC2mSqFOg39SnpcyGyHSclQxP
 
 ---
 
-### 1041. Post 1041
+### 1044. Post 1044
 **Author:** 刺身大好き日本大好き私外国人
 
 ダンスムズイそして日本語覚えた
@@ -23497,7 +23533,7 @@ ceFoC2mSqFOg39SnpcyGyHSclQxP
 
 ---
 
-### 1042. Post 1042
+### 1045. Post 1045
 **Author:** カトウコウシロウ (gs213235)
 
 お
@@ -23509,7 +23545,7 @@ ceFoC2mSqFOg39SnpcyGyHSclQxP
 
 ---
 
-### 1043. Post 1043
+### 1046. Post 1046
 **Author:** お、おう
 
 る
@@ -23521,7 +23557,7 @@ ceFoC2mSqFOg39SnpcyGyHSclQxP
 
 ---
 
-### 1044. Post 1044
+### 1047. Post 1047
 **Author:** お、おう
 
 お
@@ -23537,7 +23573,7 @@ ceFoC2mSqFOg39SnpcyGyHSclQxP
 
 ---
 
-### 1045. Post 1045
+### 1048. Post 1048
 **Author:** お、おう
 
 おsl
@@ -23549,7 +23585,7 @@ ceFoC2mSqFOg39SnpcyGyHSclQxP
 
 ---
 
-### 1046. Post 1046
+### 1049. Post 1049
 **Author:** とも
 
 あいう
@@ -23561,7 +23597,7 @@ ceFoC2mSqFOg39SnpcyGyHSclQxP
 
 ---
 
-### 1047. Post 1047
+### 1050. Post 1050
 **Author:** とも
 
 ああ
@@ -23573,7 +23609,7 @@ ceFoC2mSqFOg39SnpcyGyHSclQxP
 
 ---
 
-### 1048. Post 1048
+### 1051. Post 1051
 **Author:** タビハナ
 
 やっほー！
@@ -23589,7 +23625,7 @@ ceFoC2mSqFOg39SnpcyGyHSclQxP
 
 ---
 
-### 1049. Post 1049
+### 1052. Post 1052
 **Author:** ねっっっっっっっっこ
 
 暇つぶしゲーム教えて〜ーー
@@ -23601,7 +23637,7 @@ ceFoC2mSqFOg39SnpcyGyHSclQxP
 
 ---
 
-### 1050. Post 1050
+### 1053. Post 1053
 **Author:** PrelesModsMertyde!!!!!!!!!!!!!!!!
 
 エO漫画サイトのURL欲しいやつ正直に🙋
@@ -23619,7 +23655,7 @@ ceFoC2mSqFOg39SnpcyGyHSclQxP
 
 ---
 
-### 1051. Post 1051
+### 1054. Post 1054
 **Author:** ビッグボーイ
 
 1
@@ -23635,7 +23671,7 @@ ceFoC2mSqFOg39SnpcyGyHSclQxP
 
 ---
 
-### 1052. Post 1052
+### 1055. Post 1055
 **Author:** ツキビヨリ
 
 yg
@@ -23647,7 +23683,7 @@ yg
 
 ---
 
-### 1053. Post 1053
+### 1056. Post 1056
 **Author:** 圧倒的北伊領
 
 学タブのこうゆうやつのパドレっとあれば教えてください。色は青黒で開いた瞬間アヒルのような感じのやつの緑のゲームがあります。ブレインロットとかそういう系が載っているかも
@@ -23662,7 +23698,7 @@ yg
 
 ---
 
-### 1054. Post 1054
+### 1057. Post 1057
 **Author:** Ba
 
 A
@@ -23674,7 +23710,7 @@ A
 
 ---
 
-### 1055. Post 1055
+### 1058. Post 1058
 **Author:** とも
 
 あ
@@ -23686,7 +23722,7 @@ A
 
 ---
 
-### 1056. Post 1056
+### 1059. Post 1059
 **Author:** OMG
 
 あ
@@ -23702,7 +23738,7 @@ A
 
 ---
 
-### 1057. Post 1057
+### 1060. Post 1060
 **Author:** 開けゴマの介（5世）
 
 [https://padlet.com/Toka\_Kun\_/youtube-a8v7cjbbfni702kg?\_\_cf\_chl\_tk=sRLFHu7\_GSJVVvbVguBeKpq1VS\_8qbH9rWl1IqGqgf0-1793447590-1.0.1.1-SvXwdvm8L.SF8B85eXMwnl1p62VBt2rHmZ5beZfDjVQ](https://padlet.com/Toka_Kun_/youtube-a8v7cjbbfni702kg?__cf_chl_tk=sRLFHu7_GSJVVvbVguBeKpq1VS_8qbH9rWl1IqGqgf0-1793447590-1.0.1.1-SvXwdvm8L.SF8B85eXMwnl1p62VBt2rHmZ5beZfDjVQ)
@@ -23718,7 +23754,7 @@ A
 
 ---
 
-### 1058. Post 1058
+### 1061. Post 1061
 **Author:** 伝説の勇者（6世）
 
 おい、バズー
@@ -23733,7 +23769,7 @@ A
 
 ---
 
-### 1059. Post 1059
+### 1062. Post 1062
 **Author:** カッター硬かったので買った
 
 学タブって意外となんでもできるよね、ブラウザゲーム作れるしこういうのも行けるし
@@ -23745,7 +23781,7 @@ A
 
 ---
 
-### 1060. Post 1060
+### 1063. Post 1063
 **Author:** Tussny!!
 
 [https://marukin-sato.jp](https://marukin-sato.jp)
@@ -23765,7 +23801,7 @@ A
 
 ---
 
-### 1061. Post 1061
+### 1064. Post 1064
 **Author:** マンチュウ
 
 あああああああああああああああああああああああああああああああああああああああああ
@@ -23780,7 +23816,7 @@ A
 
 ---
 
-### 1062. Post 1062
+### 1065. Post 1065
 **Author:** マンチュウ
 
 友達彼女２人
@@ -23795,7 +23831,7 @@ A
 
 ---
 
-### 1063. Post 1063
+### 1066. Post 1066
 **Author:** Aino (s1902133_2)
 
 誰かヴァロしてないんですかー？
@@ -23812,7 +23848,7 @@ A
 
 ---
 
-### 1064. Post 1064
+### 1067. Post 1067
 **Author:** ウミツキ
 
 しあYouTubeの URL を貼ってくれませんか
@@ -23828,7 +23864,7 @@ A
 
 ---
 
-### 1065. Post 1065
+### 1068. Post 1068
 **Author:** つるはし最強テクノブレード推しです!! (MAIKURA)
 
 ハロー
@@ -23843,7 +23879,7 @@ A
 
 ---
 
-### 1066. Post 1066
+### 1069. Post 1069
 **Author:** ハルノヒ
 
 ひま
@@ -23863,7 +23899,7 @@ A
 
 ---
 
-### 1067. Post 1067
+### 1070. Post 1070
 **Author:** s
 
 こんにちは
@@ -23878,7 +23914,7 @@ A
 
 ---
 
-### 1068. Post 1068
+### 1071. Post 1071
 **Author:** くぁｗせｄｒｆｔｇｙふじこ
 
 ねむすぎぃますねぇ
@@ -23890,7 +23926,7 @@ A
 
 ---
 
-### 1069. Post 1069
+### 1072. Post 1072
 **Author:** 流行りがわかんないです⭐︎ (e0321009)
 
 写真とかってどうやって送るの
@@ -23907,7 +23943,7 @@ A
 
 ---
 
-### 1070. Post 1070
+### 1073. Post 1073
 **Author:** ホワイトタイガー
 
 ゲーム
@@ -23921,7 +23957,7 @@ A
 
 ---
 
-### 1071. Post 1071
+### 1074. Post 1074
 **Author:** 💪☺️🍖
 
 まじで新しい掲示板からだしてくれ
@@ -23933,7 +23969,7 @@ A
 
 ---
 
-### 1072. Post 1072
+### 1075. Post 1075
 **Author:** 💪☺️🍖
 
 ひまだーーー、だれか汎用性高いミーム画像置いてけエエエ
@@ -23945,7 +23981,7 @@ A
 
 ---
 
-### 1073. Post 1073
+### 1076. Post 1076
 **Author:** 伝説の男（6世）
 
 omg
@@ -23957,7 +23993,7 @@ omg
 
 ---
 
-### 1074. Post 1074
+### 1077. Post 1077
 **Author:** 伝説の男（6世）
 
 あ
@@ -23969,7 +24005,7 @@ omg
 
 ---
 
-### 1075. Post 1075
+### 1078. Post 1078
 **Author:** 伝説の男（6世）
 
 あ
@@ -23981,7 +24017,7 @@ omg
 
 ---
 
-### 1076. Post 1076
+### 1079. Post 1079
 **Author:** 伝説の男（6世）
 
 俺がきたぜ！
@@ -23993,7 +24029,7 @@ omg
 
 ---
 
-### 1077. Post 1077
+### 1080. Post 1080
 **Author:** Goma_Sama
 
 [https://padlet.com/sabu2dayo5121/youtube-2-s023ciip0vqw4syu58lz?\_\_cf\_chl\_tk=AJ6lvLVErvY1hGkhKTBpnb5fXsyGIvxuTB5fMB.ojkI-1793691977-1.0.1.1-Cmf0D65Y983H25cyhuRafrkCHAz5UPa.8B4n1YMVojg](https://padlet.com/sabu2dayo5121/youtube-2-s023ciip0vqw4syu58lz?__cf_chl_tk=AJ6lvLVErvY1hGkhKTBpnb5fXsyGIvxuTB5fMB.ojkI-1793691977-1.0.1.1-Cmf0D65Y983H25cyhuRafrkCHAz5UPa.8B4n1YMVojg)
@@ -24005,7 +24041,7 @@ omg
 
 ---
 
-### 1078. Post 1078
+### 1081. Post 1081
 **Author:** ハルモリ
 
 あ
@@ -24017,7 +24053,7 @@ omg
 
 ---
 
-### 1079. Post 1079
+### 1082. Post 1082
 **Author:** 昼夜逆転太郎
 
 お　は　よ　う
@@ -24029,7 +24065,7 @@ omg
 
 ---
 
-### 1080. Post 1080
+### 1083. Post 1083
 **Author:** 昼夜逆転太郎
 
 はおｒ−
@@ -24041,7 +24077,7 @@ omg
 
 ---
 
-### 1081. Post 1081
+### 1084. Post 1084
 **Author:** 昼夜逆転太郎
 
 はお
@@ -24055,7 +24091,7 @@ omg
 
 ---
 
-### 1082. Post 1082
+### 1085. Post 1085
 **Author:** この世界の神（？）
 
 [https://anisub.tv/](https://anisub.tv/)
@@ -24067,7 +24103,7 @@ omg
 
 ---
 
-### 1083. Post 1083
+### 1086. Post 1086
 **Author:** 〜〜〜xルート (1abasukebu)
 
 [https://dia-tube1.lovable.app](https://dia-tube1.lovable.app)
@@ -24093,7 +24129,7 @@ omg
 
 ---
 
-### 1084. Post 1084
+### 1087. Post 1087
 **Author:** いちか
 
 雑談部屋入ってきてー！！
@@ -24109,7 +24145,7 @@ omg
 
 ---
 
-### 1085. Post 1085
+### 1088. Post 1088
 **Author:** ミヤマギク
 
 [https://www.mediafire.com/file/yyknbplyubxbrjn/v3.0.0-dev.sb3.zip/file](https://www.mediafire.com/file/yyknbplyubxbrjn/v3.0.0-dev.sb3.zip/file)
@@ -24123,7 +24159,7 @@ omg
 
 ---
 
-### 1086. Post 1086
+### 1089. Post 1089
 **Author:** su-paboy
 
 オムh
@@ -24135,7 +24171,7 @@ omg
 
 ---
 
-### 1087. Post 1087
+### 1090. Post 1090
 **Author:** usi
 
 [https://tobyfox.bandcamp.com/album/undertale-soundtrack](https://tobyfox.bandcamp.com/album/undertale-soundtrack)
@@ -24149,42 +24185,6 @@ omg
 - **Post color:** White
 - **Created At:** Nov 03, 2026 11:53pm
 - **Updated At:** Nov 03, 2026 11:53pm
-
----
-
-### 1088. Post 1088
-**Author:** いちか (nichika715bado)
-
-[https://padlet.com/nichika715bado/padlet-s0253whnfbpii63qw18y](https://padlet.com/nichika715bado/padlet-s0253whnfbpii63qw18y)
-
-#### Additional Information
-- **Post color:** White
-- **Created At:** Nov 04, 2026 12:33am
-- **Updated At:** Nov 04, 2026 12:33am
-
----
-
-### 1089. Post 1089
-**Author:** いちか (nichika715bado)
-
-[https://padlet.com/nichika715bado/padlet-s0253whnfbpii63qw18y](https://padlet.com/nichika715bado/padlet-s0253whnfbpii63qw18y)
-
-#### Additional Information
-- **Post color:** White
-- **Created At:** Nov 04, 2026 12:33am
-- **Updated At:** Nov 04, 2026 12:33am
-
----
-
-### 1090. Post 1090
-**Author:** いちか (nichika715bado)
-
-[https://padlet.com/nichika715bado/padlet-s0253whnfbpii63qw18y](https://padlet.com/nichika715bado/padlet-s0253whnfbpii63qw18y)
-
-#### Additional Information
-- **Post color:** White
-- **Created At:** Nov 04, 2026 12:33am
-- **Updated At:** Nov 04, 2026 12:33am
 
 ---
 
@@ -24205,6 +24205,42 @@ omg
 
 [https://padlet.com/nichika715bado/padlet-s0253whnfbpii63qw18y](https://padlet.com/nichika715bado/padlet-s0253whnfbpii63qw18y)
 
+#### Additional Information
+- **Post color:** White
+- **Created At:** Nov 04, 2026 12:33am
+- **Updated At:** Nov 04, 2026 12:33am
+
+---
+
+### 1093. Post 1093
+**Author:** いちか (nichika715bado)
+
+[https://padlet.com/nichika715bado/padlet-s0253whnfbpii63qw18y](https://padlet.com/nichika715bado/padlet-s0253whnfbpii63qw18y)
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Nov 04, 2026 12:33am
+- **Updated At:** Nov 04, 2026 12:33am
+
+---
+
+### 1094. Post 1094
+**Author:** いちか (nichika715bado)
+
+[https://padlet.com/nichika715bado/padlet-s0253whnfbpii63qw18y](https://padlet.com/nichika715bado/padlet-s0253whnfbpii63qw18y)
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Nov 04, 2026 12:33am
+- **Updated At:** Nov 04, 2026 12:33am
+
+---
+
+### 1095. Post 1095
+**Author:** いちか (nichika715bado)
+
+[https://padlet.com/nichika715bado/padlet-s0253whnfbpii63qw18y](https://padlet.com/nichika715bado/padlet-s0253whnfbpii63qw18y)
+
 #### Comments (2)
 - **（）** (Nov 04, 2026 01:05am): 寝ません
 - **いちか** (Nov 04, 2026 01:19am): 寝ましょう！w
@@ -24216,7 +24252,7 @@ omg
 
 ---
 
-### 1093. Post 1093
+### 1096. Post 1096
 **Author:** 刺身大好き日本大好き私外国人
 
 yuagei?????????????????????/
@@ -24231,7 +24267,7 @@ yuagei?????????????????????/
 
 ---
 
-### 1094. Post 1094
+### 1097. Post 1097
 **Author:** （）
 
 おはよう
@@ -24243,7 +24279,7 @@ yuagei?????????????????????/
 
 ---
 
-### 1095. Post 1095
+### 1098. Post 1098
 **Author:** （）
 
 [https://padlet.com/nichika715bado/padlet-s0253whnfbpii63qw18y](https://padlet.com/nichika715bado/padlet-s0253whnfbpii63qw18y)
@@ -24255,7 +24291,7 @@ yuagei?????????????????????/
 
 ---
 
-### 1096. Post 1096
+### 1099. Post 1099
 **Author:** いちか (nichika715bado)
 
 [https://padlet.com/nichika715bado/padlet-s0253whnfbpii63qw18y](https://padlet.com/nichika715bado/padlet-s0253whnfbpii63qw18y)
@@ -24269,7 +24305,7 @@ yuagei?????????????????????/
 
 ---
 
-### 1097. Post 1097
+### 1100. Post 1100
 **Author:** （）
 
 はろ
@@ -24281,7 +24317,7 @@ yuagei?????????????????????/
 
 ---
 
-### 1098. Post 1098
+### 1101. Post 1101
 **Author:** （）
 
 [https://padlet.com/nichika715bado/padlet-s0253whnfbpii63qw18y](https://padlet.com/nichika715bado/padlet-s0253whnfbpii63qw18y)
@@ -24298,7 +24334,7 @@ yuagei?????????????????????/
 
 ---
 
-### 1099. Post 1099
+### 1102. Post 1102
 **Author:** （）
 
 はろはろ
@@ -24310,7 +24346,7 @@ yuagei?????????????????????/
 
 ---
 
-### 1100. Post 1100
+### 1103. Post 1103
 **Author:** いちか (nichika715bado)
 
 [https://padlet.com/nichika715bado/padlet-s0253whnfbpii63qw18y](https://padlet.com/nichika715bado/padlet-s0253whnfbpii63qw18y)
@@ -24326,7 +24362,7 @@ yuagei?????????????????????/
 
 ---
 
-### 1101. Post 1101
+### 1104. Post 1104
 **Author:** 納豆
 
 ｚｅｔａやりたいよぉぉぉぉぉぉおぉおおおお
@@ -24341,7 +24377,7 @@ yuagei?????????????????????/
 
 ---
 
-### 1102. Post 1102
+### 1105. Post 1105
 **Author:** Bzz_++98over3WolesSaie_enter.code!
 
 Whiter.aserandhiiHunhun\_masaotti.Ongass\_Glass5162131313981173613513785121212313\_M398nnde\_「Meroon」
@@ -24357,7 +24393,7 @@ Whiter.aserandhiiHunhun\_masaotti.Ongass\_Glass516213131398117361351378512121231
 
 ---
 
-### 1103. Post 1103
+### 1106. Post 1106
 **Author:** カトウコウシロウ (gs213235)
 
 う
@@ -24369,7 +24405,7 @@ Whiter.aserandhiiHunhun\_masaotti.Ongass\_Glass516213131398117361351378512121231
 
 ---
 
-### 1104. Post 1104
+### 1107. Post 1107
 **Author:** しあtube見たい民
 
 しあtube見る方法教えてください
@@ -24384,7 +24420,7 @@ Whiter.aserandhiiHunhun\_masaotti.Ongass\_Glass516213131398117361351378512121231
 
 ---
 
-### 1105. Post 1105
+### 1108. Post 1108
 **Author:** 我自王開児！
 
 Not reaper
@@ -24399,7 +24435,7 @@ Not reaper
 
 ---
 
-### 1106. Post 1106
+### 1109. Post 1109
 **Author:** こんにちは
 
 0o0
@@ -24411,7 +24447,7 @@ Not reaper
 
 ---
 
-### 1107. Post 1107
+### 1110. Post 1110
 **Author:** scgsTuatagzvaivx2cg1iusg2g3qoydhgcsoagdoieugc¥egqou3¥
 
 Canva.com
@@ -24423,7 +24459,7 @@ Canva.com
 
 ---
 
-### 1108. Post 1108
+### 1111. Post 1111
 **Author:** ✌︎
 
 ✌︎
@@ -24438,7 +24474,7 @@ Canva.com
 
 ---
 
-### 1109. Post 1109
+### 1112. Post 1112
 **Author:** 戌月真 (inutukisin1213)
 
 YouTubeが見たい
@@ -24453,7 +24489,7 @@ YouTubeが見たい
 
 ---
 
-### 1110. Post 1110
+### 1113. Post 1113
 **Author:** Aino (s1902133_2)
 
 学タブでディスコードできませんかー（）
@@ -24465,7 +24501,7 @@ YouTubeが見たい
 
 ---
 
-### 1111. Post 1111
+### 1114. Post 1114
 **Author:** ユメノキ
 
 マイクラ
@@ -24477,7 +24513,7 @@ YouTubeが見たい
 
 ---
 
-### 1112. Post 1112
+### 1115. Post 1115
 **Author:** サリー
 
 こんにちはー
@@ -24489,7 +24525,7 @@ YouTubeが見たい
 
 ---
 
-### 1113. Post 1113
+### 1116. Post 1116
 **Author:** ()
 
 はろー
@@ -24501,7 +24537,7 @@ YouTubeが見たい
 
 ---
 
-### 1114. Post 1114
+### 1117. Post 1117
 **Author:** ぬおーちゃんぽん
 
 初夏ー久しぶりに喋ろー😭
@@ -24518,7 +24554,7 @@ YouTubeが見たい
 
 ---
 
-### 1115. Post 1115
+### 1118. Post 1118
 **Author:** ワニャーさん(テラビットでフォローして)
 
 なんでこんな重いん？コメントに返信したいのに逃げられる
@@ -24533,7 +24569,7 @@ YouTubeが見たい
 
 ---
 
-### 1116. Post 1116
+### 1119. Post 1119
 **Author:** ワニャーさん(テラビットででフォロワー250)
 
 このサイト重すぎて、充電の減りやばい👁️👄👁️
@@ -24545,7 +24581,7 @@ YouTubeが見たい
 
 ---
 
-### 1117. Post 1117
+### 1120. Post 1120
 **Author:** 繊維添えの男
 
 ウィーーー
@@ -24557,7 +24593,7 @@ YouTubeが見たい
 
 ---
 
-### 1118. Post 1118
+### 1121. Post 1121
 **Author:** CakkieernnKonKon
 
 うーむ
@@ -24569,7 +24605,7 @@ YouTubeが見たい
 
 ---
 
-### 1119. Post 1119
+### 1122. Post 1122
 **Author:** かきくけこんぶ
 
 [https://d1wavj9j1zobfs.cloudfront.net/](https://d1wavj9j1zobfs.cloudfront.net/)
@@ -24581,7 +24617,7 @@ YouTubeが見たい
 
 ---
 
-### 1120. Post 1120
+### 1123. Post 1123
 **Author:** おさるさん
 
 ティックトックの見方教えて
@@ -24593,7 +24629,7 @@ YouTubeが見たい
 
 ---
 
-### 1121. Post 1121
+### 1124. Post 1124
 **Author:** ナギコ
 
 [HypeStudy — Secure Study Platform for Students](https://petezah.nana.inducort.com/)
@@ -24605,7 +24641,7 @@ YouTubeが見たい
 
 ---
 
-### 1122. Post 1122
+### 1125. Post 1125
 **Author:** ❃꒰ঌ𝓣𝓼𝓾𝓫𝓪𝓼𝓪໒꒱❃🟩 (tubasa13)
 
 入って欲しいな
@@ -24619,7 +24655,7 @@ YouTubeが見たい
 
 ---
 
-### 1123. Post 1123
+### 1126. Post 1126
 **Author:** アメヒカリ
 
 [https://sushida.net/play.html?kana#top](https://sushida.net/play.html?kana#top)
@@ -24631,7 +24667,7 @@ YouTubeが見たい
 
 ---
 
-### 1124. Post 1124
+### 1127. Post 1127
 **Author:** いむ大好きマン
 
 と　た　りーサイエンスって調べてみ
@@ -24649,7 +24685,7 @@ YouTubeが見たい
 
 ---
 
-### 1125. Post 1125
+### 1128. Post 1128
 **Author:** キノメビ
 
 イムキング聞きたいて👑
@@ -24661,7 +24697,7 @@ YouTubeが見たい
 
 ---
 
-### 1126. Post 1126
+### 1129. Post 1129
 **Author:** 流行りがわかんないです⭐︎ (e0321009)
 
 ははははははは
@@ -24677,7 +24713,7 @@ YouTubeが見たい
 
 ---
 
-### 1127. Post 1127
+### 1130. Post 1130
 **Author:** 江戸川区在住の小6
 
 炊飯器の裏技部屋にいいのあるよ。あとさっきみんなでおなら大会した。(みんなで嗅ぎ合う)
@@ -24696,7 +24732,7 @@ YouTubeが見たい
 
 ---
 
-### 1128. Post 1128
+### 1131. Post 1131
 **Author:** ワニャーさん(神)
 
 誰かリアタイでいるやついる？1時までずっとこ↑こ↓にいるから居たら返信してクレメンス
@@ -24708,7 +24744,7 @@ YouTubeが見たい
 
 ---
 
-### 1129. Post 1129
+### 1132. Post 1132
 **Author:** ワニャーさん(神)
 
 .
@@ -24723,7 +24759,7 @@ YouTubeが見たい
 
 ---
 
-### 1130. Post 1130
+### 1133. Post 1133
 **Author:** マガド0908
 
 ブロックされないゲーム知りませんか?
@@ -24741,7 +24777,7 @@ YouTubeが見たい
 
 ---
 
-### 1131. Post 1131
+### 1134. Post 1134
 **Author:** タドリカゼ
 
 あ
@@ -24753,7 +24789,7 @@ YouTubeが見たい
 
 ---
 
-### 1132. Post 1132
+### 1135. Post 1135
 **Author:** タドリカゼ
 
  みてー
@@ -24765,7 +24801,7 @@ YouTubeが見たい
 
 ---
 
-### 1133. Post 1133
+### 1136. Post 1136
 **Author:** ちきぃん
 
 誰かあぁ
@@ -24777,7 +24813,7 @@ YouTubeが見たい
 
 ---
 
-### 1134. Post 1134
+### 1137. Post 1137
 **Author:** ちきぃん
 
 あ
@@ -24789,7 +24825,7 @@ YouTubeが見たい
 
 ---
 
-### 1135. Post 1135
+### 1138. Post 1138
 **Author:** けけろ
 
 初投稿です。
@@ -24805,7 +24841,7 @@ YouTubeが見たい
 
 ---
 
-### 1136. Post 1136
+### 1139. Post 1139
 **Author:** アサノヒカリ
 
 ああああ
@@ -24817,7 +24853,7 @@ YouTubeが見たい
 
 ---
 
-### 1137. Post 1137
+### 1140. Post 1140
 **Author:** けけろ
 
 プロセカすきなひとーーーーーー！！🙋
@@ -24832,7 +24868,7 @@ YouTubeが見たい
 
 ---
 
-### 1138. Post 1138
+### 1141. Post 1141
 **Author:** 宇郷奏多　リア友とペア画中🪽 (14113716)
 
 h
@@ -24844,7 +24880,7 @@ h
 
 ---
 
-### 1139. Post 1139
+### 1142. Post 1142
 **Author:** ソラマド
 
 [https://www.mediafire.com/file/j0qhmealfyc1rkt/Sodium+Mod+V3+New.mcpack.zip/file](https://www.mediafire.com/file/j0qhmealfyc1rkt/Sodium+Mod+V3+New.mcpack.zip/file)
@@ -24858,7 +24894,7 @@ h
 
 ---
 
-### 1140. Post 1140
+### 1143. Post 1143
 **Author:** ノヒカリ
 
 [https://www.mediafire.com/file/ow6h5pk7dn8zuw5/figura-0.1.6+1.21.4-neoforge-mc.jar/file](https://www.mediafire.com/file/ow6h5pk7dn8zuw5/figura-0.1.6+1.21.4-neoforge-mc.jar/file)
@@ -24872,7 +24908,7 @@ h
 
 ---
 
-### 1141. Post 1141
+### 1144. Post 1144
 **Author:** ソラヤケ
 
 [https://www.mediafire.com/file/zihz0xdia0blpuw/Chromium+Client+Offline.zip/file](https://www.mediafire.com/file/zihz0xdia0blpuw/Chromium+Client+Offline.zip/file)くらいあんと
@@ -24884,7 +24920,7 @@ h
 
 ---
 
-### 1142. Post 1142
+### 1145. Post 1145
 **Author:** あゆっち
 
 なんかめっちゃおもいんだけどなぜに
@@ -24896,7 +24932,7 @@ h
 
 ---
 
-### 1143. Post 1143
+### 1146. Post 1146
 **Author:** アルカナ
 
 こんな場所あったんですね
@@ -24908,7 +24944,7 @@ h
 
 ---
 
-### 1144. Post 1144
+### 1147. Post 1147
 **Author:** アンダーテールっていいよね (gs215590)
 
 .
@@ -24924,7 +24960,7 @@ h
 
 ---
 
-### 1145. Post 1145
+### 1148. Post 1148
 **Author:** フネマチ
 
 g
@@ -24936,7 +24972,7 @@ g
 
 ---
 
-### 1146. Post 1146
+### 1149. Post 1149
 **Author:** フネマチ
 
 、
@@ -24948,7 +24984,7 @@ g
 
 ---
 
-### 1147. Post 1147
+### 1150. Post 1150
 **Author:** ティキ (s20183330)
 
 色々なサイトがありますが物によっては入れる人や入れない人などがいますよねなのでスライドなどでサイト貼り付けいろいろな人が気軽にできるようなところを作りたいので入ってください。[https://docs.google.com/presentation/d/1fyBabDWURdG21Mkmakdct4p3y-de\_DexMMM2ACqFXC0/edit?slide=id.p#slide=id.p](https://docs.google.com/presentation/d/1fyBabDWURdG21Mkmakdct4p3y-de_DexMMM2ACqFXC0/edit?slide=id.p#slide=id.p)　
@@ -24960,7 +24996,7 @@ g
 
 ---
 
-### 1148. Post 1148
+### 1151. Post 1151
 **Author:** ナツアメ
 
 漫画サイト教えて
@@ -24972,7 +25008,7 @@ g
 
 ---
 
-### 1149. Post 1149
+### 1152. Post 1152
 **Author:** 神様
 
 しゅうがくりょこう広島県いくんだけどなんかいいおみやげない？
@@ -24987,7 +25023,7 @@ g
 
 ---
 
-### 1150. Post 1150
+### 1153. Post 1153
 **Author:** ふ
 
 はろ
@@ -24999,7 +25035,7 @@ g
 
 ---
 
-### 1151. Post 1151
+### 1154. Post 1154
 **Author:** ティティティーン
 
 うんこ897126
@@ -25011,7 +25047,7 @@ g
 
 ---
 
-### 1152. Post 1152
+### 1155. Post 1155
 **Author:** ティティティーン
 
 yすぅ62
@@ -25023,7 +25059,7 @@ yすぅ62
 
 ---
 
-### 1153. Post 1153
+### 1156. Post 1156
 **Author:** 流行りがわかんないです⭐︎ (e0321009)
 
 きちゃー
@@ -25039,7 +25075,7 @@ yすぅ62
 
 ---
 
-### 1154. Post 1154
+### 1157. Post 1157
 **Author:** ブロック解除マスター
 
 ああ
@@ -25051,7 +25087,7 @@ yすぅ62
 
 ---
 
-### 1155. Post 1155
+### 1158. Post 1158
 **Author:** ブロック解除マスター
 
 田所浩二
@@ -25063,7 +25099,7 @@ yすぅ62
 
 ---
 
-### 1156. Post 1156
+### 1159. Post 1159
 **Author:** 内倉
 
 あ
@@ -25075,7 +25111,7 @@ yすぅ62
 
 ---
 
-### 1157. Post 1157
+### 1160. Post 1160
 **Author:** あ (18005747)
 
 [https://padlet.com/shaidajd/padlet-xkf3zclek6wi0hy7?lang=ja](https://padlet.com/shaidajd/padlet-xkf3zclek6wi0hy7?lang=ja)
@@ -25087,7 +25123,7 @@ yすぅ62
 
 ---
 
-### 1158. Post 1158
+### 1161. Post 1161
 **Author:** あ (18005747)
 
 [https://padlet.com/shaidajd/padlet-xkf3zclek6wi0hy7?lang=ja](https://padlet.com/shaidajd/padlet-xkf3zclek6wi0hy7?lang=ja)
@@ -25099,7 +25135,7 @@ yすぅ62
 
 ---
 
-### 1159. Post 1159
+### 1162. Post 1162
 **Author:** フキノト
 
 あやなは
@@ -25111,7 +25147,7 @@ yすぅ62
 
 ---
 
-### 1160. Post 1160
+### 1163. Post 1163
 **Author:** 阿部樹生 (1816014_1)
 
 [https://sfasoftballcamps.com/h](https://sfasoftballcamps.com/h)
@@ -25131,7 +25167,7 @@ yすぅ62
 
 ---
 
-### 1161. Post 1161
+### 1164. Post 1164
 **Author:** モリノト
 
 やりたい
@@ -25143,7 +25179,7 @@ yすぅ62
 
 ---
 
-### 1162. Post 1162
+### 1165. Post 1165
 **Author:** モリノト
 
 やリマせんｋじゃ
@@ -25155,7 +25191,7 @@ yすぅ62
 
 ---
 
-### 1163. Post 1163
+### 1166. Post 1166
 **Author:** アオゾラミ
 
 ししききき
@@ -25167,7 +25203,7 @@ yすぅ62
 
 ---
 
-### 1164. Post 1164
+### 1167. Post 1167
 **Author:** マグロ
 
 **埼玉県さいたま市北区土呂町１丁目４４－４**
@@ -25179,7 +25215,7 @@ yすぅ62
 
 ---
 
-### 1165. Post 1165
+### 1168. Post 1168
 **Author:** 7t1dhf (7t1dhf)
 
 来てね
@@ -25193,7 +25229,7 @@ yすぅ62
 
 ---
 
-### 1166. Post 1166
+### 1169. Post 1169
 **Author:** コトノハ
 
 誰か今やってて暇な人いないっすか？
@@ -25205,7 +25241,7 @@ yすぅ62
 
 ---
 
-### 1167. Post 1167
+### 1170. Post 1170
 **Author:** 尾ｯ派井摸身模身
 
 ゲーム教えて〜インターセーフでもできるやつ〜＾ー＾
@@ -25217,7 +25253,7 @@ yすぅ62
 
 ---
 
-### 1168. Post 1168
+### 1171. Post 1171
 **Author:** テラビットやってるやつおらんの
 
 テラビットやってんの多分俺だけ泣
@@ -25229,7 +25265,7 @@ yすぅ62
 
 ---
 
-### 1169. Post 1169
+### 1172. Post 1172
 **Author:** テラビットやってるやつおらんの
 
 Https://:scriptreruey,s//jeiye36idhebdiabdcjw8hejkabiodshw2ww82723bkbsxaiuwgd8aovkwdksva76wdgao8vwdsoaywvdsuawdbsavwdyusvaywdvsvay7wds76av67dwv7svawvd6safe6f7ef6etffgyvdudvkuwdvuavdwydvDvdawdk.com
@@ -25241,7 +25277,7 @@ Https://:scriptreruey,s//jeiye36idhebdiabdcjw8hejkabiodshw2ww82723bkbsxaiuwgd8ao
 
 ---
 
-### 1170. Post 1170
+### 1173. Post 1173
 **Author:** マドベ
 
 予言南海トラフ2032年12月
@@ -25256,7 +25292,7 @@ Https://:scriptreruey,s//jeiye36idhebdiabdcjw8hejkabiodshw2ww82723bkbsxaiuwgd8ao
 
 ---
 
-### 1171. Post 1171
+### 1174. Post 1174
 **Author:** ワイ
 
 こんにちは
@@ -25268,7 +25304,7 @@ Https://:scriptreruey,s//jeiye36idhebdiabdcjw8hejkabiodshw2ww82723bkbsxaiuwgd8ao
 
 ---
 
-### 1172. Post 1172
+### 1175. Post 1175
 **Author:** 先生に画面見られたくない
 
 クラスルームというアプリで先生が生徒の画面を見れるようになったんですけど、先生側から見れないようにするにはどうすればいいですか？
@@ -25280,7 +25316,7 @@ Https://:scriptreruey,s//jeiye36idhebdiabdcjw8hejkabiodshw2ww82723bkbsxaiuwgd8ao
 
 ---
 
-### 1173. Post 1173
+### 1176. Post 1176
 **Author:** 先生に画面見られたくない
 
 クラスルームというアプリで先生が生徒の画面を見れるようになったんですけど、先生側から見れないようにするにはどうすればいいですか？
@@ -25292,7 +25328,7 @@ Https://:scriptreruey,s//jeiye36idhebdiabdcjw8hejkabiodshw2ww82723bkbsxaiuwgd8ao
 
 ---
 
-### 1174. Post 1174
+### 1177. Post 1177
 **Author:** 先生に画面見られたくない
 
 クラスルームというアプリで先生が生徒の画面を見れるようになったんですけど、先生側から見れないようにするにはどうすればいいですか？
@@ -25304,7 +25340,7 @@ Https://:scriptreruey,s//jeiye36idhebdiabdcjw8hejkabiodshw2ww82723bkbsxaiuwgd8ao
 
 ---
 
-### 1175. Post 1175
+### 1178. Post 1178
 **Author:** 先生に画面見られたくない
 
 クラスルームというアプリで先生が生徒の画面を見れるようになったんですけど、先生側から見れないようにするにはどうすればいいですか？
@@ -25316,7 +25352,7 @@ Https://:scriptreruey,s//jeiye36idhebdiabdcjw8hejkabiodshw2ww82723bkbsxaiuwgd8ao
 
 ---
 
-### 1176. Post 1176
+### 1179. Post 1179
 **Author:** 先生に画面見られたくない
 
 クラスルームというアプリで先生が生徒の画面を見れるようになったんですけど、先生側から見れないようにするにはどうすればいいですか？＠ユウチュウブ
@@ -25332,7 +25368,7 @@ Https://:scriptreruey,s//jeiye36idhebdiabdcjw8hejkabiodshw2ww82723bkbsxaiuwgd8ao
 
 ---
 
-### 1177. Post 1177
+### 1180. Post 1180
 **Author:** ホワイトタイガー
 
 [https://talk.brave.com/4QehkVBXonXX7v\_JVWui-JTwbDvF8USG-oBMuhPlsEY](https://talk.brave.com/4QehkVBXonXX7v_JVWui-JTwbDvF8USG-oBMuhPlsEY)　これの別の部屋が開きたいんですけど‥
@@ -25344,7 +25380,7 @@ Https://:scriptreruey,s//jeiye36idhebdiabdcjw8hejkabiodshw2ww82723bkbsxaiuwgd8ao
 
 ---
 
-### 1178. Post 1178
+### 1181. Post 1181
 **Author:** ミソラノ
 
 ・
@@ -25356,7 +25392,7 @@ Https://:scriptreruey,s//jeiye36idhebdiabdcjw8hejkabiodshw2ww82723bkbsxaiuwgd8ao
 
 ---
 
-### 1179. Post 1179
+### 1182. Post 1182
 **Author:** ヤマザクラ
 
 あ
@@ -25368,7 +25404,7 @@ Https://:scriptreruey,s//jeiye36idhebdiabdcjw8hejkabiodshw2ww82723bkbsxaiuwgd8ao
 
 ---
 
-### 1180. Post 1180
+### 1183. Post 1183
 **Author:** にじさんじオタク
 
 [https://took.jp/tools/](https://took.jp/tools/)
@@ -25382,7 +25418,7 @@ Https://:scriptreruey,s//jeiye36idhebdiabdcjw8hejkabiodshw2ww82723bkbsxaiuwgd8ao
 
 ---
 
-### 1181. Post 1181
+### 1184. Post 1184
 **Author:** Aa (sr11053)
 
 もう少しで期末があります
@@ -25396,7 +25432,7 @@ Https://:scriptreruey,s//jeiye36idhebdiabdcjw8hejkabiodshw2ww82723bkbsxaiuwgd8ao
 
 ---
 
-### 1182. Post 1182
+### 1185. Post 1185
 **Author:** Aa (sr11053)
 
 母に誕生日プレゼントを渡したいのですがネットで頼もうと思っています
@@ -25413,7 +25449,7 @@ Https://:scriptreruey,s//jeiye36idhebdiabdcjw8hejkabiodshw2ww82723bkbsxaiuwgd8ao
 
 ---
 
-### 1183. Post 1183
+### 1186. Post 1186
 **Author:** 青葉　こと　ﾟ⋆˙꒰ঌ ♡ ໒꒱˙⋆ﾟリア友とペア画中ﾟ⋆˙꒰ঌ ♡ ໒꒱˙⋆ﾟ (21sc0018)
 
 奏多なんだよー
@@ -25425,7 +25461,7 @@ Https://:scriptreruey,s//jeiye36idhebdiabdcjw8hejkabiodshw2ww82723bkbsxaiuwgd8ao
 
 ---
 
-### 1184. Post 1184
+### 1187. Post 1187
 **Author:** ゆうまあチャンネル
 
 教えて（僕のヒーローアカデミアウルトラランブルの仕方）
@@ -25437,7 +25473,7 @@ Https://:scriptreruey,s//jeiye36idhebdiabdcjw8hejkabiodshw2ww82723bkbsxaiuwgd8ao
 
 ---
 
-### 1185. Post 1185
+### 1188. Post 1188
 **Author:** ホワイトタイガー
 
 熱笑を来年流行らせよう
@@ -25449,7 +25485,7 @@ Https://:scriptreruey,s//jeiye36idhebdiabdcjw8hejkabiodshw2ww82723bkbsxaiuwgd8ao
 
 ---
 
-### 1186. Post 1186
+### 1189. Post 1189
 **Author:** もか╰(*´︶`*)╯
 
 初投稿です( ͡° ͜ʖ ͡°)仲良くして欲しいです！
@@ -25461,7 +25497,7 @@ Https://:scriptreruey,s//jeiye36idhebdiabdcjw8hejkabiodshw2ww82723bkbsxaiuwgd8ao
 
 ---
 
-### 1187. Post 1187
+### 1190. Post 1190
 **Author:** ホワイトタイガー
 
 まじでYouTube見る方法教えてください
@@ -25489,7 +25525,7 @@ YouTubeみえるよって書いてあったサイトも
 
 ---
 
-### 1188. Post 1188
+### 1191. Post 1191
 **Author:** イスカ
 
 はじめてとうこうしてみたーーーーーー
@@ -25501,7 +25537,7 @@ YouTubeみえるよって書いてあったサイトも
 
 ---
 
-### 1189. Post 1189
+### 1192. Post 1192
 **Author:** もか╰(*´︶`*)╯
 
 こんにちわぁ仲良くしてください！
@@ -25513,7 +25549,7 @@ YouTubeみえるよって書いてあったサイトも
 
 ---
 
-### 1190. Post 1190
+### 1193. Post 1193
 **Author:** イグクラが大好きな人
 
 初投稿失礼します。だれか学タブでEagleCraftの最新バージョン(サルファーキューブがいるバージョン)もってない？持ってたらURLほしいです。
@@ -25525,7 +25561,7 @@ YouTubeみえるよって書いてあったサイトも
 
 ---
 
-### 1191. Post 1191
+### 1194. Post 1194
 **Author:** アンダーテールっていいよね (gs215590)
 
 もうマジアンテかたろ...
@@ -25540,7 +25576,7 @@ YouTubeみえるよって書いてあったサイトも
 
 ---
 
-### 1192. Post 1192
+### 1195. Post 1195
 **Author:** もか╰(*´︶`*)╯
 
 ゼタのやり方おしえてほしぃ
@@ -25556,7 +25592,7 @@ YouTubeみえるよって書いてあったサイトも
 
 ---
 
-### 1193. Post 1193
+### 1196. Post 1196
 **Author:** P.T
 
 [https://lite.tiktok.com/t/ZSpH9U6AS/](https://lite.tiktok.com/t/ZSpH9U6AS/)
@@ -25568,7 +25604,7 @@ YouTubeみえるよって書いてあったサイトも
 
 ---
 
-### 1194. Post 1194
+### 1197. Post 1197
 **Author:** P.T
 
 てぃくとっく　[https://lite.tiktok.com/t/ZSpH9U6AS/](https://lite.tiktok.com/t/ZSpH9U6AS/)
@@ -25580,7 +25616,7 @@ YouTubeみえるよって書いてあったサイトも
 
 ---
 
-### 1195. Post 1195
+### 1198. Post 1198
 **Author:** スマブラドーパミン出る
 
 なんでyoutube見れるんですか？？
@@ -25596,7 +25632,7 @@ YouTubeみえるよって書いてあったサイトも
 
 ---
 
-### 1196. Post 1196
+### 1199. Post 1199
 **Author:** 春巻き
 
 春巻き好きなやつ
@@ -25613,7 +25649,7 @@ YouTubeみえるよって書いてあったサイトも
 
 ---
 
-### 1197. Post 1197
+### 1200. Post 1200
 **Author:** 春巻き
 
 うい
@@ -25653,7 +25689,7 @@ YouTubeみえるよって書いてあったサイトも
 
 ---
 
-### 1198. Post 1198
+### 1201. Post 1201
 **Author:** ホシノヤ
 
 Youtube って見れますか❓
@@ -25669,7 +25705,7 @@ Youtube って見れますか❓
 
 ---
 
-### 1199. Post 1199
+### 1202. Post 1202
 **Author:** お9
 
 [https://script.google.com/a/macros/ict.adachi.ed.jp/s/AKfycbxl4Wntk5jzzwj3wq71m9v33gMqWRGpNEHWtZXXKomLy\_ylOVWRPXrPWJEOwn84ONCr/exec](https://script.google.com/a/macros/ict.adachi.ed.jp/s/AKfycbxl4Wntk5jzzwj3wq71m9v33gMqWRGpNEHWtZXXKomLy_ylOVWRPXrPWJEOwn84ONCr/exec)
@@ -25681,7 +25717,7 @@ Youtube って見れますか❓
 
 ---
 
-### 1200. Post 1200
+### 1203. Post 1203
 **Author:** ウノハナ
 
 あ
@@ -25693,7 +25729,7 @@ Youtube って見れますか❓
 
 ---
 
-### 1201. Post 1201
+### 1204. Post 1204
 **Author:** Ikuuuu
 
 Saisin
@@ -25705,7 +25741,7 @@ Saisin
 
 ---
 
-### 1202. Post 1202
+### 1205. Post 1205
 **Author:** 春巻き
 
 bhjの
@@ -25731,7 +25767,7 @@ bhjの
 
 ---
 
-### 1203. Post 1203
+### 1206. Post 1206
 **Author:** もか╰(*´︶`*)╯
 
 これ大丈夫なんか？笑笑先生にばれそ
@@ -25746,7 +25782,7 @@ bhjの
 
 ---
 
-### 1204. Post 1204
+### 1207. Post 1207
 **Author:** 7t1dhf (7t1dhf)
 
 来てね[https://padlet.com/7c7f65d1/proxy-s023fwc1ifndgc168zwf](https://padlet.com/7c7f65d1/proxy-s023fwc1ifndgc168zwf)
@@ -25758,7 +25794,7 @@ bhjの
 
 ---
 
-### 1205. Post 1205
+### 1208. Post 1208
 **Author:** ＃おもち。
 
 招待した人しか来ないでください！
@@ -25827,7 +25863,7 @@ bhjの
 
 ---
 
-### 1206. Post 1206
+### 1209. Post 1209
 **Author:** クッキー
 
 こんにちは
@@ -25839,7 +25875,7 @@ bhjの
 
 ---
 
-### 1207. Post 1207
+### 1210. Post 1210
 **Author:** アサリ
 
 招待しか来ないでください！
@@ -25853,7 +25889,7 @@ bhjの
 
 ---
 
-### 1208. Post 1208
+### 1211. Post 1211
 **Author:** アサリ
 
 招待した人しか来ないでください！
@@ -25865,7 +25901,7 @@ bhjの
 
 ---
 
-### 1209. Post 1209
+### 1212. Post 1212
 **Author:** あめ
 
 招待した人しか来ないでください！
@@ -25883,7 +25919,7 @@ bhjの
 
 ---
 
-### 1210. Post 1210
+### 1213. Post 1213
 **Author:** にゃは
 
 にじさんじ
@@ -25899,7 +25935,7 @@ bhjの
 
 ---
 
-### 1211. Post 1211
+### 1214. Post 1214
 **Author:** 削除済みユーザー
 
 [https://yandex.uz/games/app/vzryvnye-bloki-kubomaniia-515574?utm\_source=homescreen\_icon&pwa=1](https://yandex.uz/games/app/vzryvnye-bloki-kubomaniia-515574?utm_source=homescreen_icon&pwa=1)
@@ -25911,7 +25947,7 @@ bhjの
 
 ---
 
-### 1212. Post 1212
+### 1215. Post 1215
 **Author:** きなこ (h1422011)
 
 誰か6ちゃんねるのURL知ってる人貼って
@@ -25923,7 +25959,7 @@ bhjの
 
 ---
 
-### 1213. Post 1213
+### 1216. Post 1216
 **Author:** クッキー
 
 しょうたいしたんしかくるな♡!
@@ -25935,7 +25971,7 @@ bhjの
 
 ---
 
-### 1214. Post 1214
+### 1217. Post 1217
 **Author:** ミチクサ
 
 あ
@@ -25947,7 +25983,7 @@ bhjの
 
 ---
 
-### 1215. Post 1215
+### 1218. Post 1218
 **Author:** ホワイトタイガー
 
 邪魔だったらすみません　世界一長いコメントします
@@ -25963,7 +25999,7 @@ bhjの
 
 ---
 
-### 1216. Post 1216
+### 1219. Post 1219
 **Author:** ユキノト
 
 [https://www.mediafire.com/file/i97g24rfgh99qy4/00008101-001259D426F9001E+2.zip/file](https://www.mediafire.com/file/i97g24rfgh99qy4/00008101-001259D426F9001E+2.zip/file)
@@ -25977,7 +26013,7 @@ bhjの
 
 ---
 
-### 1217. Post 1217
+### 1220. Post 1220
 **Author:** 漢字苦手人間
 
 文字ブレードできちゃう
@@ -25992,7 +26028,7 @@ bhjの
 
 ---
 
-### 1218. Post 1218
+### 1221. Post 1221
 **Author:** さぶのばなな🍌（ばななのサブ）
 
 もう動いてないかな…メロンに言ってみるか…
@@ -26007,7 +26043,7 @@ bhjの
 
 ---
 
-### 1219. Post 1219
+### 1222. Post 1222
 **Author:** さぶのばなな🍌（ばななのサブ）
 
 もう消えるかどうかなーーー
@@ -26019,7 +26055,7 @@ bhjの
 
 ---
 
-### 1220. Post 1220
+### 1223. Post 1223
 **Author:** ハクメイ
 
 [canvasbackpackstore.com](http://canvasbackpackstore.com)
@@ -26037,7 +26073,7 @@ bhjの
 
 ---
 
-### 1221. Post 1221
+### 1224. Post 1224
 **Author:** さぶのばなな🍌（ばななのサブ）
 
 The penyster is school tablot&parsonalconputer in banned...
@@ -26051,7 +26087,7 @@ I sad ah sure...were is admin prossis.this is bcloud the over.my,your.sure.an st
 
 ---
 
-### 1222. Post 1222
+### 1225. Post 1225
 **Author:** Whattye
 
 そろそろ消えるかもね
@@ -26063,7 +26099,7 @@ I sad ah sure...were is admin prossis.this is bcloud the over.my,your.sure.an st
 
 ---
 
-### 1223. Post 1223
+### 1226. Post 1226
 **Author:** GohanZ
 
 あ
@@ -26075,7 +26111,7 @@ I sad ah sure...were is admin prossis.this is bcloud the over.my,your.sure.an st
 
 ---
 
-### 1224. Post 1224
+### 1227. Post 1227
 **Author:** ホワイトタイガー
 
 GEOで中古で回線繋がなくて一括払いだったら未成年でも買える？
@@ -26087,7 +26123,7 @@ GEOで中古で回線繋がなくて一括払いだったら未成年でも買�
 
 ---
 
-### 1225. Post 1225
+### 1228. Post 1228
 **Author:** ユウマグレ
 
 あ
@@ -26099,7 +26135,7 @@ GEOで中古で回線繋がなくて一括払いだったら未成年でも買�
 
 ---
 
-### 1226. Post 1226
+### 1229. Post 1229
 **Author:** くーこ (21078058)
 
 誰か学タブでメルカリ開ける方法知りませんか
@@ -26115,7 +26151,7 @@ GEOで中古で回線繋がなくて一括払いだったら未成年でも買�
 
 ---
 
-### 1227. Post 1227
+### 1230. Post 1230
 **Author:** 流行りがわかんないです⭐︎ (e0321009)
 
 いいじゃないのー？
@@ -26127,7 +26163,7 @@ GEOで中古で回線繋がなくて一括払いだったら未成年でも買�
 
 ---
 
-### 1228. Post 1228
+### 1231. Post 1231
 **Author:** ウノハナ
 
 あ
@@ -26139,7 +26175,7 @@ GEOで中古で回線繋がなくて一括払いだったら未成年でも買�
 
 ---
 
-### 1229. Post 1229
+### 1232. Post 1232
 **Author:** フユノハナ
 
 おk
@@ -26151,7 +26187,7 @@ GEOで中古で回線繋がなくて一括払いだったら未成年でも買�
 
 ---
 
-### 1230. Post 1230
+### 1233. Post 1233
 **Author:** フユノハナ
 
 t
@@ -26163,7 +26199,7 @@ t
 
 ---
 
-### 1231. Post 1231
+### 1234. Post 1234
 **Author:** *
 
 へ
@@ -26175,7 +26211,7 @@ t
 
 ---
 
-### 1232. Post 1232
+### 1235. Post 1235
 **Author:** タケノネ
 
 [https://www.mediafire.com/file/sqrrps344bjw5ji/Numbertale+Sans+Fight+1.2.0.zip/file](https://www.mediafire.com/file/sqrrps344bjw5ji/Numbertale+Sans+Fight+1.2.0.zip/file)
@@ -26189,7 +26225,7 @@ number tale
 
 ---
 
-### 1233. Post 1233
+### 1236. Post 1236
 **Author:** ヒルノオト
 
 あ
@@ -26201,7 +26237,7 @@ number tale
 
 ---
 
-### 1234. Post 1234
+### 1237. Post 1237
 **Author:** らそ
 
 だれかなんでもいいで AIおしえて
@@ -26217,7 +26253,7 @@ number tale
 
 ---
 
-### 1235. Post 1235
+### 1238. Post 1238
 **Author:** ヒカリマル
 
 ハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハハ
@@ -26229,7 +26265,7 @@ number tale
 
 ---
 
-### 1236. Post 1236
+### 1239. Post 1239
 **Author:** ナミキ
 
 ハハハハハハハハハハハハハハハハハハハハハハハハハハハハハ
@@ -26241,7 +26277,7 @@ number tale
 
 ---
 
-### 1237. Post 1237
+### 1240. Post 1240
 **Author:** セミノネ
 
 あ
@@ -26253,7 +26289,7 @@ number tale
 
 ---
 
-### 1238. Post 1238
+### 1241. Post 1241
 **Author:** セミノネ
 
 誰か映画見れるサイト教えて
@@ -26265,7 +26301,7 @@ number tale
 
 ---
 
-### 1239. Post 1239
+### 1242. Post 1242
 **Author:** ユウベノ
 
 あ
@@ -26277,7 +26313,7 @@ number tale
 
 ---
 
-### 1240. Post 1240
+### 1243. Post 1243
 **Author:** シズクノ
 
 [https://www.mediafire.com/file/buqqfh49yqwrogi/CheatEngine77.exe/file](https://www.mediafire.com/file/buqqfh49yqwrogi/CheatEngine77.exe/file)
@@ -26291,7 +26327,7 @@ number tale
 
 ---
 
-### 1241. Post 1241
+### 1244. Post 1244
 **Author:** サインアップしますか？
 
 あ
@@ -26303,7 +26339,7 @@ number tale
 
 ---
 
-### 1242. Post 1242
+### 1245. Post 1245
 **Author:** サインアップしますか？
 
 Cke\_checkerclickover
@@ -26315,7 +26351,7 @@ Cke\_checkerclickover
 
 ---
 
-### 1243. Post 1243
+### 1246. Post 1246
 **Author:** Lackclistian
 
 I'amLackClistian
@@ -26327,7 +26363,7 @@ I'amLackClistian
 
 ---
 
-### 1244. Post 1244
+### 1247. Post 1247
 **Author:** ひかりまる
 
 わたしのともだち、しあちゅーぶの見方知ってますよ！！
@@ -26339,7 +26375,7 @@ I'amLackClistian
 
 ---
 
-### 1245. Post 1245
+### 1248. Post 1248
 **Author:** ひかりまる
 
 こんにちは
@@ -26351,7 +26387,7 @@ I'amLackClistian
 
 ---
 
-### 1246. Post 1246
+### 1249. Post 1249
 **Author:** ひかりまる
 
 こんにちは
@@ -26363,7 +26399,7 @@ I'amLackClistian
 
 ---
 
-### 1247. Post 1247
+### 1250. Post 1250
 **Author:** ❃꒰ঌ𝓣𝓼𝓾𝓫𝓪𝓼𝓪໒꒱❃🟩 (tubasa13)
 
 きてね
@@ -26377,7 +26413,7 @@ I'amLackClistian
 
 ---
 
-### 1248. Post 1248
+### 1251. Post 1251
 **Author:** 匿名
 
 こんにちは初見です！フォートナイトでパイレーツトークン出せました！
@@ -26389,7 +26425,7 @@ I'amLackClistian
 
 ---
 
-### 1249. Post 1249
+### 1252. Post 1252
 **Author:** 匿名
 
 YouTube見たいです誰かコメントで教えてお願いします🙇
@@ -26404,7 +26440,7 @@ YouTube見たいです誰かコメントで教えてお願いします🙇
 
 ---
 
-### 1250. Post 1250
+### 1253. Post 1253
 **Author:** ブロスタ
 
 ブロスタぼくわいま99,999トロ君、今なんとろ？
@@ -26416,7 +26452,7 @@ YouTube見たいです誰かコメントで教えてお願いします🙇
 
 ---
 
-### 1251. Post 1251
+### 1254. Post 1254
 **Author:** 匿名
 
 あ
@@ -26428,7 +26464,7 @@ YouTube見たいです誰かコメントで教えてお願いします🙇
 
 ---
 
-### 1252. Post 1252
+### 1255. Post 1255
 **Author:** 2x3x 放置ゲー好き🍪👈
 
 無料プロキシ教えて
@@ -26440,7 +26476,7 @@ YouTube見たいです誰かコメントで教えてお願いします🙇
 
 ---
 
-### 1253. Post 1253
+### 1256. Post 1256
 **Author:** 2x3x 放置ゲー好き🍪👈
 
 このプロキシえぐい
@@ -26459,7 +26495,7 @@ YouTube見たいです誰かコメントで教えてお願いします🙇
 
 ---
 
-### 1254. Post 1254
+### 1257. Post 1257
 **Author:** アサヒノ
 
 あ
@@ -26471,7 +26507,7 @@ YouTube見たいです誰かコメントで教えてお願いします🙇
 
 ---
 
-### 1255. Post 1255
+### 1258. Post 1258
 **Author:** ミチホ
 
 あ
@@ -26483,7 +26519,7 @@ YouTube見たいです誰かコメントで教えてお願いします🙇
 
 ---
 
-### 1256. Post 1256
+### 1259. Post 1259
 **Author:** ミチホ
 
 わ
@@ -26495,7 +26531,7 @@ YouTube見たいです誰かコメントで教えてお願いします🙇
 
 ---
 
-### 1257. Post 1257
+### 1260. Post 1260
 **Author:** アワイ
 
 を
@@ -26507,7 +26543,7 @@ YouTube見たいです誰かコメントで教えてお願いします🙇
 
 ---
 
-### 1258. Post 1258
+### 1261. Post 1261
 **Author:** ナミシオ
 
 お
@@ -26519,7 +26555,7 @@ YouTube見たいです誰かコメントで教えてお願いします🙇
 
 ---
 
-### 1259. Post 1259
+### 1262. Post 1262
 **Author:** ヒノキカゼ
 
 誰かオートクリッカー作ってくれませんかー
@@ -26531,7 +26567,7 @@ YouTube見たいです誰かコメントで教えてお願いします🙇
 
 ---
 
-### 1260. Post 1260
+### 1263. Post 1263
 **Author:** trunkNO2
 
 [https://www.youtube.com/watch?v=SQZvSh3RZv4&list=RDSQZvSh3RZv4&start\_radio=1](https://www.youtube.com/watch?v=SQZvSh3RZv4&list=RDSQZvSh3RZv4&start_radio=1)
@@ -26543,7 +26579,7 @@ YouTube見たいです誰かコメントで教えてお願いします🙇
 
 ---
 
-### 1261. Post 1261
+### 1264. Post 1264
 **Author:** trunkNO2
 
 [https://www.youtube.com/watch?v=SQZvSh3RZv4&list=RDSQZvSh3RZv4&start\_radio=1](https://www.youtube.com/watch?v=SQZvSh3RZv4&list=RDSQZvSh3RZv4&start_radio=1)
@@ -26558,7 +26594,7 @@ YouTube見たいです誰かコメントで教えてお願いします🙇
 
 ---
 
-### 1262. Post 1262
+### 1265. Post 1265
 **Author:** trunkNO2
 
 [https://www.youtube.com/watch?v=SQZvSh3RZv4&list=RDSQZvSh3RZv4&start\_radio=1](https://www.youtube.com/watch?v=SQZvSh3RZv4&list=RDSQZvSh3RZv4&start_radio=1)
@@ -26570,7 +26606,7 @@ YouTube見たいです誰かコメントで教えてお願いします🙇
 
 ---
 
-### 1263. Post 1263
+### 1266. Post 1266
 **Author:** ニシキ
 
 ❤️‍🔥
@@ -26582,7 +26618,7 @@ YouTube見たいです誰かコメントで教えてお願いします🙇
 
 ---
 
-### 1264. Post 1264
+### 1267. Post 1267
 **Author:** にょんす
 
 やりますね
@@ -26594,7 +26630,7 @@ YouTube見たいです誰かコメントで教えてお願いします🙇
 
 ---
 
-### 1265. Post 1265
+### 1268. Post 1268
 **Author:** にょんす
 
 ひまじゃね
@@ -26606,7 +26642,7 @@ YouTube見たいです誰かコメントで教えてお願いします🙇
 
 ---
 
-### 1266. Post 1266
+### 1269. Post 1269
 **Author:** にょんす
 
 ろぶろしてる？
@@ -26618,7 +26654,7 @@ YouTube見たいです誰かコメントで教えてお願いします🙇
 
 ---
 
-### 1267. Post 1267
+### 1270. Post 1270
 **Author:** にょんす
 
 うあー
@@ -26630,7 +26666,7 @@ YouTube見たいです誰かコメントで教えてお願いします🙇
 
 ---
 
-### 1268. Post 1268
+### 1271. Post 1271
 **Author:** にょんす
 
 かっこいい
@@ -26642,7 +26678,7 @@ YouTube見たいです誰かコメントで教えてお願いします🙇
 
 ---
 
-### 1269. Post 1269
+### 1272. Post 1272
 **Author:** 卵を盗むつよすぎ
 
 卵を盗むやってるよ。最強エターナル100個持ってる。
@@ -26654,7 +26690,7 @@ YouTube見たいです誰かコメントで教えてお願いします🙇
 
 ---
 
-### 1270. Post 1270
+### 1273. Post 1273
 **Author:** 卵を盗むつよすぎ
 
 みんなの本名教えて
@@ -26666,7 +26702,7 @@ YouTube見たいです誰かコメントで教えてお願いします🙇
 
 ---
 
-### 1271. Post 1271
+### 1274. Post 1274
 **Author:** 卵を盗むつよすぎ
 
 うそ
@@ -26678,7 +26714,7 @@ YouTube見たいです誰かコメントで教えてお願いします🙇
 
 ---
 
-### 1272. Post 1272
+### 1275. Post 1275
 **Author:** 卵を盗むつよすぎ
 
 よ
@@ -26690,7 +26726,7 @@ YouTube見たいです誰かコメントで教えてお願いします🙇
 
 ---
 
-### 1273. Post 1273
+### 1276. Post 1276
 **Author:** 卵を盗むつよすぎ
 
 あつい
@@ -26702,7 +26738,7 @@ YouTube見たいです誰かコメントで教えてお願いします🙇
 
 ---
 
-### 1274. Post 1274
+### 1277. Post 1277
 **Author:** シャウト推し
 
 い
@@ -26714,7 +26750,7 @@ YouTube見たいです誰かコメントで教えてお願いします🙇
 
 ---
 
-### 1275. Post 1275
+### 1278. Post 1278
 **Author:** 卵を盗むつよすぎ
 
 こんちゃ
@@ -26726,7 +26762,7 @@ YouTube見たいです誰かコメントで教えてお願いします🙇
 
 ---
 
-### 1276. Post 1276
+### 1279. Post 1279
 **Author:** 卵を盗むつよすぎ
 
 イン無
@@ -26741,7 +26777,7 @@ YouTube見たいです誰かコメントで教えてお願いします🙇
 
 ---
 
-### 1277. Post 1277
+### 1280. Post 1280
 **Author:** 卵を盗むつよすぎ
 
 きむじょん
@@ -26753,7 +26789,7 @@ YouTube見たいです誰かコメントで教えてお願いします🙇
 
 ---
 
-### 1278. Post 1278
+### 1281. Post 1281
 **Author:** ああ
 
 こんにちは
@@ -26765,7 +26801,7 @@ YouTube見たいです誰かコメントで教えてお願いします🙇
 
 ---
 
-### 1279. Post 1279
+### 1282. Post 1282
 **Author:** ああ
 
 やーやー
@@ -26777,7 +26813,7 @@ YouTube見たいです誰かコメントで教えてお願いします🙇
 
 ---
 
-### 1280. Post 1280
+### 1283. Post 1283
 **Author:** ああ
 
 卵盗む強すぎこんにちは
@@ -26792,7 +26828,7 @@ YouTube見たいです誰かコメントで教えてお願いします🙇
 
 ---
 
-### 1281. Post 1281
+### 1284. Post 1284
 **Author:** 卵を盗むつよすぎ
 
 いやーん
@@ -26807,7 +26843,7 @@ YouTube見たいです誰かコメントで教えてお願いします🙇
 
 ---
 
-### 1282. Post 1282
+### 1285. Post 1285
 **Author:** 卵を盗むつよすぎ
 
 うあー
@@ -26819,7 +26855,7 @@ YouTube見たいです誰かコメントで教えてお願いします🙇
 
 ---
 
-### 1283. Post 1283
+### 1286. Post 1286
 **Author:** 新兵シャウト
 
 ユウチューウブ見せてください
@@ -26831,7 +26867,7 @@ YouTube見たいです誰かコメントで教えてお願いします🙇
 
 ---
 
-### 1284. Post 1284
+### 1287. Post 1287
 **Author:** 匿名
 
 初投稿失礼します。
@@ -26849,7 +26885,7 @@ YouTube見たいです誰かコメントで教えてお願いします🙇
 
 ---
 
-### 1285. Post 1285
+### 1288. Post 1288
 **Author:** ひかりまる
 
 シアチューブ見たい！
@@ -26865,7 +26901,7 @@ YouTube見たいです誰かコメントで教えてお願いします🙇
 
 ---
 
-### 1286. Post 1286
+### 1289. Post 1289
 **Author:** ひかりまる
 
 最近、学タブの規制強くなった。🥺🥺…
@@ -26885,7 +26921,7 @@ YouTube見たいです誰かコメントで教えてお願いします🙇
 
 ---
 
-### 1287. Post 1287
+### 1290. Post 1290
 **Author:** 卵を盗むつよすぎ
 
 よ
@@ -26897,7 +26933,7 @@ YouTube見たいです誰かコメントで教えてお願いします🙇
 
 ---
 
-### 1288. Post 1288
+### 1291. Post 1291
 **Author:** 卵を盗むつよすぎ
 
 おれも
@@ -26909,7 +26945,7 @@ YouTube見たいです誰かコメントで教えてお願いします🙇
 
 ---
 
-### 1289. Post 1289
+### 1292. Post 1292
 **Author:** 卵を盗むつよすぎ
 
 ろぶろやってる？
@@ -26921,7 +26957,7 @@ YouTube見たいです誰かコメントで教えてお願いします🙇
 
 ---
 
-### 1290. Post 1290
+### 1293. Post 1293
 **Author:** 師匠大好き
 
 こんにちは
@@ -26933,7 +26969,7 @@ YouTube見たいです誰かコメントで教えてお願いします🙇
 
 ---
 
-### 1291. Post 1291
+### 1294. Post 1294
 **Author:** りむるオッケはい
 
 り
@@ -26951,7 +26987,7 @@ YouTube見たいです誰かコメントで教えてお願いします🙇
 
 ---
 
-### 1292. Post 1292
+### 1295. Post 1295
 **Author:** きんきん
 
 こんにちは
@@ -26966,7 +27002,7 @@ YouTube見たいです誰かコメントで教えてお願いします🙇
 
 ---
 
-### 1293. Post 1293
+### 1296. Post 1296
 **Author:** 師匠大好き
 
 うあー
@@ -26978,7 +27014,7 @@ YouTube見たいです誰かコメントで教えてお願いします🙇
 
 ---
 
-### 1294. Post 1294
+### 1297. Post 1297
 **Author:** カラスたべます
 
 ろ
@@ -26990,7 +27026,7 @@ YouTube見たいです誰かコメントで教えてお願いします🙇
 
 ---
 
-### 1295. Post 1295
+### 1298. Post 1298
 **Author:** クリ
 
 うんち
@@ -27002,7 +27038,7 @@ YouTube見たいです誰かコメントで教えてお願いします🙇
 
 ---
 
-### 1296. Post 1296
+### 1299. Post 1299
 **Author:** カラスたべます
 
 おもんなくね授業
@@ -27014,7 +27050,7 @@ YouTube見たいです誰かコメントで教えてお願いします🙇
 
 ---
 
-### 1297. Post 1297
+### 1300. Post 1300
 **Author:** カラスたべます
 
 おーい誰か
@@ -27026,7 +27062,7 @@ YouTube見たいです誰かコメントで教えてお願いします🙇
 
 ---
 
-### 1298. Post 1298
+### 1301. Post 1301
 **Author:** 他ん昆布
 
 あ
@@ -27038,7 +27074,7 @@ YouTube見たいです誰かコメントで教えてお願いします🙇
 
 ---
 
-### 1299. Post 1299
+### 1302. Post 1302
 **Author:** 他ん昆布
 
 はいって
@@ -27050,7 +27086,7 @@ YouTube見たいです誰かコメントで教えてお願いします🙇
 
 ---
 
-### 1300. Post 1300
+### 1303. Post 1303
 **Author:** クリ
 
 授業だるすぎるだろ
@@ -27065,7 +27101,7 @@ YouTube見たいです誰かコメントで教えてお願いします🙇
 
 ---
 
-### 1301. Post 1301
+### 1304. Post 1304
 **Author:** 他ん昆布
 
 充電します
@@ -27077,7 +27113,7 @@ YouTube見たいです誰かコメントで教えてお願いします🙇
 
 ---
 
-### 1302. Post 1302
+### 1305. Post 1305
 **Author:** クリ
 
 ジグだるくね
@@ -27089,7 +27125,7 @@ YouTube見たいです誰かコメントで教えてお願いします🙇
 
 ---
 
-### 1303. Post 1303
+### 1306. Post 1306
 **Author:** 他ん昆布
 
 ロブロックスやってるか
@@ -27101,7 +27137,7 @@ YouTube見たいです誰かコメントで教えてお願いします🙇
 
 ---
 
-### 1304. Post 1304
+### 1307. Post 1307
 **Author:** クリ
 
 ロブロクッスやってるよ
@@ -27121,7 +27157,7 @@ YouTube見たいです誰かコメントで教えてお願いします🙇
 
 ---
 
-### 1305. Post 1305
+### 1308. Post 1308
 **Author:** ブロスタもロブロもやってる
 
 充電1ぱー
@@ -27133,7 +27169,7 @@ YouTube見たいです誰かコメントで教えてお願いします🙇
 
 ---
 
-### 1306. Post 1306
+### 1309. Post 1309
 **Author:** ヨナカ
 
 i
@@ -27145,7 +27181,7 @@ i
 
 ---
 
-### 1307. Post 1307
+### 1310. Post 1310
 **Author:** ブロスタもロブロもやってる
 
 ヨナカって言う人誰
@@ -27157,7 +27193,7 @@ i
 
 ---
 
-### 1308. Post 1308
+### 1311. Post 1311
 **Author:** ブロスタもロブロもやってる
 
 クリ
@@ -27169,7 +27205,7 @@ i
 
 ---
 
-### 1309. Post 1309
+### 1312. Post 1312
 **Author:** くり
 
 なに
@@ -27181,7 +27217,7 @@ i
 
 ---
 
-### 1310. Post 1310
+### 1313. Post 1313
 **Author:** ブロスタもロブロもやってる
 
 名前変えた？
@@ -27193,7 +27229,7 @@ i
 
 ---
 
-### 1311. Post 1311
+### 1314. Post 1314
 **Author:** ブロスタもロブロもやってる
 
 ヨナカって
@@ -27205,7 +27241,7 @@ i
 
 ---
 
-### 1312. Post 1312
+### 1315. Post 1315
 **Author:** クリ
 
 ろうかにきてに来て
@@ -27221,7 +27257,7 @@ i
 
 ---
 
-### 1313. Post 1313
+### 1316. Post 1316
 **Author:** ブロスタもロブロもやってる
 
 むり
@@ -27233,7 +27269,7 @@ i
 
 ---
 
-### 1314. Post 1314
+### 1317. Post 1317
 **Author:** ヒカリマル
 
 うちの友達のコメント見つからない！
@@ -27277,7 +27313,7 @@ i
 
 ---
 
-### 1315. Post 1315
+### 1318. Post 1318
 **Author:** ブロスタもロブロもやってる
 
 誰が友達
@@ -27295,7 +27331,7 @@ i
 
 ---
 
-### 1316. Post 1316
+### 1319. Post 1319
 **Author:** ブロスタもロブロもやってる
 
 問題児作ろう
@@ -27307,7 +27343,7 @@ i
 
 ---
 
-### 1317. Post 1317
+### 1320. Post 1320
 **Author:** ブロスタもロブロもやってる
 
 長くね
@@ -27319,7 +27355,7 @@ i
 
 ---
 
-### 1318. Post 1318
+### 1321. Post 1321
 **Author:** ブロスタもロブロもやってる
 
 コメント
@@ -27331,7 +27367,7 @@ i
 
 ---
 
-### 1319. Post 1319
+### 1322. Post 1322
 **Author:** ブロスタとRobloxやってます
 
 うんち
@@ -27343,7 +27379,7 @@ i
 
 ---
 
-### 1320. Post 1320
+### 1323. Post 1323
 **Author:** クリ
 
 ひつ
@@ -27355,7 +27391,7 @@ i
 
 ---
 
-### 1321. Post 1321
+### 1324. Post 1324
 **Author:** Robloxやってます。あだ名はオマでいいです。
 
 田所
@@ -27367,7 +27403,7 @@ i
 
 ---
 
-### 1322. Post 1322
+### 1325. Post 1325
 **Author:** Robloxやってます。あだ名はオマでいいです。
 
 どぱー
@@ -27379,7 +27415,7 @@ i
 
 ---
 
-### 1323. Post 1323
+### 1326. Post 1326
 **Author:** フユガスミ
 
 [https://script.google.com/a/macros/ict.adachi.ed.jp/s/AKfycbxl4Wntk5jzzwj3wq71m9v33gMqWRGpNEHWtZXXKomLy\_ylOVWRPXrPWJEOwn84ONCr/exec](https://script.google.com/a/macros/ict.adachi.ed.jp/s/AKfycbxl4Wntk5jzzwj3wq71m9v33gMqWRGpNEHWtZXXKomLy_ylOVWRPXrPWJEOwn84ONCr/exec)
@@ -27391,7 +27427,7 @@ i
 
 ---
 
-### 1324. Post 1324
+### 1327. Post 1327
 **Author:** 不法侵入は犯罪です
 
 誰
@@ -27403,7 +27439,7 @@ i
 
 ---
 
-### 1325. Post 1325
+### 1328. Post 1328
 **Author:** ゆめおと
 
 あ
@@ -27415,7 +27451,7 @@ i
 
 ---
 
-### 1326. Post 1326
+### 1329. Post 1329
 **Author:** ひかりまるの友達
 
 ヒカリマルきてぇ。
@@ -27430,7 +27466,7 @@ i
 
 ---
 
-### 1327. Post 1327
+### 1330. Post 1330
 **Author:** ひかりまるの友達
 
 ヒカリマルきてぇ
@@ -27452,7 +27488,7 @@ i
 
 ---
 
-### 1328. Post 1328
+### 1331. Post 1331
 **Author:** ひかりまるの友達
 
 お昼ご飯食べた？
@@ -27464,7 +27500,7 @@ i
 
 ---
 
-### 1329. Post 1329
+### 1332. Post 1332
 **Author:** Anonymous
 
 うんこ
@@ -27476,7 +27512,7 @@ i
 
 ---
 
-### 1330. Post 1330
+### 1333. Post 1333
 **Author:** あいうえお
 
 ブロスタ僕29,555
@@ -27488,7 +27524,7 @@ i
 
 ---
 
-### 1331. Post 1331
+### 1334. Post 1334
 **Author:** 大谷
 
 YouTube見せてください
@@ -27503,7 +27539,7 @@ YouTube見せてください
 
 ---
 
-### 1332. Post 1332
+### 1335. Post 1335
 **Author:** ひまじんく
 
 フォートナイト一緒しませんか？？
@@ -27520,7 +27556,7 @@ YouTube見せてください
 
 ---
 
-### 1333. Post 1333
+### 1336. Post 1336
 **Author:** ウミホシ
 
 こんにちは！初投稿です
@@ -27614,7 +27650,7 @@ YouTube見せてください
 
 ---
 
-### 1334. Post 1334
+### 1337. Post 1337
 **Author:** ツキタビ
 
 🌃
@@ -27626,7 +27662,7 @@ YouTube見せてください
 
 ---
 
-### 1335. Post 1335
+### 1338. Post 1338
 **Author:** 新兵シャウト推し
 
 こんちは
@@ -27638,7 +27674,7 @@ YouTube見せてください
 
 ---
 
-### 1336. Post 1336
+### 1339. Post 1339
 **Author:** 新兵シャウト推し
 
 あ
@@ -27650,7 +27686,7 @@ YouTube見せてください
 
 ---
 
-### 1337. Post 1337
+### 1340. Post 1340
 **Author:** 新兵シャウト推し
 
 い
@@ -27662,7 +27698,7 @@ YouTube見せてください
 
 ---
 
-### 1338. Post 1338
+### 1341. Post 1341
 **Author:** 新兵シャウト推し
 
 あ
@@ -27674,7 +27710,7 @@ YouTube見せてください
 
 ---
 
-### 1339. Post 1339
+### 1342. Post 1342
 **Author:** 新兵シャウト推し
 
 あ
@@ -27686,7 +27722,7 @@ YouTube見せてください
 
 ---
 
-### 1340. Post 1340
+### 1343. Post 1343
 **Author:** trunkNO.2
 
 [https://www.youtube.com/watch?v=7Dpx9LcBaKs&list=RD7Dpx9LcBaKs&start\_radio=1](https://www.youtube.com/watch?v=7Dpx9LcBaKs&list=RD7Dpx9LcBaKs&start_radio=1)
@@ -27698,7 +27734,7 @@ YouTube見せてください
 
 ---
 
-### 1341. Post 1341
+### 1344. Post 1344
 **Author:** ツキタビ
 
 あ
@@ -27710,43 +27746,43 @@ YouTube見せてください
 
 ---
 
-### 1342. Post 1342
-**Author:** trunkNO.2
-
-[https://www.youtube.com/watch?v=7Dpx9LcBaKs&list=RD7Dpx9LcBaKs&start\_radio=1](https://www.youtube.com/watch?v=7Dpx9LcBaKs&list=RD7Dpx9LcBaKs&start_radio=1)
-
-#### Additional Information
-- **Post color:** White
-- **Created At:** Nov 18, 2026 07:48am
-- **Updated At:** Nov 18, 2026 07:48am
-
----
-
-### 1343. Post 1343
-**Author:** trunkNO.2
-
-[https://www.youtube.com/watch?v=7Dpx9LcBaKs&list=RD7Dpx9LcBaKs&start\_radio=1](https://www.youtube.com/watch?v=7Dpx9LcBaKs&list=RD7Dpx9LcBaKs&start_radio=1)
-
-#### Additional Information
-- **Post color:** White
-- **Created At:** Nov 18, 2026 07:48am
-- **Updated At:** Nov 18, 2026 07:48am
-
----
-
-### 1344. Post 1344
-**Author:** trunkNO.2
-
-[https://www.youtube.com/watch?v=7Dpx9LcBaKs&list=RD7Dpx9LcBaKs&start\_radio=1](https://www.youtube.com/watch?v=7Dpx9LcBaKs&list=RD7Dpx9LcBaKs&start_radio=1)
-
-#### Additional Information
-- **Post color:** White
-- **Created At:** Nov 18, 2026 07:48am
-- **Updated At:** Nov 18, 2026 07:48am
-
----
-
 ### 1345. Post 1345
+**Author:** trunkNO.2
+
+[https://www.youtube.com/watch?v=7Dpx9LcBaKs&list=RD7Dpx9LcBaKs&start\_radio=1](https://www.youtube.com/watch?v=7Dpx9LcBaKs&list=RD7Dpx9LcBaKs&start_radio=1)
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Nov 18, 2026 07:48am
+- **Updated At:** Nov 18, 2026 07:48am
+
+---
+
+### 1346. Post 1346
+**Author:** trunkNO.2
+
+[https://www.youtube.com/watch?v=7Dpx9LcBaKs&list=RD7Dpx9LcBaKs&start\_radio=1](https://www.youtube.com/watch?v=7Dpx9LcBaKs&list=RD7Dpx9LcBaKs&start_radio=1)
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Nov 18, 2026 07:48am
+- **Updated At:** Nov 18, 2026 07:48am
+
+---
+
+### 1347. Post 1347
+**Author:** trunkNO.2
+
+[https://www.youtube.com/watch?v=7Dpx9LcBaKs&list=RD7Dpx9LcBaKs&start\_radio=1](https://www.youtube.com/watch?v=7Dpx9LcBaKs&list=RD7Dpx9LcBaKs&start_radio=1)
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Nov 18, 2026 07:48am
+- **Updated At:** Nov 18, 2026 07:48am
+
+---
+
+### 1348. Post 1348
 **Author:** ひまじんく
 
 しあチューブのみかたを教えてください
@@ -27758,7 +27794,7 @@ YouTube見せてください
 
 ---
 
-### 1346. Post 1346
+### 1349. Post 1349
 **Author:** 春巻き
 
 ユーチュウブ見れるよこれ
@@ -27804,7 +27840,7 @@ YouTube見せてください
 
 ---
 
-### 1347. Post 1347
+### 1350. Post 1350
 **Author:** るひぃー
 
 きたぜ
@@ -27816,7 +27852,7 @@ YouTube見せてください
 
 ---
 
-### 1348. Post 1348
+### 1351. Post 1351
 **Author:** た
 
 しょさんしゃです、だれかさいとのゆーあーるえるはって…自分からはみなさん知ってるかもしれないんですが、クレキ　ペイントツールって調べてトップに出てくるやつ使いやすいのでやってみてください
@@ -27831,7 +27867,7 @@ YouTube見せてください
 
 ---
 
-### 1349. Post 1349
+### 1352. Post 1352
 **Author:** 春巻き
 
 誰かてぃっ区とっくの見かたわかります？
@@ -27862,7 +27898,7 @@ YouTube見せてください
 
 ---
 
-### 1350. Post 1350
+### 1353. Post 1353
 **Author:** きょう
 
 仲宗根亨です！！！！
@@ -27874,7 +27910,7 @@ YouTube見せてください
 
 ---
 
-### 1351. Post 1351
+### 1354. Post 1354
 **Author:** 春巻き
 
 いつメン専用チャット
@@ -28462,7 +28498,7 @@ YouTube見せてください
 
 ---
 
-### 1352. Post 1352
+### 1355. Post 1355
 **Author:** ワニャーさん(テラビット民)
 
 ワイのトッモが全員マイクラのクワを鎌って言ってるんやがどうすればええんか？
@@ -28477,7 +28513,7 @@ YouTube見せてください
 
 ---
 
-### 1353. Post 1353
+### 1356. Post 1356
 **Author:** ワニャーさん(テラビット民)
 
 返信長いやつのせいで最新の投稿みれんwww
@@ -28489,7 +28525,7 @@ YouTube見せてください
 
 ---
 
-### 1354. Post 1354
+### 1357. Post 1357
 **Author:** ワニャーさん(テラビット民)
 
 パイレーツトークン欲しいてか出ないから俺課金してるけど普通に出たら今シーズンパスしか買ってないからトークンまだ間に合うから
@@ -28504,7 +28540,7 @@ YouTube見せてください
 
 ---
 
-### 1355. Post 1355
+### 1358. Post 1358
 **Author:** ワニャーさん(テラビット民)
 
 てかパイレーツトークンリア友が出したって人いる？俺は、いない
@@ -28519,7 +28555,7 @@ YouTube見せてください
 
 ---
 
-### 1356. Post 1356
+### 1359. Post 1359
 **Author:** ワニャーさん(テラビット民)
 
 てか過去シーズンの精霊使えんの地味に辛いわ、テイルス、ソニック、シャドウ、とか、シカやロックマンの精霊集めたのに…
@@ -28531,7 +28567,7 @@ YouTube見せてください
 
 ---
 
-### 1357. Post 1357
+### 1360. Post 1360
 **Author:** ワニャーさん(テラビット民)
 
 万博の迷子標識草だから見ろWWW
@@ -28548,7 +28584,7 @@ YouTube見せてください
 
 ---
 
-### 1358. Post 1358
+### 1361. Post 1361
 **Author:** カトウコウシロウ (gs213235)
 
 ｋ
@@ -28563,7 +28599,7 @@ YouTube見せてください
 
 ---
 
-### 1359. Post 1359
+### 1362. Post 1362
 **Author:** いぬ大好きマン
 
 AI使う方法ない？
@@ -28575,7 +28611,7 @@ AI使う方法ない？
 
 ---
 
-### 1360. Post 1360
+### 1363. Post 1363
 **Author:** ハネガイ
 
 [https://www.mediafire.com/file/xzqhltk74djlnt3/UNDERTALE+battle+engine+V4.sb3/file](https://www.mediafire.com/file/xzqhltk74djlnt3/UNDERTALE+battle+engine+V4.sb3/file)
@@ -28589,7 +28625,7 @@ AI使う方法ない？
 
 ---
 
-### 1361. Post 1361
+### 1364. Post 1364
 **Author:** トワタリ
 
 あ
@@ -28601,7 +28637,7 @@ AI使う方法ない？
 
 ---
 
-### 1362. Post 1362
+### 1365. Post 1365
 **Author:** タマユキ
 
 [https://www.mediafire.com/file/0jhqp1ih7qwwn6z/com.miniclip.agar.io.plist/file](https://www.mediafire.com/file/0jhqp1ih7qwwn6z/com.miniclip.agar.io.plist/file)
@@ -28615,7 +28651,7 @@ AI使う方法ない？
 
 ---
 
-### 1363. Post 1363
+### 1366. Post 1366
 **Author:** あうう
 
 こんにちは
@@ -28630,7 +28666,7 @@ AI使う方法ない？
 
 ---
 
-### 1364. Post 1364
+### 1367. Post 1367
 **Author:** ホシバネ
 
 誰かゲーム教えて
@@ -28646,7 +28682,7 @@ AI使う方法ない？
 
 ---
 
-### 1365. Post 1365
+### 1368. Post 1368
 **Author:** あうう
 
 にして
@@ -28658,7 +28694,7 @@ AI使う方法ない？
 
 ---
 
-### 1366. Post 1366
+### 1369. Post 1369
 **Author:** クリ
 
 こんにちは
@@ -28673,7 +28709,7 @@ AI使う方法ない？
 
 ---
 
-### 1367. Post 1367
+### 1370. Post 1370
 **Author:** クリ
 
 誰か、このサイト入ってrg(んふkhgjっkl
@@ -28685,7 +28721,7 @@ AI使う方法ない？
 
 ---
 
-### 1368. Post 1368
+### 1371. Post 1371
 **Author:** ツキタビ
 
 へ
@@ -28697,7 +28733,7 @@ AI使う方法ない？
 
 ---
 
-### 1369. Post 1369
+### 1372. Post 1372
 **Author:** カゲヒナタ
 
 シアチューブ見つけた
@@ -28709,7 +28745,7 @@ AI使う方法ない？
 
 ---
 
-### 1370. Post 1370
+### 1373. Post 1373
 **Author:** お風呂
 
 授業だる
@@ -28721,7 +28757,7 @@ AI使う方法ない？
 
 ---
 
-### 1371. Post 1371
+### 1374. Post 1374
 **Author:** お風呂
 
 だれかやって
@@ -28733,7 +28769,7 @@ AI使う方法ない？
 
 ---
 
-### 1372. Post 1372
+### 1375. Post 1375
 **Author:** ツキワ
 
 う
@@ -28745,7 +28781,7 @@ AI使う方法ない？
 
 ---
 
-### 1373. Post 1373
+### 1376. Post 1376
 **Author:** ツキワ
 
 しあtube以外のYouTube教えて〜
@@ -28757,7 +28793,7 @@ AI使う方法ない？
 
 ---
 
-### 1374. Post 1374
+### 1377. Post 1377
 **Author:** アサギネ
 
 [https://www.google.com/goto?url=CAESUAHEIkXXoGm6YB4s7IGUU14s87nEn\_4xyTiSGZgmuB0gUBbMT9w0uD0EIqyZn8wKCLL\_FV6QXt-iYYRoCTK8hXmwiU\_mTEmFQ5plzRzaqC7a&gsessionid=35lmSlVAZYdK1vidxIYqiktDancMbIY9ZvaUELdZrGvxSB8oaMuJCg](https://www.google.com/goto?url=CAESUAHEIkXXoGm6YB4s7IGUU14s87nEn_4xyTiSGZgmuB0gUBbMT9w0uD0EIqyZn8wKCLL_FV6QXt-iYYRoCTK8hXmwiU_mTEmFQ5plzRzaqC7a&gsessionid=35lmSlVAZYdK1vidxIYqiktDancMbIY9ZvaUELdZrGvxSB8oaMuJCg)
@@ -28772,7 +28808,7 @@ AI使う方法ない？
 
 ---
 
-### 1375. Post 1375
+### 1378. Post 1378
 **Author:** アサギネ
 
 [https://poki.com/jp](https://poki.com/jp)
@@ -28784,7 +28820,7 @@ AI使う方法ない？
 
 ---
 
-### 1376. Post 1376
+### 1379. Post 1379
 **Author:** 先生きらい
 
 つきわってだれ
@@ -28796,7 +28832,7 @@ AI使う方法ない？
 
 ---
 
-### 1377. Post 1377
+### 1380. Post 1380
 **Author:** 先生きらい
 
 クリさっきわごめん
@@ -28808,7 +28844,7 @@ AI使う方法ない？
 
 ---
 
-### 1378. Post 1378
+### 1381. Post 1381
 **Author:** 先生きらい
 
 ねーーーーーー
@@ -28820,7 +28856,7 @@ AI使う方法ない？
 
 ---
 
-### 1379. Post 1379
+### 1382. Post 1382
 **Author:** 先生きらい
 
 卵を盗むでディヴァイン100個もってる
@@ -28832,7 +28868,7 @@ AI使う方法ない？
 
 ---
 
-### 1380. Post 1380
+### 1383. Post 1383
 **Author:** 不法侵入は犯罪
 
 scあsxbhkbjkscあjkdshvkjvbkじぇfvbkじぇfvhjけvfhれvjkbdvsjlhsvdjlhsdvjlhsvfjkゔぇんうぇcjkbcえwjlんcvjkbfdljんdfvljbvsfljhsvfjlsfゔぃlvsdhljsdvhslvrjhsdvjlhdsvjkhdsvjlhvsfjlhsdjshdvjksfvhjldfhjlvshfksvfんjkfvshくvfsぶksfvhkTb
@@ -28844,7 +28880,7 @@ scあsxbhkbjkscあjkdshvkjvbkじぇfvbkじぇfvhjけvfhれvjkbdvsjlhsvdjlhsdvjlh
 
 ---
 
-### 1381. Post 1381
+### 1384. Post 1384
 **Author:** 不法侵入は犯罪
 
 これに入って
@@ -28856,7 +28892,7 @@ scあsxbhkbjkscあjkdshvkjvbkじぇfvbkじぇfvhjけvfhれvjkbdvsjlhsvdjlhsdvjlh
 
 ---
 
-### 1382. Post 1382
+### 1385. Post 1385
 **Author:** 匿名
 
 暇ーーーーーーーー
@@ -28875,7 +28911,7 @@ scあsxbhkbjkscあjkdshvkjvbkじぇfvbkじぇfvhjけvfhれvjkbdvsjlhsvdjlhsdvjlh
 
 ---
 
-### 1383. Post 1383
+### 1386. Post 1386
 **Author:** 最弱のキリン (muranakakirimaru)
 
 Uunntidayo\]
@@ -28887,7 +28923,7 @@ Uunntidayo\]
 
 ---
 
-### 1384. Post 1384
+### 1387. Post 1387
 **Author:** 匿名
 
 給食うますぎーーー
@@ -28899,7 +28935,7 @@ Uunntidayo\]
 
 ---
 
-### 1385. Post 1385
+### 1388. Post 1388
 **Author:** 匿名
 
 k
@@ -28911,7 +28947,7 @@ k
 
 ---
 
-### 1386. Post 1386
+### 1389. Post 1389
 **Author:** 春巻き
 
 新しいいつメンチャット
@@ -28933,7 +28969,7 @@ k
 
 ---
 
-### 1387. Post 1387
+### 1390. Post 1390
 **Author:** シノノメ
 
 へ
@@ -28945,7 +28981,7 @@ k
 
 ---
 
-### 1388. Post 1388
+### 1391. Post 1391
 **Author:** シノノメ
 
 あ
@@ -28957,7 +28993,7 @@ k
 
 ---
 
-### 1389. Post 1389
+### 1392. Post 1392
 **Author:** ツユクモ
 
 平氏
@@ -28969,7 +29005,7 @@ k
 
 ---
 
-### 1390. Post 1390
+### 1393. Post 1393
 **Author:** 最弱のキリン (muranakakirimaru)
 
 いjこ
@@ -28981,7 +29017,7 @@ k
 
 ---
 
-### 1391. Post 1391
+### 1394. Post 1394
 **Author:** フキノト
 
 うんこ
@@ -29015,7 +29051,7 @@ k
 
 ---
 
-### 1392. Post 1392
+### 1395. Post 1395
 **Author:** 流行りがわかんないです⭐︎ (e0321009)
 
 雨やばい
@@ -29027,7 +29063,7 @@ k
 
 ---
 
-### 1393. Post 1393
+### 1396. Post 1396
 **Author:** ユキノワ
 
 う
@@ -29039,7 +29075,7 @@ k
 
 ---
 
-### 1394. Post 1394
+### 1397. Post 1397
 **Author:** あいうえお
 
 誰かさんブロスタ知ってる？
@@ -29051,7 +29087,7 @@ k
 
 ---
 
-### 1395. Post 1395
+### 1398. Post 1398
 **Author:** csdc6zgwkw
 
 有名なゲームサバはるからやりたい奴やれ
@@ -29075,7 +29111,7 @@ k
 
 ---
 
-### 1396. Post 1396
+### 1399. Post 1399
 **Author:** イセビ
 
 は
@@ -29087,7 +29123,7 @@ k
 
 ---
 
-### 1397. Post 1397
+### 1400. Post 1400
 **Author:** フォトナやろ
 
 こんにちは
@@ -29099,7 +29135,7 @@ k
 
 ---
 
-### 1398. Post 1398
+### 1401. Post 1401
 **Author:** あああ
 
 ありがとう
@@ -29111,7 +29147,7 @@ k
 
 ---
 
-### 1399. Post 1399
+### 1402. Post 1402
 **Author:** お前やりますねスギ
 
 ツキヨコ撲滅会
@@ -29123,7 +29159,7 @@ k
 
 ---
 
-### 1400. Post 1400
+### 1403. Post 1403
 **Author:** お前やりますねスギ
 
 ツキヨコ撲滅会
@@ -29135,7 +29171,7 @@ k
 
 ---
 
-### 1401. Post 1401
+### 1404. Post 1404
 **Author:** ミサゴ
 
 月よこ撲滅会
@@ -29147,7 +29183,7 @@ k
 
 ---
 
-### 1402. Post 1402
+### 1405. Post 1405
 **Author:** 春巻き
 
 月よこ撲滅会
@@ -29169,7 +29205,7 @@ k
 
 ---
 
-### 1403. Post 1403
+### 1406. Post 1406
 **Author:** sexrt
 
 あ、行く
@@ -29181,7 +29217,7 @@ k
 
 ---
 
-### 1404. Post 1404
+### 1407. Post 1407
 **Author:** sexrt
 
 あs
@@ -29193,7 +29229,7 @@ k
 
 ---
 
-### 1405. Post 1405
+### 1408. Post 1408
 **Author:** そだー
 
 edde
@@ -29205,7 +29241,7 @@ edde
 
 ---
 
-### 1406. Post 1406
+### 1409. Post 1409
 **Author:** お、おう (1922027008)
 
 これブロックされてないポキみたいなやつ
@@ -29219,7 +29255,7 @@ edde
 
 ---
 
-### 1407. Post 1407
+### 1410. Post 1410
 **Author:** ななしvななしv
 
 しあさえ規制されたんキツすぎる
@@ -29231,7 +29267,7 @@ edde
 
 ---
 
-### 1408. Post 1408
+### 1411. Post 1411
 **Author:** た
 
 ジェミニが死んだぞ
@@ -29243,7 +29279,7 @@ edde
 
 ---
 
-### 1409. Post 1409
+### 1412. Post 1412
 **Author:** ツキノカ
 
 っっっっっっっっっっっっっっっっっっっっっっっｇｎ
@@ -29255,7 +29291,7 @@ edde
 
 ---
 
-### 1410. Post 1410
+### 1413. Post 1413
 **Author:** ミライバ
 
 [https://padlet.com/typl/eaglercraftlauncher-n5uhyajl3dqqjqad](https://padlet.com/typl/eaglercraftlauncher-n5uhyajl3dqqjqad)
@@ -29267,7 +29303,7 @@ edde
 
 ---
 
-### 1411. Post 1411
+### 1414. Post 1414
 **Author:** ホワイトタイガー
 
 誰かしあtube以外のYouTube教えて
@@ -29279,7 +29315,7 @@ edde
 
 ---
 
-### 1412. Post 1412
+### 1415. Post 1415
 **Author:** ホワイトタイガー
 
 すみませんAIのＵＲまとめてくれません？
@@ -29295,7 +29331,7 @@ edde
 
 ---
 
-### 1413. Post 1413
+### 1416. Post 1416
 **Author:** ミズホ
 
 原子力
@@ -29307,7 +29343,7 @@ edde
 
 ---
 
-### 1414. Post 1414
+### 1417. Post 1417
 **Author:** ミチハナ
 
 初見です
@@ -29319,7 +29355,7 @@ edde
 
 ---
 
-### 1415. Post 1415
+### 1418. Post 1418
 **Author:** ホシアオ
 
 アイフィルター突破できる検索サイトくれえええええええええ
@@ -29331,7 +29367,7 @@ edde
 
 ---
 
-### 1416. Post 1416
+### 1419. Post 1419
 **Author:** シズネ
 
 て
@@ -29343,7 +29379,7 @@ edde
 
 ---
 
-### 1417. Post 1417
+### 1420. Post 1420
 **Author:** ホワイトタイガー
 
 ゲーム紹介
@@ -29358,7 +29394,7 @@ edde
 
 ---
 
-### 1418. Post 1418
+### 1421. Post 1421
 **Author:** アサノユメ
 
 YouTube教えて
@@ -29370,7 +29406,7 @@ YouTube教えて
 
 ---
 
-### 1419. Post 1419
+### 1422. Post 1422
 **Author:** 美琴
 
 バリ重い、なんだこのサイト
@@ -29382,7 +29418,7 @@ YouTube教えて
 
 ---
 
-### 1420. Post 1420
+### 1423. Post 1423
 **Author:** 夜とと3ばんより
 
 Whatsoellll
@@ -29394,7 +29430,7 @@ Whatsoellll
 
 ---
 
-### 1421. Post 1421
+### 1424. Post 1424
 **Author:** アインシュタインは何をシタイン
 
 う7
@@ -29411,7 +29447,7 @@ Whatsoellll
 
 ---
 
-### 1422. Post 1422
+### 1425. Post 1425
 **Author:** アメアオ
 
 yes
@@ -29423,7 +29459,7 @@ yes
 
 ---
 
-### 1423. Post 1423
+### 1426. Post 1426
 **Author:** アイス🍨
 
 こんにちは٩( ᐛ )و初めてやりますᕦ(ò\_óˇ)ᕤ
@@ -29435,7 +29471,7 @@ yes
 
 ---
 
-### 1424. Post 1424
+### 1427. Post 1427
 **Author:** ()
 
 俺だよ
@@ -29447,7 +29483,7 @@ yes
 
 ---
 
-### 1425. Post 1425
+### 1428. Post 1428
 **Author:** 学タブ
 
 なんかおもろいサイト教えてー
@@ -29462,7 +29498,7 @@ yes
 
 ---
 
-### 1426. Post 1426
+### 1429. Post 1429
 **Author:** ヤマノオト
 
 こんにちは
@@ -29474,7 +29510,7 @@ yes
 
 ---
 
-### 1427. Post 1427
+### 1430. Post 1430
 **Author:** ヤマノオト
 
 い
@@ -29489,7 +29525,7 @@ yes
 
 ---
 
-### 1428. Post 1428
+### 1431. Post 1431
 **Author:** ソライシ
 
 ゲームしたい
@@ -29510,7 +29546,7 @@ yes
 
 ---
 
-### 1429. Post 1429
+### 1432. Post 1432
 **Author:** ワニャーさん
 
 返信長いやついて草wwwwwwww
@@ -29522,7 +29558,7 @@ yes
 
 ---
 
-### 1430. Post 1430
+### 1433. Post 1433
 **Author:** ワニャーさん
 
 誰かサイト内でサイトを開けるサイトを知りませんか？(サイトを変えずにURLを貼って開くやつ
@@ -29534,7 +29570,7 @@ yes
 
 ---
 
-### 1431. Post 1431
+### 1434. Post 1434
 **Author:** とまと
 
 え入れたんやが！？ww
@@ -29560,7 +29596,7 @@ yes
 
 ---
 
-### 1432. Post 1432
+### 1435. Post 1435
 **Author:** ワタリ
 
 [https://www.mediafire.com/file/f7uhcsnrl3mky2s/CE29FEB3-FE1E-46CD-8A47-878E58B781D2.mov/file](https://www.mediafire.com/file/f7uhcsnrl3mky2s/CE29FEB3-FE1E-46CD-8A47-878E58B781D2.mov/file)
@@ -29574,7 +29610,7 @@ yes
 
 ---
 
-### 1433. Post 1433
+### 1436. Post 1436
 **Author:** ユウばえ
 
 へ
@@ -29586,7 +29622,7 @@ yes
 
 ---
 
-### 1434. Post 1434
+### 1437. Post 1437
 **Author:** ユウばえ
 
 まじで、誰かしあtube以外の教えて
@@ -29598,7 +29634,7 @@ yes
 
 ---
 
-### 1435. Post 1435
+### 1438. Post 1438
 **Author:** ホシノカワ
 
 🌃
@@ -29610,7 +29646,7 @@ yes
 
 ---
 
-### 1436. Post 1436
+### 1439. Post 1439
 **Author:** ヒマワリ
 
 ⌨️
@@ -29622,7 +29658,7 @@ yes
 
 ---
 
-### 1437. Post 1437
+### 1440. Post 1440
 **Author:** ヒカリマル
 
 [https://loilo.bykokokokomai.digitalartscloud.com.hospitaldelninodif.gob.mx/main.html](https://loilo.bykokokokomai.digitalartscloud.com.hospitaldelninodif.gob.mx/main.html)
@@ -29634,7 +29670,7 @@ yes
 
 ---
 
-### 1438. Post 1438
+### 1441. Post 1441
 **Author:** 本命テラビットなのにポケまぜやzaやマイクラしかやってないワニャーさん
 
 ポケまぜ楽しすぎワロタ最近まじオンバットのイベントやったけど2日でオンバットゲットしてって感じで意外に昔1500とか無理やって諦めてたころあったけど普通に楽勝
@@ -29650,7 +29686,7 @@ yes
 
 ---
 
-### 1439. Post 1439
+### 1442. Post 1442
 **Author:** 誰ですか誰ですか
 
 トイユ-ウトサ　ウョミンホレコ
@@ -29662,7 +29698,7 @@ yes
 
 ---
 
-### 1440. Post 1440
+### 1443. Post 1443
 **Author:** 色紙
 
 ひまです……
@@ -29679,7 +29715,7 @@ yes
 
 ---
 
-### 1441. Post 1441
+### 1444. Post 1444
 **Author:** ミチシルベ
 
 [https://www.mediafire.com/file/ygbx3jqcgy1w250/cage-of-abyss-full-game-version0.0.1-demo.zip/file](https://www.mediafire.com/file/ygbx3jqcgy1w250/cage-of-abyss-full-game-version0.0.1-demo.zip/file)
@@ -29693,7 +29729,7 @@ yes
 
 ---
 
-### 1442. Post 1442
+### 1445. Post 1445
 **Author:** 春巻き
 
 月横撲滅
@@ -29844,7 +29880,7 @@ yes
 
 ---
 
-### 1443. Post 1443
+### 1446. Post 1446
 **Author:** カペリート
 
 初めてこのサイト使うんですけど、このサイト内にはられているURLから何らかのサイトに入った場合って、これは学校側に入ったサイトがわかるんですか？それとも、この学タブ規制回避共有掲示板に入ったことしかバレないんですか？
@@ -29856,7 +29892,7 @@ yes
 
 ---
 
-### 1444. Post 1444
+### 1447. Post 1447
 **Author:** カペリート
 
 カペリートがめっちゃ好きです。共感者いませんか？
@@ -29873,7 +29909,7 @@ yes
 
 ---
 
-### 1445. Post 1445
+### 1448. Post 1448
 **Author:** かおる
 
 今暇な人いる？ちな女
@@ -29888,7 +29924,7 @@ yes
 
 ---
 
-### 1446. Post 1446
+### 1449. Post 1449
 **Author:** やっほ〜(((o(*ﾟ▽ﾟ*)o))) (w21618)
 
 まだいる人いる？(；ω；)喋りたいボッチw
@@ -29994,7 +30030,7 @@ yes
 
 ---
 
-### 1447. Post 1447
+### 1450. Post 1450
 **Author:** かおる
 
 中1もこんなもん
@@ -30006,7 +30042,7 @@ yes
 
 ---
 
-### 1448. Post 1448
+### 1451. Post 1451
 **Author:** かおる
 
 ひまー
@@ -30018,7 +30054,7 @@ yes
 
 ---
 
-### 1449. Post 1449
+### 1452. Post 1452
 **Author:** やっほ〜(((o(*ﾟ▽ﾟ*)o))) (w21618)
 
 スプラをやってる人いない？雑談がしたいんだが(ボカロも来てくれると嬉しいまだ詳しくないけど)
@@ -30035,7 +30071,7 @@ yes
 
 ---
 
-### 1450. Post 1450
+### 1453. Post 1453
 **Author:** やっほ〜(((o(*ﾟ▽ﾟ*)o))) (w21618)
 
 イラスト見せて(みんなが描いたの)
@@ -30061,7 +30097,7 @@ yes
 
 ---
 
-### 1451. Post 1451
+### 1454. Post 1454
 **Author:** アサボシ
 
 🦟
@@ -30076,7 +30112,7 @@ yes
 
 ---
 
-### 1452. Post 1452
+### 1455. Post 1455
 **Author:** コノカ
 
 至急
@@ -30099,7 +30135,7 @@ yes
 
 ---
 
-### 1453. Post 1453
+### 1456. Post 1456
 **Author:** カケルビ
 
 平氏
@@ -30111,7 +30147,7 @@ yes
 
 ---
 
-### 1454. Post 1454
+### 1457. Post 1457
 **Author:** かおる
 
 暇な中1です
@@ -30128,7 +30164,7 @@ yes
 
 ---
 
-### 1455. Post 1455
+### 1458. Post 1458
 **Author:** ポケまぜやりまくってるのに上手くなれないワニャーさん
 
 返信長いやつのせいでまじで、最新投稿が見れん5ヶ月前とかの投稿ずっとスワイプしまくってる
@@ -30143,7 +30179,7 @@ yes
 
 ---
 
-### 1456. Post 1456
+### 1459. Post 1459
 **Author:** ポケまぜやりまくってるのに上手くなれないワニャーさん
 
 2027年に起こる嫌なこと
@@ -30159,7 +30195,7 @@ yes
 
 ---
 
-### 1457. Post 1457
+### 1460. Post 1460
 **Author:** 悪の組織 (2202077_5)
 
 初投稿です。youtubeのみかた教えてくれたらありがたいです
@@ -30182,7 +30218,7 @@ yes
 
 ---
 
-### 1458. Post 1458
+### 1461. Post 1461
 **Author:** ナツハネ
 
 🏡
@@ -30194,7 +30230,7 @@ yes
 
 ---
 
-### 1459. Post 1459
+### 1462. Post 1462
 **Author:** かおる
 
 こんー
@@ -30209,7 +30245,7 @@ yes
 
 ---
 
-### 1460. Post 1460
+### 1463. Post 1463
 **Author:** かおる
 
 暇⭐️
@@ -30221,7 +30257,7 @@ yes
 
 ---
 
-### 1461. Post 1461
+### 1464. Post 1464
 **Author:** かおる
 
 おかえり！
@@ -30236,7 +30272,7 @@ yes
 
 ---
 
-### 1462. Post 1462
+### 1465. Post 1465
 **Author:** かおる
 
 帰ってきた
@@ -30251,7 +30287,7 @@ yes
 
 ---
 
-### 1463. Post 1463
+### 1466. Post 1466
 **Author:** かおる
 
 下まで行けない、、、
@@ -30266,7 +30302,7 @@ yes
 
 ---
 
-### 1464. Post 1464
+### 1467. Post 1467
 **Author:** やっほ〜(((o(*ﾟ▽ﾟ*)o))) (w21618)
 
 おめめmぇぇぇ
@@ -30283,7 +30319,7 @@ yes
 
 ---
 
-### 1465. Post 1465
+### 1468. Post 1468
 **Author:** かおる
 
 暇誰か雑談
@@ -30300,7 +30336,7 @@ yes
 
 ---
 
-### 1466. Post 1466
+### 1469. Post 1469
 **Author:** シカ (gs213204)
 
 あ
@@ -30312,7 +30348,7 @@ yes
 
 ---
 
-### 1467. Post 1467
+### 1470. Post 1470
 **Author:** ヒカリマル
 
 やっぱ学タブ規制強い
@@ -30324,7 +30360,7 @@ yes
 
 ---
 
-### 1468. Post 1468
+### 1471. Post 1471
 **Author:** ヒカリマル
 
 シアチューブどうやってみるの？
@@ -30336,7 +30372,7 @@ yes
 
 ---
 
-### 1469. Post 1469
+### 1472. Post 1472
 **Author:** 杉田玄白
 
 解体新書読んでる?
@@ -30348,7 +30384,7 @@ yes
 
 ---
 
-### 1470. Post 1470
+### 1473. Post 1473
 **Author:** 杉田玄白
 
 解体新書読んでる?
@@ -30378,7 +30414,7 @@ yes
 
 ---
 
-### 1471. Post 1471
+### 1474. Post 1474
 **Author:** Tokumei別班
 
 [https://canva.link/xxbebxybwi09m9o](https://canva.link/xxbebxybwi09m9o)
@@ -30394,7 +30430,7 @@ yes
 
 ---
 
-### 1472. Post 1472
+### 1475. Post 1475
 **Author:** かおる
 
 こんー
@@ -30406,7 +30442,7 @@ yes
 
 ---
 
-### 1473. Post 1473
+### 1476. Post 1476
 **Author:** かおる
 
 堺市住みの人あおー13歳女です！
@@ -30418,7 +30454,7 @@ yes
 
 ---
 
-### 1474. Post 1474
+### 1477. Post 1477
 **Author:** Fuji (sj11260027)
 
 初投稿失礼します！
@@ -30439,7 +30475,7 @@ yes
 
 ---
 
-### 1475. Post 1475
+### 1478. Post 1478
 **Author:** かおる
 
 暇
@@ -30451,7 +30487,7 @@ yes
 
 ---
 
-### 1476. Post 1476
+### 1479. Post 1479
 **Author:** ヨルハナ
 
 誰かしあチューブ以外のYouTubeみつけてない？
@@ -30467,7 +30503,7 @@ yes
 
 ---
 
-### 1477. Post 1477
+### 1480. Post 1480
 **Author:** mk (h4219074_1)
 
 上にクッキーのリンク誰か持ってきてくれん？
@@ -30479,7 +30515,7 @@ yes
 
 ---
 
-### 1478. Post 1478
+### 1481. Post 1481
 **Author:** mk (h4219074_1)
 
 誰かクッキークリッカーのサイト貼ってくれませんか？？？
@@ -30494,7 +30530,7 @@ yes
 
 ---
 
-### 1479. Post 1479
+### 1482. Post 1482
 **Author:** かおる
 
 ヤッホーさん！
@@ -30506,7 +30542,7 @@ yes
 
 ---
 
-### 1480. Post 1480
+### 1483. Post 1483
 **Author:** かおる
 
 こんー
@@ -30518,7 +30554,7 @@ yes
 
 ---
 
-### 1481. Post 1481
+### 1484. Post 1484
 **Author:** かおる
 
 ハロー
@@ -30530,7 +30566,7 @@ yes
 
 ---
 
-### 1482. Post 1482
+### 1485. Post 1485
 **Author:** かおる
 
 ひまー
@@ -30542,7 +30578,7 @@ yes
 
 ---
 
-### 1483. Post 1483
+### 1486. Post 1486
 **Author:** かおる
 
 ひまー
@@ -30554,7 +30590,7 @@ yes
 
 ---
 
-### 1484. Post 1484
+### 1487. Post 1487
 **Author:** かおる
 
 こ
@@ -30566,7 +30602,7 @@ yes
 
 ---
 
-### 1485. Post 1485
+### 1488. Post 1488
 **Author:** 朔 (19sc0215)
 
 [https://padlet.com/19sc0215/padlet-s025tlwn14ns8o6wqzug](https://padlet.com/19sc0215/padlet-s025tlwn14ns8o6wqzug)
@@ -30580,7 +30616,7 @@ yes
 
 ---
 
-### 1486. Post 1486
+### 1489. Post 1489
 **Author:** やっほ〜(((o(*ﾟ▽ﾟ*)o))) (w21618)
 
 永遠下行けない、
@@ -30592,7 +30628,7 @@ yes
 
 ---
 
-### 1487. Post 1487
+### 1490. Post 1490
 **Author:** かおる
 
 [https://canvasbackpackstore.com/](https://canvasbackpackstore.com/)
@@ -30617,7 +30653,7 @@ yes
 
 ---
 
-### 1488. Post 1488
+### 1491. Post 1491
 **Author:** やっほ〜(((o(*ﾟ▽ﾟ*)o))) (w21618)
 
 下に行くために投稿する
@@ -30629,7 +30665,7 @@ yes
 
 ---
 
-### 1489. Post 1489
+### 1492. Post 1492
 **Author:** やっほ〜(((o(*ﾟ▽ﾟ*)o))) (w21618)
 
 なんかここにコメ好きに使って
@@ -30645,7 +30681,7 @@ yes
 
 ---
 
-### 1490. Post 1490
+### 1493. Post 1493
 **Author:** かおる
 
 これ
@@ -30660,7 +30696,7 @@ yes
 
 ---
 
-### 1491. Post 1491
+### 1494. Post 1494
 **Author:** やっほ〜(((o(*ﾟ▽ﾟ*)o))) (w21618)
 
 帰れない人一号
@@ -30672,7 +30708,7 @@ yes
 
 ---
 
-### 1492. Post 1492
+### 1495. Post 1495
 **Author:** かおる
 
 Ko
@@ -30684,7 +30720,7 @@ Ko
 
 ---
 
-### 1493. Post 1493
+### 1496. Post 1496
 **Author:** かおる
 
 K
@@ -30696,7 +30732,7 @@ K
 
 ---
 
-### 1494. Post 1494
+### 1497. Post 1497
 **Author:** 朔 (19sc0215)
 
 [https://padlet.com/19sc0215/padlet-s025tlwn14ns8o6wqzug](https://padlet.com/19sc0215/padlet-s025tlwn14ns8o6wqzug)
@@ -30710,7 +30746,7 @@ K
 
 ---
 
-### 1495. Post 1495
+### 1498. Post 1498
 **Author:** 朔 (19sc0215)
 
 [https://padlet.com/19sc0215/padlet-s025tlwn14ns8o6wqzug](https://padlet.com/19sc0215/padlet-s025tlwn14ns8o6wqzug)
@@ -30724,7 +30760,7 @@ K
 
 ---
 
-### 1496. Post 1496
+### 1499. Post 1499
 **Author:** 朔 (19sc0215)
 
 [https://padlet.com/19sc0215/padlet-s025tlwn14ns8o6wqzug](https://padlet.com/19sc0215/padlet-s025tlwn14ns8o6wqzug)
@@ -30738,7 +30774,7 @@ K
 
 ---
 
-### 1497. Post 1497
+### 1500. Post 1500
 **Author:** はやとんがりコーン
 
 フォートナイトのやり方教えてください＾ー＾
@@ -30750,7 +30786,7 @@ K
 
 ---
 
-### 1498. Post 1498
+### 1501. Post 1501
 **Author:** ミズアオ
 
 初投稿いきます。
@@ -30764,7 +30800,7 @@ K
 
 ---
 
-### 1499. Post 1499
+### 1502. Post 1502
 **Author:** こんにちわ
 
 ゲーム教えてくれませんか？
@@ -30779,7 +30815,7 @@ K
 
 ---
 
-### 1500. Post 1500
+### 1503. Post 1503
 **Author:** モリノユキ
 
 ら
@@ -30791,7 +30827,7 @@ K
 
 ---
 
-### 1501. Post 1501
+### 1504. Post 1504
 **Author:** アオシオ
 
 すーご
@@ -30806,7 +30842,7 @@ K
 
 ---
 
-### 1502. Post 1502
+### 1505. Post 1505
 **Author:** かおる
 
 こんー
@@ -30821,7 +30857,7 @@ K
 
 ---
 
-### 1503. Post 1503
+### 1506. Post 1506
 **Author:** ハトバ
 
 あわ
@@ -30833,7 +30869,7 @@ K
 
 ---
 
-### 1504. Post 1504
+### 1507. Post 1507
 **Author:** ユメナミ
 
 まじで誰かしあtube以外の教えて
@@ -30845,7 +30881,7 @@ K
 
 ---
 
-### 1505. Post 1505
+### 1508. Post 1508
 **Author:** ホワイトタイガー
 
 YouTubeおーしーえーてー
@@ -30857,7 +30893,7 @@ YouTubeおーしーえーてー
 
 ---
 
-### 1506. Post 1506
+### 1509. Post 1509
 **Author:** かおる
 
 こん
@@ -30869,7 +30905,7 @@ YouTubeおーしーえーてー
 
 ---
 
-### 1507. Post 1507
+### 1510. Post 1510
 **Author:** 琥珀
 
 だれかここはいんねぇ？、、いや入ってください！[https://padlet.com/s2034029/padlet-s0246itpr20qvh9cqmyh](https://padlet.com/s2034029/padlet-s0246itpr20qvh9cqmyh)
@@ -30881,7 +30917,7 @@ YouTubeおーしーえーてー
 
 ---
 
-### 1508. Post 1508
+### 1511. Post 1511
 **Author:** 水無月
 
 誰か最強の検索サイトお教えください！待ってます
@@ -30893,7 +30929,7 @@ YouTubeおーしーえーてー
 
 ---
 
-### 1509. Post 1509
+### 1512. Post 1512
 **Author:** mcniki
 
 学タブ(iPad)に入ってるiF@Agentみたいなアプリが疑わしい
@@ -30905,7 +30941,7 @@ YouTubeおーしーえーてー
 
 ---
 
-### 1510. Post 1510
+### 1513. Post 1513
 **Author:** mcniki
 
 iF@Agentみたいなアプリが原因かもw
@@ -30917,7 +30953,7 @@ iF@Agentみたいなアプリが原因かもw
 
 ---
 
-### 1511. Post 1511
+### 1514. Post 1514
 **Author:** psレモン (s26686_1)
 
 [https://padlet.com/s26686\_1/padlet-s025ul09gwbwwoy29f2d](https://padlet.com/s26686_1/padlet-s025ul09gwbwwoy29f2d)
@@ -30933,7 +30969,7 @@ iF@Agentみたいなアプリが原因かもw
 
 ---
 
-### 1512. Post 1512
+### 1515. Post 1515
 **Author:** やっほ〜(((o(*ﾟ▽ﾟ*)o))) (w21618)
 
 Switch民いない？フレなりたいYouTubeはやってないよ
@@ -30945,7 +30981,7 @@ Switch民いない？フレなりたいYouTubeはやってないよ
 
 ---
 
-### 1513. Post 1513
+### 1516. Post 1516
 **Author:** とくめー
 
 ねむい！！！！(？)
@@ -30960,7 +30996,7 @@ Switch民いない？フレなりたいYouTubeはやってないよ
 
 ---
 
-### 1514. Post 1514
+### 1517. Post 1517
 **Author:** ハヤ
 
 iPadでjamf っていうフィルターがかかっているのですが、最近スクリーンタイムをいじり再起動することでYouTubeや普通ならブロックされるゲームサイトに入れることがあるらしいのですが、どうやってやるか詳しく知っている人がいれば教えて欲しいです。
@@ -30972,7 +31008,7 @@ iPadでjamf っていうフィルターがかかっているのですが、最�
 
 ---
 
-### 1515. Post 1515
+### 1518. Post 1518
 **Author:** やっほ〜(((o(*ﾟ▽ﾟ*)o))) (w21618)
 
 [https://padlet.com/w21618/switch-s025wkmi3xtidzu7fa0h](https://padlet.com/w21618/switch-s025wkmi3xtidzu7fa0h)
@@ -30991,7 +31027,7 @@ iPadでjamf っていうフィルターがかかっているのですが、最�
 
 ---
 
-### 1516. Post 1516
+### 1519. Post 1519
 **Author:** やっほ〜(((o(*ﾟ▽ﾟ*)o))) (w21618)
 
 暇ー〜〜〜
@@ -31003,7 +31039,7 @@ iPadでjamf っていうフィルターがかかっているのですが、最�
 
 ---
 
-### 1517. Post 1517
+### 1520. Post 1520
 **Author:** 匿名
 
 ユーチューブを見る方法教えてください「しあtube以外でお願いします」
@@ -31019,7 +31055,7 @@ iPadでjamf っていうフィルターがかかっているのですが、最�
 
 ---
 
-### 1518. Post 1518
+### 1521. Post 1521
 **Author:** ソライロ
 
 あ
@@ -31031,7 +31067,7 @@ iPadでjamf っていうフィルターがかかっているのですが、最�
 
 ---
 
-### 1519. Post 1519
+### 1522. Post 1522
 **Author:** かおる
 
 こんー
@@ -31043,7 +31079,7 @@ iPadでjamf っていうフィルターがかかっているのですが、最�
 
 ---
 
-### 1520. Post 1520
+### 1523. Post 1523
 **Author:** 青葉　こと　ﾟ⋆˙꒰ঌ ♡ ໒꒱˙⋆ﾟリア友とペア画中ﾟ⋆˙꒰ঌ ♡ ໒꒱˙⋆ﾟ (21sc0018)
 
 [https://padlet.com/19sc0215/padlet-s025tlwn14ns8o6wqzug](https://padlet.com/19sc0215/padlet-s025tlwn14ns8o6wqzug)
@@ -31057,7 +31093,7 @@ iPadでjamf っていうフィルターがかかっているのですが、最�
 
 ---
 
-### 1521. Post 1521
+### 1524. Post 1524
 **Author:** 暇人
 
 iフィルター制限厳しすぎ
@@ -31069,7 +31105,7 @@ iフィルター制限厳しすぎ
 
 ---
 
-### 1522. Post 1522
+### 1525. Post 1525
 **Author:** フワカゼ
 
 う
@@ -31081,7 +31117,7 @@ iフィルター制限厳しすぎ
 
 ---
 
-### 1523. Post 1523
+### 1526. Post 1526
 **Author:** フワカゼ
 
 い
@@ -31093,7 +31129,7 @@ iフィルター制限厳しすぎ
 
 ---
 
-### 1524. Post 1524
+### 1527. Post 1527
 **Author:** かおる
 
 w
@@ -31105,7 +31141,7 @@ w
 
 ---
 
-### 1525. Post 1525
+### 1528. Post 1528
 **Author:** かおる
 
 [https://zep.us/play/KwBVgO](https://zep.us/play/KwBVgO)
@@ -31117,7 +31153,7 @@ w
 
 ---
 
-### 1526. Post 1526
+### 1529. Post 1529
 **Author:** オキノネ
 
 学タブに制限かかった(´；ω；\`)（諦め
@@ -31133,7 +31169,7 @@ w
 
 ---
 
-### 1527. Post 1527
+### 1530. Post 1530
 **Author:** りお
 
 あいうえお
@@ -31145,7 +31181,7 @@ w
 
 ---
 
-### 1528. Post 1528
+### 1531. Post 1531
 **Author:** りお
 
 あ
@@ -31160,7 +31196,7 @@ w
 
 ---
 
-### 1529. Post 1529
+### 1532. Post 1532
 **Author:** オーロラ
 
 ｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱ
@@ -31172,7 +31208,7 @@ w
 
 ---
 
-### 1530. Post 1530
+### 1533. Post 1533
 **Author:** オーロラ
 
 ｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱ
@@ -31184,7 +31220,7 @@ w
 
 ---
 
-### 1531. Post 1531
+### 1534. Post 1534
 **Author:** オーロラ
 
 あなたの髪の毛ありますか？
@@ -31196,7 +31232,7 @@ w
 
 ---
 
-### 1532. Post 1532
+### 1535. Post 1535
 **Author:** オーロラ
 
 ｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱ
@@ -31208,7 +31244,7 @@ w
 
 ---
 
-### 1533. Post 1533
+### 1536. Post 1536
 **Author:** オーロラ
 
 ｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱ
@@ -31220,7 +31256,7 @@ w
 
 ---
 
-### 1534. Post 1534
+### 1537. Post 1537
 **Author:** オーロラ
 
 ｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱ
@@ -31232,7 +31268,7 @@ w
 
 ---
 
-### 1535. Post 1535
+### 1538. Post 1538
 **Author:** オーロラ
 
 ｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱ
@@ -31244,7 +31280,7 @@ w
 
 ---
 
-### 1536. Post 1536
+### 1539. Post 1539
 **Author:** オーロラ
 
 ｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱ　ナサナサナサナナナサワザサカサガザサナマナヤサナマサナワサナ
@@ -31256,7 +31292,7 @@ w
 
 ---
 
-### 1537. Post 1537
+### 1540. Post 1540
 **Author:** オーロラ
 
 ｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱ
@@ -31268,43 +31304,43 @@ w
 
 ---
 
-### 1538. Post 1538
-**Author:** オーロラ
-
-ｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱ
-
-#### Additional Information
-- **Post color:** White
-- **Created At:** Nov 30, 2026 06:06am
-- **Updated At:** Nov 30, 2026 06:06am
-
----
-
-### 1539. Post 1539
-**Author:** オーロラ
-
-ｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱ
-
-#### Additional Information
-- **Post color:** White
-- **Created At:** Nov 30, 2026 06:06am
-- **Updated At:** Nov 30, 2026 06:06am
-
----
-
-### 1540. Post 1540
-**Author:** オーロラ
-
-ｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱ
-
-#### Additional Information
-- **Post color:** White
-- **Created At:** Nov 30, 2026 06:06am
-- **Updated At:** Nov 30, 2026 06:06am
-
----
-
 ### 1541. Post 1541
+**Author:** オーロラ
+
+ｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱ
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Nov 30, 2026 06:06am
+- **Updated At:** Nov 30, 2026 06:06am
+
+---
+
+### 1542. Post 1542
+**Author:** オーロラ
+
+ｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱ
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Nov 30, 2026 06:06am
+- **Updated At:** Nov 30, 2026 06:06am
+
+---
+
+### 1543. Post 1543
+**Author:** オーロラ
+
+ｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱ
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Nov 30, 2026 06:06am
+- **Updated At:** Nov 30, 2026 06:06am
+
+---
+
+### 1544. Post 1544
 **Author:** オーロラ
 
 ｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱｱ
@@ -31316,7 +31352,7 @@ w
 
 ---
 
-### 1542. Post 1542
+### 1545. Post 1545
 **Author:** 、
 
 ゲームの仕方教えてください
@@ -31328,7 +31364,7 @@ w
 
 ---
 
-### 1543. Post 1543
+### 1546. Post 1546
 **Author:** かおる
 
 こん。
@@ -31340,7 +31376,7 @@ w
 
 ---
 
-### 1544. Post 1544
+### 1547. Post 1547
 **Author:** 、
 
 なんかゲームできるサイトのリンク貼ってください
@@ -31352,7 +31388,7 @@ w
 
 ---
 
-### 1545. Post 1545
+### 1548. Post 1548
 **Author:** 、
 
 ゲームできるサイトのリンク貼ってください
@@ -31364,7 +31400,7 @@ w
 
 ---
 
-### 1546. Post 1546
+### 1549. Post 1549
 **Author:** ホシノオト
 
 ✴️
@@ -31376,7 +31412,7 @@ w
 
 ---
 
-### 1547. Post 1547
+### 1550. Post 1550
 **Author:** あ
 
 ぬ
@@ -31388,7 +31424,7 @@ w
 
 ---
 
-### 1548. Post 1548
+### 1551. Post 1551
 **Author:** やっほ〜(((o(*ﾟ▽ﾟ*)o))) (w21618)
 
 勧誘[https://padlet.com/w21618/switch-s025wkmi3xtidzu7fa0h](https://padlet.com/w21618/switch-s025wkmi3xtidzu7fa0h)
@@ -31405,7 +31441,7 @@ w
 
 ---
 
-### 1549. Post 1549
+### 1552. Post 1552
 **Author:** マガド様
 
 夜桜さんちの大作戦知ってる人集まれー！
@@ -31417,7 +31453,7 @@ w
 
 ---
 
-### 1550. Post 1550
+### 1553. Post 1553
 **Author:** やっほ〜(((o(*ﾟ▽ﾟ*)o))) (w21618)
 
 r
@@ -31429,7 +31465,7 @@ r
 
 ---
 
-### 1551. Post 1551
+### 1554. Post 1554
 **Author:** Wan511
 
 [https://script.google.com/macros/s/AKfycbwlaMbTte8KmyDeiUdl6lJqopqhCg1S1UkXW7QZ14G0mG6pGJrHpsyPka4sg80jnSKXPw/exec](https://script.google.com/macros/s/AKfycbwlaMbTte8KmyDeiUdl6lJqopqhCg1S1UkXW7QZ14G0mG6pGJrHpsyPka4sg80jnSKXPw/exec)
@@ -31444,7 +31480,7 @@ r
 
 ---
 
-### 1552. Post 1552
+### 1555. Post 1555
 **Author:** カゼグルマ
 
 っ
@@ -31456,7 +31492,7 @@ r
 
 ---
 
-### 1553. Post 1553
+### 1556. Post 1556
 **Author:** ハギノハナ
 
 あdjふsfhgfんkんじゅんひえれ
@@ -31468,7 +31504,7 @@ r
 
 ---
 
-### 1554. Post 1554
+### 1557. Post 1557
 **Author:** きなこ (h1422011)
 
 誰かぷよぷよeスポーツしてる人おらん？
@@ -31480,7 +31516,7 @@ r
 
 ---
 
-### 1555. Post 1555
+### 1558. Post 1558
 **Author:** オムオム
 
 オムライス
@@ -31492,7 +31528,7 @@ r
 
 ---
 
-### 1556. Post 1556
+### 1559. Post 1559
 **Author:** コバエ
 
 オムライス
@@ -31504,7 +31540,7 @@ r
 
 ---
 
-### 1557. Post 1557
+### 1560. Post 1560
 **Author:** ノハナ
 
 ゲーム教えてあげる
@@ -31516,7 +31552,7 @@ r
 
 ---
 
-### 1558. Post 1558
+### 1561. Post 1561
 **Author:** ツキノハ
 
 Youtube
@@ -31528,7 +31564,7 @@ Youtube
 
 ---
 
-### 1559. Post 1559
+### 1562. Post 1562
 **Author:** ハナニジ
 
 ナルト
@@ -31543,7 +31579,7 @@ Youtube
 
 ---
 
-### 1560. Post 1560
+### 1563. Post 1563
 **Author:** かおる
 
 こんー
@@ -31555,7 +31591,7 @@ Youtube
 
 ---
 
-### 1561. Post 1561
+### 1564. Post 1564
 **Author:** シマノカ
 
 はしん
@@ -31567,7 +31603,7 @@ Youtube
 
 ---
 
-### 1562. Post 1562
+### 1565. Post 1565
 **Author:** ナツノカ
 
 おうすけだよ
@@ -31579,7 +31615,7 @@ Youtube
 
 ---
 
-### 1563. Post 1563
+### 1566. Post 1566
 **Author:** ご飯ですよ
 
 初めまして。ここに初めて来た人です。ここってどういうルールがありますか？何か禁止事項とかありますか？初めての掲示板でよくわからないんですけど、よかったら仲良くなってくれる人とかいますかね？
@@ -31594,7 +31630,7 @@ Youtube
 
 ---
 
-### 1564. Post 1564
+### 1567. Post 1567
 **Author:** おぶつ
 
 ダックダックは
@@ -31606,7 +31642,7 @@ Youtube
 
 ---
 
-### 1565. Post 1565
+### 1568. Post 1568
 **Author:** あかさたな
 
 あ
@@ -31618,7 +31654,7 @@ Youtube
 
 ---
 
-### 1566. Post 1566
+### 1569. Post 1569
 **Author:** のんこ
 
 [https://canvasbackpackstore.com/x7k9m2p.html](https://canvasbackpackstore.com/x7k9m2p.html)
@@ -31630,7 +31666,7 @@ Youtube
 
 ---
 
-### 1567. Post 1567
+### 1570. Post 1570
 **Author:** ネギ塩タン
 
 はろーきてぃ
@@ -31645,7 +31681,7 @@ Youtube
 
 ---
 
-### 1568. Post 1568
+### 1571. Post 1571
 **Author:** ヒカリマル
 
 シアチューブ見たいーーーー
@@ -31657,7 +31693,7 @@ Youtube
 
 ---
 
-### 1569. Post 1569
+### 1572. Post 1572
 **Author:** 杉田玄白(公式)
 
 どうも杉田玄白です。
@@ -31673,7 +31709,7 @@ Youtube
 
 ---
 
-### 1570. Post 1570
+### 1573. Post 1573
 **Author:** ぬこ
 
 わぁおー
@@ -31685,7 +31721,7 @@ Youtube
 
 ---
 
-### 1571. Post 1571
+### 1574. Post 1574
 **Author:** ネギ塩タン
 
 こんにちは～ネギ塩タンです。ただのネギ塩タン大好きキッズです。みんなと色々話したいなーと思っています！これから皆さんよろしくお願いいたします。タメ口でも全然OKです。これからよろしくね。LOVE
@@ -31703,7 +31739,7 @@ Youtube
 
 ---
 
-### 1572. Post 1572
+### 1575. Post 1575
 **Author:** カルビ
 
 色々話そーよろしくね
@@ -31715,7 +31751,7 @@ Youtube
 
 ---
 
-### 1573. Post 1573
+### 1576. Post 1576
 **Author:** あいうえお
 
 ブロスタ知ってる
@@ -31729,7 +31765,7 @@ Youtube
 
 ---
 
-### 1574. Post 1574
+### 1577. Post 1577
 **Author:** 67
 
 ねぇ、習ってる人
@@ -31741,7 +31777,7 @@ Youtube
 
 ---
 
-### 1575. Post 1575
+### 1578. Post 1578
 **Author:** あいうええ
 
 ねぇ、学習やってる人
@@ -31753,7 +31789,7 @@ Youtube
 
 ---
 
-### 1576. Post 1576
+### 1579. Post 1579
 **Author:** かきくけこ
 
 ロブロックス知ってる
@@ -31769,7 +31805,7 @@ Youtube
 
 ---
 
-### 1577. Post 1577
+### 1580. Post 1580
 **Author:** かきくけこ
 
 ブロスタって知ってる？
@@ -31784,7 +31820,7 @@ Youtube
 
 ---
 
-### 1578. Post 1578
+### 1581. Post 1581
 **Author:** っっっっ
 
 誰かYouTubeのURL教えてください「しあtube以外でお願いします」
@@ -31799,7 +31835,7 @@ Youtube
 
 ---
 
-### 1579. Post 1579
+### 1582. Post 1582
 **Author:** 山崎伸太郎 (shinryyamazaki)
 
 ギャンブルサイト煮物誰か教えて
@@ -31811,7 +31847,7 @@ Youtube
 
 ---
 
-### 1580. Post 1580
+### 1583. Post 1583
 **Author:** しょーた
 
 アポロ上と下分けて食ってんの俺だけ？
@@ -31826,7 +31862,7 @@ Youtube
 
 ---
 
-### 1581. Post 1581
+### 1584. Post 1584
 **Author:** ネギ塩タン
 
 所見です。初めて入ってきたんですけど作り方などあっていたら嬉しいです。まだ色々とわからないことがあるのでここに入ってきて色々お話などをしたりして仲良くなっていきましょう。ちなみにネギ塩タン大好きキッズです。これからよろしくお願いします。
@@ -31841,7 +31877,7 @@ Youtube
 
 ---
 
-### 1582. Post 1582
+### 1585. Post 1585
 **Author:** ネギ塩タン
 
 こんにちは所見です。ネギ塩タン大好きキッズです。と調べて色々話しましょう。
@@ -31857,7 +31893,7 @@ Youtube
 
 ---
 
-### 1583. Post 1583
+### 1586. Post 1586
 **Author:** ユキイロ
 
 ゲームくれ
@@ -31869,7 +31905,7 @@ Youtube
 
 ---
 
-### 1584. Post 1584
+### 1587. Post 1587
 **Author:** 廉
 
 うす。はじめてきました
@@ -31883,7 +31919,7 @@ Youtube
 
 ---
 
-### 1585. Post 1585
+### 1588. Post 1588
 **Author:** ポケモン
 
 ポケモンカード
@@ -31897,7 +31933,7 @@ Youtube
 
 ---
 
-### 1586. Post 1586
+### 1589. Post 1589
 **Author:** ラッキーなおOっこ
 
 ラッキーなうんち
@@ -31909,7 +31945,7 @@ Youtube
 
 ---
 
-### 1587. Post 1587
+### 1590. Post 1590
 **Author:** ハナツボミ
 
 🐉
@@ -31921,7 +31957,7 @@ Youtube
 
 ---
 
-### 1588. Post 1588
+### 1591. Post 1591
 **Author:** ヒカリマル
 
 マイクラやりたいいいいい
@@ -31933,7 +31969,7 @@ Youtube
 
 ---
 
-### 1589. Post 1589
+### 1592. Post 1592
 **Author:** 白玉
 
 こんにちは～よろしくお願いします。返信してください！LOVE
@@ -31949,7 +31985,7 @@ Youtube
 
 ---
 
-### 1590. Post 1590
+### 1593. Post 1593
 **Author:** Aiueo
 
 こんにちは！
@@ -31970,7 +32006,7 @@ Youtube
 
 ---
 
-### 1591. Post 1591
+### 1594. Post 1594
 **Author:** やっほ〜(((o(*ﾟ▽ﾟ*)o))) (w21618)
 
 ここに来るの久しぶりな気がするが、全くそうではない事件
@@ -31982,7 +32018,7 @@ Youtube
 
 ---
 
-### 1592. Post 1592
+### 1595. Post 1595
 **Author:** ( ^ω^ )
 
 最近会ったこと日記みたいに書いてーー！！
@@ -31994,7 +32030,7 @@ Youtube
 
 ---
 
-### 1593. Post 1593
+### 1596. Post 1596
 **Author:** セオシュウタ (k211272)
 
 WWWW
@@ -32006,7 +32042,7 @@ WWWW
 
 ---
 
-### 1594. Post 1594
+### 1597. Post 1597
 **Author:** セオシュウタ (k211272)
 
 warawara
@@ -32018,7 +32054,7 @@ warawara
 
 ---
 
-### 1595. Post 1595
+### 1598. Post 1598
 **Author:** 白玉
 
 秘密基地へようこそ！
@@ -32078,7 +32114,7 @@ warawara
 
 ---
 
-### 1596. Post 1596
+### 1599. Post 1599
 **Author:** ブロー
 
 ダックダックゴーのurl貼ってください
@@ -32090,7 +32126,7 @@ warawara
 
 ---
 
-### 1597. Post 1597
+### 1600. Post 1600
 **Author:** おす、オラ孫悟空
 
 [https://script.google.com/a/macros/ict.adachi.ed.jp/s/AKfycbxl4Wntk5jzzwj3wq71m9v33gMqWRGpNEHWtZXXKomLy\_ylOVWRPXrPWJEOwn84ONCr/exec](https://script.google.com/a/macros/ict.adachi.ed.jp/s/AKfycbxl4Wntk5jzzwj3wq71m9v33gMqWRGpNEHWtZXXKomLy_ylOVWRPXrPWJEOwn84ONCr/exec)
@@ -32102,7 +32138,7 @@ warawara
 
 ---
 
-### 1598. Post 1598
+### 1601. Post 1601
 **Author:** 缶詰に入った猫
 
 あー最新
@@ -32114,7 +32150,7 @@ warawara
 
 ---
 
-### 1599. Post 1599
+### 1602. Post 1602
 **Author:** いちご
 
 中国歴史
@@ -32132,7 +32168,7 @@ file:///media/fuse/drivefs-c57b6366f40ec4130367b133ffdb6b4f/root/videoplayback%2
 
 ---
 
-### 1600. Post 1600
+### 1603. Post 1603
 **Author:** うんちボーイ
 
 ゴルフし寝
@@ -32144,7 +32180,7 @@ file:///media/fuse/drivefs-c57b6366f40ec4130367b133ffdb6b4f/root/videoplayback%2
 
 ---
 
-### 1601. Post 1601
+### 1604. Post 1604
 **Author:** あいうえお
 
 むた
@@ -32158,7 +32194,7 @@ file:///media/fuse/drivefs-c57b6366f40ec4130367b133ffdb6b4f/root/videoplayback%2
 
 ---
 
-### 1602. Post 1602
+### 1605. Post 1605
 **Author:** ヤマアイ
 
 やはは
@@ -32170,7 +32206,7 @@ file:///media/fuse/drivefs-c57b6366f40ec4130367b133ffdb6b4f/root/videoplayback%2
 
 ---
 
-### 1603. Post 1603
+### 1606. Post 1606
 **Author:** ヤマアイ
 
 くけせ
@@ -32182,7 +32218,7 @@ file:///media/fuse/drivefs-c57b6366f40ec4130367b133ffdb6b4f/root/videoplayback%2
 
 ---
 
-### 1604. Post 1604
+### 1607. Post 1607
 **Author:** 田所浩二
 
 こんにちは
@@ -32194,7 +32230,7 @@ file:///media/fuse/drivefs-c57b6366f40ec4130367b133ffdb6b4f/root/videoplayback%2
 
 ---
 
-### 1605. Post 1605
+### 1608. Post 1608
 **Author:** 田所浩二
 
 学校のパソコンでブロックされずにYouTube
@@ -32213,7 +32249,7 @@ file:///media/fuse/drivefs-c57b6366f40ec4130367b133ffdb6b4f/root/videoplayback%2
 
 ---
 
-### 1606. Post 1606
+### 1609. Post 1609
 **Author:** 田所浩二
 
 ヒロアカur好きな人集まれ
@@ -32228,7 +32264,7 @@ file:///media/fuse/drivefs-c57b6366f40ec4130367b133ffdb6b4f/root/videoplayback%2
 
 ---
 
-### 1607. Post 1607
+### 1610. Post 1610
 **Author:** 匿名 (s26649)
 
 ゲームをはってください
@@ -32246,7 +32282,7 @@ Yutyubuなどもはってください
 
 ---
 
-### 1608. Post 1608
+### 1611. Post 1611
 **Author:** アオバドリ
 
 ghghghgh
@@ -32258,7 +32294,7 @@ ghghghgh
 
 ---
 
-### 1609. Post 1609
+### 1612. Post 1612
 **Author:** Big Tinpo (LittleTinpo)
 
 学タブで連絡できるアプリ教えてください
@@ -32270,7 +32306,7 @@ ghghghgh
 
 ---
 
-### 1610. Post 1610
+### 1613. Post 1613
 **Author:** ゆあんくん
 
 カラフルピーチのゆあんくんでーす
@@ -32285,7 +32321,7 @@ ghghghgh
 
 ---
 
-### 1611. Post 1611
+### 1614. Post 1614
 **Author:** きなこ (h1422011)
 
 [https://padlet.com/h1422011/padleeeeeet-s02635ivv09ifcnd47k0](https://padlet.com/h1422011/padleeeeeet-s02635ivv09ifcnd47k0)
@@ -32297,7 +32333,7 @@ ghghghgh
 
 ---
 
-### 1612. Post 1612
+### 1615. Post 1615
 **Author:** ツユホシ
 
 INMU KING
@@ -32309,7 +32345,7 @@ INMU KING
 
 ---
 
-### 1613. Post 1613
+### 1616. Post 1616
 **Author:** た
 
 [https://veco.jp/game/](https://veco.jp/game/)
@@ -32323,7 +32359,7 @@ INMU KING
 
 ---
 
-### 1614. Post 1614
+### 1617. Post 1617
 **Author:** Rumu
 
 規制回避系の掲示板サイト
@@ -32337,7 +32373,7 @@ INMU KING
 
 ---
 
-### 1615. Post 1615
+### 1618. Post 1618
 **Author:** ちょこらて
 
 こんちゃー！初めまして
@@ -32352,7 +32388,7 @@ INMU KING
 
 ---
 
-### 1616. Post 1616
+### 1619. Post 1619
 **Author:** 齊藤由倖 (2014072_x9mn)
 
 あ
@@ -32364,7 +32400,7 @@ INMU KING
 
 ---
 
-### 1617. Post 1617
+### 1620. Post 1620
 **Author:** 齊藤由倖 (2014072_x9mn)
 
 あ
@@ -32376,7 +32412,7 @@ INMU KING
 
 ---
 
-### 1618. Post 1618
+### 1621. Post 1621
 **Author:** ちょこらて
 
 ٩( ᐛ )و
@@ -32388,7 +32424,7 @@ INMU KING
 
 ---
 
-### 1619. Post 1619
+### 1622. Post 1622
 **Author:** ちょこらて
 
 [https://ytgacha.com](https://ytgacha.com)
@@ -32400,7 +32436,7 @@ INMU KING
 
 ---
 
-### 1620. Post 1620
+### 1623. Post 1623
 **Author:** 時オカリンク大好き❤️
 
 初投稿です！
@@ -32421,7 +32457,7 @@ INMU KING
 
 ---
 
-### 1621. Post 1621
+### 1624. Post 1624
 **Author:** ⊂((・x・))⊃
 
 ⊂((・x・))⊃
@@ -32433,7 +32469,7 @@ INMU KING
 
 ---
 
-### 1622. Post 1622
+### 1625. Post 1625
 **Author:** Season Turner
 
 ショートがあるユーチューブ教えて
@@ -32445,7 +32481,7 @@ INMU KING
 
 ---
 
-### 1623. Post 1623
+### 1626. Post 1626
 **Author:** Season Turner
 
 しょーと
@@ -32457,7 +32493,7 @@ INMU KING
 
 ---
 
-### 1624. Post 1624
+### 1627. Post 1627
 **Author:** ツユミ
 
 規制解除の方法教えて
@@ -32469,7 +32505,7 @@ INMU KING
 
 ---
 
-### 1625. Post 1625
+### 1628. Post 1628
 **Author:** Season Turner
 
 ま
@@ -32481,7 +32517,7 @@ INMU KING
 
 ---
 
-### 1626. Post 1626
+### 1629. Post 1629
 **Author:** Season Turner
 
 ショート
@@ -32493,7 +32529,7 @@ INMU KING
 
 ---
 
-### 1627. Post 1627
+### 1630. Post 1630
 **Author:** Season Turner
 
 なに
@@ -32505,7 +32541,7 @@ INMU KING
 
 ---
 
-### 1628. Post 1628
+### 1631. Post 1631
 **Author:** 匿名
 
 [https://web.cloudmoonapp.com/ja/game/com.supercell.brawlstars/](https://web.cloudmoonapp.com/ja/game/com.supercell.brawlstars/)
@@ -32517,7 +32553,7 @@ INMU KING
 
 ---
 
-### 1629. Post 1629
+### 1632. Post 1632
 **Author:** やりますね
 
 [https://copyvideo.ai/ja/youtube-downloader](https://copyvideo.ai/ja/youtube-downloader)
@@ -32529,7 +32565,7 @@ INMU KING
 
 ---
 
-### 1630. Post 1630
+### 1633. Post 1633
 **Author:** スプラ勢
 
 初春
@@ -32547,7 +32583,7 @@ INMU KING
 
 ---
 
-### 1631. Post 1631
+### 1634. Post 1634
 **Author:** ぽ。
 
 初投稿！！
@@ -32574,7 +32610,7 @@ INMU KING
 
 ---
 
-### 1632. Post 1632
+### 1635. Post 1635
 **Author:** AI画像制作とミニ四駆制作とラジコン制作大好きマン (s31785_49zk)
 
 ゲームできるサイト見つけた[https://roqueos.com.br/ja/jogos](https://roqueos.com.br/ja/jogos)
@@ -32586,7 +32622,7 @@ INMU KING
 
 ---
 
-### 1633. Post 1633
+### 1636. Post 1636
 **Author:** ゾウや
 
 お願いしまく
@@ -32607,7 +32643,7 @@ INMU KING
 
 ---
 
-### 1634. Post 1634
+### 1637. Post 1637
 **Author:** プリン
 
 プリン
@@ -32622,7 +32658,7 @@ INMU KING
 
 ---
 
-### 1635. Post 1635
+### 1638. Post 1638
 **Author:** 孫悟空
 
 孫悟空
@@ -32634,7 +32670,7 @@ INMU KING
 
 ---
 
-### 1636. Post 1636
+### 1639. Post 1639
 **Author:** プリン
 
 プリンかもん
@@ -32646,7 +32682,7 @@ INMU KING
 
 ---
 
-### 1637. Post 1637
+### 1640. Post 1640
 **Author:** プリン
 
 プリン
@@ -32658,12 +32694,12 @@ INMU KING
 
 ---
 
-### 1638. Post 1638
+### 1641. Post 1641
 **Author:** プリン
 
 プリンかもん
 
-#### Comments (16)
+#### Comments (81)
 - **プリン** (Dec 08, 2026 02:07am): うんち 
 - **孫悟空** (Dec 08, 2026 02:07am): プリン 
 - **プリン** (Dec 08, 2026 02:07am): なんだよ 
@@ -32680,6 +32716,71 @@ INMU KING
 - **プリン** (Dec 08, 2026 02:19am): https://script.google.com/macros/s/AKfycbyTGZlPFMZZGWT4E9t5ydlwjUUwChyLy7zeSK0P8TCvLfnhOSUzXdl8oo60kL-r4m3QOA/exec 
 - **まりむ** (Dec 08, 2026 02:19am): https://www.meshy.ai/ja/3d-games
 - **まりむ** (Dec 08, 2026 02:20am): ４５１９
+- **プリン** (Dec 08, 2026 02:39am): っっっっっっっっっっっっっっっっz
+- **プリン** (Dec 08, 2026 02:42am): [Attachment](https://padlet.com/20174373/padlet-1tycqnl33538fc6f/wish/XGyBQb36Nvk9ZL6K) 
+- **プリン** (Dec 08, 2026 02:51am): きしんしき
+- **孫悟空** (Dec 08, 2026 03:38am): エド 
+- **孫悟空** (Dec 08, 2026 03:39am): 今日どこで遊ぶ
+- **プリン** (Dec 08, 2026 03:51am): 北公園
+- **おこめ** (Dec 08, 2026 03:59am): こんちゃ
+- **おこめ** (Dec 08, 2026 04:00am): うほん♡
+- **おこめ** (Dec 08, 2026 04:04am): [Attachment](https://padlet.com/20174373/padlet-1tycqnl33538fc6f/wish/XGyBQb36Nvk9ZL6K) 
+- **まりむ** (Dec 08, 2026 04:16am): うんこ食べたい
+- **SYU** (Dec 08, 2026 04:17am): h
+- **プリン** (Dec 08, 2026 04:18am): パイレーツトークン当てたい
+- **孫悟空** (Dec 08, 2026 04:19am): うんち 
+- **╰(*´︶`*)╯** (Dec 08, 2026 04:23am): やっほー
+- **プリン** (Dec 08, 2026 04:23am): アイ上？？？？？えーーー
+- **まりむ** (Dec 08, 2026 04:23am): ハロー
+- **プリン** (Dec 08, 2026 04:23am): よろしくー
+- **まりむ** (Dec 08, 2026 04:24am): fghjfghjljhkgfdsくぁsdwfghjmk、。p；；狗jtyhれwqりぇついp78イユjthgfでswq2絵3r4tひゅjmんbvc
+- **おこめ** (Dec 08, 2026 04:33am): んんんmんっっmんmn
+- **おこめ** (Dec 08, 2026 04:33am): NNNNN
+- **おこめ** (Dec 08, 2026 04:33am): 　イクコ
+- **おこめ** (Dec 08, 2026 04:33am): 1919
+- **孫悟空** (Dec 08, 2026 04:33am): よろしく 
+- **SYU** (Dec 08, 2026 04:34am): 🤮
+- **おこめ** (Dec 08, 2026 04:34am): そ
+- **まりむ** (Dec 08, 2026 04:35am): ああああああアンバー
+- **SYU** (Dec 08, 2026 04:35am): なんやねん
+- **おこめ** (Dec 08, 2026 04:35am): うお
+- **SYU** (Dec 08, 2026 04:35am): お、おう😅
+- **おこめ** (Dec 08, 2026 04:35am): どわー
+- **孫悟空** (Dec 08, 2026 04:35am): えー 
+- **╰(*´︶`*)╯** (Dec 08, 2026 04:35am): ふぇぇ
+- **おこめ** (Dec 08, 2026 04:36am): 💘
+- **まりむ** (Dec 08, 2026 04:36am): ぴくるす910
+- **まりむ** (Dec 08, 2026 04:36am): 1234567890
+- **まりむ** (Dec 08, 2026 04:36am): dsっd
+- **おこめ** (Dec 08, 2026 04:36am): 帰りたい
+- **まりむ** (Dec 08, 2026 04:37am): Www
+- **SYU** (Dec 08, 2026 04:37am): それはそう
+- **まりむ** (Dec 08, 2026 04:37am): 同じく
+- **おこめ** (Dec 08, 2026 04:37am): 　普通に通学班会めんどい
+- **まりむ** (Dec 08, 2026 04:37am): ねー
+- **まりむ** (Dec 08, 2026 04:39am): jhgfdtyるいおp＠；：」lkjhfgdsれw6t7y8言う90おp＠jkhfgdさえwqrちゅいおp＠dぇkどえkdkぇwjvkcdfんcvm、でっfっvげrgtれt；p；trkmlyjmtktyrl；rtkykyl；ktl；wkylれkwjkれいh4rfrんh˛qs3o4＠kl；lwkfぇwk
+- **おこめ** (Dec 08, 2026 04:40am): かなぽよ
+- **おこめ** (Dec 08, 2026 04:40am): 　っっっっっっっっっっっっっっw
+- **まりむ** (Dec 08, 2026 04:40am): あーーー
+- **まりむ** (Dec 08, 2026 04:40am): １９ーーー
+- **おこめ** (Dec 08, 2026 04:40am): てか明日6時間無理
+- **おこめ** (Dec 08, 2026 04:40am): あっさて4時間神
+- **まりむ** (Dec 08, 2026 04:40am): まじで
+- **おこめ** (Dec 08, 2026 04:41am): まじで
+- **まりむ** (Dec 08, 2026 04:41am): マジで
+- **╰(*´︶`*)╯** (Dec 08, 2026 04:43am): ふぇぇ
+- **おこめ** (Dec 08, 2026 04:43am): k帰りたい
+- **おこめ** (Dec 08, 2026 04:43am): 学校まじ無理案件
+- **╰(*´︶`*)╯** (Dec 08, 2026 04:43am): たし🦀
+- **おこめ** (Dec 08, 2026 04:43am): 　ゲームしてえ
+- **おこめ** (Dec 08, 2026 04:44am): k帰りたいほひほほじょじひjhっっjkjんxjksんdjkんdんjdっwn
+- **おこめ** (Dec 08, 2026 04:44am): チンチ
+- **おこめ** (Dec 08, 2026 04:44am): ン
+- **╰(*´︶`*)╯** (Dec 08, 2026 04:45am): うぇーい
+- **バナナ** (Dec 08, 2026 04:45am): バナナ
+- **りおん** (Dec 08, 2026 04:53am): りおんよ
+- **プリン** (Dec 08, 2026 04:54am): 今日みんな6時ね
+- **プリン** (Dec 08, 2026 05:09am): めんど
 
 #### Additional Information
 - **Post color:** White
@@ -32688,7 +32789,7 @@ INMU KING
 
 ---
 
-### 1639. Post 1639
+### 1642. Post 1642
 **Author:** きき
 
 ゲーム教えて
@@ -32697,5 +32798,137 @@ INMU KING
 - **Post color:** White
 - **Created At:** Dec 08, 2026 02:12am
 - **Updated At:** Dec 08, 2026 02:12am
+
+---
+
+### 1643. Post 1643
+**Author:** Chart Maker
+
+j
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 08, 2026 03:09am
+- **Updated At:** Dec 08, 2026 03:09am
+
+---
+
+### 1644. Post 1644
+**Author:** Chart Maker
+
+hdu
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 08, 2026 03:11am
+- **Updated At:** Dec 08, 2026 03:11am
+
+---
+
+### 1645. Post 1645
+**Author:** フユギンガ
+
+誰か虫のゲーム教えて
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 08, 2026 03:56am
+- **Updated At:** Dec 08, 2026 03:56am
+
+---
+
+### 1646. Post 1646
+**Author:** おこめ
+
+こんちゃです
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 08, 2026 03:58am
+- **Updated At:** Dec 08, 2026 03:58am
+
+---
+
+### 1647. Post 1647
+**Author:** プリン
+
+っz
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 08, 2026 04:16am
+- **Updated At:** Dec 08, 2026 04:16am
+
+---
+
+### 1648. Post 1648
+**Author:** プリン
+
+パイレーツトークン当てた
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 08, 2026 04:16am
+- **Updated At:** Dec 08, 2026 04:16am
+
+---
+
+### 1649. Post 1649
+**Author:** プリン
+
+パイレーツトークン
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 08, 2026 04:17am
+- **Updated At:** Dec 08, 2026 04:17am
+
+---
+
+### 1650. Post 1650
+**Author:** ╰(*´︶`*)╯
+
+いいいいい
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 08, 2026 04:23am
+- **Updated At:** Dec 08, 2026 04:23am
+
+---
+
+### 1651. Post 1651
+**Author:** ╰(*´︶`*)╯
+
+ぽぴぃーーーーーーーー
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 08, 2026 04:36am
+- **Updated At:** Dec 08, 2026 04:36am
+
+---
+
+### 1652. Post 1652
+**Author:** りおん
+
+かかかか
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 08, 2026 04:53am
+- **Updated At:** Dec 08, 2026 04:53am
+
+---
+
+### 1653. Post 1653
+**Author:** ツキソラ
+
+Uyuyy
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 08, 2026 05:16am
+- **Updated At:** Dec 08, 2026 05:16am
 
 ---
