@@ -1,4 +1,4 @@
-最終取得: 2026/12/09 20:47:09
+最終取得: 2026/12/10 00:31:57
 
 # ゲームサイト共有場
 
@@ -9,7 +9,7 @@
 - **Builder:** タッカルビ (092017038)
 - **Posts:** 1
 - **Created At:** Jul 10, 2025 05:07am
-- **Updated At:** Dec 09, 2026 11:36am
+- **Updated At:** Dec 09, 2026 03:12pm
 
 ## ゲームサイト
 
@@ -18,7 +18,7 @@
 
 適当に貼ってってクレメンス
 
-#### Comments (4536)
+#### Comments (4541)
 - **タッカルビ** (Jul 11, 2025 05:34am): ↓プリーズ
 - **メロン** (Sep 10, 2025 07:59am): https://www.dailytoolz.com/cubes-2048/#google_vignette
 - **メロン** (Sep 10, 2025 08:06am): https://momo-edu.konami.net/rb/
@@ -4555,6 +4555,11 @@
 - **kingureo** (Dec 09, 2026 10:51am): https://hx.rstp.jp/xv/
 - **セローム** (Dec 09, 2026 11:05am): 見れないよそれ
 - **ピコピコファクトリー** (Dec 09, 2026 11:36am): 誰かいる？
+- **うずらのたまご** (Dec 09, 2026 12:25pm): https://script.google.com/a/macros/oskedu.jp/s/AKfycbwTBk_CXy7AjkTecemDBEn6G0-2TfZ2mqaIPJKxkeRbhHQbM-SJgxZGcJSGWhzwV7xEKQ/exec
+- **はむかつ** (Dec 09, 2026 02:59pm): ごみ部屋作った！https://padlet.com/hamukatuoishii/padlet-s026884vl5iw28mi7lx1
+- **ヨダカ** (Dec 09, 2026 03:01pm): 皆さん是非見てください。👁️👁️漫画が読めるわけではないですが、とても面白い魔法ファンタジーの漫画です。是非この漫画を買って読んでみてください。（漫画紹介的な？）👀↓↓↓↓↓↓↓↓↓↓↓↓https://playnews.xsrv.jp/post-33386/
+- **ヨダカ** (Dec 09, 2026 03:07pm): ↑↑↑↑↑↑↑↑↑↑↑↑詳しくは調べてみてください。11巻まで出ています。（見てね👀）
+- **ヨダカ** (Dec 09, 2026 03:12pm): これも見て→https://ja.wikipedia.org/wiki/%E9%AD%94%E7%94%B7%E3%81%AE%E3%82%A4%E3%83%81（てか、ゲームサイト共有場なのにゲームじゃないじゃん!!）
 
 #### Reactions
 - **Emojis:** 🔞 (100) 👎 (71) 🤝 (41) 👙 (35) ❤️ (27) 👍 (27) 👨❤👨 (20) 🥰 (19) 🥵 (16) 😆 (16) 👈 (15) 🎉 (15) 🐐 (15) 🎿 (13) 🫥 (13) 👆 (10) 🤪 (8) 😍 (8) 🥶 (7) 🫂 (6) 😉 (5) 🤗 (1)

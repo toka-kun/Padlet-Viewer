@@ -1,13 +1,13 @@
-最終取得: 2026/12/09 20:47:09
+最終取得: 2026/12/10 00:31:57
 
 # 学タブ規制回避共有掲示板
 
 ## Summary
 - **Link:** https://padlet.com/20174373/padlet-1tycqnl33538fc6f
 - **Builder:** メロン (20174373)
-- **Posts:** 1677
+- **Posts:** 1678
 - **Created At:** Oct 22, 2025 08:22am
-- **Updated At:** Dec 09, 2026 10:58am
+- **Updated At:** Dec 09, 2026 02:19pm
 
 ### 1. Post 1
 **Author:** ばなな (20190011_28)
@@ -690,7 +690,7 @@ yaeだけど今ではもうその場しのぎの今でも思うその友情の�
 
 (採点お願いします)音源も決めてもらえれば幸いです。
 
-#### Comments (21)
+#### Comments (22)
 - **ハタオリ** (Jul 10, 2026 01:47am): ゴミ
 - **I-FILTERに苦しまれし者** (Jul 13, 2026 11:34am): 上センスあるwww
 - **カモン！** (Jul 25, 2026 11:11am): これはなんのジャンルの曲？
@@ -712,6 +712,7 @@ yaeだけど今ではもうその場しのぎの今でも思うその友情の�
 - **暇だから** (Oct 08, 2026 11:49pm): はずかしい
 - **とも** (Oct 09, 2026 12:38pm): いいんじゃない？
 - **たかし** (Oct 16, 2026 09:47am): HIPHOPじゃね
+- **ぽめらにあん** (Dec 09, 2026 02:19pm): 072点くらいかな！
 
 #### Additional Information
 - **Post color:** White
@@ -19438,8 +19439,9 @@ zetaの仕方知ってる人いますか、、、？
 
 （わがままでほんとすいません）
 
-#### Comments (1)
+#### Comments (2)
 - **とも** (Oct 10, 2026 11:51am): https://greenlight.grupoperse.comこれからzetaって調べたらいけると思う
+- **ぽめらにあん** (Dec 09, 2026 02:10pm): なんかブラウザが強制的に閉じます汗汗私たけだったらごめんなさい〜！
 
 #### Additional Information
 - **Post color:** White
@@ -33388,5 +33390,17 @@ INMU KING
 - **Post color:** Red
 - **Created At:** Dec 09, 2026 06:18am
 - **Updated At:** Dec 09, 2026 06:18am
+
+---
+
+### 1678. Post 1678
+**Author:** ぽめらにあん
+
+すみません、誰か学タブなどで開けるzetaサイトとか知りませんか…？できればお願いします🙇
+
+#### Additional Information
+- **Post color:** Blue
+- **Created At:** Dec 09, 2026 12:28pm
+- **Updated At:** Dec 09, 2026 12:28pm
 
 ---
