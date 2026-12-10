@@ -1,4 +1,4 @@
-最終取得: 2026/12/10 10:57:21
+最終取得: 2026/12/10 14:57:10
 
 # 規制解除解除委員会
 
@@ -7,7 +7,7 @@
 - **Builder:** とるっぷい#超新世代 (TORI_TORI2)
 - **Posts:** 20
 - **Created At:** Apr 12, 2026 10:30am
-- **Updated At:** Dec 10, 2026 12:39am
+- **Updated At:** Dec 10, 2026 04:14am
 
 ## 受付
 
@@ -292,7 +292,7 @@ s2000941@g.ueis.ed.jp
 [https://wkt-yjsnpi.onrender.com/wkt](https://wkt-yjsnpi.onrender.com/wkt)
 
 #### Reactions
-- **Emojis:** ❤️ (1)
+- **Emojis:** ❤️ (2)
 
 #### Additional Information
 - **Created At:** Apr 12, 2026 10:46am
