@@ -1,4 +1,4 @@
-最終取得: 2026/12/10 01:29:58
+最終取得: 2026/12/10 10:57:21
 
 # おすすめゲーム紹介、ゲームの募集所
 
@@ -9,7 +9,7 @@
 - **Builder:** ᏁγᎶ » Nanachiki (Nanachiki)
 - **Posts:** 96
 - **Created At:** Aug 27, 2024 11:14am
-- **Updated At:** Dec 09, 2026 06:37am
+- **Updated At:** Dec 10, 2026 01:36am
 
 ## 概要
 
@@ -297,7 +297,7 @@
 
 ゲームの募集は雑談セクションではなく、こちらにしてください。
 
-#### Comments (44)
+#### Comments (45)
 - **happyはまぐり???** (Mar 15, 2025 06:08am): スマブラで
 - **happyはまぐり???** (Mar 15, 2025 06:09am): 2LJVBの部屋を開いております良ければ来てください
 - **匿名** (Sep 26, 2025 11:29am): https://eaglecraft.pages.dev/
@@ -342,6 +342,7 @@
 - **mr,gorira** (Nov 27, 2026 02:46am): Escape Road 3やりたい
 - **ｗｗ** (Dec 02, 2026 04:08am): フォートナイトください
 - **mumei** (Dec 03, 2026 07:25am): https://script.google.com/a/macros/ed-tachikawa.jp/s/AKfycbzAtInDKM9ZEx0YK41J5RNilPkmbnD2Bjg-tH9M8FzzZDrSZxjmpgh5W4zKiytMKAxMPQ/exec?game=06似てるやつ
+- **ミズナ** (Dec 10, 2026 01:36am): https://script.google.com/a/macros/kasukabe.ed.jp/s/AKfycbzfPeHxaiG7J2yNTxXkY-P2xbomTS4frL8th--CMpMPTnqH4zX-YqwNKzGJz11yO-nsHg/exec
 
 #### Reactions
 - **Emojis:** ❤️ (6)
@@ -1267,6 +1268,9 @@
 
 [Attachment 1](https://script.google.com/a/macros/g.musashino-city.ed.jp/s/AKfycbxlGaqSq19RpVAsMsy2chjiHTedCK0xIPnxiWWqoOaYorQYTJsa6aUty9KKgyWov4xr/exec)
 
+#### Comments (1)
+- **ミズナ** (Dec 10, 2026 01:36am): https://script.google.com/a/macros/kasukabe.ed.jp/s/AKfycbzfPeHxaiG7J2yNTxXkY-P2xbomTS4frL8th--CMpMPTnqH4zX-YqwNKzGJz11yO-nsHg/exec
+
 #### Additional Information
 - **Post color:** White
 - **Created At:** Jul 14, 2026 05:01am
@@ -1299,7 +1303,7 @@
 
 テトリス自作したんで
 
-[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/4552378599/7218e8d6477daea0e2e53dbd22476c5d/html_tetoris.html?Expires=1797438626&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=rOJjd%2Bbxj3ICEez%2B75NwKcH9urKet2WRF9WkIdc0p0IUJBdwuK5dPN7KeFuvroI2Cqae2BNFTpgtJStzB3IqyEdjz62n6tZYSNqy4OSHanjlY%2BeeigFVJrt%2Fu8XgM6MS8hjch2V5qy0Xl%2FrruWqDLUq7HycYAaHEz%2Fx2DyZDHxBr2zuyHWu2yFa9hB9FwSnkiisi2MaPi38Dp%2F0ID9pXaJVTGS5ZFkqWPxCaRkVznPmHydfiJJ%2FQAZPgnDigllOn4E5uA2OH0C4w6Z9Qy7cENXvzYdrOIpJwT90xsJaMI9FmbU1A6qjiwtEVKickS7jFha457xlt%2Bzts4ZaOnKFVug%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F4552378599%2F7218e8d6477daea0e2e53dbd22476c5d%2Fhtml_tetoris.html)
+[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/4552378599/7218e8d6477daea0e2e53dbd22476c5d/html_tetoris.html?Expires=1797472696&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=2T2O5tU6Dv6xk6YQUKAdpxr6cVhurL8ycz1z8CklmxGRy%2B3ed7BhMm6DfNsuCNG7nT%2FUgL3Xm%2FEXe1W8zOJmcioGNIQI6AoVIzpu6dxgRoy%2FwYzUz%2Frh15l1GS7yRrruhaMYo50JAwuwrS077sO9fDVNvssHxGCaqWARdXgRtJ1ZbbXQKe4PGTU%2BSQOyYzwMnsALpcQuOhiNpKihI16jWSYdlaucTw28CxBMDNT%2FaQeZedVi6HUIEduAUNQIqZDOmvaFrlIhvsL6FhvLogEcoMoSPZWpUetwl30GZS2b71xv%2B2N3cvucJso%2FzuY0cQ2QcLtNvuISzLW7zCQMXp3Rmw%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F4552378599%2F7218e8d6477daea0e2e53dbd22476c5d%2Fhtml_tetoris.html)
 
 #### Comments (6)
 - **RX034** (Dec 02, 2025 08:28am): 良ければどうぞ！
@@ -1321,7 +1325,7 @@
 
 テトリスだよ
 
-[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/4701935869/02bac80070622c66f55b1477e3e5a311/____.html?Expires=1797438626&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=wDasItEO%2F0yfNNoU4l7HeEKN0Tk57suWVY1JYyP%2Fg5lj8AEe8zwV8ooAgStbdfpmxMYX%2FUFYXWVuUQ847MB8idb3p%2Fef%2BL0cySdBHg1kT%2F65ZaLgejf0pCoo2u%2BGBH0HxukQwJWiHsKu5MSWLwmTO4RPjLC1rBYU%2BxAFlKDiWdmYfjQOavC6vHKqFDNbS7NZ3mw91y0XPb5qzDNwxHRFyauuHYekTcCPDxo0Z5ijSCtgNvJ%2FjpAFz9weduzxCRLVqLxMbPVG570sVp6%2BSlupIDuAUkhwkXzO%2Bn2jOb2RRFIx9gPgkXr%2B%2BZtgkgvDM2g8ntuHIkB%2FzVHRQsYPWl1ZgA%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F4701935869%2F02bac80070622c66f55b1477e3e5a311%2F____.html)
+[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/4701935869/02bac80070622c66f55b1477e3e5a311/____.html?Expires=1797472696&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=FmKjTF68LZWyRJuhRttY%2BkXNwhZ%2FcfqnzN38nl7BqUeKgMVGODwpZTfpTpXIMzw8FonOkoAJ87Rxbbrm5Gw81tbcHjfoDAA86bez6w5bNPSr1uZyEqUAQvaUllQWxzlNF6crF4R4ws4zSNvew9pFamAG2EkOUOkEpJyGe1KWyRzH48tQlaO%2Fe0Im77I0kfS1vpFn2ri8MY5k6WM0FLZkork%2FPB6FrnabEMILC0zmz%2BHkcWDvjnagtgtfORoCC6KxZHSaN12YjYOemzmRMJYk2NsgeH1FyOlM0iNeq%2BLW0o6uWwWY3BKAXMFLaFyr4AI%2BxeTd8G8NNi17YIwNWh%2BUGQ%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F4701935869%2F02bac80070622c66f55b1477e3e5a311%2F____.html)
 
 #### Comments (1)
 - **はるとねこ** (Nov 10, 2025 01:54am): なんか表示できねえ
@@ -1338,7 +1342,7 @@
 
 オセロゲーム作りましたレビューください
 
-[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/4701935869/7229a3a1a6acd7092a5f2f0140051479/___.html?Expires=1797438626&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=KpNRvs37kcX7p1ujXq8G8enhv%2BY9om8qioa5KFdb3zNfzCc0gzq%2B45sxUMMSezc2EwcYGbxTQH91MAT8VK1YRFbMKkRX3JhAJhX8Qza%2FGvRkhj4CgtdhlZOJpvIWbCiErqTVGQB1J6JtmQsX%2BNGGwBsqUnvQ0jYLB2JVsuHFiE2VpAza6BnHZ9JJrh0zEHo7r59tjnSQ5RdVcxTsH0Hrz1JroXXIx6xrHj2y%2Bs3rNDW92hhjgmMHTvlv6eEP%2B3mqou56nPrFxC7I%2FxhPkLBwiQvtptGEsnQ81XseHCklGEJPgBoAM6SWPSo8CVxjTX34MSxgza%2BDLBokOwqsARMDJA%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F4701935869%2F7229a3a1a6acd7092a5f2f0140051479%2F___.html)
+[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/4701935869/7229a3a1a6acd7092a5f2f0140051479/___.html?Expires=1797472696&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=WjHJAo5gOFW9qQZDHHnmDirIJ8nOH1r7dYlIKwkPmylxKcvYDTpK7yNTCJ7QCWAwNWpojPft6wzJVddmOheXL8bV5pRR4tGKJyTpX1GaeACO03FiEupTBDq33yJt0JVXiEEh%2BmYMToaIn4D00UioX9Dm7kqBQol1XfqaTpwEb0CmkH%2Fz5FmEupZU8%2F39s3Y6%2BmTstY1w%2BS%2BeO61KCJdaTHyviycCHBP1iRw3ijUqNjvvmOQ8BqarCiHwvepDDoOfkv9GwyGE%2F8LX1PdNWTS%2BmUdwiH7Of2ljF3tv5s7y%2Bxjnmw9rnj3hP2hNjb1TiH4WR2psFKQkZ0OIbZIv7VKypg%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F4701935869%2F7229a3a1a6acd7092a5f2f0140051479%2F___.html)
 
 #### Comments (3)
 - **そこらへんのおでん　#煮物33番弟子#りおと44番弟子#kurotuki族中佐** (Nov 08, 2025 04:36am): 思ったよりAIが強くて負けそう:(
@@ -1390,7 +1394,7 @@
 
 英語のみ対応です
 
-[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/3251858734/062fcdd485e28adb0bfad72298cec2a0/Undertaleyellow.html?Expires=1797438626&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=GUIf1%2F7YTbSSl3VQCBZGljj2xuSLoTeSgc68HUd2fssU29i7Bb6TRjUPCFwehKLTV%2FFQiCqrzeT8ETHdMIL8WbaGLnMmPN1jhQ7vINRvPFx3GyCxhRx%2F76ex1R68w%2BBP8m4uiTkn3YIm5RIxaIZKylLktAHxx1DBeKbvF%2By%2BDpyJhnvzD1oquBHxozlUI0%2F92znvD%2BeS1a0%2BCjjpKbTv%2FdMOSZ0exz47CmN9%2B1avCQrbhf%2BxwG6ZhZX%2FSiKE8GS3c54hj%2Fgm%2Fls7JBX2rj7FDzYQ38Ti3FHCHVVPxZstFFVMln1ReIaiXi082kbCuVR8Fi%2FpD3hkKr3krYzeS9Whfg%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F3251858734%2F062fcdd485e28adb0bfad72298cec2a0%2FUndertaleyellow.html)
+[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/3251858734/062fcdd485e28adb0bfad72298cec2a0/Undertaleyellow.html?Expires=1797472696&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=Gk9ogllU4SDiO4quAvetN3kY%2F0XI32TTafWDyKiFxoZWv1X0FyP7%2FwRypdbF%2FOAzJfwjRwgKve%2Fu81cnQITdTUSbwGdmH1fROc%2F2n2s3FtsyAUAJZLCsrfvx7%2FPlzNUuK%2F5XUpgvRvNjwWlBrq2q8zja%2BX1BZrLMz4mwzWh%2BY2VLwMrbl2AsAVUMb9jEUPVoTmVXr4s%2B4gyhVg%2B1%2BM990kmU24%2BIWt%2FT%2BdwUSUlSOFWt66S0sgp4DZvYYcSfVVxn5WrGiRav9s1OnrtIuZSEjp1EB079PyxzNSfK43ShsoXcf5YRRUC1Zq4FKxdd25sDej3rqperFBOVRwx7k9i7qg%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F3251858734%2F062fcdd485e28adb0bfad72298cec2a0%2FUndertaleyellow.html)
 
 #### Comments (5)
 - **カービィ** (Feb 28, 2026 02:14am): どうやって進むの？
@@ -2036,9 +2040,10 @@ web系の東方には珍しいみょんがいるよ
 - [TurboWarp](https://turbowarp.org/1002535928?hqpen&interpolate)
 - [ミラー版TurboWarp](https://mirror.turbowarp.xyz/embed?addons=pause&settings-button&hqpen&interpolate#1002535928)
 
-#### Comments (2)
+#### Comments (3)
 - **田中 太郎** (Oct 22, 2025 12:46pm): スクラッチ使えん
 - **🍞** (Feb 05, 2026 07:25am): ↑同じ
+- **ミズナ** (Dec 10, 2026 01:36am): https://script.google.com/a/macros/kasukabe.ed.jp/s/AKfycbzfPeHxaiG7J2yNTxXkY-P2xbomTS4frL8th--CMpMPTnqH4zX-YqwNKzGJz11yO-nsHg/exec
 
 #### Additional Information
 - **Post color:** Red
@@ -2083,6 +2088,9 @@ web系の東方には珍しいみょんがいるよ
 ★ゲーム内容
 
 タイルを取り合うゲーム
+
+#### Comments (1)
+- **ミズナ** (Dec 10, 2026 01:36am): https://script.google.com/a/macros/kasukabe.ed.jp/s/AKfycbzfPeHxaiG7J2yNTxXkY-P2xbomTS4frL8th--CMpMPTnqH4zX-YqwNKzGJz11yO-nsHg/exec
 
 #### Reactions
 - **Emojis:** ❤️ (2)
@@ -2187,6 +2195,9 @@ web系の東方には珍しいみょんがいるよ
 - [TurboWarp](https://turbowarp.org/888552440?clones=Infinity&offscreen&limitless&hqpen)
 - [ミラー版TurboWarp](https://mirror.turbowarp.xyz/embed?addons=pause&settings-button&clones=Infinity&offscreen&limitless&hqpen#888552440)
 - [forkphorus](https://forkphorus.github.io/?chost=wss://clouddata.turbowarp.org&webgl#888552440)
+
+#### Comments (1)
+- **ミズナ** (Dec 10, 2026 01:37am): https://script.google.com/a/macros/kasukabe.ed.jp/s/AKfycbzfPeHxaiG7J2yNTxXkY-P2xbomTS4frL8th--CMpMPTnqH4zX-YqwNKzGJz11yO-nsHg/exec
 
 #### Additional Information
 - **Post color:** Red
