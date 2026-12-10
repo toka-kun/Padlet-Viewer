@@ -1,4 +1,4 @@
-最終取得: 2026/12/10 15:26:08
+最終取得: 2026/12/11 01:19:46
 
 # プロキシのリンクやYouTubeの閲覧方法を共有する会
 
@@ -9,7 +9,7 @@
 - **Builder:** ᏁγᎶ » Tøka_Kuŋ_ (Toka_Kun_)
 - **Posts:** 339
 - **Created At:** Aug 20, 2024 10:59pm
-- **Updated At:** Dec 10, 2026 04:51am
+- **Updated At:** Dec 10, 2026 02:22pm
 
 ## リンク集
 
@@ -87,7 +87,7 @@
 
 **この投稿は役に立ちましたか？:** 4.9 / 5 ⭐ (22)
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/621ab046b2ae10ed54cb176137ac73cb/________2_.png?Expires=1797488770&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=yzLJjyVKcAIXBlkYyQcRGzgCs2sCM6o35Kjiw5MUdTg%2B%2Fuw1P9pdZAGgms%2BDA2vArJLqGA1AxKn2VEnaaZCwcRE9lAn7c864Md7%2BLEMp0zwBCgN5k6S5HQ0nw0%2B6xlS7awcE97y7m9cXTYp138pzv2XHanFofExLYqf7uO3H23k2ufgf%2Bxp96ZH1p238fAeabzd23ioYpZm5n1p4B0tXk5nxVqqrfalhlEw%2BcBrqf%2FPMpFY6FVC4fFBwU%2BehnS1I01GguQeyf5jZIQQKKXW%2BUWmlheH3%2FTdZPpdYmzuoZgmuMJWBvgQ9%2B%2FRflFS1u%2Bq30FS1ujXUhP%2BEt1cgFT%2FElQ%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2F621ab046b2ae10ed54cb176137ac73cb%2F________2_.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/621ab046b2ae10ed54cb176137ac73cb/________2_.png?Expires=1797524389&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=Wy0k2fo%2FDN%2FgoATmeh1ct8GQEGcP8ZHzJG1yQ1c2uHTmIMLfm4wt%2FmEbvvqVeByHmo6o7ucAH9gVXtqHccI%2BM2xaqzljTCrM%2Fh2t1E8l9khqNJU%2F%2BYM5vf9nEnq4YbB9iyEkqHy8TA3YYKfjrgBdYNDw2NC7PqRT8cBGQNpBUcGnJjC1f6Cz2dv0b5x7qEShodE7uUROIjzSUJnJoctFpdfCkUGFDSnu6UodOgYmL37L%2FaclQ4QSmYRENPHyr%2FG2vC4qRVhWfh%2BJR%2Bp%2FKSXqeI%2FTWyiwsKiVjzGzxPEi4dpU%2B51VW1MzT19UQufLUYSafg%2BQWbtQmL82bWWote6tHw%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2F621ab046b2ae10ed54cb176137ac73cb%2F________2_.png)
 
 #### Comments (1)
 - **ゾン** (Jun 01, 2025 12:07pm): 消したんだやっと
@@ -298,9 +298,9 @@
 
 **これにはAI によるプロキシ更新の自動化も含まれます。**
 
-**この投稿は役に立ちましたか？:** 4.4 / 5 ⭐ (7)
+**この投稿は役に立ちましたか？:** 4.0 / 5 ⭐ (8)
 
-#### Comments (57)
+#### Comments (58)
 - **みかんだお** (Nov 24, 2026 11:48pm): やりますねぇ
 - **先輩中毒** (Nov 24, 2026 11:57pm): やりますね
 - **yotayota（よた）＃現実逃避中** (Nov 25, 2026 01:09am): ナイスゥ
@@ -355,9 +355,10 @@
 - **るいるい** (Dec 07, 2026 08:37am): 確かに「やりますねー」
 - **いなり** (Dec 09, 2026 07:20am): うちも枚方ーまっじできしょいやんなー
 - **なーの** (Dec 09, 2026 04:04am): やったぁ～
-- **りんご犬 家now　　　　　　　　　　　　　(I'm friend.)** (Dec 09, 2026 11:21am): 新入りなんですがもしかしたらと思っていっておきます、パドレットに乗せたサイトがブロックされていっている気がします、
-- **りんご犬 家now　　　　　　　　　　　　　(I'm friend.)** (Dec 09, 2026 11:30am): あとAIでハッキングしたらバレます、
-- **˚꧁☯︎ℤ𝔼ℝ𝕆☯︎꧂˚** (Dec 10, 2026 04:21am): 、
+- **りんご犬 家帰りnow　　　　　　　　　　　　　(I'm stupid.)** (Dec 09, 2026 11:21am): 新入りなんですがもしかしたらと思っていっておきます、パドレットに乗せたサイトがブロックされていっている気がします、
+- **りんご犬 家帰りnow　　　　　　　　　　　　　(I'm stupid.)** (Dec 09, 2026 11:30am): あとAIでハッキングしたらバレます、
+- **タビガモ** (Dec 10, 2026 09:16am): 一応参考程度に言っておくよ。よく先生に画面とか履歴とか見れるからなって脅されるかもしれないけど俺普通に○Vとか見ても4年間くらい何も言われてないよ。だからプロキシが規制されてるのはAIとかで多分教育委員会や教師はそこまで気にしてないと思う
+- **りんご犬 家帰りnow　　　　　　　　　　　　　(I'm stupid.)** (Dec 10, 2026 11:20am): AIがパドレットを通ってブロックしてそうだなと思っただけです。　あとハッキングは普通に犯罪です
 
 #### Reactions
 - **Emojis:** ❤️ (11) 👍 (2) 😆 (1) 🎉 (1)
@@ -1049,7 +1050,7 @@
 
 **この投稿は役に立ちましたか？:** 3.3 / 5 ⭐ (7)
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/3721586446/e1d62febf477366d237546fb9dd53295/_________YouTube_____________8_.png?Expires=1797488771&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=WNhHCRqhzxtLpFzhR7tGXbOpdabmh8DNUnwf2pR96PgXHXj6yIrSa5WY%2FfsD2ZBY6HA1L90o6gEUc9SdBTnCsLRgQaDui1Lyscl4rhTq9c0IC7dox8RXm01Tpi%2B%2FGS3S76jjKRSGx0vvDpaPgpyxMiJ%2Bz3NUCJNOU9b0YFv1NSorZwjAbUvI2qofX9gK2oakQkcPfq2m7Qofol%2BXOTdvUlnDfZ8lXz3UgPnGq%2FGRKnl9J%2FxgRtVZaBMUqeYIxKgNGCQZnQmIH1a53dfKYYObitkZeVMPMTIlNL8L7S3cFj7TnAPizNV9IqrT93Yht2w2Zu75XsNIYtcMOj%2FeWCB9WQ%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F3721586446%2Fe1d62febf477366d237546fb9dd53295%2F_________YouTube_____________8_.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/3721586446/e1d62febf477366d237546fb9dd53295/_________YouTube_____________8_.png?Expires=1797524390&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=sMdRTWNXW7%2F2exHg3IuFB1gLhOM12AYoKLFfHPesbtb8rooczXAXv3j8EEXmYKy8nmlFMcDHEwJ%2FW33hVjI2MF5UWoP%2FS1HF3dGh%2FqOm%2F%2F6ppPY3fhHqYrvVJQQwvfL118NXWw8NJ9bS%2BxmKUpbvEc%2Fj%2F02yUuZHMMJMdyTrsnTge36KE6yxu8KnIapo85sbpo7r9uYy08Czx4RInZKmHyu5XTkxghAFkzdPF7VGdMR47SS1KWcjkikeCB4m1RZz%2BconpH0w0PBscsf11SR9P4hzZ%2FA3Zgw1951srDzQ7kcncQBSGRyeqYRXZSM2b3f1MXDjIKV%2BOxAvXd7kaaBKxw%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F3721586446%2Fe1d62febf477366d237546fb9dd53295%2F_________YouTube_____________8_.png)
 
 #### Comments (1)
 - **うずらのたまご** (Dec 08, 2026 12:18pm): いいジャン
@@ -1079,7 +1080,7 @@
 
 [Attachment 1](https://padlet.com/padlets/lpiw7xio9gwnmxrd)
 
-#### Comments (14)
+#### Comments (15)
 - **エドガー先生** (Sep 01, 2025 12:08pm): これ俺はっていいの？
 - **ᏁγᎶ » Tøka_Kuŋ_** (Sep 01, 2025 12:12pm): もちろん
 - **ᏁγᎶ » Tøka_Kuŋ_** (Sep 14, 2025 12:31pm): 誰でもOK
@@ -1094,6 +1095,7 @@
 - **にものだお！** (Nov 15, 2026 07:49am): youtubeの機能はまだ安定してない
 - **にものだお！ #りおとの1番弟子！** (Nov 24, 2026 10:25am): tokakun返事してええ
 - **社不!!** (Dec 07, 2026 07:15am): 煮物風呂やな
+- **ばななおいしい** (Dec 10, 2026 12:15pm): 他人のだけどこの部屋めちゃくちゃいい！https://padlet.com/hamukatuoishii/padlet-s0265d6hrnp52fx1u0td
 
 #### Reactions
 - **Emojis:** ❤️ (4) 👍 (1)
@@ -1673,12 +1675,13 @@ U.S. Department of State だよ
 
 **この投稿は役に立ちましたか？:** 5.0 / 5 ⭐ (1)
 
-#### Comments (5)
+#### Comments (6)
 - **𝓝𝓪𝓰𝓪𝓷𝓮𝓰𝓲＿ねぎっち🟩** (Nov 22, 2026 03:49am): UTOPIAですお願いします
 - **フレネミー** (Nov 23, 2026 11:39am): なんでもいいです
 - **ツムギイト** (Dec 01, 2026 02:15am): https://akuzawa.gunma.jp/community/ugames
 - **ソラハネ** (Dec 07, 2026 11:59pm): ゲ
 - **a** (Dec 09, 2026 11:17pm): だれかLucideってサイトください
+- **ナギノコ** (Dec 10, 2026 12:36pm): pixivFEが欲しい、誰かください
 
 #### Additional Information
 - **Post color:** White
@@ -1785,7 +1788,7 @@ U.S. Department of State だよ
 
 **この投稿は役に立ちましたか？:** 5.0 / 5 ⭐ (2)
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/4552378599/4f44eb4b72334134c48fd82193dacb0b/image.png?Expires=1797488772&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=QOGpBsmJWdyoR%2B1DkkeC03yMdT%2FZwzLriyRmxtzMU1VJpTdw6Hy%2FGuRpkVisdJNngbP%2Fn3yZYjpxa%2Bm2XX0WMGmHI%2BJfrYq%2Bg3UE58woXZ%2Ftuxj2Efgcop9MQDt2EjFhWi4YF17NqXGwynDSszfCZpzsHXNxTHS2D1rsS8h%2BBwHGZSY0u8%2F3zzUXVK19%2F0FduSoEEH8ioWPHtE6F8IOYCZYE6OzqHrVPhPCKjzL2KXeiPzylNp77abDqvVn08VeHIVIFPg0yl1%2BHQhWx2XiDJqzZSJQH7gjXnz9Dy5pR%2BKyWoQMKsBje%2B6wcGId5FyQqpvlkM%2Bco6HDfz3mqr7e3ew%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F4552378599%2F4f44eb4b72334134c48fd82193dacb0b%2Fimage.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/4552378599/4f44eb4b72334134c48fd82193dacb0b/image.png?Expires=1797524391&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=U%2BjUHmbWsdXyIpximFcUzGffJPW38bm4fEUOw3RqVIYChlskoOQA%2FeqZHQreLC918BR5eCKWa5jngBHHdOVFr3I4zM2v9%2FPL%2BZ2cca93vvAGnWW6S4bsm4j8yBRCKpV7aECS%2BkLmcqhzDBJXjsNaeJ%2BZKuyJOmbThN0379IBRPA0Wc9%2F8vb80PFDGMqFa3CjKp9yRmHhD4IvxkGt%2FNfZRbGBo0vo1dhZaS1stk98rfJYusnzpZuBcrQzbeNHXZxx6pHxhqhDjnJe5huC8m5uDLWjA4OUat2Q4TAmQpzLGyVQNanf6FW%2F9M6MmTx3e7PWo1J9lLWTmKNjv6QrehCuVg%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F4552378599%2F4f44eb4b72334134c48fd82193dacb0b%2Fimage.png)
 
 #### Comments (55)
 - **うぇ！** (Oct 17, 2026 08:25am): これ起動する度になってうざい
@@ -2085,7 +2088,7 @@ googleアカウントを作れなくなってます。めちゃくちゃ難易�
 
 **この投稿は役に立ちましたか？:** 0 / 5 ⭐
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/5782024731/f3f83bf9999efb3b046c04d38459b867/Screenshot_2026_06_09_23_17_58.png?Expires=1797488772&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=clgMCZLKSPJW6GQSWKQLsiiN1Qk0vF%2BXrPSndC%2FAtw4uIOyUUrDGhFakrBmzW6iGtJsxsLYkiwKCawHyVKAa1T07J%2FFeq3IV777Nz5qVcKkWTZ5JSrOeyb0mSuyAZg0%2FOw9sMsK3UTvKDxj%2BjebRywwdPm3rfDr7WGZXPEyeZL56W9%2Br9tL5ZMe5k0%2BBWJsDyxyFcIfJ2Q55EWopImSnfxkmf4mf5e4r2czaWzw42Hq3QsAiNr2%2FkHLViJlf2DKsB24Svsro0CnSL6EiIveCexZRcCzdFxujiLXciEIMQ%2FIFi76viJlyicOkJlBcz3fhGzw5q5JAdRbkgfgNu%2FGbig%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F5782024731%2Ff3f83bf9999efb3b046c04d38459b867%2FScreenshot_2026_06_09_23_17_58.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/5782024731/f3f83bf9999efb3b046c04d38459b867/Screenshot_2026_06_09_23_17_58.png?Expires=1797524391&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=2ZxQSjgfFVloHzbxPH0t4En57f89xGTR4yzqKvBLjYQ9psc0l%2FsknBkKQUxYYwH2aKfqr2EY4VYM%2BmNa6Kc4hOjimcbn1iuvHEU528MA%2BbccB5FOc3levmsF0GtnxFlVJCwMUKamhbwPcjnnxIh5sdQvIpdx3jiGtHD7LXb4Nxj5BnbM3PjvkuCfM0sxVoDXDqjcXlx34AFIYK81cB%2F0hxlYsW5P%2FAazRdhHEL34dvwwBULc4C1nsYtMi6bv8%2FhDKQRns28Rkkxka2gykTlmALeFzeNjBri4hD2VinowJSGlaWOF0Wlko9OKbAgUwW2gRzbLhIOymv1wbyYchx3dmQ%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F5782024731%2Ff3f83bf9999efb3b046c04d38459b867%2FScreenshot_2026_06_09_23_17_58.png)
 
 #### Comments (3)
 - **NyrikX(足立区陣ICFS系)** (Jun 10, 2026 05:00am): 多分ない。私は違うブロック方法でgmail.comできなくなってる。
@@ -2546,7 +2549,7 @@ googleアカウントを作れなくなってます。めちゃくちゃ難易�
 
 **この投稿は役に立ちましたか？:** 4.6 / 5 ⭐ (5)
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2291804314/20a750c496825ad971670f27c94118ba/image.png?Expires=1797488773&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=PUhFskL6AU1neL9DHphp5weJciOKEVSYoPoCVBRUhiwUFfPzW2IhZnE7dhUygjYPdJA5YsGWYWTAC0%2B%2FHssvzEPfJ608ZUXEkDEKd0To54Waew657xETy%2BPO62FaISPHUSqTMun7%2BNlo9AqlQADkFFWi7Lueq1sEw5tsokxjqezUhXbXX05uETtxIpmxm7ByLe%2Bv5nS5A1%2BxNjkPXVK6BtRfWZJG7xbLw4eIEZfy6t51%2BDP0mewZO3YFDXKZ7vA0LjsGcG9Tekdwyn3x3ICJq%2BJOJ6Vt62hPweaBhohyBQaQGqP1iAsN0mboNTLJEIWY%2Bk9wgWnXl8ciCAsR2a1qOg%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2291804314%2F20a750c496825ad971670f27c94118ba%2Fimage.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2291804314/20a750c496825ad971670f27c94118ba/image.png?Expires=1797524392&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=HeuzUKi9mt07qe8FlO9gQbjNwQcMig8643UD4BH3Lc9XXGmIr%2BZfAlehzyKlNY7am55Y2O%2BJShH2NfMQBulLMclsUvHW1C4ddoIhIheAtdAb1NNnn75MKCLk680nGYHRKB%2BWNAjcUjh7oem%2B3MQeYkQelRl2qNvig3xuO7BUyh98MA3Vpwtms%2BHIaN1Fc%2F3JiQ47PMKM8912%2BNJ9PZy7O%2F74iinGIThYhfBVQg4l5RXQyIIHIAiSDMD57icInS1KBZmeYrRJ64O5MQFgp02bbS09kdOBSraJy6069LDrM7CmfktNpWHqEdxWqE%2FwEfC7i0RMHvM7JPVSPBh60d4hpQ%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2291804314%2F20a750c496825ad971670f27c94118ba%2Fimage.png)
 
 #### Comments (34)
 - **Yusho** (Apr 16, 2026 09:07am): 住んでるところバレちゃいそうな、、、
@@ -2627,7 +2630,7 @@ googleアカウントを作れなくなってます。めちゃくちゃ難易�
 
 **この投稿は役に立ちましたか？:** 0 / 5 ⭐
 
-[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/3120634186/223b8b74a0e6bf2ec4cc7a3bd6b54838/Screen_recording_2026_03_04_10_11_06.webm?Expires=1797488773&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=WOT68s8pL2vGZc3GBUz84q%2F4ZmReQ97rev9lpsOnDh%2B3dQv7S0Oxd3rODaYGfTUywOEbX91DwJPjQIm%2B5%2F2pT4pOkkbryHvoVWu7k4lQonVsmAHpGwMXCiwAnT0rqZdZtNp6oPGgWivtG6tEp7LW70L1Qk7jmF0E%2BN13sbWCtFCH%2Bd1uHBDhrF6jmFrkh3YEGoPEawPsOa4cs6JbN0H13LOporMJ6jIxlNkks6Zf6vJ9klJn6rNVGLRL8NjmJ1TwcjjE%2BTUz9ipbLqKHCGMCxAkjOVkUtuvLiR7yijrhEtpgYmBM3eAVtGw5hR2wK91wYw4LgEwKj7G0YYJ1bAgbSg%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F3120634186%2F223b8b74a0e6bf2ec4cc7a3bd6b54838%2FScreen_recording_2026_03_04_10_11_06.webm)
+[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/3120634186/223b8b74a0e6bf2ec4cc7a3bd6b54838/Screen_recording_2026_03_04_10_11_06.webm?Expires=1797524392&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=a92kegVq1VnqF5522WSZMDJ%2BLMLLt11dqVgUT%2FfmMtSfXGvrxqs%2FFlU0CX%2F5fvByi00b5uLfFOlJM3xhLZ0Ii%2FrQS6Xa5BsXwF7EtnntMlG5AAzdCDTx%2BH4iYBzjAWylszLxRIR4WMjORkrfI%2BgTc6NYMcQBmqHc1HLRST0e%2FNt6vqLFkaWNu3xH81qr1jVtCCZFd7dZkr%2B5ea8D8%2BZtY4q%2FVZR6LRq4CSi%2B45hQ0SHVz1Nx2wK4FZO1BiuSU8t1s8sUGJYuYj46cO8kGFUwLHqAueSX8QX%2FMxFMd%2BuHIyhZkdY2IBKGjmGREyIg8nAs7RqGTBCy4fvFW06LUYX6ow%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F3120634186%2F223b8b74a0e6bf2ec4cc7a3bd6b54838%2FScreen_recording_2026_03_04_10_11_06.webm)
 
 #### Comments (29)
 - **hirafu** (Mar 04, 2026 07:41am): ずっと再読込してたらこうなった
@@ -2900,7 +2903,7 @@ chromebookの場合、リフレッシュキー(再読み込みキー)と電源�
 
 **この投稿は役に立ちましたか？:** 5.0 / 5 ⭐ (3)
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/4825200648/34e0460ab217cef783a7f5d9508fe612/Screenshot_2026_01_24_20_36_42.png?Expires=1797488773&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=Q5EqRRiBEA55JeWEo7x3CMp%2BIYPKLp2TLIQy0k%2BCKZjkRyZNHR6H6sLFpwH%2Fuj0gB2Ey8pPcXZMZV6Yc31JUd9bBrqwJ%2BlbjfW4zbQKNm%2BhWsM5PdrVOpNn5Bew%2BCba5ZMUQ5xRZyMuIwDTYNzuMNSz7o8%2F1cFK71KRxYsFUMDCv9FrSSUg4Y04y49hV7yfcVbZ3LPaqUvgtx%2F2nVus4yTPYZxLXpDv%2FfGDOqc0wynL3AsELMsAuSnGhN7kUM55PsCfbrxod4ZB%2BNGJ99fzZiyi23n8o2tlvv%2FCP5%2FlxG0%2BgTle6R1nXmVs63i5Lwgui5pP7Uhg7tqftvd0mDFaC2A%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F4825200648%2F34e0460ab217cef783a7f5d9508fe612%2FScreenshot_2026_01_24_20_36_42.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/4825200648/34e0460ab217cef783a7f5d9508fe612/Screenshot_2026_01_24_20_36_42.png?Expires=1797524392&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=syxg0urn59VtmqMvY%2BZhcbOaProkRBf1yTZHWok88dZ59OMDEkMu5SuFCx8bLlnMjgiljUJA4awB7mWJ0UTEH3%2F6bqpYuUFMTSHnDglwrVVtPErJFvyQS%2FBLZxfkEaT6HiZkeQCLEXetNNP7uQ19g%2FPelarlZMjEfydowBrb4n%2F9fK3%2Bo2a6jwySt%2BAu%2BvoAHLS2qGUZPtXvL3RFeZm%2BymVDMt27bmvpotA3YoaD5s%2BjiOF%2FgUOcdNf0tRZnAXe8YUUNdK9q%2FUy%2BMHE%2F9alXvwuVVYTv1y3WGVmijhY%2FQY5oyd5Z5a2SUFG0giuUlp6sj4y7NLRpQZPF%2FHbTdtdknw%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F4825200648%2F34e0460ab217cef783a7f5d9508fe612%2FScreenshot_2026_01_24_20_36_42.png)
 
 #### Comments (38)
 - **Massa_games216** (Jan 24, 2026 11:43am): 自分の学校だけかもしれんがダウンロード履歴・ファイル情報まで読み取れるようになってるっぽい
@@ -2980,7 +2983,7 @@ chromebookの場合、リフレッシュキー(再読み込みキー)と電源�
 
 **この投稿は役に立ちましたか？:** 4.2 / 5 ⭐ (5)
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2291804314/79699f39858836d7bb42fb7d28e05c39/image.png?Expires=1797488773&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=HA3SpdDFp131CgmsfED2YRkK%2BC2yhKtvlbzMjshlqLO6%2FbK9AyLCnxTrpuSwB8r2OztDZsExd13FDxkiDCTi1H9WI2XXoVxqU82Dz9HJLXdGrwskcr%2BMFp%2F2Mc%2B%2FK%2BpdenDl5h6COJ88pdJnv3wrzTNFvByz3n2QaEk%2FSedT0aMgBDZ2tbBPF2SuZV9dg0QLbFtrnZSh37GQJ4tXgKs64JmQtY4aM5XlyztBk%2ByrBAbv0hztXuIydVl%2B6wnEy%2BxtH91a%2FLdbUz8vyzWFUqXVruYh2yh%2FGQx1PPEOi9q0Rz%2FNrWWLSvMYrA7CSOiIxZjegK6pRAFiAZXmVZ1A6m0ljQ%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2291804314%2F79699f39858836d7bb42fb7d28e05c39%2Fimage.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2291804314/79699f39858836d7bb42fb7d28e05c39/image.png?Expires=1797524392&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=TPPxCqdXonG75HPIWrIuyUPUdAg%2FpTsypHBn3pLIXZDuee9LiKR%2FQEt5TR9X18HtE15WfWYKdF%2FRGFhnvlDyV9iZRlhJlo%2B3kbudLyWe8u7SXDY4ihzAKkR4GeoyaiK%2FdV0nL2CAG8wNYbqeFVudhH2oZfYV6oS83h2RC7pl9k3KoaetQkUjflVk5aU4XlMzKhCkt538dg3K77oKIdnhWonIbYY1nAzCtjbLJMLmq%2FslQy%2BWKphEnP8U0zR07Md7oBnbxeZ%2B%2BIYwn3rBAeUW6OnTJHctgrAW9%2BzObnnMBtoVFSAWuwTBD2wGimGcuwbEXq%2FYHXuceYru%2B%2FrtaeBimQ%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2291804314%2F79699f39858836d7bb42fb7d28e05c39%2Fimage.png)
 
 #### Comments (12)
 - **バンダナわど Xx-tucasanz-xX　める。(猫のアイコンしてるやつちゃうで) 元 どうもどうも動物園** (Jan 08, 2026 12:57am): それな
@@ -3079,7 +3082,7 @@ chromebookの場合、リフレッシュキー(再読み込みキー)と電源�
 
 **この投稿は役に立ちましたか？:** 4.5 / 5 ⭐ (4)
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/4208255619/929eda19f10e41dd61b1b94088af8f26/Screenshot_2025_11_09_19_44_49.png?Expires=1797488773&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=iL4b2erjSzTWRzD%2BMD2rC1VQq%2F%2BHLlJEn%2Fc4Kcvi7qED33R3QtTmyfaCP8mQL1bODLl8EhLohpIpQEUtdokPoGTTwjNlCODRmgFE2%2B59b1A7g3XZgkaKUAlD7g9b5p59%2B%2FOawL4F%2B%2FVVNtZ45b%2Fu7ssRNF4ZftKC8Ve%2BalE3zSuOY5uDj3YifoCYR9qQ6vG2K7wBKQRHLOX0Nt8pCzil2vRuTA%2Ble4Ff99yue%2FdfF2EST1sQxXzrQgsejE%2BU9eRa%2ByoDFjgtOwa%2B6UQd0wtpmleHa7iDT9rw6LrcZxA1X8LQYlBUb2kNJMgpNyTqIgDbqTm%2BsdcorSj1hgODglbAzA%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F4208255619%2F929eda19f10e41dd61b1b94088af8f26%2FScreenshot_2025_11_09_19_44_49.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/4208255619/929eda19f10e41dd61b1b94088af8f26/Screenshot_2025_11_09_19_44_49.png?Expires=1797524392&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=5rGl1pma31e0DTVNmjk80ZFwoy7Mf4hDY89A24G%2FDTJDhoAs7d3rBUB2HBi6HH0LKWc%2Fcc0PCToUba%2FeJlJVFCPKd5GPtP91L%2BKNd5qG%2BauQ75j0KBRibnRVcEQCWItuMhVc9QjE5QvdJzZ7ifrqYDjqyIWe30J3Ew3zG303SZrq%2BEnWdCfP8QSkz%2Fzm33Q8fSdKJV9EIGAs3Ivk%2Bdhu3f4V9tGv8tCSPz13gA9d1ImN67gc35R4NTpE9QiotAN63FpgvPK3ZUOvrA0b1KOTtPFvQuyCslQyuZ8b8L2mySU1Hdx9l5N%2BO7fAh5nib0irdnvNOP4JOHgnTAqVbKo0AA%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F4208255619%2F929eda19f10e41dd61b1b94088af8f26%2FScreenshot_2025_11_09_19_44_49.png)
 
 #### Comments (11)
 - **そこらへんのおでん　#煮物33番弟子#りおと44番弟子#kurotuki族中佐** (Nov 09, 2025 04:05pm): また明日やり方貼ります
@@ -3605,7 +3608,7 @@ chromebookの場合、リフレッシュキー(再読み込みキー)と電源�
 
 **この投稿は役に立ちましたか？:** 5.0 / 5 ⭐ (2)
 
-[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/4637023255/bb877797726af504c6d00cd3bcd6d156/ICFS_________online_video_cutter_com_.mp4?Expires=1797488773&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=xBKSwwX%2BtPnPbJg6X5HX%2FcVV%2FeeK4mzeo3si7aqEBRdUPxSb1f96uHfEMct336yeFU9kyixK4YPSB3TMOJqtzAm3E2Den91Bph96TppDP83yIV1%2BZeYgiFoZPLsp26qP0WZ8j3gnjtXy2SfFsUjcaDVrDE%2FgPbVWdXVWcGdouycuCjsFzWVnF2qBGfb%2BtFTZpMqRWIfY9kUfL4Lcj0eiqzCuLy281ES%2B%2B%2B2UvptmWt853c30TxD%2FakVWtnJLjp2R1TJWgfVPUni%2B36dKKfvEA2di1VFpM3T5nQr1Aab15Etpe%2BvxDD5fn2k77PQ28fsvCHmYSPwcJfETGifFWmcjGA%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F4637023255%2Fbb877797726af504c6d00cd3bcd6d156%2FICFS_________online_video_cutter_com_.mp4)
+[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/4637023255/bb877797726af504c6d00cd3bcd6d156/ICFS_________online_video_cutter_com_.mp4?Expires=1797524393&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=hQiZJzZ%2BCsJFDYm7DzA2c%2B1zr5YFeCrYqrhjNWkqR73%2F69PcBBJzPZ9XRfeyH8DWuuZfRapt1zxLKQFrjQBOw4Ej9JpMm4iKwPENKBXF%2FiqnDNArEwwCkn55HSwGGwQaTnM5LNxXr2V9HvUs6Bqqq5t0yL0sh672EqlG11XpxVqTbgg9M9E99dCeTmS%2FtNg6OHyKXQDYW%2F5uaPbItz7U80HZMqDixIKpRjT1Xne946fpixfiFOC7LfY1fdljSSX%2Bvjt%2FLIAcO1eAnrFoNGI4kzSFTDyyqrhGk9ntjQGejXIoAMqNImGnCnPJgggI%2F7kAYuLU16kIs7q09nr7Dd70Ww%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F4637023255%2Fbb877797726af504c6d00cd3bcd6d156%2FICFS_________online_video_cutter_com_.mp4)
 
 #### Comments (16)
 - **RX034** (Feb 12, 2026 12:32pm): 確実だなこれが
@@ -3895,7 +3898,7 @@ chromebookってほとんどの人が履歴消せないですよね。設定か�
 
 **この投稿は役に立ちましたか？:** 0 / 5 ⭐
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/3916500373/cdf9546d9a966132950301c2591a96a0/Screenshot_2025_07_17_10_01_07.png?Expires=1797488774&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=NTEtqgewz%2BqAbJsOpWYR%2FgTEjMtM2CzRU6tzIadOPpfSvERBBT%2FZ5PTgiEbtr61oNccWW1tYrgdBzB3rWANWdGLcwlPLn7JIp68aEQzkYrPvZ3xjMN5hsELmnlSzRSzVM7at7ClVI565lIPsDDcQ3dbiIurDUSbU36bC%2BDYHpSJyGwTNl2xLlJvY9PY5UYAxV%2BNB4OsxmGVJSdMxg3T%2F19CCaLLUZIu5wNvYcSZA3BxoYhbhfcyv%2BsGyvwCXPhMoZBAOTBSVcPJYh%2BmOFCg0pg4eDW1tD1sRiBRuR%2BjanDZtR6NvCvM%2FJsWmG6Ev35Y7ZARcLHJS%2BPpeuIZQvBNaiQ%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F3916500373%2Fcdf9546d9a966132950301c2591a96a0%2FScreenshot_2025_07_17_10_01_07.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/3916500373/cdf9546d9a966132950301c2591a96a0/Screenshot_2025_07_17_10_01_07.png?Expires=1797524393&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=MXcUW9UPDa9ZbUy6X9%2FiRYVl5yHhlhvC6Q2uJqr5mGELa6KV6nglTENvgAjRGLVeqnukECNJ3uhTdzGhFImLzjDiPjs7T%2BxWeJE8uzRaDMoztukW8F1id%2Flxffi4geGW2O4Jvfw6VgjPSdXmEN%2BjQx9X1lh6YcMVfrwROZgDp%2BSeK0HTHr4I4lTzj5bOfxledQwdG14ep6xSEPnSE9JX%2F7RgAuUMhlFpWXzn8XiWEzrZKZ1HOph%2BGZvUxwMInifSqqUWHRhY8wkrfMkx26G3%2BWHuWxRfVf1JxPXcyi6ELVSntcaxIuuM7A3axbazWI01cAqoUgizKZVLv78Ar%2BE5ww%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F3916500373%2Fcdf9546d9a966132950301c2591a96a0%2FScreenshot_2025_07_17_10_01_07.png)
 
 #### Comments (7)
 - **削除済みユーザー** (Nov 23, 2025 12:11pm): wool-tubeあるww
@@ -4360,7 +4363,7 @@ cloudflareでデプロイした
 
 **この投稿は役に立ちましたか？:** 5.0 / 5 ⭐ (2)
 
-[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2291804314/bd9f2e32a86eda17fc0c1854f3567f0f/batta_meet.html?Expires=1797488774&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=7Ii62PVlZXXfG59qT%2Fv1MlWpfy%2FKR%2FI8OFLH0PA%2F6XuXOe%2BqCBYkQckN1tHTm2ia3xH5LOe1ptw4TXZ6fH%2BoyAGINgJyxG8%2FraXS9ehezYEBubduXyB6Nec282oUr1AElTm2NuZlgoIzR3wraJDtZ4LKEErUoxbLRaguz6c2BYAmVIY578HXOOsSZNG8Jj2RQYO1fJHb066aexvcg1rjfsaxn4Wjd70tVZFABB1dko3vXjr9S%2Fnhbl10sRX66%2FDgDy9olUsszw%2FUmcezki6eALD7b9egPjXOHFYcH58M6WfPM8mT5wGDxZjbCzjnXUGOHtaQgF425cTE4M%2FUQJgJhg%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2291804314%2Fbd9f2e32a86eda17fc0c1854f3567f0f%2Fbatta_meet.html)
+[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2291804314/bd9f2e32a86eda17fc0c1854f3567f0f/batta_meet.html?Expires=1797524393&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=vYfRAG%2Fvq58vPzUP4H%2Flt0gFa%2BPAEHcNgRebdKpObEpcGYxeUao8oabw5xjSlKpqIqJw1DiAO29e3Ki01sdkYTaICJVrWmfKqF69T44vGSUsc3M4nVHsAOgTgVVkilVdO6he5j4ytyRZMThQlQWXcqSizmHMQtusJhNvh6Mz%2B6AKEZrZHir9aHnGl7OXeSyaMQAZhijU%2Fe%2F4KHV1gDIH%2BMVJCvpE4TW0q0uEuc4f1EMagxCKCbdhaXoKunOsKg23Wb4Kru4nTOMxqfourBirnvET0IUaMYG95t6IEa4%2BbYva6eeJ8rONOuQc6sYs2Nqj2F3%2FbCAOQHQeQbe7nq1p%2FQ%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2291804314%2Fbd9f2e32a86eda17fc0c1854f3567f0f%2Fbatta_meet.html)
 
 #### Comments (24)
 - **まぁǃ** (Jun 04, 2026 01:49am): ダウンロード版はどうやって使う？？
@@ -5178,7 +5181,7 @@ ISGC　i-FILTRで開けることは確認済
 - **おでんちゃん** (Oct 03, 2025 10:31am): 規制
 - **Benevolent Quokka** (Nov 11, 2025 07:00am): 規制・・・
 - **s.k.n.t** (Dec 09, 2025 08:34am): i-FILTER行けた！
-- **yolo** (Apr 17, 2026 05:29am): ブロック
+- **asrvss** (Apr 17, 2026 05:29am): ブロック
 - **削除済みユーザー** (Jul 15, 2026 12:49am): s.k.n.t同じく
 - **ただのアニオタ** (Jul 26, 2026 08:57am): https://soraraw.net/絶対に見れる
 - **ぽっきー** (Aug 11, 2026 03:18am): ブロックでした
@@ -5209,7 +5212,7 @@ ISGC　i-FILTRで開けることは確認済
 #### Comments (4)
 - **アイスマン** (Sep 09, 2025 05:44am): 規制されてる😭
 - **Brilliant Platypus** (Jan 21, 2026 04:00am): 見れない
-- **yolo** (Apr 17, 2026 05:24am): プロキシにはったらいける
+- **asrvss** (Apr 17, 2026 05:24am): プロキシにはったらいける
 - **SHIMISHIMI000** (Oct 22, 2026 01:06am): ブロ
 
 #### Reactions
@@ -5263,7 +5266,7 @@ ISGC　i-FILTRで開けることは確認済
 - **USSR** (Oct 09, 2025 11:43pm): 規制だった
 - **All Japan Unblocking Association　(全日本ブロック解除協会)** (Oct 14, 2025 01:27am): I-Filter規制
 - **コロッケ** (Jan 31, 2026 10:23am): 行けた
-- **yolo** (Apr 17, 2026 05:27am): 行けなくね？
+- **asrvss** (Apr 17, 2026 05:27am): 行けなくね？
 - **うずらのたまご** (Oct 04, 2026 12:04am): 無理です
 - **SHIMISHIMI000** (Oct 22, 2026 01:06am): ブロ
 
@@ -5661,7 +5664,7 @@ ISGC　i-FILTRで開けることは確認済
 
 **この投稿は役に立ちましたか？:** 4.0 / 5 ⭐ (4)
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/4446698963/3a2251759abdf3781d2bf689986ea97c/Screenshot_2025_09_26_21_33_45.png?Expires=1797488775&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=KwSPgkcnsUXRmyeG4mC9F4nj471a09Nkh4MjVyckMSBKe%2B3r%2BmQ%2Fi5bAgGc%2FCn7ZLet9FFGWRuTE8scgAN4iEIylAL6Zht1M%2F3%2BfToOwJO9bZMTpveXC%2BKiuc2ZuvIlAL0x0iEAs7ReF3zKw%2BL8s%2FK6ETMuBKqyCuSWIW2NIXm%2FlL%2FpnPtTLAjdDvnqpzd37du3cM0UOj%2FJ9dAjl7kzXCBjM1W8b2w0jQTx5GY7%2F1cFuO5wOcizeevfFvmyaXi4XYZ35f4HccAE8pPmrtVsx%2BHux0XUXnYaJ4e0MXpPDUQaMQ5Tlbxf5miXJI1q%2F2mg5vExy2v8W781BLQuC2d4iGw%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F4446698963%2F3a2251759abdf3781d2bf689986ea97c%2FScreenshot_2025_09_26_21_33_45.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/4446698963/3a2251759abdf3781d2bf689986ea97c/Screenshot_2025_09_26_21_33_45.png?Expires=1797524394&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=W%2FM3S9Hji4pkJaKOxFxLiJxe%2F1b2oXxdAqSz8FK9F5V475oM54XhT1PDERv8VYcef71nJwsO6IZmCbLrCzYyLKXrpAyFKFI%2BaJ%2BWvnnhPehmc49z63RwU0nGIhxv%2BZP4YqmjTLPjyJxKv5tp%2FuXEIwTr3uL7aRZDvTw5jQ6HIz%2FWU%2FWn%2FafxM%2FVhnaGOS%2BzFp6ab8jXrz05BvaKhSU0VbhFd395hc8sb4Yu8ion5itX3S9tZQ0EuX1jvT%2B1gCZHs2FKMYQvASYI2fGk%2BdYDwiT0FXPliqForPbzGC5fmYxRadPvNnpQNtwN1e0AgwcVFiSjlSvni0EIGzx5vUdivZw%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F4446698963%2F3a2251759abdf3781d2bf689986ea97c%2FScreenshot_2025_09_26_21_33_45.png)
 
 #### Comments (1)
 - **ᏁγᎶ » Tøka_Kuŋ_** (Sep 26, 2025 12:39pm): 自分の拠点には看板を建てることを忘れずに！
@@ -5688,7 +5691,7 @@ P.S.各地回ってみましたがところどころに小ダンジョンがあ�
 
 **この投稿は役に立ちましたか？:** 5.0 / 5 ⭐ (2)
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/4446698963/4e06661b4e71a24c85f039879321dc42/Screenshot_2025_09_26_21_45_53.png?Expires=1797488775&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=qiFTF7NVY0zj8kjfEEYOl2OPUvKuhgqDw5MQ0S7H0B4SE7Squ6H9pfN3Hw0s5gLlsKozY75sxnbH4T4b2vHaIEVoz5WV9lAZFYf3AgZ7b1coqBdFZwmDqMvz0WnYbTiBhsP6XtMMcF0DQgpKrCu%2F8t1xNhALyFedC8NmzwPfCxZOROA687sHDLv754ihsNGl6x2CeuRrgKDGRThHgiBWAUjauKlYwXjw47qGCLFmBgpjNPqjLHJ3aZGVrbxGtx2FFIMUp9mGfXu7iJr73dvHHsjF0KPmP7Y4thBZkN03G4WlZxNeqGspk9Rh65gRPrfQJBbWAv%2FD9mrJEOTsVg7TYA%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F4446698963%2F4e06661b4e71a24c85f039879321dc42%2FScreenshot_2025_09_26_21_45_53.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/4446698963/4e06661b4e71a24c85f039879321dc42/Screenshot_2025_09_26_21_45_53.png?Expires=1797524394&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=lP1jyhwaXMSvFqpbFgiPY%2F%2FbHXxqDnh1YLmGSKrVLbCHOIsGyzaGAulsZpO0xKg9si%2FRlj1XEj0KAMLzses%2FRaaaIDB054fXU3Mp7vn6%2FMGy55YK2HMx2u7y3UdE%2FuEJO%2FEYLYta9jmLfYpvau7aUNRdftG8CJbr8QmSLvDPF7quI3envO9DOAtX7bVcAcAANm8F2en%2Ffho5lSRHONlHG7gZOJHg2sAwPnFACKtsflfh35MEXZxzliYjikjbb4arCipancoCMgZTkBG10cAPp%2BypmEZixaSroYG7b8Z%2FHpee9L9Fi9%2FaT1gZ%2FT%2BIue4bRu9rV6HjuqrZslNpo1z%2F%2Fw%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F4446698963%2F4e06661b4e71a24c85f039879321dc42%2FScreenshot_2025_09_26_21_45_53.png)
 
 #### Comments (2)
 - **ᏁγᎶ » Tøka_Kuŋ_** (Sep 26, 2025 12:56pm): マップはここから見れるで https://html.cafe/x2c178236
@@ -6395,7 +6398,7 @@ No post
 
 **この投稿は役に立ちましたか？:** 0 / 5 ⭐
 
-[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/4193146372/379e9d3c79fe98da9a2fb838878eec7d/LATEST_EB_Client_Nextgen_CU7.html?Expires=1797488775&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=syU2gb4yNqOLpmv14RyAdYPOMEPGDsfhhq%2FRDeD6vydKBZ2m8PBCWLsIU8xeOZdlbBvw2ICr6YgrLlEz9RCm%2B1dfMed%2FSQAGgAIvb3RqGsy8RQWBIqTgU6Ji0M0WPGiiGURZXvVN%2FuI2XW510L9JoAf98TIT%2BhWhCqmYNse7V%2BrTEHrxRcEeZ2hHufCkxd%2Fqp1piMaY2Xu7cl7JSvsh4yOfM35YW3KbE5xr%2FBJdiLs2kMyyi3%2B5WLvFOBrl%2BotRWfa%2FxqK%2FlaxV%2BFfOMwD0SnOuU2WktnSpdV4SQK%2BhSHS2qA7ZQDC0gPNOnprgDKEtdi8hyXX6X8mX2KW0n8x6yqw%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F4193146372%2F379e9d3c79fe98da9a2fb838878eec7d%2FLATEST_EB_Client_Nextgen_CU7.html)
+[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/4193146372/379e9d3c79fe98da9a2fb838878eec7d/LATEST_EB_Client_Nextgen_CU7.html?Expires=1797524395&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=irkr1s70Tr2iODOHTzSZgEUZ0CgSXZYx%2BD5S6DoxYXTxOI4z86ieEebQn5Ej9ZLXvyqa%2Fk05qIanqLpCdYf9h15jsJxAxkZgzOAMHdO9kIiSReCPRN9m22QFbT6JV%2BMVTl7Q3XgXfn3J%2Bha7Zw7Sf2BxR7sLI9kmXAAFRER0HgmIIsFbOJeKnlhGxWw6IxPi3k8aVJUNCTebnSUIGYfQxlfvRly6NYmsF9azRTfFTdU2QIOB1Q9kwZUt0VdxT8DAkGNZjgPx%2BJHY3fqDFyarEz2wgnZW2xGNKe%2Frm6%2FQWnphoJXu7syhwLiRzyUKxAAGUyETOw5bZVXKMQ09CoCFgQ%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F4193146372%2F379e9d3c79fe98da9a2fb838878eec7d%2FLATEST_EB_Client_Nextgen_CU7.html)
 
 #### Additional Information
 - **Post color:** Blue
@@ -6444,7 +6447,7 @@ https://voltan.cc
 
 **この投稿は役に立ちましたか？:** 0 / 5 ⭐
 
-[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/4193146372/e1c414d6a1d437cbea04d343794e7ca5/voltan_launcher.html?Expires=1797488775&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=Moqr6lkpjxycUWfNftwVDeAhAgTb0LoOJbZCE4N4Z8B4wAQd1QfqaKgVL0TGfkdlvEPZDFyLmIio%2FIGuQ7km3tKPW8%2BVzTRJ3ec%2BuXQ8Ab0zhustUEXFm7QKtda%2BJlnV4Mzu%2BD3Ap7W6eonk305E5%2Byu%2F1pJtDZcUTt4OqAqsL0k%2BfeJOWdUwfknejbVuHJnBfoi5OnQ49YV%2FS9V%2F2rai%2BgjlDDJvfCsY9upTLMdFe4ImRS3MI9YHH3vTghb6NA4oLVzJZeAZ0GI%2BQaDguS2biltmAo3wU3JKmW7wNQr9AZM5t%2BzXKmNJ5uyZSJtNPOHa12REuDEn3YfCrWNUnEmLA%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F4193146372%2Fe1c414d6a1d437cbea04d343794e7ca5%2Fvoltan_launcher.html)
+[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/4193146372/e1c414d6a1d437cbea04d343794e7ca5/voltan_launcher.html?Expires=1797524395&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=WNYmaQ6%2F5VjwKZvjaGbFuIUlWrHO8gNpVV1eiNXyWhg3p7c9NRf0HwpYq6BYMhE2cldiw2i6FaqqdMgakDEPmkJ2WDl8EsGHdpDmc3lzsfXUIsTGFP88V%2B0sXMHhQ9E4zoYnQ4bT3OlVDXwQOlCz921gdVidfiWqINukuL05O9S9Q2L93XczqMu%2BH5By5af6oFouWmQdzUY1t1kRduh1MADs%2BG5W48r%2FpeCvDQdYbJKOcgvfrmYjrk02%2FRb80OZx7pi%2Bc%2FCsk2nD2lZ57O%2FJ98XjsrCsg6%2FQM2jVLn%2Bk3nscyfyFRTlHLdovUzPQjuQLP6%2FcNbjdkG84g7rQZ8lGDg%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F4193146372%2Fe1c414d6a1d437cbea04d343794e7ca5%2Fvoltan_launcher.html)
 
 #### Additional Information
 - **Post color:** White
@@ -6479,7 +6482,7 @@ https://voltan.cc
 
 **この投稿は役に立ちましたか？:** 5.0 / 5 ⭐ (3)
 
-[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/4825200648/fcf918292b174ca7f7df3bd469bd225b/Eaglercraft_1_12_WASM_Offline_Download.zip?Expires=1797488775&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=BUq5tfaMHC5VBEj%2BA4TiCta3HNIbLk%2BpMBAqi3y%2FbmEjaFzSE6oztb91Ee5ubC76cD19Y5cgQyt1jHZnowCoVEZN0iEXlKTJ9UNcVU1IBYG0i6C5P%2B3UQFrEdRAKZftNY5uQTAKmeMwKWyhFMVNc6PAZFWSZapqv4ZdCXNfUCEAPVlFWPso6TCLF7hir4XPquShPlbpOR%2FGTKofGnZSWbmGZoHLB6CpDxF9brsE640NimXYv6O9EON4nubyWRar6P%2B4ERJMvhHd%2FXv9r0bZSsNmy4AVJCJuFbAJ722YQD3A6Xycfc6z%2BoGfukg%2BI4VelT4AhnDloJSybsCh6%2F85TdQ%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F4825200648%2Ffcf918292b174ca7f7df3bd469bd225b%2FEaglercraft_1_12_WASM_Offline_Download.zip)
+[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/4825200648/fcf918292b174ca7f7df3bd469bd225b/Eaglercraft_1_12_WASM_Offline_Download.zip?Expires=1797524395&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=NzSSVSrPqYUAbdyR9TmDC7mqBQIX9evGsq1OXR9TDB96NMchbL8TXrOkpRgupZN3lobEqDhSsE533sezH1LniiIl1KAj5RXyA3PfBvvUURtQtBaFOgO2APAs2gaYaOgd8YN8zwrYxyH1DiP%2Fan8LVfsdiHaaRgiSp8OvwCRKuLuCjGgHtOY6024rnUFIvMctD6p1HZczxWBXtn6ONnkzp7W4DpXgG93D1uAsNgExAviUkA0gwB1RcNlmBRKIjq4fpkAR%2FMXUJn8BhnXFqXDjacFamTfr4t9urpe0oCf0Xo9HEdQqMov415oB%2Bz0iRQNxewGe0jpkzsAj%2BxJAim9LTg%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F4825200648%2Ffcf918292b174ca7f7df3bd469bd225b%2FEaglercraft_1_12_WASM_Offline_Download.zip)
 
 #### Comments (1)
 - **ドーバーダンサ** (Feb 21, 2026 02:53am): はい
@@ -8120,7 +8123,7 @@ I-フィルター突破可能なプロキシ！！！！
 
 **この投稿は役に立ちましたか？:** 0 / 5 ⭐
 
-[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/4326203661/f9eee29623612a56726d0b918203a1be/Screen_recording_2026_01_10_17_36_15.webm?Expires=1797488776&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=DzhM57vhx%2FNkZ8cZLmnZmJIT45ESVYoNwAUB1NH1gt6dbwblvF6ql%2BN89ecSWDvnELUlcMdtXjH%2BKhH517vnQUMeZx7BWgLX6VB%2Fy228abaru1p1Mk2BkDIb0ZcXad7pCeNMjDzT0y3h4G99M3Mrpx8iK0kt%2Bzvex6%2FLLP%2BIvtIgyiM1FG0QWkKQj2g%2FyDRevxgFTNUkgJM%2FgCD34VtDJKkzUoBFb52zjiOGM5eFqp339G1bKsw1vxy7If8J4XfZ7gZUB6xadNYbqxRni2ogQcJVgJS4hJzjFe%2F07DbR8OeRUhrBnRi1qHb0HMZeKyBWmxkDY7Qm2kavK25DmhJfDQ%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F4326203661%2Ff9eee29623612a56726d0b918203a1be%2FScreen_recording_2026_01_10_17_36_15.webm)
+[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/4326203661/f9eee29623612a56726d0b918203a1be/Screen_recording_2026_01_10_17_36_15.webm?Expires=1797524395&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=Ww%2B6Nm%2BN%2FMMLYk3UqP3%2BSIAqWmIDxnh6tYTLo%2BvKCbz8ROpmurIm0CF6t6xYWo3QwX9C%2BUXoHM8q%2BHhcu7Ps5gHhJKZCA4wm6Z%2BJF%2BIc1bRYUi%2BDCmXv4eMwSwmHzC%2BefRXgnAcCC%2FlEcjEL4fVCCgRyou8rEQcwCk5ZrkZ2ONKYrqGSDbM7AOwkFf5FvmEszJYdXcapqY7ibavexsnJH06PfnabnDDZzkCGJFAGGD%2F0EV68yVjiua84FHF6LKfdjDxXerY%2BVw%2FJEv9l6h%2FDAzw5L49U%2FYezIUecm6dIeYAI5Js%2FQKF2qGNjUca8NJa%2B6QUFgELxlZxZMQgdj7iw%2Bw%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F4326203661%2Ff9eee29623612a56726d0b918203a1be%2FScreen_recording_2026_01_10_17_36_15.webm)
 
 #### Comments (10)
 - **削除済みユーザー** (Jan 10, 2026 08:38am): https://ticket.xrcloud.jp/monocg/index?ec=event_305ba11f-ea9f-4394-819a-db14296a757f
@@ -8150,7 +8153,7 @@ I-フィルター突破可能なプロキシ！！！！
 
 **この投稿は役に立ちましたか？:** 5.0 / 5 ⭐ (2)
 
-[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/4851851357/021a908021e1cd8630ac1760e3c51e12/Screenrecorder_20260107_175127.mp4?Expires=1797488776&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=MeYiyCA1oCU5vrdYBn1eeC99MQ5ellCrmmVhB3NsRhZ%2BIOOJKxb1Hr7wU18DRWeFo3rwHsrsetYn3Wp5GStUR4%2FEEbFL9wgsN%2B4R5V0KsuCXIdLfMkyklJOBzTqdW645IHpXmtmkdv%2B5Xv%2FDugg%2Bw7HVhhGwd8%2BkcQzm%2FI2IVDMoJGfvhV%2FbBpEzxmEmd1lS8FHRTBbqafUQxEC%2BhgJUgvyJGLNsYAD%2F8BJNUEBe73pTZhcPX4I6CE56aaU8mAsfQTZNuwdqmgi6A8BS870hSnK14bLxmFIRV0goyfqye8pI9LUGec1VsZIkO%2FGKPfuvsKeArf4VcOIWvK%2BhBu4THA%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F4851851357%2F021a908021e1cd8630ac1760e3c51e12%2FScreenrecorder_20260107_175127.mp4)
+[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/4851851357/021a908021e1cd8630ac1760e3c51e12/Screenrecorder_20260107_175127.mp4?Expires=1797524395&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=GHOXRFPsOdv5MjgMXIXDOJBYwPNLEZ6%2BNdev5YqaKhD8fEn7SdVQEzF%2FqIBYCkKD1ij41hFQnhf5kKmLNC17hecsKgVgjSXYnP5IQF7h8S3dGsl7sdxKtx%2FWGyPu5JdzpAnShJm3nSFXL%2FALxRjqRF6GoH3bXAIt7tZoqPBPyTVjW3CA6df4nXxTIhQlwnDNtkJJ5XI%2Bgn3%2F6bE%2B6mLVWOfmkFbrEmsbDswqP1l4VgcXb2jPEg1FmJsIvjMbUIjSKGcJJ%2Bb6DIhnDoeHRC7Gnyi4Nhs8GWNDQG%2B2MQWBv%2Bgp2tI8U81MXj%2B8E3M5vYKfJVWPFiArEtjG2SRlEFH%2BuA%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F4851851357%2F021a908021e1cd8630ac1760e3c51e12%2FScreenrecorder_20260107_175127.mp4)
 
 #### Comments (13)
 - **削除済みユーザー** (Jan 10, 2026 07:56am): 天才()
@@ -8266,7 +8269,7 @@ I-フィルター突破可能なプロキシ！！！！
 
 **この投稿は役に立ちましたか？:** 5.0 / 5 ⭐ (2)
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/4318390668/740f560a767fe4d24be738be0d6f589d/IMG_6109.png?Expires=1797488776&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=VPYH%2FZ0WERnAwO7b5GisJ596CgYK1hqHOxnnbvPpX3q361xHqqZ3ZZggTNSna4z8RskhFlNfH%2BQrWs8TEjDKdxlDUYSSlZ7pAaTES6K8fpuhRVu14dA4vBPbERtnhaQgqVG%2BObDBuNbhIMYNqIz1H2JPlk2FdaLN9WJHqPkyn33rE3AVxi0a5tvOhxRamb%2FGS9ovmw5pOJuO7JK87RZ8%2FdnkuXYfDzg%2BR6301K8EAkYsSWQB%2BZXafjuMQgdT0ssslsptwsSjUziZlSVJ9%2FJeSFBcFSuKA5ET%2BUJ7kzaWbTAmlX28Ugop7OZ7NlJ3r7kCwE%2FuavfFOYjF7%2BTh1QcciQ%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F4318390668%2F740f560a767fe4d24be738be0d6f589d%2FIMG_6109.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/4318390668/740f560a767fe4d24be738be0d6f589d/IMG_6109.png?Expires=1797524395&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=KnRPtUfBlxbW36tqGAjR3UczLka1N0nX%2BFQcorQK0UXVYPCx6G66WZjb0DyYdftqUsSluofV792Gw%2FRECyfqwOcirHU6rEpb%2FWWiODJYTojkACNQaQqGWlxC8CSmVQUUBvmLS6b%2BGOON%2FVcinGxZuWzXEyE9DC30hScEuetfS%2FZiV5fNxOOwEyXlmKBq9SxcP79ciy%2BTurdbcboPWzsEUKRa%2BZ4lVFGLBiQnobJftKfj34Nsog%2FzQBHWR5vPEZXQt3FKodMkeYtAM7HzEr2R4pfbELLzt1eCEEDRrKKEJlseOckcifXVeikGctnCCN3RVtKmHBmtgeHx4msG3qZnXQ%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F4318390668%2F740f560a767fe4d24be738be0d6f589d%2FIMG_6109.png)
 
 #### Comments (5)
 - **Kirby** (Sep 06, 2025 09:26am): そのままurlを打つか、下に「Youtube」とか「Instagram」とか書いてあるからそこをタップする
@@ -8349,7 +8352,7 @@ I-フィルター突破可能なプロキシ！！！！
 
 **この投稿は役に立ちましたか？:** 5.0 / 5 ⭐ (4)
 
-[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/3721586446/83c25b07d22752b78e3659552f1fb71b/Magurock20250803.html?Expires=1797488776&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=k3oRECcHmAKW4hhHjAPI77gQt2iQ2KKoN5ZtQLffZiPnNB8OxOPMTXJecq%2BKzgAsf3zNofkaV9nhxE3%2F4mMM9gN6mO6oKHkPlZrLewGOyBbD%2BfHDinfkk4AVJZIuqIhxhpd3L2j%2BElvaxF0jpqit4ZjZ6gVDukBb7W1nkBJiUGwNWjbVljjRu0qDtUKeE9P4jlnaXhPDHlfbv2q0lfpFKwjdxUl7DclyidXMTbvpR60HYqRoMxV2RklVh2PY3aQu%2Bhg0DBweTVXUaU0Q3KT%2BMS8pgrzdNpoCxhgUI6hF4PVyAzcCguXOAUNDkZLRZM46q4HN%2BMJ3oXN0ldM1GosZcg%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F3721586446%2F83c25b07d22752b78e3659552f1fb71b%2FMagurock20250803.html)
+[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/3721586446/83c25b07d22752b78e3659552f1fb71b/Magurock20250803.html?Expires=1797524395&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=K70lrHgEzx4NffYpbs8%2FmWJhOhC6nXVSJyx8aA%2FCM%2BIanVJ0g6mGaiaASlJZMBsGbFrhErkdEqUOMLbgF442ns2m%2FT5luJpY%2BehSknChUdYWWsANgwecBAm4wz7kYp0r5rJugfnfHjCoo3w91i2WZuY%2FCdIQM2dE5lYEvG45C3%2BkQTBgFSCZeEMvHqYLuhGcrj23FgZEu%2BOr62AGsVesLGd8SS2JHa6KcFtDS6E1l1QXSykl%2FeEG6mKplj1Ik7CV4OosdC%2BXkVmwkpfLB5BgBPVj4Z9aGdHk1B6aMRx%2BrHGdNGeXujy%2Fv2O%2BxzcLDVkLpjHZM9NwRIFj7mrz94ngyw%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F3721586446%2F83c25b07d22752b78e3659552f1fb71b%2FMagurock20250803.html)
 
 #### Reactions
 
@@ -8404,7 +8407,7 @@ I-フィルター突破可能なプロキシ！！！！
 
 **この投稿は役に立ちましたか？:** 5.0 / 5 ⭐ (3)
 
-[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/3721586446/9819bcb1e710e8e32cf8351e5b790c93/___Proxy_explorer.html?Expires=1797488776&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=22jdBPY%2BEJPafyh44V%2FVnmH38S7xIubYcPVi9h7pzlF26z98UScfaG9da08zmVEppxe2I2mKNEKdgRaBBGVXSCbiXOHoLeXruerkDAHeI2C2HZNyDAxBGLNHmF74xcVfFPzsXru3o2ETGrPfRxR2uv2UVwP6e9SbtVoxslgnTHXKk%2BgfAN%2BcLGNB6whr0eHjHiyXPV4kuxggLlEKXlFspwXnf0UrouE3sI7biYre2ejekelH%2BrTGJws1tZvBYHWm%2FUfQIIC00XsZL3Hc6qWfVICnPtJlA0kxnYOjL1JaV1t%2BShY3w9fxCmtzFOBKZZds0j0aHU9Skk9uyVgucb7YrA%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F3721586446%2F9819bcb1e710e8e32cf8351e5b790c93%2F___Proxy_explorer.html)
+[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/3721586446/9819bcb1e710e8e32cf8351e5b790c93/___Proxy_explorer.html?Expires=1797524395&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=V48PjvfKG%2Br5d7RZz6f6cWx1qfD28cGHGEb45VNbng6DIs6YjLR43cnkSY4%2F96TaV9SYXrUqLwjbwFVffZM1F18UlsGDVmmAJS40LOjvegPIzh6PyJYmTEtaOMm3a4ODcAqagO6VsE8P2iEWM7hHYIpvy3DcczwP5B5xRFEp%2FJPab0Pn%2By8DpFC1zA8zI3%2FeX63HysS3QyF3sirfVkDDWOe2M6qbs1UyZxWrV60SO1yQmzV6HpK7wZCd0fIO4Hx0dH3oE8MXDb9%2BxpYSexoVa2ZYFN%2Bjw2S5kljmRRh0xd7OySFFVEuYHuMv3RXF%2F58igtrgGsYkOzd2O4TSJbVYAQ%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F3721586446%2F9819bcb1e710e8e32cf8351e5b790c93%2F___Proxy_explorer.html)
 
 #### Reactions
 
@@ -9555,7 +9558,7 @@ I-フィルター突破可能なプロキシ！！！！
 
 **この投稿は役に立ちましたか？:** 0 / 5 ⭐
 
-#### Comments (10)
+#### Comments (11)
 - **tooooi　＃tooikyo　＃nisemono** (Sep 02, 2026 05:16am): ナイス
 - **tooooi　＃tooikyo　＃nisemono** (Sep 02, 2026 05:16am): 二番目使えた
 - **nana_0227** (Sep 06, 2026 03:19am): https://rammer-nana.108.181.32.77.sslip.io
@@ -9566,6 +9569,7 @@ I-フィルター突破可能なプロキシ！！！！
 - **ゲーム中毒** (Nov 06, 2026 07:56am): utopiaのプロキシ規制かかるからかからないやつ誰かちょうだい
 - **MKS** (Dec 03, 2026 01:26am): https://script.google.com/macros/s/AKfycbwNh07ClKZoQU2FIWBc_2yt2GL3OFv69x9VcBdlfQealk6sYpt_O23d6cN_3ygZ6f0k/exec　これ使えます
 - **mr.gorira** (Dec 03, 2026 03:23am): 無理でしたよ
+- **鋏女** (Dec 10, 2026 02:17pm): googlescriptで作ったやつってブロックされるもんなの？
 
 #### Additional Information
 - **Post color:** White
@@ -10010,7 +10014,7 @@ Discordより⤵︎
 
 **この投稿は役に立ちましたか？:** 5.0 / 5 ⭐ (1)
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/4847522827/bce540036ec2fb993f5a9c4855b96492/IMG_0314.jpeg?Expires=1797488776&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=FAkYku9Jz%2BllzfSqsRuelaemfs0VF0FqjDKM0%2BuPmZpGQIA57nFcdSlH%2FJEJkFeLBXw8MWuuFUQlkS9nMhzpaxEz2%2Bjc0NUukVzQBcvDdRKUxNPpuY2tb3LyuUPRwZUvrGd7HFa%2BavIYzZbiAzvjznRvVCr79nv%2Fr2EXq11CqMal27vBTgo3ArOuYeshktOe3AMuG2AZON%2BuGDi1Tl0vs%2FxVPa0PrhgQtO1tgIE1QTt4MFPRHLpxjBrAlxfYsEHTa8KZQZkWGh3k0l2igNedSnzX4mUCW2D5SsofZsKzJJPGcJ0ZNviQVc78LUYZnwvoeyEKxzNm2hhteIF2gGDTyg%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F4847522827%2Fbce540036ec2fb993f5a9c4855b96492%2FIMG_0314.jpeg)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/4847522827/bce540036ec2fb993f5a9c4855b96492/IMG_0314.jpeg?Expires=1797524396&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=wrhwmG7Fwa26gBxohxHE1U2a6MjS8WVJvk1%2BBq%2FRJOE7y3TlPU8BSUTDN7hS%2BxJST2FziSQfpV3kIekCmngR9F58tGC91xmbEYRYyW9zF6SV568DTclPIiDI89baCoiLb96o4n4P4kAsgRxJtZw4Nz%2FBcJ%2FtJhV2EgTgriogZGAU5tYuBacScm0yaI8GcgPHukhedM3wS3b3Qlj2KWTvvCLrACyajume2t9126UvuAAp2phtBoODQZ9eLww0B%2FrqnJa7MAaMzicVbgYyZ6Srwnxi9i%2BjPR3I%2BzKpE4zHPLSgfUFWEuYasRUciWcJSJ2qQ5%2F2zcsK62iEHyJKj3LWvw%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F4847522827%2Fbce540036ec2fb993f5a9c4855b96492%2FIMG_0314.jpeg)
 
 #### Comments (4)
 - **aaabbbccc** (Mar 17, 2026 02:42am): 四個目いけた
@@ -10144,7 +10148,7 @@ Discordより⤵︎
 - **入れ子＿構造** (Feb 20, 2026 11:59pm): 一つ残ってんの神
 - **Natsu** (Feb 21, 2026 12:49pm): 公式って何ですか？
 - **adepen1210** (Feb 27, 2026 02:30am): 全部規制やな
-- **yolo** (Apr 21, 2026 01:33am): 全ブロ
+- **asrvss** (Apr 21, 2026 01:33am): 全ブロ
 - **ぽっきー** (Aug 11, 2026 07:56am): 全ブロえぐい
 
 #### Reactions
@@ -10202,7 +10206,7 @@ Discordより⤵︎
 
 **この投稿は役に立ちましたか？:** 0 / 5 ⭐
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/4825200648/6f825c782cb30814a4923cd8e658534a/mosaic_20260216103531.png?Expires=1797488777&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=V0ywzIWNd9n9BWy7oyYDVPDqX9%2B3pvEEm61Y70rL00wXvTXahRJ4twEX3K6PwP94OvqVCkGyUXywC%2BahNGDmv%2FMQJ%2FiemTX43vBJjKYTYuPkZ0L%2FpAqexdvolH7YSJphmMTE5tTjnUBYzNtHNvy%2FkHnPqGlcVzurSC3F1Y2a3Ee0fj3lTbRKSdlZXluakf8hGZjTZlkV2zASuCw8soXM6pSNfsgzXGc0YDJr%2BEe2ZD27d9yoayvx1yYD%2BRg1S5tMYcDg2d8oBU7py8oMyBdG5GRn06lFXszz72HCYpdPEVVUz5BwXw5C527SvonjvhjzUE6MnTY3Bm0Qi929hzi7Xw%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F4825200648%2F6f825c782cb30814a4923cd8e658534a%2Fmosaic_20260216103531.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/4825200648/6f825c782cb30814a4923cd8e658534a/mosaic_20260216103531.png?Expires=1797524396&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=ghgcEKO2bB90JqxhE8JeKME%2F2G7QScr9dxyAy%2BidL8tQkyCfk2UVDX6iwtwsF6OVRHUEJMukywMgDQ5ZhRsd3vfFRix0DOkabFXIkCN%2FfRVdSLC0K0UHehhU%2B%2BUJivw63P9fpO4yD6%2FSPd%2B%2FYomSXyfR4IFmMx1%2BagclHzNLnRQo2W7F%2BZnn%2BrI3xfwuxDeelcQqqZ1JgeKqXh5V6RAdoOF%2FTgYIMEn4Yr69%2BlY3r1yy4CpnH%2Fn7f%2BBokKamlLdRxUdDiY7OAV%2FPBix29p21TBhNYw122JuWpjhcWxpFV%2FaB39TWo%2BByH%2Br2BHGk6t8gX52XG5d5%2BSBgjOsEiZ%2FSug%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F4825200648%2F6f825c782cb30814a4923cd8e658534a%2Fmosaic_20260216103531.png)
 
 #### Comments (9)
 - **Massa_games216** (Feb 16, 2026 01:39am): あと自分でデプロイするつなぎ用にutopiaほしいっす
@@ -10241,7 +10245,7 @@ Discordより⤵︎
 
 **この投稿は役に立ちましたか？:** 2.9 / 5 ⭐ (14)
 
-#### Comments (113)
+#### Comments (115)
 - **足立区民(お前やりますねえすぎイクイク)** (Aug 24, 2026 08:54am): 開けるけど動画が見れん
 - **AILINK** (Aug 24, 2026 02:07pm): 元々ISGC用に作ったので他のところはみれないかもしれませんが直したりしていくので待ってください。ちなみに僕のサイトの強みは絶対に規制されないところなので直して行ったらきっとすごいサイトができると思います。API切れやすいのでまた予備を大量に作って配布します。メアド公開しておくのでなんか合ったりしゃべりたかったらどんどん来て下さいメアド↓Maeharakoki0504@gmail.com
 - **削除済みユーザー** (Aug 24, 2026 06:49pm): おお　頑張ってくれ
@@ -10355,6 +10359,8 @@ Discordより⤵︎
 - **リンカーン** (Dec 06, 2026 02:28pm): kol.ioみたいなダウンローダーは音が入らなくなった代わりに1080と高画質で見れるようになった。正直、前の方が良かった。音声を返してくれ。
 - **リンカーン** (Dec 06, 2026 02:30pm): だから有識者さん、どうも規制されたってわけではないっぽいでっせ。
 - **お、おう** (Dec 07, 2026 06:42am): ブロスタ↓おもろいよ　　　https://script.google.com/a/macros/koto.ed.jp/s/AKfycbzYDlTmvTSa3V45kTtnKn61Tx-l5VpFYKnws2vrONAEAJF4eNYMKzowrBXDoGG0x0Obdw/exec
+- **ツキホ** (Dec 10, 2026 12:31pm): 使えるダウンローダーありません？
+- **鋏女** (Dec 10, 2026 02:22pm): https://transcript.lol/tools/youtube-mp4-downloader
 
 #### Additional Information
 - **Post color:** White
@@ -13420,7 +13426,7 @@ https://www.youtubeeducation.com/embed/(動画のID)(パラメーター)
 
 **この投稿は役に立ちましたか？:** 3.7 / 5 ⭐ (7)
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/9fb094aa381a3ae081d0f19c5712d869/Screenshot_2025_10_24_19_33_30.png?Expires=1797488778&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=dEw5Ml%2B%2FpcLe4NxJFoz7C6jgu0knRyd7C8O3Uha%2BsgsmDwK86ChFZU4yIkKvLEbo%2BbKjbKejq3nW09JpBQ1Tpd3hL7hq5pRL62Ou43NZMq6jEnQWPrZzvE2qo4d0m8b%2BfJWlym2Sy%2BDLGUb%2BfZQ%2F7ijLp4a0%2FFKT8DzdzpT%2BNpfW%2FQi%2FFI3qHKE8FrCRvFeZ6mX7TxsymtTaSmV2JGTtPOntxpIVeZGjdVmK18bcly%2BmHq9msQgjffkQO%2BttlhkVE0qHBCQ7eMGwrsO2u4HK95cJlg%2Bkf5HX0Go30PbjPKmlYsx6sn6M4gsMYtC72zjegGSxgx8vuPcNSCaG7rIqkA%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2F9fb094aa381a3ae081d0f19c5712d869%2FScreenshot_2025_10_24_19_33_30.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/9fb094aa381a3ae081d0f19c5712d869/Screenshot_2025_10_24_19_33_30.png?Expires=1797524398&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=oOjPBc12ROe3EaVhut9pjJTPeBdik5yosL5SgTAXkQXVU6g7VGglqT1%2BPyfGYfBh6zmtsMcca3yY3mMijMUETqPNGZYcIrzpSdb4t4pJDQv4ZgdvTonNq4F%2ByFrkMofl%2FGxAOBgi51iytgjAC2u9Qjg%2FX3zHcmWpDziET9lSE81Gi9Hix8lMjMHqZ7PnHY%2BwJ7KQe65e4j9Fb8hV6LoWzKDAUmlTV1I6fpkLkOzDu2j9bZe9pXRy0lqV0dOnjfCqekjaAJvtmCE21R7jGrWsJQDweLG99WnqmB2im5cUwH6Rl16BsJlPKKpKUsPpjvU21%2Beyfgfae%2B3zQnd8pJXVWw%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2F9fb094aa381a3ae081d0f19c5712d869%2FScreenshot_2025_10_24_19_33_30.png)
 
 #### Comments (2)
 - **削除済みユーザー** (Feb 21, 2026 11:01am): あ、更新頻度なら1番確定です（最低でも3時間に1回）
@@ -13792,7 +13798,7 @@ No post
 
 **この投稿は役に立ちましたか？:** 0 / 5 ⭐
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/3744177643/e39b2ff97d6641d386e960280c185c6d/Screenshot_2025_09_25_16_27_35.png?Expires=1797488778&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=ANIIDTA09dj3XJvJbkiZHMeX4GjRsoXQJzfPOOrXYl%2B2C4JKaEUodbRYxg%2BLW19ITwEjLf47t%2FMDTffjfe9CBUWqjcdKrswPYQTqgKjvvJmKYGthEkj5pJ7%2FrR2J8aKJQEkyx0ruIcHYh88ZG4ooonXHATg9aGwyxhEUf0%2BJoIFkvJ%2BtFOV8UC7ZNhKWkQ7dE0E04FZCCszwI7l0Gslj1ykXzrd2dCWVYQGMyU8zNuIl9dMyRrHxsblRQRkcQoyKKVgw1RiZ3aIIiQe2D%2Bqee1SOD2vcPTjfWJTn1e9pzKF5WuDfmGiE65M7iPcsuckIzkyy5FP8vfQiE7cjjEQ4Ww%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F3744177643%2Fe39b2ff97d6641d386e960280c185c6d%2FScreenshot_2025_09_25_16_27_35.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/3744177643/e39b2ff97d6641d386e960280c185c6d/Screenshot_2025_09_25_16_27_35.png?Expires=1797524398&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=hmjTP7J2lRUs8f3T6Z7MuDof4%2FcBBe9zz4g3d2jaOXowQbsOlo0kPC4tIqrhsv48EY3ZpFW2Na9kyXJZYjySnrok9EZBhV5lAJm9aMY69fX%2BSf7OW1T1b7KXv8EQ7pXwNb3SKUqgjOp68gDBWJz4c972mxOzJ4DntOUHQC6DQWIE1M26kVrHEPdclyUbrhf7YFvoVgB63Ul9n3C8GxZAQJLXVqmzEkf8XQBcZWVFIIgBElUVxdixWGjLUQfhEoTjhXqpC4o4xLPIVghU95RgL%2Fe7nnOl2%2BW6YGBR8tU8Iwztm7KLzKdfFoEwz7e%2BIOBTPOfqcdBJXYfHMIc0T75pmw%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F3744177643%2Fe39b2ff97d6641d386e960280c185c6d%2FScreenshot_2025_09_25_16_27_35.png)
 
 #### Comments (4)
 - **削除済みユーザー** (Sep 25, 2025 07:51am): croxyproxyも同状態です
