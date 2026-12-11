@@ -1,4 +1,4 @@
-最終取得: 2026/12/11 20:48:44
+最終取得: 2026/12/11 21:19:46
 
 # おすすめゲーム紹介、ゲームの募集所
 
@@ -1304,7 +1304,7 @@
 
 テトリス自作したんで
 
-[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/4552378599/7218e8d6477daea0e2e53dbd22476c5d/html_tetoris.html?Expires=1797594566&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=NH3RXQGyMCFMKAj7F%2FrxwDRYZfI19re%2FTRGx7S%2F%2BBZ7ixjz78TrV0hgy61B4ZjBWm%2B%2Ff1t6MRq5MsOHh9SNj%2FdpiYrARNgm6Wj44OXk46%2Fjv4%2FklN1URK71WjS0O9C2AJ%2FUgJeToxk4hLNjjPEMVpQKshlWBs999iHaKhd%2FU91uAZpTi%2FrWzr5h%2Bio1Sib8FLRlMQKMPr%2FsoRtfFbKB38gGQrW7bHE3kDfLIkYO6HEeoYCzNejVOHE4I0TAPL1RmXuTMFtzrxiJr%2BqBNvi6c0HGNVYVqGUvxn0Hy4s1poYqgt6vXyC1PpRJkYB%2F4%2BBVHxxTJG40rvM7DbeBON%2Fhqsw%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F4552378599%2F7218e8d6477daea0e2e53dbd22476c5d%2Fhtml_tetoris.html)
+[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/4552378599/7218e8d6477daea0e2e53dbd22476c5d/html_tetoris.html?Expires=1797596422&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=R1xVkQYh2mDk9rXes%2BR%2BHkXBZ4ZtFJyQUev3Bgfka2I%2FFx42nValp2uC86f8SdryyuPP0TcGB7CwBDfxaAuyM4wqDh%2F%2BKUz%2Fv5JJ8pogstfj5a5vbgCni%2FKOokevywdK1f4jNXysPPTaGUfYbIi07rn0G0P7HX56y%2BuH4aJtk1YqeBB4smWqnp0tDOsfMRTQlS2uQEZZtBIsgO%2Bbr68kjR5AAmqS7jyxOJTWK%2FXfycJ8E4j%2B2OPe%2BBIIs%2FmUUMzosRxj1eT3ntVrBOy9Tp4LAg3dUH6k8fsz5Ps6u2tjN3RTcP0HIMwHFoxAxl21WXeNcY5V8ex8kxl%2BSJrsd%2BFcAQ%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F4552378599%2F7218e8d6477daea0e2e53dbd22476c5d%2Fhtml_tetoris.html)
 
 #### Comments (6)
 - **RX034** (Dec 02, 2025 08:28am): 良ければどうぞ！
@@ -1326,7 +1326,7 @@
 
 テトリスだよ
 
-[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/4701935869/02bac80070622c66f55b1477e3e5a311/____.html?Expires=1797594566&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=mqm%2Bg%2Fjok8I1sFM2I3FPMobLPXzoEG6%2FtsPsNytpsP8tl7S8OkVEnkVeY28qjT4Cd0U9zWBNbNgVUjm7ZcmOFuf5HkupOw6cMOAroISHvvY%2FGp6d89ikbHxP0p3syHFGXC0FEs5h4GhvzHCElcJZwg57WQ%2FpV2%2FY%2BS8Hl%2BJ2M6tk2QVPz%2BTcTnvU4453FmKmp8dwXkFDPV7sldtOXTreymyALtbtnygqtEQJmRhxFjXJ0QZAO1WsvINNtBcwgResdwn%2F84zMkn8EF04hoayLoS4DiSMKk6kTe52VpInnVEsJ8a65uwYjEoLR3cWZIS1PEydt5Jj7wqR%2BDhl%2BLV%2BeRg%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F4701935869%2F02bac80070622c66f55b1477e3e5a311%2F____.html)
+[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/4701935869/02bac80070622c66f55b1477e3e5a311/____.html?Expires=1797596422&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=t2v%2BWmDfFNa3ecIV3uaT4Dn3%2Br1TQVqzA4W8DqJCdarM0rv%2FmBW72W2ZtQGeexbO9YSnHUMt7uI%2BMljQXTLF5teiXG1mJPIakck%2F8HKC9RC4yFYb8qIuAb9qFkj81VIIIDLtU%2FQob4HLCISdFpcqnxDgn4IGuw6VB6fjz0DEoOi%2FQ91MXwIQjuZiTiHQmHoY67bwjlt9ZqSyq5jjwZbWPd5Qe0LqSI4l4%2FINcxffB0KskbLIRB75RIXSyqFGr5tEZXvM0enyE7qqBpjJFiPR4GiVzbbufont46vIDiWXAwCAVstl6MPWlVDwuD9QQJXagzS8BmRkvW072WCEgiGt7A%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F4701935869%2F02bac80070622c66f55b1477e3e5a311%2F____.html)
 
 #### Comments (1)
 - **はるとねこ** (Nov 10, 2025 01:54am): なんか表示できねえ
@@ -1343,7 +1343,7 @@
 
 オセロゲーム作りましたレビューください
 
-[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/4701935869/7229a3a1a6acd7092a5f2f0140051479/___.html?Expires=1797594566&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=Zmtz%2Bx71E2lOR3BzzjgYSMmUKw9GHF1t8ou4CSLeKdcTdGO0%2FlCvJFVOWZ5xYbSc99%2FPSooY%2BqcKz6ZdApi%2F2Znw83YGWj01OZlbg21Y8G6OkV3eaTx0AX9J2nwS4jdpV7UhMa1K8tnF8uHJkCtSEg93phaj9OwcInF4a%2B6RzGGW4%2FsiWx4mdyRcCkfxeT0PNmyfjyOcgqU7sdHjccUmeowPMktZF6mBnPz%2FLQeCn94zpsj8mRJgV5nLhmdr%2FivcMtI4fHbmppikOP5lsDCIidCdWOUSP%2ByIsQGUR8h1q4Od8yInUzpnhNMdcKR3YdWAmh69w5zIfjpOkzhJoNGvLQ%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F4701935869%2F7229a3a1a6acd7092a5f2f0140051479%2F___.html)
+[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/4701935869/7229a3a1a6acd7092a5f2f0140051479/___.html?Expires=1797596422&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=zU0Q75fD7oAFeCFfo3oYmd0%2BJuUWAXGHsW2TRHRrzw09QBw2KPr60vv64TWVPdo1eQLIaCDQ1gn4QX0pEuZaWAmoKc9HiW8sXBcdUvSAdE%2BGpNan5zzU26d49hQs88NhjM4bzzspoB6hLed7lfcgdBdjLpAXtwCrHbEfNtmJpyBlkOtqG6uNOZjTnuDCBMQh1i6C%2FeBqENs5w4Y0FKptFoj5N%2BLQnhUHdO1VgJQoYV9uHI%2Fzy3Kzo7GRPe7MilvWBROTihIfnUzxtABESEUQUWw1tEdT1mYp4DwhlnjnCDxyO9ArnFg7ywg%2BbKgH6bSRYACxwRYwVyVEZ7R%2BBuFjxA%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F4701935869%2F7229a3a1a6acd7092a5f2f0140051479%2F___.html)
 
 #### Comments (3)
 - **そこらへんのおでん　#煮物33番弟子#りおと44番弟子#kurotuki族中佐** (Nov 08, 2025 04:36am): 思ったよりAIが強くて負けそう:(
@@ -1395,7 +1395,7 @@
 
 英語のみ対応です
 
-[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/3251858734/062fcdd485e28adb0bfad72298cec2a0/Undertaleyellow.html?Expires=1797594566&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=zDfDsxOqPWHSxb6SMdSmUGZZnwZ9mf9MdgMHknLhYVsiiuzQKTl%2BcRC9BmPr8BUKP4%2F7ZmPrdWB4WAXdpABocFiT3x4YV%2BLV8c%2BmthJsMJaR3tp%2B%2BU47aEDA%2FU2XSbE65mvH5RnFZA7b3eWDqRQ4slw%2F9frsio6k1%2B1LzcaAg9gAwb%2FHwfre4DlFRS2Ct7vaT8DS4hViW%2BiWQ8XGCZEiABlixbFP0QD3DriJvuZx27lN4r7nR7%2BwXGGhcupgs3Vi1zEytml2VmbcdxQrTEtatrf47C%2FlqVFEOwqIhtg8LFMKyFAPynCUZBfT1OqRNUmNEXfaVeq9hvQV3YsgytCXcg%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F3251858734%2F062fcdd485e28adb0bfad72298cec2a0%2FUndertaleyellow.html)
+[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/3251858734/062fcdd485e28adb0bfad72298cec2a0/Undertaleyellow.html?Expires=1797596422&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=z5jZTeBVOSWxWgoIswCH1zpUzMARoXgu18%2F%2FUaWAYnWM%2FQ4w3jC0wUTl882kBdxsNBh7rBN3YeTMF6cs3dn5BmNbPiWmy5ZHHkISjJl1G3IJsCcl96wqvY%2Bq8NZBj9eZiDAtVqrzZm0X049G88RgvK%2FcUVI9abr%2Bb8Tge5mTP9eKIRVf3Samj6MU7TGapVZbWWZAtooIPWzF0n1OHa%2BbD5ihnXgKV0DLb6j04k1aGkI8nKAA84UToyjjLvaZq%2Fz9mKYBWHgqgr9aEId4f3DpCI6mtCcCxHeIXaxh4mXqsTRFS8yF66k4ds4n9IYpDO45RYVhKh7RBUbNfnn6AeDHFA%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F3251858734%2F062fcdd485e28adb0bfad72298cec2a0%2FUndertaleyellow.html)
 
 #### Comments (5)
 - **カービィ** (Feb 28, 2026 02:14am): どうやって進むの？

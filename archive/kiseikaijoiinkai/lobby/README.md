@@ -1,4 +1,4 @@
-最終取得: 2026/12/11 20:48:44
+最終取得: 2026/12/11 21:19:46
 
 # 規制解除委員会(ライター受付)
 
@@ -255,7 +255,7 @@
 ### 2. Post 2
 **Author:** song MAD
 
-[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/6594847222/0df574b14cf534d1d0636b4de24433e3/IOrbP1OqNsg.mp4?Expires=1797594650&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=p6kt5OTE1TQYzsSoG%2BkLKfFgefTSF1aeG71ozrwrUWXvp%2FqOg%2FvBz42iHvi9NfPzH53WtQwC2EESlnALvaYRxU8sc0mjcf89fjhnP9Xlpciwd%2BR9nb5VjGkWzNw7%2BnnAftcynBOheFjL%2FIogpANnV6F8W08XYQyUCFJOfLWr%2BUW2PnF%2BAExSz8dvQHUhw0GTOyMVB7T%2Fxt5GOQi9TMb1Iq5XGXhriw4ET94VIHUw8S9cFtNXwXjvXKH5BJwpyEMeayF5qMiiADsli%2FPXnFii1m%2BMBb7bTkrLucgTFkwHO6V2Gmhp8GUz1UOHIjU8VA0Ba8iVnhfNwsB47ADHFxYHrA%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F6594847222%2F0df574b14cf534d1d0636b4de24433e3%2FIOrbP1OqNsg.mp4)
+[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/6594847222/0df574b14cf534d1d0636b4de24433e3/IOrbP1OqNsg.mp4?Expires=1797596501&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=s%2BVo6%2FPEdMe2A7TiBfFOZ%2BHrB%2F6Lit8A%2Fc%2FcrwWzhaMXZ4lcpkr0m2xeEe0F7v45qJkVJhV0p7yOJ0QJyiEI2L%2FQQvTzbw%2FYHxp8RyRiik46jWnwCZVm%2BybtXzAj9kUxWlV30H%2FLTVDbVu9cWubN1UiYLC4RCmSRCAzVGGaOYWk8hpS7lltw%2FDRburbYqQ%2B7b74PJLumXmyuLCmSjS5cYElpZLjV5tpXPceTNa1obd8z%2BvAf1hnvMdwr5mjJEr3T1bqcs%2FKmZgsOEQxiSVXxsWConBAj0t3sWcWftYYwRTj3Ka225p5mVP9HvAt3wn3Lm4zDoNb0olRQXhDN9XiFTQ%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F6594847222%2F0df574b14cf534d1d0636b4de24433e3%2FIOrbP1OqNsg.mp4)
 
 #### Comments (18)
 - **song MAD** (Oct 31, 2026 10:58am): サビ 0:28 1:16
@@ -287,7 +287,7 @@
 ### 3. Post 3
 **Author:** song MAD
 
-[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/6594847222/101bb0b57d61b05c416ddfdd202b3a58/7wtfhZwyrcc.mp4?Expires=1797594650&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=Uo7P1ocW1cGWH2CtGDN%2F7KyLiVWjft5s7Vn0E5t8PIEg%2BxBfBg9GBIdyMHkoiR8gPX773hOxnFenJO0JIf9gNmuab3jqRQ9lB1U2UIaM2q1NoRyTQjVY8kK8EKnJ2R0lVxg8A5d0ydC8G7c16Qd%2B%2B9PiS9ElIE5v9ycEItN0Tsdd7A1ICISdy96QMoOPZlvxvGQ6rk6FdF%2F%2BUyJdF1fX06F%2FdnRLKAhJzW0owN4eF89r7ilMyFBRVdQBSyMivLuKCA0%2B4kjdONAzLWNKnvuaOTeoTVd3bEum%2FexNm%2FFyalnPVaoBJhauz%2FX37xqs241cNp2scPdPSd7QT96v0yHebA%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F6594847222%2F101bb0b57d61b05c416ddfdd202b3a58%2F7wtfhZwyrcc.mp4)
+[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/6594847222/101bb0b57d61b05c416ddfdd202b3a58/7wtfhZwyrcc.mp4?Expires=1797596501&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=zcVD%2BDB0QO3jpylSjADjUbfULeH9EHSJSW1R4Pe3ujRGNkxtWIMlo2jJqZLYhdl0gQ%2FahIAApmDfRBAeeD8NSUFjvyQyiuNHIuNel8yz%2F%2B8UXFRJb6REVt9WStp9lab4cJXI%2BfPXgiw%2Boo5UWkgqDmdnH95q532rqvvZe%2FvjuUEOgDCR83Gf92IfRdwm0L%2FVr0Xn4Ftbs4ImoUPlpWcT%2F1IAXEu%2Fba0L21%2F4kakCiDZ7gDCI3MWsI9NFXmZ3TOVAg%2FRZ61BbxdUikEqPEZ12M8Acfn1trdYgrBBMC%2F4XYb2k8DkjR8pb9EXKrZ2CA3GprQkVW4l9CxiOwQ2MD4ta6g%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F6594847222%2F101bb0b57d61b05c416ddfdd202b3a58%2F7wtfhZwyrcc.mp4)
 
 #### Comments (1)
 - **らいき** (Nov 10, 2026 04:52am): https://jp.piliapp.com/game/reversi/online/
@@ -302,7 +302,7 @@
 ### 4. Post 4
 **Author:** ミチシオ
 
-[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/6582365695/6f002c2767e53cbc347ef45176bbb5d8/___________________OFFICIAL_MUSIC_VIDEO_.mp3?Expires=1797594650&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=65JhHpLC7iV1Tya4bqgp3Asjs4gyx7ninWsECE%2B%2FJzxV1YzrXurvnjK3EGntgnlcPHtvC8DX7DwUTtNQ5rzAil%2B2zJakEh8A0CwHLeYh5XDn8j2pNC5xug2KS%2FsGaOj7iq89Yq%2BEcFUoWtTGhVVblmWyrlO7kk2A8wgzsInmuQVZgU%2F50WZXZB1dwLgi65b%2F%2FQX6BOzUW%2FdYvg%2BcsCbROgmF7iaNbqFCWg7pmfxU%2FvhLUo6jMbN1mRonSMZEfVsYfKAHc0WZeZFU9M%2FiPOWzSxtEX5QVw9ADo5gZ21Fw3R691Tqf9D4HE%2B5q%2BeL6gCL%2Ffp4AaFE0b%2BNGrGfbgMg4eg%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F6582365695%2F6f002c2767e53cbc347ef45176bbb5d8%2F___________________OFFICIAL_MUSIC_VIDEO_.mp3)
+[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/6582365695/6f002c2767e53cbc347ef45176bbb5d8/___________________OFFICIAL_MUSIC_VIDEO_.mp3?Expires=1797596501&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=7Pm3yxl5KSvGlUisTLPZCzPlEYVFY7gsp5Mel%2BWOsFPY4zKKSGhe36KL%2FoeOa9Uykfl3eTLHFztQn9IxGNw97yvld%2Fy%2BqXHTLM8u2TGHU%2FIirTmGW8kCPgIRu%2B9F40x02CRjn2IeWwrFpZoWoICzqLKQaiQgnszx43%2FDk7ReD23iTlppAPfrHEKFb3I9NRRQNWSbDh4p5lV6U5QMl9OUJcaM2Sol%2FJDfcgj%2FYUN4SsU8Wj8dMt2Xjc6nwmxjvadnveZaCI%2BXuCMHMPvvGhZtEMlMN43EpcW7YXUKQaNbu1BYYWcRyszSWtuk9phUVg%2Brur5VD6vr%2FT5Tif0vj4nSHg%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F6582365695%2F6f002c2767e53cbc347ef45176bbb5d8%2F___________________OFFICIAL_MUSIC_VIDEO_.mp3)
 
 #### Additional Information
 - **Post color:** Black
@@ -314,7 +314,7 @@
 ### 5. Post 5
 **Author:** ミチシオ
 
-[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/6582365695/c7eac410006cfbc65ad151c8f41cfbb1/______.mp3?Expires=1797594650&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=5NdfxOA5oFKYDnN27ZMLMfnWxTY2ewtwtsQ2b7n7qxeU81KjSkeDGGtf6hft1QtaesYM4SYwtf%2BVS5TJqisEtuxqLNPEICXqJGhqMfa4OOkaQ9J4tTfhgk1LFhj1hclAOF5R%2FrtGfFfnH06VipHUofIbBfykKvw7%2FSjNJQCkr5yVEt4mUp%2BUzlD1A3oLpHDyjaNf7Wl%2FfWKjTyFBM6lYER77K1nXycGV9M2vxX7122y%2FOVONwypZ%2BTXG3fOYw9BSiJcHimftzwWzOfOAkRfFio2v%2B8tC7le3Bq4ib40JN4YjIxQhylF7x%2F%2BpBE1pQ3pEJajJtT9a%2BYNPGm09rK%2Fs2A%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F6582365695%2Fc7eac410006cfbc65ad151c8f41cfbb1%2F______.mp3)
+[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/6582365695/c7eac410006cfbc65ad151c8f41cfbb1/______.mp3?Expires=1797596501&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=DB%2BMeJnu2sAY9Kad03%2Btd35fbe81v7mdmUIJ3ANOFd93H5ZADcdSAE%2BxwMI9NBpWr92WJpTkDSXlBg8Em2ZR%2F0IW%2Bx52Zeu5qja3pqhcz%2BWNh352LDo8l07H722u%2Fwh6KSX1ZzlWw3bymHMquGbSHrz%2FwiSPhnj9RdhMiNk%2FS%2BDO18tukNO%2BPblvK4A2mZIPTSzswE6dFr3ApGeZM6ERO0EX1aeyAtgvYrBH9IpUe%2B9D2A%2BwDr8X0LIWzqjZVVecafSFGxCO6EMF6EOlpbspgC0dDLZFYHjwkTeqXk0BzjrIdpBUe%2FJTJko5UmLLxATbWud3VysloW%2FAWoKCBN5NBw%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F6582365695%2Fc7eac410006cfbc65ad151c8f41cfbb1%2F______.mp3)
 
 #### Additional Information
 - **Post color:** Black
@@ -344,7 +344,7 @@
 ### 7. Post 7
 **Author:** ツユハレ
 
-[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/6549034888/0a454fef9ef94e3aa1024b2d2526fb78/Ayumu_Imazu_______Lyric_Video_.mp4?Expires=1797594650&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=vpGLU5ZhiQxA3XI%2FhxopDqmnpiPvNsJ5JcKx8wIVZIlfBpl7381he5LKj4fxLt8I1mNJzE8pWKIlFAmxSNR7FoHxguO7fIC4ZxTt1qOsml1mm%2BqAGxrEwq%2BQ3Gx%2Fe%2BQ88ypA3hSaImyWZ%2BiTaSX8y9pwwQ0o6zQYrlhwb5Y%2B%2BdM5Rb35jZULtLzNv1NDLPScDMYy4wl8hbEf%2FLK8HjEvOOWgtzLLaZGtNxEjD3w2O0DUj%2BpXh3QG0hXLCAENbGE8I7ubtTrPELQFmm7N6FRzxFTINxIcDlwlftedwKXQFU%2BQx2vh5mSvrAX7oTBo3dspFd%2BWFm81EcSoEBTVgI7DBg%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F6549034888%2F0a454fef9ef94e3aa1024b2d2526fb78%2FAyumu_Imazu_______Lyric_Video_.mp4)
+[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/6549034888/0a454fef9ef94e3aa1024b2d2526fb78/Ayumu_Imazu_______Lyric_Video_.mp4?Expires=1797596501&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=n07RCzaMimzoMkmopTznryRtS0cZv0XXbpxoPnwHd4jdBqrW%2BYzxwVIltFn2WA2fxlZtTx71m89AVZwH8RDQVlCu5k3HxR3ieRT9hAx2IoFzeU%2BWfRECon4W42SWR6%2Bp%2FsWAwuhQ6mXvs2kS%2BcGFsOEiH4qLUfAwt7TBltVi6xSG1SfZh1s658Vete7mELB732ixW608YIRMASkcQhiyJdUkJ80YaiW4CpiVvuHcrNGZXkcQIilRfnyK%2FfdCHLXpwhTlcmMpvXMklONjI%2F7PYYdYKpUrkBHEda9leRvdNzTiX0TgXq5wXWGrLtYqnPHI%2F7jgsr1TwL8PNraeXOBbTw%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F6549034888%2F0a454fef9ef94e3aa1024b2d2526fb78%2FAyumu_Imazu_______Lyric_Video_.mp4)
 
 #### Comments (2)
 - **ミナトノ** (Nov 07, 2026 02:15pm): 最高
@@ -360,7 +360,7 @@
 ### 8. GON
 **Author:** ツユハレ
 
-[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/6549034888/7dbaf31c82f22870d15011617acf8629/Trust_Me.mp4?Expires=1797594650&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=vua%2BVsXOMLS4SFmUZyK%2BdK3i9Ignca0epdBrTT01whtjpGXXxGGrmr8n%2FmWocouL5ca5ayeBZz3TF%2BgnJxNLUKazAw04Al3ij9mavCw1qyjolMWrmdY%2FVQm6sessrX5NpQzzoPz8JQqhT2Ng4ZJAFWpt1UrzWqK31cwNJii%2BiPhKiy4eZgD6qlxuPGkoycJhtJlU53wFrLDA9DcBxY%2BSbP4WzHT3Z8lWXdXbDVoOMhc3X5m%2FMpu4V7Ga1OvMNGOGSIx3Tkc91Xdlj3tEp5LJjLSO7Ry%2FQc07wXNtxF7NK8qrhFJJWHHpiaJ8pEXbOMYNTEIZppcMwc0LGmurdXE%2BbQ%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F6549034888%2F7dbaf31c82f22870d15011617acf8629%2FTrust_Me.mp4)
+[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/6549034888/7dbaf31c82f22870d15011617acf8629/Trust_Me.mp4?Expires=1797596501&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=IXcfE7XGb7qfYNzrt8Iws8Yv8c7%2BeefvIeViSKYcNfvSSzT7Wdnt4ArmYp%2F959%2Fx3qOzo3KFT0QcmG76k467BKxQM3Cdph93HKgDuOZbbEQm81kxgnKTiaEAeL4CNhcHDCsKY%2FyDAMtrYivj0Z3gV8SY3gE3cgFcuLdkeKVj7cDoq1UTd36hcz7oDbh%2FYpDyF80VhZ7xYIZHtol4mNsEK%2B3rLowaeXSulqk%2Ffsm%2BIg6aT07WFwjvsK6KCuTx76g8RUubgTJYMJKvERVQw29kWUXacZo%2Bn4zOCikrzB5Q4vW0IH5EoX%2FBCA3bl6HIPfVXJei1fhKcG%2FXAmSxwJ29pHA%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F6549034888%2F7dbaf31c82f22870d15011617acf8629%2FTrust_Me.mp4)
 
 #### Additional Information
 - **Post color:** Black
@@ -467,7 +467,7 @@
 ### 13. Post 13
 **Author:** コケノイシ
 
-[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/6475927658/babd869015db2f69c23ef3f10b81758d/MONTAGEM_INMU_KING.mp4?Expires=1797594650&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=JB0uSiQtsw0flmotogKI3VD4aycDHh%2FwYiW1Z2PzzXQry5X66YsS2TWBI7lmeGxqm3xPM4CM8Ml4YMkWODSI3jeji0oo74DtI4RCkuVi59IzoSXmB6yEQpRReaJ4iNcpT634HS68oEANX%2FlOSg2j9tSPjrp4sCmImB6V0A0hl2WPUKbKInxvUoDhjPduSve2Hi37XVyvV0eigdxmKrWEa4hAPn4jPwczMeO22CuNSXdJ9xQI%2BZIXNZ5ZDLDudLcvi8DiPUb3N17zXehJCL1GokT9tlGzsKdosF1n%2FjXNrYfMozYp2AsvRsFcbG%2Fhc%2Bcl9loWy%2BN5iUXlEKkOaN4V1g%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F6475927658%2Fbabd869015db2f69c23ef3f10b81758d%2FMONTAGEM_INMU_KING.mp4)
+[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/6475927658/babd869015db2f69c23ef3f10b81758d/MONTAGEM_INMU_KING.mp4?Expires=1797596501&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=y5%2FQy6pwyPNwOX0FPX5kXV465Je2VJOT01hneRFJ%2Ffs51j0L%2BiXp5WXPJgPhGF%2FFy1iIwx%2FwcoPe0UDWQApuJ75%2B3paWZLmC%2BhNVk9CQQeLZFTidII3QyPpvh38J%2BjIFVNp8BD0ygopULzPYE4veQgvR0kwyy2rwxGVgijDLo5dNwlvMCBifPoVowX2uhXjFsr30m1MonXaD9xP35KS%2F9nGczq6ru0SvmZXy7Ni30ESGDSSVxQ%2BdiLzuW08kNEHaCz6XZuJH9BxUnbQ28awUc9poPwmf70IXIDLPgK8tI7jSsQS6WWoiAL9aSXlycWd0YBOxivdZUDeUUwSO3JS8ww%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F6475927658%2Fbabd869015db2f69c23ef3f10b81758d%2FMONTAGEM_INMU_KING.mp4)
 
 #### Comments (15)
 - **陽** (Oct 17, 2026 05:07am): あざます
