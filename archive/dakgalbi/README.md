@@ -1,4 +1,4 @@
-最終取得: 2026/12/11 21:19:46
+最終取得: 2026/12/12 10:43:56
 
 # ゲームサイト共有場
 
@@ -9,7 +9,7 @@
 - **Builder:** タッカルビ (092017038)
 - **Posts:** 1
 - **Created At:** Jul 10, 2025 05:07am
-- **Updated At:** Dec 11, 2026 11:57am
+- **Updated At:** Dec 12, 2026 12:31am
 
 ## ゲームサイト
 
@@ -18,7 +18,7 @@
 
 適当に貼ってってクレメンス
 
-#### Comments (4576)
+#### Comments (4582)
 - **タッカルビ** (Jul 11, 2025 05:34am): ↓プリーズ
 - **メロン** (Sep 10, 2025 07:59am): https://www.dailytoolz.com/cubes-2048/#google_vignette
 - **メロン** (Sep 10, 2025 08:06am): https://momo-edu.konami.net/rb/
@@ -4595,9 +4595,15 @@
 - **クモバ** (Dec 11, 2026 11:57am): うん
 - **クモバ** (Dec 11, 2026 11:57am): いるよ
 - **クモバ** (Dec 11, 2026 11:57am): どうした？
+- **セローム** (Dec 11, 2026 09:52pm): ユーチューブ見んのは夢だけど、守りがめっちゃ硬いよ。それっぽいサイトもではいけるんだけどな。
+- **セローム** (Dec 11, 2026 09:53pm): しあtubeあるけど、クロームブックの人はみれない。
+- **セローム** (Dec 11, 2026 10:00pm): https://script.google.com/a/macros/kyoiku.edu.nishi.or.jp/s/AKfycbzD1_MVVvaRgfMsT4n4i7UAf-LO6nj17w8qTyDC-9LfChEqKgZkfamzpq-YvWBWg7j6/exec https://kwebby.com/youtube-video-downloader https://ytify.pp.ua/?q= https://script.google.com/a/macros/kyoiku.edu.nishi.or.jp/s/AKfycbwW2uVr6_zt3AztFHqIbyrQAe_kAqrDPVjXmjCcpJuYhAAcu4ujy5u4y26B0-a7nKkX/exec このいずれかが行けるかも？（クロームブックは無理）
+- **セローム** (Dec 11, 2026 10:05pm): https://comic-days.com/ https://script.google.com/a/macros/kyoiku.edu.nishi.or.jp/s/AKfycbxWsjBXsmLxvzAeCqUhpyX_YEMNB3GWy8jyjF2J1Y0bkHXwk9GS-rvHAoYeUWvErTYn/exec?url=https%3A%2F%2Fmangarw.com%2F この２つは漫画読めるけど明らか違法だよね
+- **セローム** (Dec 11, 2026 10:09pm): 他のゲームサイト共有所教えて
+- **kingureo** (Dec 11, 2026 10:35pm): 大きい墓
 
 #### Reactions
-- **Emojis:** 🔞 (102) 👎 (70) 🤝 (42) 👙 (35) 👍 (28) ❤️ (27) 👨❤👨 (20) 🥰 (19) 🥵 (16) 😆 (16) 👈 (15) 🎿 (15) 🎉 (15) 🐐 (15) 🫥 (13) 👆 (10) 🤪 (8) 😍 (8) 🥶 (7) 🫂 (6) 😉 (5) 🤗 (1)
+- **Emojis:** 🔞 (103) 👎 (70) 🤝 (42) 👙 (35) 👍 (28) ❤️ (27) 👨❤👨 (20) 🥰 (19) 🥵 (16) 😆 (16) 👈 (15) 🎿 (15) 🎉 (15) 🐐 (15) 🫥 (13) 👆 (10) 🤪 (9) 😍 (8) 🥶 (7) 🫂 (6) 😉 (5) 🤗 (1)
 
 #### Additional Information
 - **Created At:** Jul 11, 2025 05:34am
