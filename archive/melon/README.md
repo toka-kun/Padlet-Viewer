@@ -1,13 +1,13 @@
-最終取得: 2026/12/12 13:32:54
+最終取得: 2026/12/13 01:15:29
 
 # 学タブ規制回避共有掲示板
 
 ## Summary
 - **Link:** https://padlet.com/20174373/padlet-1tycqnl33538fc6f
 - **Builder:** メロン (20174373)
-- **Posts:** 1712
+- **Posts:** 1713
 - **Created At:** Oct 22, 2025 08:22am
-- **Updated At:** Dec 12, 2026 03:07am
+- **Updated At:** Dec 12, 2026 10:05am
 
 ### 1. Post 1
 **Author:** ばなな (20190011_28)
@@ -636,9 +636,9 @@ Every day is fun and I can't stop smiling
 - **12takapi22** (Jun 19, 2026 10:38am): https://padlet.com/12takapi22/padlet-yw8ckzt8mri38seq
 - **12takapi22** (Jun 19, 2026 10:56am): https://app.metalife.co.jp/spaces/lsWD2OMEvU9rhy8gERz6
 - **スズナ** (Jun 28, 2026 10:32am): https://vidstream-513.preview.emergentagent.com
-- **そういち🟩** (Jul 08, 2026 01:13am): https://sites.google.com/view/drive-u-7-home/home
-- **そういち🟩** (Jul 08, 2026 01:15am): ショートって書いてあるけど普通のもいけますhttps://publer.com/tools/youtube-short-downloader
-- **そういち🟩** (Jul 08, 2026 01:19am): 調べると普通に開けるhttps://utopia.iei---trumpet-0009.dinprima.ro/
+- **そういち** (Jul 08, 2026 01:13am): https://sites.google.com/view/drive-u-7-home/home
+- **そういち** (Jul 08, 2026 01:15am): ショートって書いてあるけど普通のもいけますhttps://publer.com/tools/youtube-short-downloader
+- **そういち** (Jul 08, 2026 01:19am): 調べると普通に開けるhttps://utopia.iei---trumpet-0009.dinprima.ro/
 - **カワモミジ** (Jul 10, 2026 05:51am): へい
 - **Anonymous** (Jul 26, 2026 03:35am): おい、YouTubeがみれん
 - **匿名** (Aug 25, 2026 08:29am): [Attachment](https://www.youtube.com/watch?pdlt=1&v=VqTXVy44cVY) 
@@ -6128,7 +6128,7 @@ YouTube見る方法知りませんか？誰か教えてくださいよ～～～�
 #### Comments (4)
 - **mutsuki カントリーヒューマンズ好き** (Jul 08, 2026 11:13am): お願いします。
 - **mutsukiカントリーヒューマンズ好き** (Jul 08, 2026 11:44am): [Attachment](https://padlet.com/20174373/padlet-1tycqnl33538fc6f/wish/v3w8Zw9OjrdgaN52) 
-- **そういち🟩** (Jul 08, 2026 12:04pm): https://publer.com/tools/photo-video-downloaderURLをペーストするだけ
+- **そういち** (Jul 08, 2026 12:04pm): https://publer.com/tools/photo-video-downloaderURLをペーストするだけ
 - **ああああ** (Aug 03, 2026 06:02am): 俺の友達でめっちゃカントリーヒューマンズ好きな女子いるよ!
 
 #### Additional Information
@@ -33865,5 +33865,17 @@ youtubeもゲームもTikTokも、、、
 - **Post color:** White
 - **Created At:** Dec 12, 2026 03:07am
 - **Updated At:** Dec 12, 2026 03:07am
+
+---
+
+### 1713. Post 1713
+**Author:** コゴエダ
+
+AIほしい
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 12, 2026 10:05am
+- **Updated At:** Dec 12, 2026 10:05am
 
 ---
