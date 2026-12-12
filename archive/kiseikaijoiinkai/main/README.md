@@ -1,4 +1,4 @@
-最終取得: 2026/12/13 01:15:29
+最終取得: 2026/12/13 07:13:29
 
 # 規制解除解除委員会
 
@@ -7,7 +7,7 @@
 - **Builder:** とるっぷい#超新世代 (TORI_TORI2)
 - **Posts:** 20
 - **Created At:** Apr 12, 2026 10:30am
-- **Updated At:** Dec 12, 2026 07:37am
+- **Updated At:** Dec 12, 2026 09:44pm
 
 ## 受付
 
@@ -194,7 +194,7 @@
 ### 1. なんでもいいよー
 **Author:** 中居正広はイケメン。#鳥肉(ｸﾙｲﾄﾞﾘ)大好き#最近体がいたい人😭#勉強してください (INMUKING1DAIME)
 
-#### Comments (9)
+#### Comments (10)
 - **ネムリコ** (Dec 03, 2026 05:21am): 誰かの規制あっても使えるai作ってください
 - **ごめん** (Dec 03, 2026 01:06pm): かっけー
 - **ごめん** (Dec 03, 2026 01:09pm): お、おう
@@ -204,6 +204,7 @@
 - **t c a** (Dec 07, 2026 11:06pm): https://iogames.onl/
 - **ヨッシー** (Dec 09, 2026 10:55am): https://script.google.com/a/macros/ict.adachi.ed.jp/s/AKfycbyx2CfFr8rYJEOW7ahWx8PYwvUDwC-JF_Otj_UcEY4YRBY_AYEggr1SMWTm4dv4IxNOJQ/exec
 - **ヨッシー** (Dec 09, 2026 10:55am): これ見ろ
+- **匿名** (Dec 12, 2026 09:44pm): https://s3.amazonaws.com/rookclass/index.html 多分いけると思います
 
 #### Additional Information
 - **Created At:** Nov 18, 2026 11:27am
