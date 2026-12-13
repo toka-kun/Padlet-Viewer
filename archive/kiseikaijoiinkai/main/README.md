@@ -1,4 +1,4 @@
-最終取得: 2026/12/13 15:32:36
+最終取得: 2026/12/13 17:35:00
 
 # 規制解除解除委員会
 
@@ -7,7 +7,7 @@
 - **Builder:** とるっぷい#超新世代 (TORI_TORI2)
 - **Posts:** 20
 - **Created At:** Apr 12, 2026 10:30am
-- **Updated At:** Dec 13, 2026 06:25am
+- **Updated At:** Dec 13, 2026 08:25am
 
 ## 受付
 
@@ -16,7 +16,7 @@
 
 [Attachment 1](https://padlet.com/HONDA_Believer/padlet-5db70e80bto7rnxl)
 
-#### Comments (55)
+#### Comments (58)
 - **ゲーム教えて** (May 15, 2026 02:58am): 学タブでできるゲーム教えてください
 - **ｈ** (May 18, 2026 02:17am): 2048風ゲームとかテトリス風ゲームとか結構できるのはあるよ
 - **久保寺航希** (May 22, 2026 05:55am): リンクも欲しいです
@@ -72,6 +72,9 @@
 - **タビノカゼ** (Dec 12, 2026 07:37am): なんかゲーム教えて 
 - **ユキカワ** (Dec 13, 2026 06:25am): 誰も教えてくんないの？
 - **ユキカワ** (Dec 13, 2026 06:25am): 😎
+- **匿名** (Dec 13, 2026 07:14am): 誰か、映画とか、アニメとか見れるサイト教えてくれませんか？
+- **ユキカワ** (Dec 13, 2026 07:16am): YouTubeだよ 
+- **ユキカワ** (Dec 13, 2026 07:17am): 俺が作ったやつあるから教えようか？ブロックされない 
 
 #### Additional Information
 - **Created At:** Apr 12, 2026 10:39am
@@ -102,10 +105,12 @@
 
 (投稿を確認したら即BAN&読者)
 
-#### Comments (3)
+#### Comments (5)
 - **unnpi** (Dec 08, 2026 02:14am): おけ
 - **21歳拳で！** (Dec 10, 2026 08:14am): 例えばどんなものですかね？
 - **タビノカゼ** (Dec 12, 2026 07:28am): は
+- **ユキカワ** (Dec 13, 2026 08:12am): [Attachment](https://genai-public.padletcdn.com/disco/prod/gemini/64f65531e4725fb694ba0529c5a8af19.png) 
+- **ユキカワ** (Dec 13, 2026 08:12am): 作ってるいま
 
 #### Reactions
 - **Emojis:** ❤️ (6) 👍 (1)
@@ -196,7 +201,7 @@
 ### 1. なんでもいいよー
 **Author:** 中居正広はイケメン。#鳥肉(ｸﾙｲﾄﾞﾘ)大好き#最近体がいたい人😭#勉強してください (INMUKING1DAIME)
 
-#### Comments (10)
+#### Comments (11)
 - **ネムリコ** (Dec 03, 2026 05:21am): 誰かの規制あっても使えるai作ってください
 - **ごめん** (Dec 03, 2026 01:06pm): かっけー
 - **ごめん** (Dec 03, 2026 01:09pm): お、おう
@@ -207,6 +212,7 @@
 - **ヨッシー** (Dec 09, 2026 10:55am): https://script.google.com/a/macros/ict.adachi.ed.jp/s/AKfycbyx2CfFr8rYJEOW7ahWx8PYwvUDwC-JF_Otj_UcEY4YRBY_AYEggr1SMWTm4dv4IxNOJQ/exec
 - **ヨッシー** (Dec 09, 2026 10:55am): これ見ろ
 - **匿名** (Dec 12, 2026 09:44pm): https://s3.amazonaws.com/rookclass/index.html 多分いけると思います
+- **ナゴミ** (Dec 13, 2026 08:25am): あのー聞きたいことがあるんですけど栄養一？みたいなプロキシのやつのURエルって持ってたりしますか 
 
 #### Additional Information
 - **Created At:** Nov 18, 2026 11:27am

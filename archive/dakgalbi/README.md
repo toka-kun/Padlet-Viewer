@@ -1,4 +1,4 @@
-最終取得: 2026/12/13 15:32:36
+最終取得: 2026/12/13 17:35:00
 
 # ゲームサイト共有場
 
@@ -9,7 +9,7 @@
 - **Builder:** タッカルビ (092017038)
 - **Posts:** 1
 - **Created At:** Jul 10, 2025 05:07am
-- **Updated At:** Dec 13, 2026 02:57am
+- **Updated At:** Dec 13, 2026 08:36am
 
 ## ゲームサイト
 
@@ -18,7 +18,7 @@
 
 適当に貼ってってクレメンス
 
-#### Comments (4623)
+#### Comments (4644)
 - **タッカルビ** (Jul 11, 2025 05:34am): ↓プリーズ
 - **メロン** (Sep 10, 2025 07:59am): https://www.dailytoolz.com/cubes-2048/#google_vignette
 - **メロン** (Sep 10, 2025 08:06am): https://momo-edu.konami.net/rb/
@@ -4642,9 +4642,30 @@
 - **ツユビコ** (Dec 13, 2026 02:54am): 歌お聞けるサイト教えてください
 - **ツユビコ** (Dec 13, 2026 02:54am): お願いします
 - **ツユビコ** (Dec 13, 2026 02:57am): お願いします
+- **kingureo** (Dec 13, 2026 07:13am): はいすいませんタブレット開いてませんでした今教えますいつか見てください
+- **kingureo** (Dec 13, 2026 07:13am): できるかわからんけどな
+- **kingureo** (Dec 13, 2026 07:13am): ｗｗｗｗ
+- **kingureo** (Dec 13, 2026 07:14am): https://audio.com/
+- **kingureo** (Dec 13, 2026 07:14am): ブロックしたら悪い
+- **kingureo** (Dec 13, 2026 07:15am): 30秒だけ聞けるサイト
+- **kingureo** (Dec 13, 2026 07:15am): はこれ↓
+- **kingureo** (Dec 13, 2026 07:15am): https://www.shazam.com/ja-jp
+- **kingureo** (Dec 13, 2026 07:19am): 仕事はしっかりやりましたよ
+- **セローム** (Dec 13, 2026 07:48am): ピコピコファクトリーさんへ。その辺は大丈夫です。詳しくはこれを見てください。 https://docs.google.com/presentation/d/1uMNcRn5VQDO9nVOoAFDDmtB1tFRkixjQFt245ory4/edit?usp=sharingあと僕も小学生です!仲良くしましょ
+- **ツユびこ** (Dec 13, 2026 08:24am): キングレオさん
+- **ツユびこ** (Dec 13, 2026 08:25am): 他の歌聞くサイト内の
+- **ツユびこ** (Dec 13, 2026 08:25am): あったらい教えて
+- **ツユびこ** (Dec 13, 2026 08:25am): あとキングレオさんって
+- **セローム** (Dec 13, 2026 08:31am): こえぇーーーーーーーーー
+- **セローム** (Dec 13, 2026 08:31am): なんで分かったの？
+- **セローム** (Dec 13, 2026 08:32am): 僕は違うよ
+- **ツユびこ** (Dec 13, 2026 08:32am): 教えてあげる
+- **ツユびこ** (Dec 13, 2026 08:32am): あなたの学校もわかるよｗｗ
+- **セローム** (Dec 13, 2026 08:33am): [Attachment](https://media2.giphy.com/media/v1.Y2lkPWNhYmM5OTE4anNreXhycWQ2M3FvNjBsMW5iODR1NWUyMHBreXU3MTFkdTZiZ2lnYiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/RUciiUqoEqWaM3dBGP/giphy.gif) 俺だとこうなる
+- **ツユびこ** (Dec 13, 2026 08:33am): ｗｗｗｗｗｗ
 
 #### Reactions
-- **Emojis:** 🔞 (104) 👎 (70) 🤝 (42) 👙 (35) 👍 (28) ❤️ (27) 👨❤👨 (20) 🥰 (19) 🥵 (16) 😆 (16) 👈 (15) 🎿 (15) 🎉 (15) 🐐 (15) 🫥 (13) 👆 (10) 🤪 (9) 😍 (8) 🥶 (7) 🫂 (6) 😉 (6) 🤗 (1)
+- **Emojis:** 🔞 (104) 👎 (70) 🤝 (42) 👙 (35) 👍 (28) ❤️ (27) 👨❤👨 (20) 🥰 (19) 🥵 (16) 😆 (16) 👈 (15) 🎿 (15) 🎉 (15) 🐐 (15) 🫥 (13) 👆 (10) 🤪 (9) 🥶 (8) 😍 (8) 🫂 (6) 😉 (6) 🤗 (1)
 
 #### Additional Information
 - **Created At:** Jul 11, 2025 05:34am
