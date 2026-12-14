@@ -1,13 +1,13 @@
-最終取得: 2026/12/14 19:04:35
+最終取得: 2026/12/14 23:07:03
 
 # 学タブ規制回避共有掲示板
 
 ## Summary
 - **Link:** https://padlet.com/20174373/padlet-1tycqnl33538fc6f
 - **Builder:** メロン (20174373)
-- **Posts:** 1729
+- **Posts:** 1735
 - **Created At:** Oct 22, 2025 08:22am
-- **Updated At:** Dec 14, 2026 09:25am
+- **Updated At:** Dec 14, 2026 02:00pm
 
 ### 1. Post 1
 **Author:** ばなな (20190011_28)
@@ -117,7 +117,7 @@
 
 夜桜さんちの大作戦知ってる人集まれー！
 
-#### Comments (7)
+#### Comments (8)
 - **コバエ** (Dec 01, 2026 01:54am): はーい
 - **謙五大好きマン** (Dec 01, 2026 02:32am): なんのキャラが好き？
 - **謙五大好きマン** (Dec 01, 2026 02:33am): 俺は謙五と開花の凶一郎がすきだよ！
@@ -125,6 +125,7 @@
 - **。** (Dec 06, 2026 12:17pm): 出雲すき
 - **黒岩晴翔** (Dec 10, 2026 07:13am): 俺は六美が好き
 - **カトウコウシロウ** (Dec 11, 2026 11:01pm): 最近同じ作者が描く新しい漫画出たよ
+- **k** (Dec 14, 2026 01:41pm): えっめっちゃ好きなんですけど１期2、3回観た　ちなみに七悪と太陽がすき
 
 #### Additional Information
 - **Post color:** White
@@ -33658,6 +33659,9 @@ YouTube見る方法を教えてください
 
 iフィルターです
 
+#### Comments (1)
+- **w** (Dec 14, 2026 11:34am): https://script.google.com/a/macros/gs.myswan.ed.jp/s/AKfycbxTQ9Wrrsd5jkcOUupl04cos54iqENH1eRtBlrKg301o-mmh_aVVOArIiu9HjPSxuil/exec
+
 #### Additional Information
 - **Post color:** White
 - **Created At:** Dec 11, 2026 03:44am
@@ -33929,6 +33933,9 @@ AIほしい
 
 YouTubeみれるアプリ教えてくれ〜
 
+#### Comments (1)
+- **w** (Dec 14, 2026 11:33am): https://script.google.com/a/macros/gs.myswan.ed.jp/s/AKfycbxTQ9Wrrsd5jkcOUupl04cos54iqENH1eRtBlrKg301o-mmh_aVVOArIiu9HjPSxuil/exec
+
 #### Additional Information
 - **Post color:** Blue
 - **Created At:** Dec 13, 2026 05:53am
@@ -34049,6 +34056,9 @@ zack
 
 タブレットで動画見たいんだけど回避できるやつとかありますか？
 
+#### Comments (1)
+- **w** (Dec 14, 2026 11:32am): https://script.google.com/a/macros/gs.myswan.ed.jp/s/AKfycbxTQ9Wrrsd5jkcOUupl04cos54iqENH1eRtBlrKg301o-mmh_aVVOArIiu9HjPSxuil/exec
+
 #### Additional Information
 - **Post color:** Purple
 - **Created At:** Dec 14, 2026 09:01am
@@ -34057,25 +34067,109 @@ zack
 ---
 
 ### 1728. Post 1728
-**Author:** うりりん💕💫 (2562024)
+**Author:** w
 
-あ
+[https://padlet.com/Yura1111100092873/padlet-s0264n3srqv861yy4ctp](https://padlet.com/Yura1111100092873/padlet-s0264n3srqv861yy4ctp)
 
 #### Additional Information
 - **Post color:** White
-- **Created At:** Dec 14, 2026 09:09am
-- **Updated At:** Dec 14, 2026 09:09am
+- **Created At:** Dec 14, 2026 11:31am
+- **Updated At:** Dec 14, 2026 11:31am
 
 ---
 
 ### 1729. Post 1729
-**Author:** うりりん💕💫 (2562024)
+**Author:** w
 
-h
+[https://padlet.com/Yura1111100092873/padlet-s0264n3srqv861yy4ctp](https://padlet.com/Yura1111100092873/padlet-s0264n3srqv861yy4ctp)
 
 #### Additional Information
 - **Post color:** White
-- **Created At:** Dec 14, 2026 09:25am
-- **Updated At:** Dec 14, 2026 09:25am
+- **Created At:** Dec 14, 2026 11:31am
+- **Updated At:** Dec 14, 2026 11:31am
+
+---
+
+### 1730. Post 1730
+**Author:** w
+
+みんなこれで色々できるから好きなリンク押してみて！役に立てたらコメントで教えて！
+
+シアチューブ[https://script.google.com/a/macros/gs.myswan.ed.jp/s/AKfycbxTQ9Wrrsd5jkcOUupl04cos54iqENH1eRtBlrKg301o-mmh\_aVVOArIiu9HjPSxuil/exec](https://script.google.com/a/macros/gs.myswan.ed.jp/s/AKfycbxTQ9Wrrsd5jkcOUupl04cos54iqENH1eRtBlrKg301o-mmh_aVVOArIiu9HjPSxuil/exec)
+
+ダイアチューブしあチューブ見れなかったらこれみて[https://dia-tube1.lovable.app/](https://dia-tube1.lovable.app/)パスワード4kba97b2です。
+
+音楽[https://music.apple.com/jp/new](https://music.apple.com/jp/new)
+
+ゲーム[https://unpkg.com/classroomduck@1.0.29/index.html#/class/eagle-craft](https://unpkg.com/classroomduck@1.0.29/index.html#/class/eagle-craft)
+
+ビデオ通話[https://bizmee.net/](https://bizmee.net/)
+
+みんな規制かかってないよ多分
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 14, 2026 11:43am
+- **Updated At:** Dec 14, 2026 11:43am
+
+---
+
+### 1731. Post 1731
+**Author:** w
+
+！
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 14, 2026 11:45am
+- **Updated At:** Dec 14, 2026 11:45am
+
+---
+
+### 1732. Post 1732
+**Author:** うりりん💕💫 (2562024)
+
+うちの学校規制厳しいんだけどそれでも見れるやつない？動画とか
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 14, 2026 11:52am
+- **Updated At:** Dec 14, 2026 11:52am
+
+---
+
+### 1733. Post 1733
+**Author:** w
+
+w
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 14, 2026 12:00pm
+- **Updated At:** Dec 14, 2026 12:00pm
+
+---
+
+### 1734. Post 1734
+**Author:** w
+
+？
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 14, 2026 12:28pm
+- **Updated At:** Dec 14, 2026 12:28pm
+
+---
+
+### 1735. Post 1735
+**Author:** うりりん💕💫 (2562024)
+
+暇すぎて笑える
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 14, 2026 02:00pm
+- **Updated At:** Dec 14, 2026 02:00pm
 
 ---
