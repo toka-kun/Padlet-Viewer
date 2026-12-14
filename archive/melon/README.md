@@ -1,13 +1,13 @@
-最終取得: 2026/12/14 10:52:18
+最終取得: 2026/12/14 19:04:35
 
 # 学タブ規制回避共有掲示板
 
 ## Summary
 - **Link:** https://padlet.com/20174373/padlet-1tycqnl33538fc6f
 - **Builder:** メロン (20174373)
-- **Posts:** 1723
+- **Posts:** 1729
 - **Created At:** Oct 22, 2025 08:22am
-- **Updated At:** Dec 14, 2026 01:30am
+- **Updated At:** Dec 14, 2026 09:25am
 
 ### 1. Post 1
 **Author:** ばなな (20190011_28)
@@ -33530,6 +33530,9 @@ YouTubeサイト教えてーー！
 
 好きな人と両思いなれる方法教えて
 
+#### Comments (1)
+- **うりりん💕💫** (Dec 14, 2026 09:10am): 猛アタック
+
 #### Additional Information
 - **Post color:** White
 - **Created At:** Dec 10, 2026 05:53am
@@ -33795,6 +33798,9 @@ AIのUR教えて
 
 youtubeもゲームもTikTokも、、、
 
+#### Comments (1)
+- **うりりん💕💫** (Dec 14, 2026 09:10am): エラー出て見れないー😭
+
 #### Additional Information
 - **Post color:** Purple
 - **Created At:** Dec 11, 2026 10:53am
@@ -33999,5 +34005,77 @@ zack
 - **Post color:** White
 - **Created At:** Dec 14, 2026 01:30am
 - **Updated At:** Dec 14, 2026 01:30am
+
+---
+
+### 1724. Post 1724
+**Author:** Canopy Glider
+
+さ
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 14, 2026 02:53am
+- **Updated At:** Dec 14, 2026 02:53am
+
+---
+
+### 1725. Post 1725
+**Author:** Note Scriber
+
+た
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 14, 2026 03:17am
+- **Updated At:** Dec 14, 2026 03:17am
+
+---
+
+### 1726. Post 1726
+**Author:** カトウコウシロウ (gs213235)
+
+ｊ
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 14, 2026 04:17am
+- **Updated At:** Dec 14, 2026 04:17am
+
+---
+
+### 1727. Post 1727
+**Author:** ゴリラ
+
+タブレットで動画見たいんだけど回避できるやつとかありますか？
+
+#### Additional Information
+- **Post color:** Purple
+- **Created At:** Dec 14, 2026 09:01am
+- **Updated At:** Dec 14, 2026 09:01am
+
+---
+
+### 1728. Post 1728
+**Author:** うりりん💕💫 (2562024)
+
+あ
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 14, 2026 09:09am
+- **Updated At:** Dec 14, 2026 09:09am
+
+---
+
+### 1729. Post 1729
+**Author:** うりりん💕💫 (2562024)
+
+h
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 14, 2026 09:25am
+- **Updated At:** Dec 14, 2026 09:25am
 
 ---
