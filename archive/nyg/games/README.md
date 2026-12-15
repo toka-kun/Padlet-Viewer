@@ -1,4 +1,4 @@
-最終取得: 2026/12/15 02:18:28
+最終取得: 2026/12/15 16:50:00
 
 # おすすめゲーム紹介、ゲームの募集所
 
@@ -9,7 +9,7 @@
 - **Builder:** ᏁγᎶ » Nanachiki (Nanachiki)
 - **Posts:** 96
 - **Created At:** Aug 27, 2024 11:14am
-- **Updated At:** Dec 14, 2026 11:48am
+- **Updated At:** Dec 15, 2026 04:34am
 
 ## 概要
 
@@ -125,9 +125,10 @@
 
 内容等を追加、編集してほしい場合はここにコメントをしてください。
 
-#### Comments (2)
+#### Comments (3)
 - **naoki** (Jul 17, 2026 11:06am): こんちくは
 - **ウミアサ** (Dec 11, 2026 04:11am): https://quillstudy.s3.amazonaws.com/index.html
+- **ホシカゲ** (Dec 15, 2026 01:11am): https://ozh.github.io/cookieclicker/
 
 #### Reactions
 - **Emojis:** ❤️ (9)
@@ -301,7 +302,7 @@
 
 ゲームの募集は雑談セクションではなく、こちらにしてください。
 
-#### Comments (47)
+#### Comments (48)
 - **happyはまぐり???** (Mar 15, 2025 06:08am): スマブラで
 - **happyはまぐり???** (Mar 15, 2025 06:09am): 2LJVBの部屋を開いております良ければ来てください
 - **匿名** (Sep 26, 2025 11:29am): https://eaglecraft.pages.dev/
@@ -349,6 +350,7 @@
 - **ミズナ** (Dec 10, 2026 01:36am): https://script.google.com/a/macros/kasukabe.ed.jp/s/AKfycbzfPeHxaiG7J2yNTxXkY-P2xbomTS4frL8th--CMpMPTnqH4zX-YqwNKzGJz11yO-nsHg/exec
 - **陰キャ** (Dec 14, 2026 02:12am): ヤバスギ・サバイバーの
 - **陰キャ** (Dec 14, 2026 02:12am): やり方知っている人いますか？
+- **mr.gorira** (Dec 15, 2026 04:34am): https://script.google.com/a/macros/oskedu.jp/s/AKfycbzAtInDKM9ZEx0YK41J5RNilPkmbnD2Bjg-tH9M8FzzZDrSZxjmpgh5W4zKiytMKAxMPQ/exec?game=21
 
 #### Reactions
 - **Emojis:** ❤️ (6)
@@ -467,8 +469,8 @@
 - **通りすがりのモブ** (Jul 13, 2026 01:57am): https://prakashnewxy1.github.io/macvg/ ﾍﾍ
 - **学校のタブレットの制限をなくしたい人** (Jul 29, 2026 10:04pm): 全部ブロックされたや
 - **翠翠** (Aug 03, 2026 11:32pm): ブロ
-- **21歳拳で！** (Dec 14, 2026 10:33am): yandexならありますよ。
-- **21歳拳で！** (Dec 14, 2026 10:33am): https://yandex.uz/games/どうぞ
+- **高校生の光合成!!** (Dec 14, 2026 10:33am): yandexならありますよ。
+- **高校生の光合成!!** (Dec 14, 2026 10:33am): https://yandex.uz/games/どうぞ
 
 #### Additional Information
 - **Post color:** Red
@@ -505,7 +507,7 @@
 - **匿名14** (Mar 14, 2026 09:49am): ありがとうございます！
 - **NyrikX(足立区陣ICFS系)** (Mar 15, 2026 01:37am): ゲーム選択したら組織によるサイトの表示がブロックされてる
 - **Anonymous** (Apr 30, 2026 01:19am): 遊べない
-- **21歳拳で！** (Dec 14, 2026 10:46am): そえな
+- **高校生の光合成!!** (Dec 14, 2026 10:46am): そえな
 
 #### Additional Information
 - **Post color:** White
@@ -564,7 +566,7 @@
 - **学タブ民** (Jul 01, 2026 05:10am): こういうの欲しい
 - **てづかみくう** (Jul 09, 2026 02:54am): ブロ
 - **アイフィルターしね** (Sep 03, 2026 02:48am): ブロ
-- **21歳拳で！** (Dec 14, 2026 10:46am): https://yandex.uz/games/これあげる
+- **高校生の光合成!!** (Dec 14, 2026 10:46am): https://yandex.uz/games/これあげる
 
 #### Additional Information
 - **Post color:** White
@@ -603,7 +605,7 @@
 - **原石** (Jul 04, 2026 10:08am): いげしたけど操作方法がわかりません
 - **ナミユリ** (Jul 26, 2026 08:06am): 同じく
 - **匿名** (Oct 03, 2026 02:02am): ブロックされました
-- **21歳拳で！** (Dec 14, 2026 10:38am): いげた
+- **高校生の光合成!!** (Dec 14, 2026 10:38am): いげた
 
 #### Additional Information
 - **Post color:** White
@@ -646,7 +648,7 @@
 - **はるとねこ** (Oct 15, 2025 06:11am): えー
 - **Anonymous** (Dec 12, 2025 02:45am): 意外とおもろい
 - **学タブ民** (Jul 01, 2026 05:10am): 無理すね
-- **21歳拳で！** (Dec 14, 2026 10:46am): 無理
+- **高校生の光合成!!** (Dec 14, 2026 10:46am): 無理
 
 #### Additional Information
 - **Post color:** White
@@ -668,7 +670,7 @@
 - **rikumin** (Feb 28, 2026 09:03am): ブロ（ICFS税)
 - **rikumin** (Feb 28, 2026 09:04am): 税やのうて勢
 - **学タブ民** (Jul 01, 2026 03:20am): 無理
-- **21歳拳で！** (Dec 14, 2026 10:47am): いけた
+- **高校生の光合成!!** (Dec 14, 2026 10:47am): いけた
 
 #### Additional Information
 - **Post color:** White
@@ -818,7 +820,7 @@
 - **ぴわを** (Jan 29, 2026 07:39am): ブロ
 - **shadoreku** (Feb 11, 2026 01:58am): ブロ
 - **学タブ民** (Jul 01, 2026 03:22am): 無理
-- **21歳拳で！** (Dec 14, 2026 10:49am): できなっかた
+- **高校生の光合成!!** (Dec 14, 2026 10:49am): できなっかた
 
 #### Additional Information
 - **Post color:** White
@@ -1317,7 +1319,7 @@
 
 テトリス自作したんで
 
-[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/4552378599/7218e8d6477daea0e2e53dbd22476c5d/html_tetoris.html?Expires=1797873556&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=HBSqT6frSgWrWOuObZZ%2BSRaS%2BQHzA10EQvINLdHKxK%2Fy6UnC79uTXFqfrR319BGrK7Qeh1gaelLRRF5n66F3HBxxNUbxsUv45HkeFKFGkHvfXLllcyMreM3iGEpCRcxKL2ORkSTbGcZSGVEYh6rD7w1sfLkGMdnDd92TzPunESTSCX5qXCTrvmHUNlOqawdftRzin5rZd4ANfG5IOumXixGW6T1MuW7Dv5gtD0SzCigiBlVDMepiunTASoz9JLV5zC2%2FctG3zrntVGDB%2FfWi%2B%2BlU6yR0GNLTD%2BOm%2FR%2B%2FxM0S4tAMzLEM35G2f9FLleXTqhSIlkpX8BEa4BN8Mv1bqQ%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F4552378599%2F7218e8d6477daea0e2e53dbd22476c5d%2Fhtml_tetoris.html)
+[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/4552378599/7218e8d6477daea0e2e53dbd22476c5d/html_tetoris.html?Expires=1797925847&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=YPl2k19qB%2BChxbsHuNqLX%2FBgo24DWvzSnngt%2FGgaLNznqZvpgkPNowtaJlcH4xmEUyeW5c1oWbt2yOFqi3gwRPcOz1wnM4c33SDi1XwFHOarA6jrxZzc5Qyzqs7%2FJep4U%2FFU9ZddzWJsTpk%2FTTzmgtxtHbIwU5d11Up48GlYe%2Fl7ooZ5UGNExRUVzBAc%2FTPf52Jey9MfOze7VoNmNvHAoz5Tdsmg4oo3nUajhRQ7a0%2F3KjSZq0Pcq83CmsD18OuvboTw8oUOKceLIPUKLsF1g4OAP5RwTHML9NjfWFZEDO5Q4xdHhY8FQhtsRPlHguc8VJRaj0SWrwwHmet4sqBdgg%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F4552378599%2F7218e8d6477daea0e2e53dbd22476c5d%2Fhtml_tetoris.html)
 
 #### Comments (7)
 - **RX034** (Dec 02, 2025 08:28am): 良ければどうぞ！
@@ -1326,7 +1328,7 @@
 - **RX034** (Dec 02, 2025 09:06am): ファイルなのに,,,
 - **アスパラガス** (Dec 03, 2025 11:25pm): RXさんどうやって作ったんですか？
 - **RX034nosabuaka** (Jan 16, 2026 07:30am): 頑張りました
-- **21歳拳で！** (Dec 14, 2026 11:48am): 草超えて草原
+- **高校生の光合成!!** (Dec 14, 2026 11:48am): 草超えて草原
 
 #### Additional Information
 - **Post color:** White
@@ -1340,7 +1342,7 @@
 
 テトリスだよ
 
-[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/4701935869/02bac80070622c66f55b1477e3e5a311/____.html?Expires=1797873556&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=wsWZn8zlElhhoxZsxVN63y5%2FO%2B6kZ9crNlJYcbKqz3FXUB4asn52NP3nm6ve%2FZddN1N1CfWC7al7qW6Be3mpmRgGxlCYooWJbtp%2FxnkUwit0zN%2F5jTKYWBf1XE4C8kh0A3HtM1uyKKRd14Z1opRpqFgvKppfP8jJNz3j2fcM4NP8KfautYiARn32ptTTgRNki%2BcSik2kbIwUsazYNZ3UTt8GNbsecrD8xobYX7GvHuqLY2AtRebidhrivX3qHF0UcOzfb8N89zFp8x5irIdFJS7QjSaSALTGpJ3sF9KTb6rVigDAHVSW63Oh%2FuXIvXvG7n4Gt4naHLSjW4pHXuIZ%2Fg%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F4701935869%2F02bac80070622c66f55b1477e3e5a311%2F____.html)
+[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/4701935869/02bac80070622c66f55b1477e3e5a311/____.html?Expires=1797925847&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=lx8MZIdKg5%2F45ExAtsHoQ374QH3Qq7%2FGpZBCIzAAmlNbQ7FXMqkg%2FkDpP5Nx7MTjfWnce5dZJ11auLrKCMemQwwwe%2FKf%2BF%2FYpat6AqvunPU7JYNlYhfqOmb2NTmy6kmuxcMft5jFoZUq9L1%2FwBx8VzXdVNQEq96LYBGOHjRlqasyx7biaVVtqkijWi91LTfdmMHXK6t3X67A5o%2BD4dWtQLT%2F5pIFqbU7QKJK6V9pQYWQp9Qf7jAMyRmL6IjHIIrCj3OahR1mvJq8sd7KqNyLHoDLIWuQ8Oa3XJDiFGhOIr6Vpt10%2FXzYGPjOk6srv0XbSBVpqFQlw%2FHS3%2BcWfp53dw%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F4701935869%2F02bac80070622c66f55b1477e3e5a311%2F____.html)
 
 #### Comments (1)
 - **はるとねこ** (Nov 10, 2025 01:54am): なんか表示できねえ
@@ -1357,7 +1359,7 @@
 
 オセロゲーム作りましたレビューください
 
-[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/4701935869/7229a3a1a6acd7092a5f2f0140051479/___.html?Expires=1797873556&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=Kizn0RZAPxb2iuXpQvDWminqNj7SfACe%2FAZpxu5TATitppjbqpUKL9gotYGHwW8lutEJI3mXDZixXMWZwQevsSQ3x3TKWdCvckvyEZlM1AD3DRyYtBU8Mj5VfijH5LkHewOo9DyXbYbWTciFiEKqCdDz3OaIrpy9l%2Bk4aBddGZELmHSRNdRJPgT5gfuvCiuYyhPQdhrZ0yKEIvYdaHaiq9aIvms4VsXld58mXLatGyPMqt6ByHhwOYnShSRjoKWUQ7%2BO0xouvx9cM93SdZa8yHZ9NtRNnz7kRremyWt3VoEr6wYR8uehQL7%2BthL7hP9ANDjGYpjHS0CbCuGVYfGOvw%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F4701935869%2F7229a3a1a6acd7092a5f2f0140051479%2F___.html)
+[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/4701935869/7229a3a1a6acd7092a5f2f0140051479/___.html?Expires=1797925847&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=X0ZMmXAeIuTcX5xsK5YXw2S4zHsNx0WLkIAQJ3BP%2B82UxNyoLseq7rw6NmDufFNN6FLy5JCAxL1F5JsQPdUVSe82nLZ9TmnJ5lTEkP%2BBDBYlypE994S%2BPajbDEBVsREa6pZ1uTMzJxxmfWYOauRdi%2BT%2BAr4CkmRTiG%2BDEpj17VBqVknNcKKL%2BUo0B%2FjdpIToL7a6oLC%2B8XD9mWWtRDGG0gBkK04aGK3Bplx4vJFshmP%2B6VzYmkPbtMiGU2xB%2BeJNbzwqd8IviQUaw46t4chqxQpNUWE3rG8KxycNfCAsjor7KXStdkwasVxt5hK1fKakhdiSoZw%2FkzjJ308Flczj1g%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F4701935869%2F7229a3a1a6acd7092a5f2f0140051479%2F___.html)
 
 #### Comments (3)
 - **そこらへんのおでん　#煮物33番弟子#りおと44番弟子#kurotuki族中佐** (Nov 08, 2025 04:36am): 思ったよりAIが強くて負けそう:(
@@ -1409,14 +1411,16 @@
 
 英語のみ対応です
 
-[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/3251858734/062fcdd485e28adb0bfad72298cec2a0/Undertaleyellow.html?Expires=1797873556&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=WzjPivsf9B1%2Fipo2LiF69%2BVGmZRDzbbCqBJb83GZAu1DGdGSL4rVJ9spM1pw5IW%2B13aa7AswbSJWwR%2F3kC6R7nuvOZzDyBPo3EOO8g5bJhbx9HRXQ9SbQ8a1n8K9qZA19yvPK1HqE4Y113SgGWSMHVr5a4j2d4PT%2FtrS8dYb0dOGqaOeakNlDMUUdSC8c4miWlUpXXWrbZKiLr7sbA4y%2FQTgOJs2%2BKMMWWZKD%2BSeepwkR1Ikh6gbpqaxlCBLcbqSq9W0TNY7q40eGPmy77fVYMqmmyDowXTeO%2B1Hj1Zsa7wUcU2DV12xeM8ZosE1aBt51faysy00BzgQeOT%2Feg6OgQ%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F3251858734%2F062fcdd485e28adb0bfad72298cec2a0%2FUndertaleyellow.html)
+[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/3251858734/062fcdd485e28adb0bfad72298cec2a0/Undertaleyellow.html?Expires=1797925847&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=dpix9VAVIBl7qKDNgLQM%2B7azMZDl5cM5j2Q2q9zeva%2FfRauc%2FK03vgZGkjMLnJPmNkoRd4UAq4oHaFq3JdUi8j2BqDVBBtVk7lIBjUywvU7M%2BzENll9hgS1%2BT8pcRVPsM1elTSogUl1InE2%2BkmHCHFbXXLyHYFsTyi0AbuZIok%2FUPrD9gmFvbhQgPmg8O2Udl4T5bq7uPad6iBSiWzphpQSFbEBayuUMAlpB1%2Fivc8vjUwp6Bnpy6eQLdJSR2FJHvkwjfUcrSbycLT5o9kTpn6%2F5n3aMnXwoaRQlHDTYVVVo7ZiX9YtB%2B1YXrLxGfZN3PoNn6IBir1A4fwzcL0%2FywQ%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F3251858734%2F062fcdd485e28adb0bfad72298cec2a0%2FUndertaleyellow.html)
 
-#### Comments (5)
+#### Comments (7)
 - **カービィ** (Feb 28, 2026 02:14am): どうやって進むの？
 - **pizapoteto** (Jun 27, 2026 01:19pm): ダウンロードしたやつを開いて待てばいけるで
 - **こっち見んな！** (Jul 03, 2026 10:53pm): 黒い画面のままになっちゃう
 - **ツユシバ** (Dec 06, 2026 12:37am): Unn
 - **ツユシバ** (Dec 06, 2026 12:37am): Unn
+- **ナツノセ** (Dec 14, 2026 11:23pm): 日本語版もらえませんか？
+- **ナツノセ** (Dec 14, 2026 11:23pm): ダウンロードできなくて
 
 #### Additional Information
 - **Post color:** White

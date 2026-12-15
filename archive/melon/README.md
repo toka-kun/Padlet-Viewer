@@ -1,13 +1,13 @@
-最終取得: 2026/12/14 23:07:03
+最終取得: 2026/12/15 16:50:00
 
 # 学タブ規制回避共有掲示板
 
 ## Summary
 - **Link:** https://padlet.com/20174373/padlet-1tycqnl33538fc6f
 - **Builder:** メロン (20174373)
-- **Posts:** 1735
+- **Posts:** 1749
 - **Created At:** Oct 22, 2025 08:22am
-- **Updated At:** Dec 14, 2026 02:00pm
+- **Updated At:** Dec 15, 2026 07:42am
 
 ### 1. Post 1
 **Author:** ばなな (20190011_28)
@@ -227,7 +227,7 @@
 - **アゼミチ** (Oct 16, 2026 09:02pm): 欲しいです！
 - **うんぴ** (Oct 17, 2026 12:30am): くだせぇ
 - **ツキカズラ** (Oct 17, 2026 01:33am): ほしい
-- **精賀　涼星** (Oct 19, 2026 04:30am): こんにちは
+- **ダークライト・セカナ** (Oct 19, 2026 04:30am): こんにちは
 - **ホタルネ** (Oct 20, 2026 06:12am): ください 
 - **hoshino夜空** (Oct 20, 2026 10:49am): ほしいー
 - **gofu1111** (Oct 20, 2026 12:42pm): どうやって、新規コメントができるようになりますか？自分初めてなのでなんにもわからなくて、、誰でもいいので教えてほしいです！！
@@ -21163,7 +21163,7 @@ minefunできるやつ教えてください\_(:3」∠)\_
 ---
 
 ### 889. proxy　俺が知ってる
-**Author:** 精賀　涼星 (11220020_2)
+**Author:** ダークライト・セカナ (11220020_2)
 
 [https://143.244.207.157/](https://143.244.207.157/)
 
@@ -33532,7 +33532,7 @@ YouTubeサイト教えてーー！
 好きな人と両思いなれる方法教えて
 
 #### Comments (1)
-- **うりりん💕💫** (Dec 14, 2026 09:10am): 猛アタック
+- **キティー** (Dec 14, 2026 09:10am): 猛アタック
 
 #### Additional Information
 - **Post color:** White
@@ -33803,7 +33803,7 @@ AIのUR教えて
 youtubeもゲームもTikTokも、、、
 
 #### Comments (1)
-- **うりりん💕💫** (Dec 14, 2026 09:10am): エラー出て見れないー😭
+- **キティー** (Dec 14, 2026 09:10am): エラー出て見れないー😭
 
 #### Additional Information
 - **Post color:** Purple
@@ -34127,18 +34127,6 @@ zack
 ---
 
 ### 1732. Post 1732
-**Author:** うりりん💕💫 (2562024)
-
-うちの学校規制厳しいんだけどそれでも見れるやつない？動画とか
-
-#### Additional Information
-- **Post color:** White
-- **Created At:** Dec 14, 2026 11:52am
-- **Updated At:** Dec 14, 2026 11:52am
-
----
-
-### 1733. Post 1733
 **Author:** w
 
 w
@@ -34150,7 +34138,7 @@ w
 
 ---
 
-### 1734. Post 1734
+### 1733. Post 1733
 **Author:** w
 
 ？
@@ -34162,14 +34150,208 @@ w
 
 ---
 
-### 1735. Post 1735
-**Author:** うりりん💕💫 (2562024)
+### 1734. Post 1734
+**Author:** w
 
-暇すぎて笑える
+う
 
 #### Additional Information
 - **Post color:** White
-- **Created At:** Dec 14, 2026 02:00pm
-- **Updated At:** Dec 14, 2026 02:00pm
+- **Created At:** Dec 14, 2026 09:59pm
+- **Updated At:** Dec 14, 2026 09:59pm
+
+---
+
+### 1735. Post 1735
+**Author:** タキノマ
+
+あ
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 14, 2026 11:53pm
+- **Updated At:** Dec 14, 2026 11:53pm
+
+---
+
+### 1736. Post 1736
+**Author:** キティー (2562024)
+
+[https://padlet.com/2562024/padlet-s026drfk1yp4htfb0x7r](https://padlet.com/2562024/padlet-s026drfk1yp4htfb0x7r)
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 15, 2026 12:29am
+- **Updated At:** Dec 15, 2026 12:29am
+
+---
+
+### 1737. Post 1737
+**Author:** カワミドリ
+
+あ
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 15, 2026 12:31am
+- **Updated At:** Dec 15, 2026 12:31am
+
+---
+
+### 1738. Post 1738
+**Author:** キティー (2562024)
+
+う
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 15, 2026 01:10am
+- **Updated At:** Dec 15, 2026 01:10am
+
+---
+
+### 1739. Post 1739
+**Author:** お、おう (1922027008)
+
+[https://docs.google.com/document/d/1EMP8t139QC8W1JQW\_zWWVHK2vSKuqhAGDTsM2tXOFcM/edit?tab=t.0](https://docs.google.com/document/d/1EMP8t139QC8W1JQW_zWWVHK2vSKuqhAGDTsM2tXOFcM/edit?tab=t.0)
+
+個々に色々ある
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 15, 2026 02:29am
+- **Updated At:** Dec 15, 2026 02:29am
+
+---
+
+### 1740. Post 1740
+**Author:** お、おう (1922027008)
+
+[https://docs.google.com/document/d/1EMP8t139QC8W1JQW\_zWWVHK2vSKuqhAGDTsM2tXOFcM/edit?tab=t.0](https://docs.google.com/document/d/1EMP8t139QC8W1JQW_zWWVHK2vSKuqhAGDTsM2tXOFcM/edit?tab=t.0)
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 15, 2026 02:30am
+- **Updated At:** Dec 15, 2026 02:30am
+
+---
+
+### 1741. Post 1741
+**Author:** カバ (2562103)
+
+え
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 15, 2026 03:03am
+- **Updated At:** Dec 15, 2026 03:03am
+
+---
+
+### 1742. Post 1742
+**Author:** カバ (2562103)
+
+えとゆか
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 15, 2026 03:03am
+- **Updated At:** Dec 15, 2026 03:03am
+
+---
+
+### 1743. Post 1743
+**Author:** カバ (2562103)
+
+う
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 15, 2026 03:09am
+- **Updated At:** Dec 15, 2026 03:09am
+
+---
+
+### 1744. Post 1744
+**Author:** コレサワ (2562030)
+
+え
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 15, 2026 03:44am
+- **Updated At:** Dec 15, 2026 03:44am
+
+---
+
+### 1745. Post 1745
+**Author:** コレサワ (2562030)
+
+え
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 15, 2026 03:45am
+- **Updated At:** Dec 15, 2026 03:45am
+
+---
+
+### 1746. Post 1746
+**Author:** N (2562027_z6cz)
+
+名探偵なろ屋の2ch好きな人！！
+
+#### Comments (2)
+- **キティー** (Dec 15, 2026 05:38am): 私が作ったやつみろ
+- **ひまり** (Dec 15, 2026 06:16am): コナンならわかるんだけどな 
+
+#### Additional Information
+- **Post color:** Blue
+- **Created At:** Dec 15, 2026 05:28am
+- **Updated At:** Dec 15, 2026 05:28am
+
+---
+
+### 1747. Post 1747
+**Author:** ひまり
+
+学タブでtevr見る方法ないですか
+
+#### Comments (3)
+- **キティー** (Dec 15, 2026 06:11am): わかんないっす
+- **ひまり** (Dec 15, 2026 06:11am): ないっすよね
+- **ひまり** (Dec 15, 2026 06:13am): 仁人くんが好きで出てるドラマが見たいんですけど見れないんですよね
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 15, 2026 06:11am
+- **Updated At:** Dec 15, 2026 06:11am
+
+---
+
+### 1748. Post 1748
+**Author:** ひまり
+
+M！LKの吉田仁人くん好きな人集まってー！！
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 15, 2026 06:15am
+- **Updated At:** Dec 15, 2026 06:15am
+
+---
+
+### 1749. Post 1749
+**Author:** キティー (2562024)
+
+[https://padlet.com/2562024/padlet-s026ejdksjyf4srewuyv](https://padlet.com/2562024/padlet-s026ejdksjyf4srewuyv)
+
+#### Comments (1)
+- **キティー** (Dec 15, 2026 07:42am): ここには入らないでください
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 15, 2026 06:52am
+- **Updated At:** Dec 15, 2026 06:52am
 
 ---
