@@ -1,13 +1,13 @@
-最終取得: 2026/12/16 12:20:04
+最終取得: 2026/12/16 14:14:34
 
 # 学タブ規制回避共有掲示板
 
 ## Summary
 - **Link:** https://padlet.com/20174373/padlet-1tycqnl33538fc6f
 - **Builder:** メロン (20174373)
-- **Posts:** 1765
+- **Posts:** 1763
 - **Created At:** Oct 22, 2025 08:22am
-- **Updated At:** Dec 16, 2026 03:10am
+- **Updated At:** Dec 16, 2026 05:09am
 
 ### 1. Post 1
 **Author:** ばなな (20190011_28)
@@ -4239,7 +4239,7 @@ Googleアース学校のタブレットでする方法ない？
 
 だれかしりとりしましょ〜
 
-#### Comments (7)
+#### Comments (8)
 - **な** (Jun 26, 2026 02:26pm): ヨーグルト
 - **ymi2929** (Jul 04, 2026 04:04am): とんこつラーメン
 - **ああああ** (Aug 05, 2026 02:03am): ンダホ
@@ -4247,6 +4247,7 @@ Googleアース学校のタブレットでする方法ない？
 - **もやし** (Sep 08, 2026 07:39am): ソース
 - **初夏** (Sep 15, 2026 09:22am): ｽﾋﾟｷ
 - **れこん** (Nov 26, 2026 10:21am): きもり
+- **わーい** (Dec 16, 2026 04:37am): りか
 
 #### Additional Information
 - **Post color:** White
@@ -34327,11 +34328,12 @@ w
 
 学タブでtevr見る方法ないですか
 
-#### Comments (4)
+#### Comments (5)
 - **キティー** (Dec 15, 2026 06:11am): わかんないっす
 - **ひまり** (Dec 15, 2026 06:11am): ないっすよね
 - **ひまり** (Dec 15, 2026 06:13am): 仁人くんが好きで出てるドラマが見たいんですけど見れないんですよね
 - **キティー** (Dec 16, 2026 12:44am): 仁人くん好きなんですか？
+- **ひまり** (Dec 16, 2026 04:06am): めっちゃ好きです
 
 #### Additional Information
 - **Post color:** White
@@ -34446,19 +34448,11 @@ w
 ### 1756. Post 1756
 **Author:** キティー (2562024)
 
-ううううううううんんんんんんんんこここここここここここ
-
-#### Additional Information
-- **Post color:** White
-- **Created At:** Dec 16, 2026 12:43am
-- **Updated At:** Dec 16, 2026 12:43am
-
----
-
-### 1757. Post 1757
-**Author:** キティー (2562024)
-
 え
+
+#### Comments (2)
+- **キティー** (Dec 16, 2026 04:01am): [Attachment](https://padlet.com/20174373/padlet-1tycqnl33538fc6f/wish/wKmOZ5KdL14VazMA) 去年友達と行って来た！可愛いと思った人は返信してね♡
+- **ひまり** (Dec 16, 2026 04:26am): かわよ 
 
 #### Additional Information
 - **Post color:** White
@@ -34467,7 +34461,7 @@ w
 
 ---
 
-### 1758. Post 1758
+### 1757. Post 1757
 **Author:** ヒエノネ
 
 マイクラ仕方教えてください
@@ -34479,31 +34473,7 @@ w
 
 ---
 
-### 1759. Post 1759
-**Author:** キティー (2562024)
-
-か
-
-#### Additional Information
-- **Post color:** White
-- **Created At:** Dec 16, 2026 01:10am
-- **Updated At:** Dec 16, 2026 01:10am
-
----
-
-### 1760. Post 1760
-**Author:** キティー (2562024)
-
-帰りたい
-
-#### Additional Information
-- **Post color:** White
-- **Created At:** Dec 16, 2026 01:10am
-- **Updated At:** Dec 16, 2026 01:10am
-
----
-
-### 1761. Post 1761
+### 1758. Post 1758
 **Author:** ヒエノネ
 
 あ
@@ -34515,7 +34485,7 @@ w
 
 ---
 
-### 1762. Post 1762
+### 1759. Post 1759
 **Author:** ノヤマ
 
 あ
@@ -34527,19 +34497,7 @@ w
 
 ---
 
-### 1763. Post 1763
-**Author:** キティー (2562024)
-
-うんこ
-
-#### Additional Information
-- **Post color:** White
-- **Created At:** Dec 16, 2026 01:15am
-- **Updated At:** Dec 16, 2026 01:15am
-
----
-
-### 1764. Post 1764
+### 1760. Post 1760
 **Author:** スズカゲ
 
 あ
@@ -34551,14 +34509,38 @@ w
 
 ---
 
-### 1765. Post 1765
-**Author:** キティー (2562024)
+### 1761. Post 1761
+**Author:** ひまり
 
-1
+Tevr見る方法教えて欲しいです
 
 #### Additional Information
 - **Post color:** White
-- **Created At:** Dec 16, 2026 02:35am
-- **Updated At:** Dec 16, 2026 02:35am
+- **Created At:** Dec 16, 2026 04:05am
+- **Updated At:** Dec 16, 2026 04:05am
+
+---
+
+### 1762. Post 1762
+**Author:** ひまり
+
+逃げ出す方法教えて欲しいな
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 16, 2026 04:24am
+- **Updated At:** Dec 16, 2026 04:24am
+
+---
+
+### 1763. Post 1763
+**Author:** キティー (2562024)
+
+♡
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 16, 2026 05:09am
+- **Updated At:** Dec 16, 2026 05:09am
 
 ---
