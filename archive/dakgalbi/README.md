@@ -1,4 +1,4 @@
-最終取得: 2026/12/15 22:29:35
+最終取得: 2026/12/16 12:20:04
 
 # ゲームサイト共有場
 
@@ -9,7 +9,7 @@
 - **Builder:** タッカルビ (092017038)
 - **Posts:** 1
 - **Created At:** Jul 10, 2025 05:07am
-- **Updated At:** Dec 15, 2026 01:18pm
+- **Updated At:** Dec 16, 2026 03:21am
 
 ## ゲームサイト
 
@@ -18,7 +18,7 @@
 
 適当に貼ってってクレメンス
 
-#### Comments (6814)
+#### Comments (6893)
 - **タッカルビ** (Jul 11, 2025 05:34am): ↓プリーズ
 - **メロン** (Sep 10, 2025 07:59am): https://www.dailytoolz.com/cubes-2048/#google_vignette
 - **メロン** (Sep 10, 2025 08:06am): https://momo-edu.konami.net/rb/
@@ -6833,9 +6833,88 @@
 - **ニジノネ** (Dec 15, 2026 12:48pm): sans戦したいからいいさいとない？
 - **まうふぃん！** (Dec 15, 2026 01:16pm): フォートナイトインフィニティレベル39の人誰かやりませんか？
 - **まうふぃん！** (Dec 15, 2026 01:18pm): セロームさんいますか？
+- **kingureo** (Dec 15, 2026 10:56pm): [Attachment](https://padlet.com/092017038/padlet-wmnd3onvlmt8azdm/wish/lkDVaK17XKBGZPp9) 
+- **kingureo** (Dec 15, 2026 10:56pm): これすごくね
+- **セローム** (Dec 15, 2026 10:57pm): 森篤人そうだろ、違うか？ぱっつん俺はこの名前をもう拡散しない。その代わりピコピコファクトリーや、サッカーの名前は載せるな。わかったな
+- **kingureo** (Dec 15, 2026 10:58pm): 何言ってるの
+- **kingureo** (Dec 15, 2026 10:58pm): これ聞いてみて
+- **セローム** (Dec 15, 2026 10:59pm): 森篤人
+- **kingureo** (Dec 15, 2026 10:59pm): どうゆこと
+- **kingureo** (Dec 15, 2026 10:59pm): 上のやつきけり
+- **kingureo** (Dec 15, 2026 11:00pm): 上のやつ聞いてくれ
+- **ピコピコファクトリー** (Dec 15, 2026 11:13pm): おはよー
+- **kingureo** (Dec 15, 2026 11:15pm): おはよー
+- **kingureo** (Dec 15, 2026 11:16pm): [Attachment](https://padlet.com/092017038/padlet-wmnd3onvlmt8azdm/wish/lkDVaK17XKBGZPp9) 
+- **kingureo** (Dec 15, 2026 11:18pm): えぐいなこれ
+- **kingureo** (Dec 15, 2026 11:18pm): まじで
+- **kingureo** (Dec 15, 2026 11:18pm): ぜったいみてほしい
+- **kingureo** (Dec 15, 2026 11:34pm): [Attachment](https://www.youtube.com/watch?pdlt=1&v=zGOnJDp9nvo) 
+- **シャチ** (Dec 15, 2026 11:41pm): ヤッホー
+- **しそゲームズ** (Dec 15, 2026 11:52pm): yahho-
+- **しそゲームズ** (Dec 15, 2026 11:52pm): yahho-
+- **しそゲームズ** (Dec 15, 2026 11:53pm): おはーー
+- **ハネノネ** (Dec 16, 2026 12:06am): おーい
+- **しそゲームズ** (Dec 16, 2026 12:17am): 誰か話そうぜ
+- **しそゲームズ** (Dec 16, 2026 12:17am): おおおおおおおおおおおおおおおおおおおおおおおおおおおおお
+- **kingureo** (Dec 16, 2026 12:24am): [Attachment](https://www.youtube.com/watch?pdlt=1&v=s2vpu9Chkuo) 
+- **シャチ** (Dec 16, 2026 12:31am): なにそれ
+- **シャチ** (Dec 16, 2026 12:31am): ゲーム教えて
+- **シャチ** (Dec 16, 2026 12:32am): お願いします
+- **kingureo** (Dec 16, 2026 12:47am): [Attachment](https://padlet.com/092017038/padlet-wmnd3onvlmt8azdm/wish/lkDVaK17XKBGZPp9) 
+- **kingureo** (Dec 16, 2026 12:48am): これ全部見たらいいよ
+- **シャチ** (Dec 16, 2026 12:52am): みたよ
+- **シャチ** (Dec 16, 2026 12:52am): これいんむきんぐのひと
+- **シャチ** (Dec 16, 2026 12:52am): ｗｗｗｗｗｗｗｗｗｗｗｗ
+- **kingureo** (Dec 16, 2026 01:15am): そう
+- **シャチ** (Dec 16, 2026 01:17am): wwwwwwwww
+- **シャチ** (Dec 16, 2026 01:18am): みたから
+- **シャチ** (Dec 16, 2026 01:18am): ゲーム教えて
+- **ピコピコファクトリー** (Dec 16, 2026 01:59am): 誰かいる？
+- **kingureo** (Dec 16, 2026 02:03am): いるよー
+- **kingureo** (Dec 16, 2026 02:03am): おーい
+- **kingureo** (Dec 16, 2026 02:04am): [Attachment](https://padlet.com/092017038/padlet-wmnd3onvlmt8azdm/wish/lkDVaK17XKBGZPp9) 
+- **ピコピコファクトリー** (Dec 16, 2026 02:10am): やっほー
+- **kingureo** (Dec 16, 2026 02:11am): うす
+- **kingureo** (Dec 16, 2026 02:11am): hey it.me
+- **kingureo** (Dec 16, 2026 02:11am): aaaaalalaalalalaa
+- **kingureo** (Dec 16, 2026 02:11am): a
+- **kingureo** (Dec 16, 2026 02:12am): やっほー
+- **ピコピコファクトリー** (Dec 16, 2026 02:14am): あ！！
+- **kingureo** (Dec 16, 2026 02:15am): どした「
+- **kingureo** (Dec 16, 2026 02:15am): ¥＿
+- **kingureo** (Dec 16, 2026 02:15am): ¥＿¥
+- **ピコピコファクトリー** (Dec 16, 2026 02:15am): YouTube見れるサイトない？
+- **kingureo** (Dec 16, 2026 02:21am): ごめんないわ
+- **kingureo** (Dec 16, 2026 02:22am): [Attachment](https://padlet.com/092017038/padlet-wmnd3onvlmt8azdm/wish/lkDVaK17XKBGZPp9) 
+- **kingureo** (Dec 16, 2026 02:22am): これしか
+- **ピコピコファクトリー** (Dec 16, 2026 02:25am): おｋ
+- **kingureo** (Dec 16, 2026 02:25am): みてみなよ
+- **ピコピコファクトリー** (Dec 16, 2026 02:26am): 今授業中やから無理。ごめん。帰ってから見るわ
+- **kingureo** (Dec 16, 2026 02:27am): おけ
+- **kingureo** (Dec 16, 2026 02:27am): すごいよ
+- **ピコピコファクトリー** (Dec 16, 2026 02:28am): マジ？楽しみにしとくわ。
+- **ピコピコファクトリー** (Dec 16, 2026 02:29am): 今日帰ってから喋れるけど何時くらい？
+- **kingureo** (Dec 16, 2026 02:29am): 新曲だけどけっこうえぐいよ
+- **ピコピコファクトリー** (Dec 16, 2026 02:29am): 何時くらいに喋る？
+- **kingureo** (Dec 16, 2026 02:29am): ４時ぐらいから１０時ぐらいまでいつでも入ってるからいつでもいいぜ
+- **ピコピコファクトリー** (Dec 16, 2026 02:29am): おｋじゃあまた。
+- **kingureo** (Dec 16, 2026 02:30am): ばいばい
+- **ピコピコファクトリー** (Dec 16, 2026 02:30am): ばいばい
+- **kingureo** (Dec 16, 2026 02:31am): うっす
+- **kingureo** (Dec 16, 2026 03:04am): https://www.youtube.com/watch?pdlt=1&v=RkcI7ase0H0
+- **シャチ** (Dec 16, 2026 03:12am): [Attachment](https://padlet.com/092017038/padlet-wmnd3onvlmt8azdm/wish/lkDVaK17XKBGZPp9) 
+- **サッカー** (Dec 16, 2026 03:15am): 全部の個人情報晒す
+- **サッカー** (Dec 16, 2026 03:16am): SOMAー
+- **kingureo** (Dec 16, 2026 03:16am): 知ってるおいらもそのやつ知ってる
+- **kingureo** (Dec 16, 2026 03:16am): サッカーどうした
+- **kingureo** (Dec 16, 2026 03:17am): [Attachment](https://padlet.com/092017038/padlet-wmnd3onvlmt8azdm/wish/lkDVaK17XKBGZPp9) 
+- **玉城輝龍** (Dec 16, 2026 03:18am): は、はろ
+- **kingureo** (Dec 16, 2026 03:18am): おう「
+- **kingureo** (Dec 16, 2026 03:18am): なかよくしよな
+- **サッカー** (Dec 16, 2026 03:21am): dara][2
 
 #### Reactions
-- **Emojis:** 🔞 (105) 👎 (70) 🤝 (42) 👙 (35) ❤️ (28) 👍 (28) 👨❤👨 (20) 🥰 (19) 🎿 (16) 🥵 (16) 😆 (16) 👈 (15) 🎉 (15) 🐐 (15) 🫥 (13) 👆 (10) 🥶 (9) 🤪 (9) 😍 (8) 🫂 (6) 😉 (6) 🤗 (1)
+- **Emojis:** 🔞 (105) 👎 (70) 🤝 (42) 👙 (35) ❤️ (28) 👍 (28) 👨❤👨 (20) 🥰 (19) 🎿 (16) 🥵 (16) 🐐 (16) 😆 (16) 🎉 (15) 👈 (15) 🫥 (13) 👆 (10) 🤪 (9) 🥶 (9) 😍 (9) 🫂 (6) 😉 (6) 🤗 (1)
 
 #### Additional Information
 - **Created At:** Jul 11, 2025 05:34am
