@@ -1,13 +1,13 @@
-最終取得: 2026/12/16 15:47:17
+最終取得: 2026/12/16 23:41:02
 
 # 学タブ規制回避共有掲示板
 
 ## Summary
 - **Link:** https://padlet.com/20174373/padlet-1tycqnl33538fc6f
 - **Builder:** メロン (20174373)
-- **Posts:** 1765
+- **Posts:** 1768
 - **Created At:** Oct 22, 2025 08:22am
-- **Updated At:** Dec 16, 2026 06:20am
+- **Updated At:** Dec 16, 2026 10:46am
 
 ### 1. Post 1
 **Author:** ばなな (20190011_28)
@@ -150,7 +150,7 @@
 
 #### Comments (2)
 - **はむかつ** (Dec 08, 2026 12:31am): ぜひ入ってほしいですhttps://padlet.com/hamukatuoishii/padlet-s0265d6hrnp52fx1u0td
-- **うっす** (Dec 15, 2026 11:30am): 始めたてです！みんなで目標閲覧数10！https://padlet.com/h4422060_fpk9/padlet-s026eqn6xfm3927d0bwh
+- **削除済みユーザー** (Dec 15, 2026 11:30am): 始めたてです！みんなで目標閲覧数10！https://padlet.com/h4422060_fpk9/padlet-s026eqn6xfm3927d0bwh
 
 #### Additional Information
 - **Post color:** White
@@ -32740,7 +32740,7 @@ INMU KING
 
 プリンかもん
 
-#### Comments (219)
+#### Comments (220)
 - **プリン** (Dec 08, 2026 02:07am): うんち 
 - **孫悟空** (Dec 08, 2026 02:07am): プリン 
 - **プリン** (Dec 08, 2026 02:07am): なんだよ 
@@ -32960,6 +32960,7 @@ INMU KING
 - **まりむ** (Dec 10, 2026 06:47am): あーーー
 - **⚔️SYU⚔️** (Dec 10, 2026 12:33pm): [Attachment](https://padlet.com/20174373/padlet-1tycqnl33538fc6f/wish/XGyBQb36Nvk9ZL6K) 今流行ってるやつ多分
 - **孫悟空** (Dec 11, 2026 04:27am): うんち
+- **シカ** (Dec 16, 2026 08:03am): SYUのは流行ってるん？見たこと無い
 
 #### Additional Information
 - **Post color:** White
@@ -34186,18 +34187,6 @@ w
 ---
 
 ### 1736. Post 1736
-**Author:** キティー (2562024)
-
-[https://padlet.com/2562024/padlet-s026drfk1yp4htfb0x7r](https://padlet.com/2562024/padlet-s026drfk1yp4htfb0x7r)
-
-#### Additional Information
-- **Post color:** White
-- **Created At:** Dec 15, 2026 12:29am
-- **Updated At:** Dec 15, 2026 12:29am
-
----
-
-### 1737. Post 1737
 **Author:** カワミドリ
 
 あ
@@ -34209,7 +34198,7 @@ w
 
 ---
 
-### 1738. Post 1738
+### 1737. Post 1737
 **Author:** キティー (2562024)
 
 う
@@ -34221,7 +34210,7 @@ w
 
 ---
 
-### 1739. Post 1739
+### 1738. Post 1738
 **Author:** お、おう (1922027008)
 
 [https://docs.google.com/document/d/1EMP8t139QC8W1JQW\_zWWVHK2vSKuqhAGDTsM2tXOFcM/edit?tab=t.0](https://docs.google.com/document/d/1EMP8t139QC8W1JQW_zWWVHK2vSKuqhAGDTsM2tXOFcM/edit?tab=t.0)
@@ -34235,7 +34224,7 @@ w
 
 ---
 
-### 1740. Post 1740
+### 1739. Post 1739
 **Author:** お、おう (1922027008)
 
 [https://docs.google.com/document/d/1EMP8t139QC8W1JQW\_zWWVHK2vSKuqhAGDTsM2tXOFcM/edit?tab=t.0](https://docs.google.com/document/d/1EMP8t139QC8W1JQW_zWWVHK2vSKuqhAGDTsM2tXOFcM/edit?tab=t.0)
@@ -34247,7 +34236,7 @@ w
 
 ---
 
-### 1741. Post 1741
+### 1740. Post 1740
 **Author:** カバ (2562103)
 
 え
@@ -34259,7 +34248,7 @@ w
 
 ---
 
-### 1742. Post 1742
+### 1741. Post 1741
 **Author:** カバ (2562103)
 
 えとゆか
@@ -34271,7 +34260,7 @@ w
 
 ---
 
-### 1743. Post 1743
+### 1742. Post 1742
 **Author:** カバ (2562103)
 
 う
@@ -34283,7 +34272,7 @@ w
 
 ---
 
-### 1744. Post 1744
+### 1743. Post 1743
 **Author:** コレサワ (2562030)
 
 え
@@ -34295,7 +34284,7 @@ w
 
 ---
 
-### 1745. Post 1745
+### 1744. Post 1744
 **Author:** コレサワ (2562030)
 
 え
@@ -34307,7 +34296,7 @@ w
 
 ---
 
-### 1746. Post 1746
+### 1745. Post 1745
 **Author:** N (2562027_z6cz)
 
 名探偵なろ屋の2ch好きな人！！
@@ -34323,7 +34312,7 @@ w
 
 ---
 
-### 1747. Post 1747
+### 1746. Post 1746
 **Author:** ひまり
 
 学タブでtevr見る方法ないですか
@@ -34342,7 +34331,7 @@ w
 
 ---
 
-### 1748. Post 1748
+### 1747. Post 1747
 **Author:** ひまり
 
 M！LKの吉田仁人くん好きな人集まってー！！
@@ -34354,22 +34343,7 @@ M！LKの吉田仁人くん好きな人集まってー！！
 
 ---
 
-### 1749. Post 1749
-**Author:** キティー (2562024)
-
-[https://padlet.com/2562024/padlet-s026ejdksjyf4srewuyv](https://padlet.com/2562024/padlet-s026ejdksjyf4srewuyv)
-
-#### Comments (1)
-- **キティー** (Dec 15, 2026 07:42am): ここには入らないでください
-
-#### Additional Information
-- **Post color:** White
-- **Created At:** Dec 15, 2026 06:52am
-- **Updated At:** Dec 15, 2026 06:52am
-
----
-
-### 1750. Post 1750
+### 1748. Post 1748
 **Author:** w
 
 w
@@ -34381,7 +34355,7 @@ w
 
 ---
 
-### 1751. Post 1751
+### 1749. Post 1749
 **Author:** コレサワ (2562030)
 
 あ
@@ -34393,7 +34367,7 @@ w
 
 ---
 
-### 1752. Post 1752
+### 1750. Post 1750
 **Author:** コレサワ (2562030)
 
 さ
@@ -34405,7 +34379,7 @@ w
 
 ---
 
-### 1753. Post 1753
+### 1751. Post 1751
 **Author:** カバ (2562103)
 
 うんこ
@@ -34417,7 +34391,7 @@ w
 
 ---
 
-### 1754. Post 1754
+### 1752. Post 1752
 **Author:** ウスアカリ
 
 じ
@@ -34429,7 +34403,7 @@ w
 
 ---
 
-### 1755. Post 1755
+### 1753. Post 1753
 **Author:** サワ
 
 誰かYouTubeのサイトください
@@ -34445,7 +34419,7 @@ w
 
 ---
 
-### 1756. Post 1756
+### 1754. Post 1754
 **Author:** キティー (2562024)
 
 え
@@ -34461,10 +34435,13 @@ w
 
 ---
 
-### 1757. Post 1757
+### 1755. Post 1755
 **Author:** ヒエノネ
 
 マイクラ仕方教えてください
+
+#### Comments (1)
+- **シカ** (Dec 16, 2026 08:01am): https://static.runstant.com/iroiro/projects/cbfc2617/full
 
 #### Additional Information
 - **Post color:** White
@@ -34473,7 +34450,7 @@ w
 
 ---
 
-### 1758. Post 1758
+### 1756. Post 1756
 **Author:** ヒエノネ
 
 あ
@@ -34485,7 +34462,7 @@ w
 
 ---
 
-### 1759. Post 1759
+### 1757. Post 1757
 **Author:** ノヤマ
 
 あ
@@ -34497,7 +34474,7 @@ w
 
 ---
 
-### 1760. Post 1760
+### 1758. Post 1758
 **Author:** スズカゲ
 
 あ
@@ -34509,7 +34486,7 @@ w
 
 ---
 
-### 1761. Post 1761
+### 1759. Post 1759
 **Author:** ひまり
 
 Tevr見る方法教えて欲しいです
@@ -34521,7 +34498,7 @@ Tevr見る方法教えて欲しいです
 
 ---
 
-### 1762. Post 1762
+### 1760. Post 1760
 **Author:** ひまり
 
 逃げ出す方法教えて欲しいな
@@ -34533,7 +34510,7 @@ Tevr見る方法教えて欲しいです
 
 ---
 
-### 1763. Post 1763
+### 1761. Post 1761
 **Author:** キティー (2562024)
 
 ♡
@@ -34545,7 +34522,7 @@ Tevr見る方法教えて欲しいです
 
 ---
 
-### 1764. Post 1764
+### 1762. Post 1762
 **Author:** キティー (2562024)
 
 か
@@ -34557,7 +34534,7 @@ Tevr見る方法教えて欲しいです
 
 ---
 
-### 1765. Post 1765
+### 1763. Post 1763
 **Author:** io
 
 [https://loft-kept8.naughtybaptistbrewery.com/](https://loft-kept8.naughtybaptistbrewery.com/)
@@ -34568,5 +34545,65 @@ Tevr見る方法教えて欲しいです
 - **Post color:** White
 - **Created At:** Dec 16, 2026 06:05am
 - **Updated At:** Dec 16, 2026 06:05am
+
+---
+
+### 1764. Post 1764
+**Author:** キティー (2562024)
+
+か
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 16, 2026 07:17am
+- **Updated At:** Dec 16, 2026 07:17am
+
+---
+
+### 1765. Post 1765
+**Author:** キティー (2562024)
+
+はい？
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 16, 2026 08:20am
+- **Updated At:** Dec 16, 2026 08:20am
+
+---
+
+### 1766. Post 1766
+**Author:** ウミミチ
+
+[https://www.bing.com/ck/a?!&&p=4aa4eee4710f83e409c1455fd68669a97d43e1c32168580fad8c3f7bc01ec207JmltdHM9MTc5NzM3OTIwMA&ptn=3&ver=2&hsh=4&fclid=1c5c6bb4-6212-61af-0da0-7c2c6359608b&u=a1aHR0cHM6Ly93d3cubWdzdGFnZS5jb20vcHB2Lw&ntb=1](https://www.bing.com/ck/a?!&&p=4aa4eee4710f83e409c1455fd68669a97d43e1c32168580fad8c3f7bc01ec207JmltdHM9MTc5NzM3OTIwMA&ptn=3&ver=2&hsh=4&fclid=1c5c6bb4-6212-61af-0da0-7c2c6359608b&u=a1aHR0cHM6Ly93d3cubWdzdGFnZS5jb20vcHB2Lw&ntb=1)
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 16, 2026 09:18am
+- **Updated At:** Dec 16, 2026 09:18am
+
+---
+
+### 1767. Post 1767
+**Author:** わにゃーさん
+
+最近重すぎて投稿するの辛いよね
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 16, 2026 10:38am
+- **Updated At:** Dec 16, 2026 10:38am
+
+---
+
+### 1768. Post 1768
+**Author:** 重すぎ
+
+まじて。ここおもい
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 16, 2026 10:46am
+- **Updated At:** Dec 16, 2026 10:46am
 
 ---

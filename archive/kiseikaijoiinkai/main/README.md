@@ -1,4 +1,4 @@
-最終取得: 2026/12/16 12:20:04
+最終取得: 2026/12/16 23:41:02
 
 # 規制解除解除委員会
 
@@ -7,7 +7,7 @@
 - **Builder:** とるっぷい#超新世代 (TORI_TORI2)
 - **Posts:** 20
 - **Created At:** Apr 12, 2026 10:30am
-- **Updated At:** Dec 16, 2026 02:54am
+- **Updated At:** Dec 16, 2026 11:44am
 
 ## 受付
 
@@ -123,7 +123,7 @@
 - **雪** (Dec 14, 2026 11:28pm): ありがてえ
 
 #### Reactions
-- **Emojis:** ❤️ (6) 👍 (1)
+- **Emojis:** ❤️ (7) 👍 (1)
 
 #### Additional Information
 - **Created At:** Mar 25, 2026 11:38am
@@ -595,7 +595,7 @@ https[://utopia.iei---trumpet-0006.dinprima.ro/](https://utopia.iei---trumpet-00
 
 [Attachment 1](https://app.apponfly.com/trial)
 
-#### Comments (8)
+#### Comments (9)
 - **中居正広はイケメン。#鳥肉(ｸﾙｲﾄﾞﾘ)大好き#最近体がいたい人😭#勉強してください** (Aug 23, 2026 01:36pm): ナイス
 - **ホタル** (Sep 07, 2026 03:38am): 2026/09/0712:37使えんくなった確認プロキシ情報によりブロック
 - **けけ** (Oct 02, 2026 02:56am): 最悪
@@ -604,6 +604,7 @@ https[://utopia.iei---trumpet-0006.dinprima.ro/](https://utopia.iei---trumpet-00
 - **あ** (Nov 12, 2026 06:27am): あ
 - **ブルーレットお掃除場** (Nov 30, 2026 10:34pm): 風呂
 - **いこうか** (Dec 14, 2026 03:19am): 戦犯
+- **高校生の光合成!!** (Dec 16, 2026 11:44am): 戦犯とか言うなよ笑
 
 #### Additional Information
 - **Created At:** Aug 22, 2026 08:15am
