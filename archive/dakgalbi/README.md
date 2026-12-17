@@ -1,4 +1,4 @@
-最終取得: 2026/12/17 18:02:53
+最終取得: 2026/12/17 18:54:08
 
 # ゲームサイト共有場
 
@@ -5543,7 +5543,7 @@
 - **ヨダカ** (Dec 14, 2026 05:52am): https://script.google.com/a/macros/kyoiku.edu.nishi.or.jp/s/AKfycbx7f5oH5gLm5grOhZ253-8XWs9SC8jbsFrxPdzXoZ_XYllBhsfhViZObzqlKj_GbrKR/exec
 - **セローム** (Dec 14, 2026 07:11am): ぱっつんさんへ近いけど違うね、ぼくは松田だよ。あとピコピコファクトリーさんは味方なん？敵なん？
 - **セローム** (Dec 14, 2026 07:13am): （味方であってくれ）
-- **よっちゃん（ラーメン大好き）** (Dec 14, 2026 07:45am): file:///media/fuse/drivefs-21db022f661ecdbb24ca04884534c11b/root/orbit_pulse%20(1).htmlできますか？
+- **よっちゃん（フォロワー40人突破）** (Dec 14, 2026 07:45am): file:///media/fuse/drivefs-21db022f661ecdbb24ca04884534c11b/root/orbit_pulse%20(1).htmlできますか？
 - **セローム** (Dec 14, 2026 08:00am): できないよ
 - **kingureo** (Dec 14, 2026 09:30am): できないねぇええ
 - **soma** (Dec 14, 2026 09:33am): そうだよねぇええ
