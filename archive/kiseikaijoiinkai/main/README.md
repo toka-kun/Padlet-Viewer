@@ -1,4 +1,4 @@
-最終取得: 2026/12/17 14:44:41
+最終取得: 2026/12/17 18:02:53
 
 # 規制解除解除委員会
 
@@ -7,7 +7,7 @@
 - **Builder:** とるっぷい#超新世代 (TORI_TORI2)
 - **Posts:** 20
 - **Created At:** Apr 12, 2026 10:30am
-- **Updated At:** Dec 17, 2026 05:43am
+- **Updated At:** Dec 17, 2026 08:39am
 
 ## 受付
 
@@ -392,8 +392,9 @@ s2000941@g.ueis.ed.jp
 
 [https://scratch.mit.edu/projects/1273960008/editor/](https://scratch.mit.edu/projects/1273960008/editor/)
 
-#### Comments (1)
+#### Comments (2)
 - **おおぬき** (Jul 08, 2026 04:59am): [Attachment](https://padlet.com/TORI_TORI2/padlet-g07iihoi22rh2q7l/wish/lkROZPprvLOOZjMg) カスタムエンドスポンドのURLを開いたときに教育委員会のセキュリティによってブロックされます。突破の方法を教えてください
+- **やりますねスギィ** (Dec 17, 2026 08:39am): ロードが長いから改善よろしくお願いします
 
 #### Additional Information
 - **Created At:** Apr 12, 2026 11:12am
