@@ -1,4 +1,4 @@
-最終取得: 2026/12/18 18:54:24
+最終取得: 2026/12/18 20:38:00
 
 # ゲームサイト共有場
 
@@ -9,7 +9,7 @@
 - **Builder:** タッカルビ (092017038)
 - **Posts:** 1
 - **Created At:** Jul 10, 2025 05:07am
-- **Updated At:** Dec 18, 2026 09:54am
+- **Updated At:** Dec 18, 2026 11:35am
 
 ## ゲームサイト
 
@@ -18,7 +18,7 @@
 
 適当に貼ってってクレメンス
 
-#### Comments (7991)
+#### Comments (8176)
 - **タッカルビ** (Jul 11, 2025 05:34am): ↓プリーズ
 - **メロン** (Sep 10, 2025 07:59am): https://www.dailytoolz.com/cubes-2048/#google_vignette
 - **メロン** (Sep 10, 2025 08:06am): https://momo-edu.konami.net/rb/
@@ -8010,6 +8010,191 @@
 - **kingureo** (Dec 18, 2026 09:54am): おいら先にするね
 - **お花** (Dec 18, 2026 09:54am): オッケー
 - **kingureo** (Dec 18, 2026 09:54am): こんぶ
+- **お花** (Dec 18, 2026 09:56am): おーいー
+- **お花** (Dec 18, 2026 09:56am): どこいった
+- **kingureo** (Dec 18, 2026 09:56am): いるけど
+- **kingureo** (Dec 18, 2026 09:56am): だから
+- **お花** (Dec 18, 2026 09:57am): 出てこないの
+- **kingureo** (Dec 18, 2026 09:57am): さあ〜
+- **kingureo** (Dec 18, 2026 09:57am): なにが
+- **お花** (Dec 18, 2026 09:57am): まあいいや
+- **お花** (Dec 18, 2026 09:57am): きんぐれお
+- **kingureo** (Dec 18, 2026 09:57am): なに
+- **お花** (Dec 18, 2026 09:57am): おらのなまえっておはなだよね
+- **kingureo** (Dec 18, 2026 09:58am): そうだけどどした
+- **kingureo** (Dec 18, 2026 09:58am): https://padlet.com/092017038/padlet-wmnd3onvlmt8azdm/wish/lkDVaK17XKBGZPp9
+- **お花** (Dec 18, 2026 09:58am): 変なこと聞いていい
+- **kingureo** (Dec 18, 2026 09:58am): [Attachment](https://padlet.com/092017038/padlet-wmnd3onvlmt8azdm/wish/lkDVaK17XKBGZPp9) まあいいけど
+- **お花** (Dec 18, 2026 09:59am): だめだよね
+- **お花** (Dec 18, 2026 10:00am): さすがにだめか
+- **kingureo** (Dec 18, 2026 10:00am): [Attachment](https://padlet.com/092017038/padlet-wmnd3onvlmt8azdm/wish/lkDVaK17XKBGZPp9) 
+- **kingureo** (Dec 18, 2026 10:00am): なにが
+- **kingureo** (Dec 18, 2026 10:00am): 一旦なにか言ってみて
+- **kingureo** (Dec 18, 2026 10:01am): なにが
+- **kingureo** (Dec 18, 2026 10:01am): こないけど
+- **kingureo** (Dec 18, 2026 10:01am): コメント消したか
+- **お花** (Dec 18, 2026 10:01am): なんでわかるの
+- **お花** (Dec 18, 2026 10:02am): きてないんでしょ
+- **kingureo** (Dec 18, 2026 10:02am): いえす
+- **kingureo** (Dec 18, 2026 10:02am): かんってやつさ
+- **お花** (Dec 18, 2026 10:02am): 見えてるでしょ
+- **お花** (Dec 18, 2026 10:02am): みえてるなら
+- **kingureo** (Dec 18, 2026 10:03am): わからない
+- **kingureo** (Dec 18, 2026 10:03am): みえてるって何がって感じだけど
+- **お花** (Dec 18, 2026 10:03am): お願い
+- **kingureo** (Dec 18, 2026 10:03am): [Attachment](https://padlet.com/092017038/padlet-wmnd3onvlmt8azdm/wish/lkDVaK17XKBGZPp9) 
+- **kingureo** (Dec 18, 2026 10:03am): [Attachment](https://padlet.com/092017038/padlet-wmnd3onvlmt8azdm/wish/lkDVaK17XKBGZPp9) 
+- **kingureo** (Dec 18, 2026 10:04am): [Attachment](https://padlet.com/092017038/padlet-wmnd3onvlmt8azdm/wish/lkDVaK17XKBGZPp9) 
+- **kingureo** (Dec 18, 2026 10:04am): みえてないっすねｗｗｗ
+- **お花** (Dec 18, 2026 10:04am): [Attachment](https://padlet.com/092017038/padlet-wmnd3onvlmt8azdm/wish/lkDVaK17XKBGZPp9) 
+- **kingureo** (Dec 18, 2026 10:04am): 正直期になるよ
+- **お花** (Dec 18, 2026 10:04am): お願いします
+- **お花** (Dec 18, 2026 10:04am): なに
+- **kingureo** (Dec 18, 2026 10:04am): どゆこと
+- **kingureo** (Dec 18, 2026 10:04am): なにが
+- **kingureo** (Dec 18, 2026 10:04am): お願いします
+- **kingureo** (Dec 18, 2026 10:04am): ？
+- **お花** (Dec 18, 2026 10:05am): [Attachment](https://padlet.com/092017038/padlet-wmnd3onvlmt8azdm/wish/lkDVaK17XKBGZPp9) 
+- **kingureo** (Dec 18, 2026 10:05am): どした
+- **kingureo** (Dec 18, 2026 10:05am): まじで
+- **kingureo** (Dec 18, 2026 10:05am): なにかだけいって
+- **kingureo** (Dec 18, 2026 10:06am): [Attachment](https://padlet.com/092017038/padlet-wmnd3onvlmt8azdm/wish/lkDVaK17XKBGZPp9) 
+- **kingureo** (Dec 18, 2026 10:06am): マジでなにかだけ言ってください
+- **お花** (Dec 18, 2026 10:06am): おーい
+- **お花** (Dec 18, 2026 10:06am): みえてない
+- **kingureo** (Dec 18, 2026 10:06am): なにが
+- **お花** (Dec 18, 2026 10:06am): の
+- **kingureo** (Dec 18, 2026 10:07am): みえてないって
+- **kingureo** (Dec 18, 2026 10:07am): どげざしかみえへんな
+- **kingureo** (Dec 18, 2026 10:07am): おいら多分出したとき違うタブ開いていたからわからん
+- **お花** (Dec 18, 2026 10:08am): 変な言葉わ送れないようになってる
+- **お花** (Dec 18, 2026 10:08am): だからミレないんだ
+- **お花** (Dec 18, 2026 10:08am): あそこの写真送って
+- **kingureo** (Dec 18, 2026 10:09am): どゆこと
+- **kingureo** (Dec 18, 2026 10:09am): [Attachment](https://padlet.com/092017038/padlet-wmnd3onvlmt8azdm/wish/lkDVaK17XKBGZPp9) 
+- **お花** (Dec 18, 2026 10:09am): ほんとうにおねがいまじで
+- **kingureo** (Dec 18, 2026 10:10am): [Attachment](https://padlet.com/092017038/padlet-wmnd3onvlmt8azdm/wish/lkDVaK17XKBGZPp9) 
+- **お花** (Dec 18, 2026 10:10am): こっちも送るから
+- **kingureo** (Dec 18, 2026 10:10am): [Attachment](https://padlet.com/092017038/padlet-wmnd3onvlmt8azdm/wish/lkDVaK17XKBGZPp9) 
+- **kingureo** (Dec 18, 2026 10:10am): なにが
+- **お花** (Dec 18, 2026 10:10am): まあいいや
+- **kingureo** (Dec 18, 2026 10:10am): V
+- **kingureo** (Dec 18, 2026 10:11am): [Attachment](https://padlet.com/092017038/padlet-wmnd3onvlmt8azdm/wish/lkDVaK17XKBGZPp9) 
+- **お花** (Dec 18, 2026 10:11am): さあっきのしょうじきになるよってなに
+- **kingureo** (Dec 18, 2026 10:12am): ちがう
+- **お花** (Dec 18, 2026 10:12am): なにが
+- **kingureo** (Dec 18, 2026 10:12am): しょうじき、きになる
+- **kingureo** (Dec 18, 2026 10:12am): ってことよ
+- **kingureo** (Dec 18, 2026 10:12am): 正直　きになるなということ
+- **お花** (Dec 18, 2026 10:12am): そうゆうことね
+- **kingureo** (Dec 18, 2026 10:12am): いみがわからんかったから
+- **お花** (Dec 18, 2026 10:13am): だっておくれないんだもん
+- **お花** (Dec 18, 2026 10:14am): ハッキングしてもいい
+- **kingureo** (Dec 18, 2026 10:14am): なにが
+- **お花** (Dec 18, 2026 10:14am): きた
+- **kingureo** (Dec 18, 2026 10:14am): ハッキングはダメです
+- **お花** (Dec 18, 2026 10:14am): わっかった
+- **お花** (Dec 18, 2026 10:14am): すきです
+- **お花** (Dec 18, 2026 10:14am): 付き合ってください
+- **お花** (Dec 18, 2026 10:15am): にげた
+- **kingureo** (Dec 18, 2026 10:16am): うんこ
+- **kingureo** (Dec 18, 2026 10:16am): だね
+- **お花** (Dec 18, 2026 10:16am): おーいー
+- **kingureo** (Dec 18, 2026 10:17am): なに
+- **お花** (Dec 18, 2026 10:17am): れお
+- **kingureo** (Dec 18, 2026 10:17am): なに
+- **お花** (Dec 18, 2026 10:17am): すきです
+- **kingureo** (Dec 18, 2026 10:17am): きみおとこだよね
+- **お花** (Dec 18, 2026 10:17am): 付き合ってください
+- **お花** (Dec 18, 2026 10:17am): どっちだと思う
+- **kingureo** (Dec 18, 2026 10:18am): おとこ
+- **お花** (Dec 18, 2026 10:18am): ｗｗｗ
+- **お花** (Dec 18, 2026 10:18am): ばれだ
+- **kingureo** (Dec 18, 2026 10:18am): みーゲイじゃないので
+- **kingureo** (Dec 18, 2026 10:19am): [Attachment](https://padlet.com/092017038/padlet-wmnd3onvlmt8azdm/wish/lkDVaK17XKBGZPp9) 
+- **お花** (Dec 18, 2026 10:20am): おーいー
+- **お花** (Dec 18, 2026 10:21am): ち
+- **お花** (Dec 18, 2026 10:21am): ん
+- **お花** (Dec 18, 2026 10:21am): こ
+- **お花** (Dec 18, 2026 10:21am): しゃ
+- **お花** (Dec 18, 2026 10:21am): し
+- **お花** (Dec 18, 2026 10:21am): ん
+- **お花** (Dec 18, 2026 10:21am): と
+- **お花** (Dec 18, 2026 10:21am): って
+- **お花** (Dec 18, 2026 10:21am): たてよみして
+- **kingureo** (Dec 18, 2026 10:21am): なぜアイコン変えた
+- **お花** (Dec 18, 2026 10:22am): 間違えて消しちゃったから
+- **お花** (Dec 18, 2026 10:22am): たてよみして
+- **お花** (Dec 18, 2026 10:22am): ち
+- **お花** (Dec 18, 2026 10:22am): のところから
+- **kingureo** (Dec 18, 2026 10:23am): [Attachment](https://padlet.com/092017038/padlet-wmnd3onvlmt8azdm/wish/lkDVaK17XKBGZPp9) 
+- **お花** (Dec 18, 2026 10:23am): たてよみした
+- **お花** (Dec 18, 2026 10:23am): ｗｗ
+- **お花** (Dec 18, 2026 10:23am): ち
+- **お花** (Dec 18, 2026 10:23am): ん
+- **お花** (Dec 18, 2026 10:23am): こ
+- **お花** (Dec 18, 2026 10:23am): 写真撮って
+- **お花** (Dec 18, 2026 10:24am): 逃げた
+- **お花** (Dec 18, 2026 10:24am): ち
+- **kingureo** (Dec 18, 2026 10:24am): [Attachment](https://padlet.com/092017038/padlet-wmnd3onvlmt8azdm/wish/lkDVaK17XKBGZPp9) 
+- **お花** (Dec 18, 2026 10:26am): おーいー
+- **お花** (Dec 18, 2026 10:26am): にげたーーーーーーー
+- **お花** (Dec 18, 2026 10:27am): れおのいえのめのまえにいるよ
+- **お花** (Dec 18, 2026 10:27am): いま
+- **kingureo** (Dec 18, 2026 10:28am): まじでいまお母さんでてったけど
+- **kingureo** (Dec 18, 2026 10:28am): だいじょぶそ
+- **kingureo** (Dec 18, 2026 10:28am): [Attachment](https://padlet.com/092017038/padlet-wmnd3onvlmt8azdm/wish/lkDVaK17XKBGZPp9) 
+- **お花** (Dec 18, 2026 10:28am): うん
+- **kingureo** (Dec 18, 2026 10:28am): どこにいる
+- **お花** (Dec 18, 2026 10:28am): だてうそだもんｗｗｗｗ
+- **kingureo** (Dec 18, 2026 10:29am): そりゃしってるしおかあさんも嘘だもんｗｗｗｗｗ
+- **kingureo** (Dec 18, 2026 10:29am): [Attachment](https://padlet.com/092017038/padlet-wmnd3onvlmt8azdm/wish/lkDVaK17XKBGZPp9) 
+- **お花** (Dec 18, 2026 10:29am): 風呂入ってくるまってって
+- **お花** (Dec 18, 2026 10:29am): オッケー
+- **kingureo** (Dec 18, 2026 10:29am): ペタグー
+- **お花** (Dec 18, 2026 10:29am): わかったーかい
+- **kingureo** (Dec 18, 2026 10:29am): さんこないかな
+- **kingureo** (Dec 18, 2026 10:29am): Robloxしたいのに
+- **お花** (Dec 18, 2026 10:30am): もう寝るってゆってたよ
+- **kingureo** (Dec 18, 2026 10:30am): ....
+- **kingureo** (Dec 18, 2026 10:30am): までぃか
+- **お花** (Dec 18, 2026 10:30am): 5時くらいに
+- **お花** (Dec 18, 2026 10:30am): じゃあ風呂入ってきます
+- **kingureo** (Dec 18, 2026 10:31am): おおう
+- **お花** (Dec 18, 2026 10:46am): 戻ってきたよ
+- **お花** (Dec 18, 2026 10:46am): れお
+- **お花** (Dec 18, 2026 10:46am): おーいー
+- **お花** (Dec 18, 2026 10:46am): どこいった
+- **kingureo** (Dec 18, 2026 10:52am): ろぶろしてた
+- **お花** (Dec 18, 2026 11:02am): そうなの
+- **お花** (Dec 18, 2026 11:02am): なにかはなそう
+- **kingureo** (Dec 18, 2026 11:02am): おｋ
+- **お花** (Dec 18, 2026 11:03am): なにはなす
+- **お花** (Dec 18, 2026 11:04am): またたてよみしてね
+- **お花** (Dec 18, 2026 11:04am): お
+- **お花** (Dec 18, 2026 11:04am): な
+- **お花** (Dec 18, 2026 11:04am): にー
+- **お花** (Dec 18, 2026 11:04am): したことある
+- **お花** (Dec 18, 2026 11:06am): どこいった
+- **お花** (Dec 18, 2026 11:06am): れお
+- **kingureo** (Dec 18, 2026 11:14am): なに
+- **お花** (Dec 18, 2026 11:15am): はなそう
+- **お花** (Dec 18, 2026 11:15am): おねがい
+- **kingureo** (Dec 18, 2026 11:15am): いいよ
+- **お花** (Dec 18, 2026 11:15am): やったーー
+- **お花** (Dec 18, 2026 11:16am): しつもんしていい
+- **お花** (Dec 18, 2026 11:16am): 逃げたー
+- **お花** (Dec 18, 2026 11:16am): もうやだー
+- **kingureo** (Dec 18, 2026 11:21am): いるわ
+- **お花** (Dec 18, 2026 11:29am): おーいー
+- **お花** (Dec 18, 2026 11:29am): いないやん
+- **お花** (Dec 18, 2026 11:31am): おーいー
+- **お花** (Dec 18, 2026 11:31am): はなそうよ
+- **お花** (Dec 18, 2026 11:31am): いい
+- **kingureo** (Dec 18, 2026 11:34am): なに
+- **kingureo** (Dec 18, 2026 11:34am): ごめんねないといけないから
+- **kingureo** (Dec 18, 2026 11:34am): まじでごめんあしたはなそ
+- **お花** (Dec 18, 2026 11:35am): わかった
 
 #### Reactions
 - **Emojis:** 🔞 (106) 👎 (70) 🤝 (42) 👙 (34) ❤️ (29) 👍 (28) 👨❤👨 (20) 🥰 (19) 🎿 (16) 🥵 (16) 🐐 (16) 😆 (16) 🎉 (15) 👈 (15) 🫥 (13) 👆 (10) 🤪 (9) 🥶 (9) 😍 (9) 🫂 (6) 😉 (6) 🤗 (1)
