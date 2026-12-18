@@ -1,4 +1,4 @@
-最終取得: 2026/12/18 14:24:19
+最終取得: 2026/12/18 17:08:02
 
 # ゲームサイト共有場
 
@@ -9,7 +9,7 @@
 - **Builder:** タッカルビ (092017038)
 - **Posts:** 1
 - **Created At:** Jul 10, 2025 05:07am
-- **Updated At:** Dec 18, 2026 04:11am
+- **Updated At:** Dec 18, 2026 08:08am
 
 ## ゲームサイト
 
@@ -18,7 +18,7 @@
 
 適当に貼ってってクレメンス
 
-#### Comments (7740)
+#### Comments (7748)
 - **タッカルビ** (Jul 11, 2025 05:34am): ↓プリーズ
 - **メロン** (Sep 10, 2025 07:59am): https://www.dailytoolz.com/cubes-2048/#google_vignette
 - **メロン** (Sep 10, 2025 08:06am): https://momo-edu.konami.net/rb/
@@ -7759,6 +7759,14 @@
 - **しそゲームズ** (Dec 18, 2026 02:36am): 誰かいる？
 - **kingureo** (Dec 18, 2026 03:28am): いるよ
 - **スズナ** (Dec 18, 2026 03:43am): https://padlet.com/092017038/padlet-wmnd3onvlmt8azdm
+- **カゼアサ** (Dec 18, 2026 07:17am): https://padlet.com/t_0x514/padlet-s02693cr4bq3mtlx7gorhttps://padlet.com/t_0x514/padlet-s02693cr4bq3mtlx7gorhttps://padlet.com/t_0x514/padlet-s02693cr4bq3mtlx7gor
+- **カゼアサ** (Dec 18, 2026 07:17am): https://padlet.com/t_0x514/padlet-s02693cr4bq3mtlx7gorhttps://padlet.com/t_0x514/padlet-s02693cr4bq3mtlx7gorhttps://padlet.com/t_0x514/padlet-s02693cr4bq3mtlx7gor
+- **カゼアサ** (Dec 18, 2026 07:17am): https://padlet.com/t_0x514/padlet-s02693cr4bq3mtlx7gorhttps://padlet.com/t_0x514/padlet-s02693cr4bq3mtlx7gorhttps://padlet.com/t_0x514/padlet-s02693cr4bq3mtlx7gor
+- **カゼアサ** (Dec 18, 2026 07:17am): https://padlet.com/t_0x514/padlet-s02693cr4bq3mtlx7gorhttps://padlet.com/t_0x514/padlet-s02693cr4bq3mtlx7gorhttps://padlet.com/t_0x514/padlet-s02693cr4bq3mtlx7gor
+- **カゼアサ** (Dec 18, 2026 07:17am): https://padlet.com/t_0x514/padlet-s02693cr4bq3mtlx7gorhttps://padlet.com/t_0x514/padlet-s02693cr4bq3mtlx7gorhttps://padlet.com/t_0x514/padlet-s02693cr4bq3mtlx7gor
+- **カゼアサ** (Dec 18, 2026 07:17am): https://padlet.com/t_0x514/padlet-s02693cr4bq3mtlx7gorhttps://padlet.com/t_0x514/padlet-s02693cr4bq3mtlx7gorhttps://padlet.com/t_0x514/padlet-s02693cr4bq3mtlx7gor
+- **カゼアサ** (Dec 18, 2026 07:17am): https://padlet.com/t_0x514/padlet-s02693cr4bq3mtlx7gorhttps://padlet.com/t_0x514/padlet-s02693cr4bq3mtlx7gorhttps://padlet.com/t_0x514/padlet-s02693cr4bq3mtlx7gor
+- **ツチノコ** (Dec 18, 2026 08:08am): 誰かyoutube見るサイト教えてしあちゅーぶは知ってます！
 
 #### Reactions
 - **Emojis:** 🔞 (106) 👎 (70) 🤝 (42) 👙 (34) ❤️ (29) 👍 (28) 👨❤👨 (20) 🥰 (19) 🎿 (16) 🥵 (16) 🐐 (16) 😆 (16) 🎉 (15) 👈 (15) 🫥 (13) 👆 (10) 🤪 (9) 🥶 (9) 😍 (9) 🫂 (6) 😉 (6) 🤗 (1)

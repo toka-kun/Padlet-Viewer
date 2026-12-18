@@ -1,13 +1,13 @@
-最終取得: 2026/12/18 14:24:19
+最終取得: 2026/12/18 17:08:02
 
 # 学タブ規制回避共有掲示板
 
 ## Summary
 - **Link:** https://padlet.com/20174373/padlet-1tycqnl33538fc6f
 - **Builder:** メロン (20174373)
-- **Posts:** 1787
+- **Posts:** 1789
 - **Created At:** Oct 22, 2025 08:22am
-- **Updated At:** Dec 18, 2026 05:17am
+- **Updated At:** Dec 18, 2026 06:42am
 
 ### 1. Post 1
 **Author:** ばなな (20190011_28)
@@ -741,7 +741,7 @@ yaeだけど今ではもうその場しのぎの今でも思うその友情の�
 フォートナイトやる方法ありますか？xboxのベータはだめでした
 
 #### Comments (16)
-- **sk-toto** (Jul 02, 2026 10:28am): ないと思う
+- **toutom** (Jul 02, 2026 10:28am): ないと思う
 - **誰ですか誰ですか** (Jul 02, 2026 11:31pm): しらん
 - **ニジゾラ** (Jul 03, 2026 05:47am): ないだろ
 - **匿名^-^** (Jul 04, 2026 01:20am): https://www.viverse.com/このサイトの中にフォトナあった
@@ -811,7 +811,7 @@ yaeだけど今ではもうその場しのぎの今でも思うその友情の�
 ---
 
 ### 20. Post 20
-**Author:** sk-toto (gakutabusaikyo)
+**Author:** toutom (gakutabusaikyo)
 
 初投稿　
 
@@ -833,16 +833,16 @@ yaeだけど今ではもうその場しのぎの今でも思うその友情の�
 
 #### Comments (33)
 - **ユキオト** (Jun 22, 2026 03:38am): あるよ
-- **sk-toto** (Jun 22, 2026 03:53am): マジ？？
-- **sk-toto** (Jun 22, 2026 04:13am): マジで教えて〜〜
+- **toutom** (Jun 22, 2026 03:53am): マジ？？
+- **toutom** (Jun 22, 2026 04:13am): マジで教えて〜〜
 - **「わ」** (Jun 22, 2026 08:05am): あるの！
-- **sk-toto** (Jun 22, 2026 10:57am): マジでみんな知らないか〜
+- **toutom** (Jun 22, 2026 10:57am): マジでみんな知らないか〜
 - **Anonymous** (Jun 22, 2026 09:39pm): ガチで教えますわあなたキーボードついてる？ 
 - **Anonymous** (Jun 22, 2026 09:40pm): https://unblocked-games.s3.amazonaws.com/dublix.html これだよ
 - **Anonymous** (Jun 22, 2026 09:42pm): これだよーん
 - **Anonymous** (Jun 22, 2026 09:43pm): みんな楽しんでね！
 - **Anonymous** (Jul 01, 2026 07:15am): けどまぁパクリゲーだからな
-- **sk-toto** (Jun 23, 2026 02:05am): すまんブロックされてる
+- **toutom** (Jun 23, 2026 02:05am): すまんブロックされてる
 - **Anonymous** (Jun 23, 2026 03:45am): ガーン
 - **「わ」** (Jun 23, 2026 05:03am): まじかよ
 - **アキバレ** (Jun 23, 2026 06:47am): 開けたけどどうするんですか？なんかコードがでてきました
@@ -851,7 +851,7 @@ yaeだけど今ではもうその場しのぎの今でも思うその友情の�
 - **鳩** (Jun 25, 2026 10:15pm): 「ゲストブラウジング」っていうゲストとして何もブロックされないアカウントで、ゲストを終了したら消える有能な機能がある。
 - **鳩** (Jun 25, 2026 10:15pm): パソコンをログアウトして、左下隅に「ゲストとしてブラウジング」をポチッと押すと
 - **鳩** (Jun 25, 2026 10:15pm): いろいろなサイトを開くことができる
-- **sk-toto** (Jun 29, 2026 12:34am): すげえ
+- **toutom** (Jun 29, 2026 12:34am): すげえ
 - **フィルター対策隊#八代目女真族#暇人協会会員＃初代mbappeの会#だいまたの五代目弟子#らら教** (Jul 01, 2026 01:12am): ここ放置されてないんだ！
 - **Anonymous** (Jul 22, 2026 02:34am): 規制解除法しってるよ
 - **roblox643315o5** (Aug 02, 2026 12:23pm): やば
@@ -1040,7 +1040,7 @@ yaeだけど今ではもうその場しのぎの今でも思うその友情の�
 ---
 
 ### 26. Post 26
-**Author:** sk-toto (gakutabusaikyo)
+**Author:** toutom (gakutabusaikyo)
 
 見てくださったら光栄です♪
 
@@ -1256,7 +1256,7 @@ buddiis（ebidan）推しいる？？推しについて語りたい！
 ろぶろのやりかたおしえて
 
 #### Comments (1)
-- **sk-toto** (Jun 22, 2026 02:59am): それな
+- **toutom** (Jun 22, 2026 02:59am): それな
 
 #### Additional Information
 - **Post color:** White
@@ -1289,13 +1289,15 @@ buddiis（ebidan）推しいる？？推しについて語りたい！
 
 ユーチューブも
 
-#### Comments (6)
+#### Comments (8)
 - **うんこ** (May 16, 2026 10:28am): おれも
 - **みかん** (Jun 05, 2026 12:34am): https://class123.life/class-room/classroom-25.html
 - **みかん** (Jun 05, 2026 12:34am): 知ってるかもだけどどうぞ
 - **にくまん** (Jul 15, 2026 02:10am): だれかヤろ
 - **れんこん** (Sep 30, 2026 05:07am): https://canvasbackpackstore.com/はい
 - **ミズベ** (Oct 11, 2026 02:53am): エロサイト教えて
+- **🐱** (Dec 18, 2026 06:29am): https://zep.us/ja/home/spacesこれで通話とかゲームできるよー
+- **🐱** (Dec 18, 2026 06:30am): やった人感想教えて〜
 
 #### Additional Information
 - **Post color:** White
@@ -2765,7 +2767,7 @@ Spotifyログインして、ビデオにすれば、動画みれるよーログ�
 ---
 
 ### 91. Post 91
-**Author:** sk-toto (gakutabusaikyo)
+**Author:** toutom (gakutabusaikyo)
 
 俺のパドレットです。ぜひ見てみてね
 
@@ -32311,6 +32313,9 @@ file:///media/fuse/drivefs-c57b6366f40ec4130367b133ffdb6b4f/root/videoplayback%2
 
 Yutyubuなどもはってください
 
+#### Comments (1)
+- **🐱** (Dec 18, 2026 06:42am): https://zep.us/ja/home/spacesこれでゲームとか通信できるよー
+
 #### Additional Information
 - **Post color:** White
 - **Created At:** Dec 04, 2026 08:27am
@@ -33824,8 +33829,9 @@ AIのUR教えて
 
 youtubeもゲームもTikTokも、、、
 
-#### Comments (1)
+#### Comments (2)
 - **キティー** (Dec 14, 2026 09:10am): エラー出て見れないー😭
+- **🐱** (Dec 18, 2026 06:43am): https://zep.us/ja/home/spaces
 
 #### Additional Information
 - **Post color:** Purple
@@ -34863,5 +34869,29 @@ YouTubeを見れるサイトを教えてください！
 - **Post color:** White
 - **Created At:** Dec 18, 2026 05:17am
 - **Updated At:** Dec 18, 2026 05:17am
+
+---
+
+### 1788. Post 1788
+**Author:** 🐱
+
+[https://zep.us/ja/home/spaces](https://zep.us/ja/home/spaces)
+
+#### Additional Information
+- **Post color:** Blue
+- **Created At:** Dec 18, 2026 06:28am
+- **Updated At:** Dec 18, 2026 06:28am
+
+---
+
+### 1789. Post 1789
+**Author:** 🐱
+
+[https://zep.us/ja/home/spaces](https://zep.us/ja/home/spaces)これでゲームとか通信、つうわできるよー
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 18, 2026 06:33am
+- **Updated At:** Dec 18, 2026 06:33am
 
 ---
