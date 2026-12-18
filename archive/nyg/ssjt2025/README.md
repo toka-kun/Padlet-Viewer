@@ -1,4 +1,4 @@
-最終取得: 2026/12/19 00:59:40
+最終取得: 2026/12/19 01:56:43
 
 # Shell Shockers Japan Tournament 2025
 
@@ -448,7 +448,7 @@ NYG **3 - 1** 帝国
 
 GMB **5 - 0** NYG帝国連合
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/cc94558a9580c9eafe8507fb6e4140db/stats_0.jpg?Expires=1798214419&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=o7aMy2Y6jkfuGTdmaH8NH6LF2BZtVbGx9V56q%2FHlFZ%2FhGQJdWbkp6jGmaP%2FbA3TsIULGJnm75lFPigsL%2BWCjrLyrf%2BwE%2B4YWzE4O9AVbI6ZC6WZWmEUDnd%2Fps90dAls5EoO6dJwnzlNX6pImeH2K67rnvdfMYBbhaUeR9pib0H5KO4mmmk%2Bps1feUDmzxSLsPZvWOzitd7HF%2FAenPtoi3nYEphEuyuKeb0cTyEgM0N0XFrtOIHXKlBvAFo9NrnKCbK0j8MMP2BK5wM8V0Ph0pKDwMi9X93nbwTYfcxNen53cETvvs3OHVT%2BwrwpQQXnz4xBv%2FsKBdRbkr22v6OLyWg%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2Fcc94558a9580c9eafe8507fb6e4140db%2Fstats_0.jpg)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/cc94558a9580c9eafe8507fb6e4140db/stats_0.jpg?Expires=1798217844&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=4gNNnsNP%2BtpAwaOAAbIBf2wr86PEnhFSKnkKT8JGWPAg6rKNBe2nipmp7miOuCuAfkvRBqji95%2BtenM6bvlZXC7ihNM3x7XKgcZjONExaZcE7G28%2BU78LCppIuOXBdBSMaJ6xerpNtAKbHDdEQBiOs9NeYUldKs3FH6HV6f%2F%2FgykA8gefMzIJ%2FNGZR3bT9rnfLG5aJSfRdWPUIU5%2FNUq1kZ6lQFEciQvEupM3SNbdwl%2B39LoY1m5quJUl67NJGQrzPaGEs9wXsWFfmgPHVR2kLHoLAucSei36xCkPOg3cCXaLaCbcuWceiAJ1O0jTcV71VKmYoZCTQYqMESQ1c5zrQ%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2Fcc94558a9580c9eafe8507fb6e4140db%2Fstats_0.jpg)
 
 #### Comments (2)
 - **꧁最弱だよ〜꧂** (Jan 04, 2025 01:21pm): 連合ボロ負け？
@@ -467,7 +467,7 @@ GMB **5 - 0** NYG帝国連合
 ### 2. 整理したStats
 **Author:** ᏁγᎶ » Tøka_Kuŋ_ (Toka_Kun_)
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/4903f669bfc9245aaede857cea878562/Screenshot_2025_07_12_23_53_05.png?Expires=1798214419&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=c87fzq7uON3BcK0oEBgv%2FHbIVkZabVf2Yto9wvKX%2Bpqcjoe2wvfGKJFN2967oTQgss6Q7GtjXZeIJOSzhYpMPbKeanlQ%2ByWJwIdk50B03qyMDNu8QYv1F6vB%2B2M%2FLWbASs%2BxJnp%2BTMsEZJl%2BHyhUsW%2FjmOkgn8Kb31bolnwjk4pofS25aU4EUu2oRslAdqRjF3UgRwQ47ehGGWx1FVXKIqwDRSSMePcRZq0jPKkWxkTc01GJIfP9ogZhMF3eiHKLBtZHhGeCXUesIDXN5d7ToeOLN5Ot8lnYdyD7YJbQTCiAZFleEKUNKZ5uUuKYbt9vBMuIlNa%2BanLTnFAJ4HxegA%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2F4903f669bfc9245aaede857cea878562%2FScreenshot_2025_07_12_23_53_05.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/4903f669bfc9245aaede857cea878562/Screenshot_2025_07_12_23_53_05.png?Expires=1798217844&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=MmqEdP48d8%2B7Lv9112aFfbi05XcrZ00qbzp6lVS2R2S345%2B%2Bs29hTK%2FYGb%2FNi6D3unVgktze5MaGsOQozQaf2fPKgBKMroLfV%2BYr5Rd5%2BvaPL%2FiOFjCSslSubXeU%2FRUebpbnYaUK5SOL0LCrC2o69F3wxDmgWvjGfOrMI6MfnGXTuRJETiAdcKTquqMpJbpIXTvRw1n4Bsz6%2FOtfN0vvjirWzyDTu4yjoL%2FekKupy%2BUtGW7bmiI4Qyf6d23MNPNXXoSDE6vwBLM31Rzx3sCb5yGbVK3aCE7mWOzkZCILKfdEfp4tRHbAnP91aqK62gWlYW8iVP0eZJ8tVsT4sJMTSQ%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2F4903f669bfc9245aaede857cea878562%2FScreenshot_2025_07_12_23_53_05.png)
 
 #### Reactions
 - **Emojis:** 👍 (1)
@@ -511,7 +511,7 @@ GMB **5 - 0** NYG帝国連合
 
 GMB **5 - 1** NYG帝国連合
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/4ded6219c9a32441c1c6ef675ca2f4c6/stats_1.jpg?Expires=1798214419&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=y2yI75N%2FQbjiEUHIv%2BVZadTJO2ji181q19%2BY1BmmF5dHcsalpLK9SN0OVdNuzllm%2Bk0IsK4ouUL9m7K9jDQItDc5H9L7y2PHH%2BAg%2BZTjCI%2Bg8k5Ekjk1Yq3luoBNHsfDTnW7Yu%2BxicfgCy4WzAp7nKCTldy7w%2B49j4V6K8KDATdtJl4%2FTzB7V19VwgUQFO8iQ2o1Lu8BISWCbPaDsmR9jHDHvP3uGv9kPNaO0XcL6DGujAPU1O3vqJ3VBYugOPmV8EA3dR6RjVKcgXoc%2BKr2Xz4BjYl%2FMm9RhoiWYRPKOVy%2BkFRfiPOkOtxmty6gB4LJIR9mnkTrBoL97Hk8R5Qi%2Bw%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2F4ded6219c9a32441c1c6ef675ca2f4c6%2Fstats_1.jpg)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/4ded6219c9a32441c1c6ef675ca2f4c6/stats_1.jpg?Expires=1798217844&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=GonNpTfmoAGCw8RIZXPVkj8VnA38aC6kmg8qkrstQPchjUilU39WfN4mZsSUR%2BerumxWR%2F0LF2ocYjyUvgC%2B4VtTEjiFIb5UzSgUs7whCirk5VTo8zR6wlxU5rcvmD0p4Dj0W1T%2FpdBLTIMkvCiqS2xNvwsPd3UBjA1q%2FvPAeOskZVm9reNUV7h33aNKpRDEEZeBbxl2gGbPxOH3q%2Fp33NAQK5%2BBHZIGm20lU06%2F8HjZLFW5TUvxYf0LwKzWivrFDPOOxqOBRD45zy800mTRHWrQVAI9ftoW1coOKidWgaTDrlBSHGm3GtnsrKNGDbMJXAHnrg4trs8wQse4sBRD1g%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2F4ded6219c9a32441c1c6ef675ca2f4c6%2Fstats_1.jpg)
 
 #### Reactions
 - **Emojis:** 👍 (3)
@@ -526,7 +526,7 @@ GMB **5 - 1** NYG帝国連合
 ### 2. 整理したStats
 **Author:** ᏁγᎶ » Tøka_Kuŋ_ (Toka_Kun_)
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/f613a26bfc72448b2cf55e4576f9c59d/Screenshot_2025_07_12_23_54_48.png?Expires=1798214419&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=DYlwgbyM8zaNy5iHJkiHR4pmTnhjek1w5W8gb4zm1pRG9o%2BZEok1XzDqRnDStHlAw0p%2BCBMAUJReovtUHSJtBVHyPpII2t4oNe5xC9WISGz16OT1nbZHp1JzBL1UqhcNbPd08YpvmPEXU%2FfHPSE4PV9Kxiuyx18qW2%2B3dkpRkUSG8AmGUXIZ3XnYD2%2FMvGtPhF6uMdItBgcLA3K6kC30uen1FF6FhXXvOmp5mRRFXxMIn14pwduGKzmDkwvNhtl0GHGuN6CPTXKhRt50vIt3JiDs2l8sM8OztO0SYcT0fy2N%2BKNtxHBftbp10LrcZojDV%2B7QssIgglpYvaKTXqz8Ag%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2Ff613a26bfc72448b2cf55e4576f9c59d%2FScreenshot_2025_07_12_23_54_48.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/f613a26bfc72448b2cf55e4576f9c59d/Screenshot_2025_07_12_23_54_48.png?Expires=1798217844&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=tVd5olPxt1%2BBEjZFc2r3YQlVmdIKCTrp2Y%2FldsjOmyK6ij8kBsdMqMRKCZYvQSuiT4SyImsS%2BC4SKQ1HN1C%2Bo8VqMSbC2xNyqMnPv%2F0xOIDkRVO3vIy0mTlPvjExcTCnJMl7JYjZbkD6h%2BtB0TwJZjzq1P0Ua84HrMe4vOumN%2Fdvrwm1Mk%2BEHlu1pQKXM49lI2xR9zY8LP3SbhI1A7R1a0Bwr%2FaPk3gkc%2BDoR%2Fi6lwvq85PTUdWMgVGjaHePd8LkGuvkCQCq9LOB9p09F18f4XqU9bTtcE84SbbJ0LTmhW9EbGhvt2KQAj2B2G83fSMmVeo3Bx1G3OiCr1WGcTwwnA%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2Ff613a26bfc72448b2cf55e4576f9c59d%2FScreenshot_2025_07_12_23_54_48.png)
 
 #### Reactions
 - **Emojis:** 👍 (1)
@@ -570,7 +570,7 @@ GMB **5 - 1** NYG帝国連合
 
 GMB **5 - 2** NYG帝国連合
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/5d7fbe456d48225036d7d153756081b0/7f5ae43a0ffcca70c14b182dd648e799.png?Expires=1798214419&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=baTM2hduylgLR1RnaAMXjiKMuAosHoZ5m%2BrpbFjXBhIjbVGAf27EfvFAAkX%2BJN0%2FGOYXpmsslIUY5wufU83kGN3ngAISCB8hsMAwr0TRdskGchn4bA8drVrqAaxRD7KPIliB%2FzniIqvmSRlQP9EczNkBMkdFWkE%2B8KUpAubkUxNsQuo05KMIVPTb4B5DGguTnAdcYcLRlar1kaas1ZQqlMNqZxKUqvSvBYSM1BXZOPEj0Me1b%2FRoAGerRqTUy%2BBpmxuM47HEXSd%2FEOfbXO4sU1gPkFPGY%2FYtJUYN3bWe0Zopn%2FQGV9lmeKR3jQN0nwQ7qGKjx97IKqCLwQ05mKLrsQ%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2F5d7fbe456d48225036d7d153756081b0%2F7f5ae43a0ffcca70c14b182dd648e799.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/5d7fbe456d48225036d7d153756081b0/7f5ae43a0ffcca70c14b182dd648e799.png?Expires=1798217844&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=HJmtRGzXWx2iMRsg3wOBNoYAMnZ9XJ32Fz9pKy%2Fyltlez8MFXJaMJaA55rdKTdjT0mFXoTHMHb5uAVUF90TfLYi%2BxWo1OlTbWzkVY7EneRPhOGs6oSSPzUrncmzkTf5XLlAyCPebFH0G6qfAGGVrzRkxrwlaE75G%2B2OErphCFp4i6Otd7jMGZs%2FSJ29gK%2BWM91k7d8lkw847vewwq5zarQ%2F2sueb1bah77KWleEcaqLVAVX5hMKofNHB6SgJvj%2F7zSHl75nIZVTvLHn1ukrBtcGrpCSU2cC3YpsEdZ1Ql12YDDYrZI%2Bl%2B6LgG0%2BEaZ0dsJVfz9DrCW6JoqgAzpw7Ww%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2F5d7fbe456d48225036d7d153756081b0%2F7f5ae43a0ffcca70c14b182dd648e799.png)
 
 #### Reactions
 - **Emojis:** 👍 (4)
@@ -618,7 +618,7 @@ GMB **4 - 5** NYG帝国連合
 
 [https://d.kuku.lu/3nnh5gn6a](https://d.kuku.lu/3nnh5gn6a)
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads/2309299121/c6b29e0382824cc390ed4094e9a5f64f/20250330_2040_bc6ce5239661434a6931e527844428b2.png?Expires=1798214419&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=2zMgv11V4g0WrLWswWgthPp%2Fy4gbdSPvKDgy6EdNxq0C1EihmX5Xv%2BpXVPQF6wXpCKkAySFrNWIP0z4Y95LjMpxcnAoS%2Fct390TqLnTkK52si8nZqvOL33F%2FOMGTkitdI%2FO46mBZ6u3ts9lBYScJoWdT4aD8SczDAdn64Qfp3rzlqyqKP71%2FiSnHh5ly%2BHpsoxuh51FELWHSmJpB9lfbs6GjqXl3zOi4hLCsGpVGbcH8txEiCIu0MBfXJLcQ1WnK4Xx69hnuF7UkW8COl011LRSFpECIIhQejZ7b5FsoVr05YmR3oElBLmcA0bR5ssdRUu3UfAVzU5Q6%2Bf14eIIa%2BQ%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads.storage.googleapis.com%2F2309299121%2Fc6b29e0382824cc390ed4094e9a5f64f%2F20250330_2040_bc6ce5239661434a6931e527844428b2.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads/2309299121/c6b29e0382824cc390ed4094e9a5f64f/20250330_2040_bc6ce5239661434a6931e527844428b2.png?Expires=1798217844&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=s%2Fm49emMYpFfkxPMTUzjBDGkyAD5tlPce5HiF4yj4XCpeGHfUiVpgT80xKbk1CPLzI%2Fi5lqZOMGwouY%2FpBicIkRexenqY6RGgcXad87l1QoeyOFHlYsFhAs8LADeD92zTI2Qpzyjgt0JFj%2Bnmhwc65L8iy4nb8LOtZCNDVWNq2gtlut%2BdolXfGXv6nYz28A%2BNI6SjTlHh6qqSDRTFvGE%2BY8WK1tJ51w3XuEWoIUhnutTg6xvTiwvyfipBPEK9WiXWKLt7Jo%2Bz%2FByO10jaQ87qadp5vHRFX0HIfmyWOmQge7fKtPXcBANhLEu0SQH6W34cQyHqhLFI3sSnJmjoYEEQA%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads.storage.googleapis.com%2F2309299121%2Fc6b29e0382824cc390ed4094e9a5f64f%2F20250330_2040_bc6ce5239661434a6931e527844428b2.png)
 
 #### Reactions
 - **Emojis:** 👍 (1)
@@ -637,7 +637,7 @@ GMB **4 - 5** NYG帝国連合
 
 GMB **5 - 0** NYG帝国連合
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/175eade38eb9a1ac91b348f50e3e19f9/ca5bd20227a7a18e54641ce9f17376c0.png?Expires=1798214420&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=qbRgG2kUixbxWfDxXnPvNlo4VvshnrA6UWlcZ7R9x0Oo89uSROSTLvbS7%2B%2BB5hP6nxo4sQY4eMyrntkgmREQ0Q0Nd5vZZhKnrOWUuhDadlh1iauIA30BqQr2APje6Gg9rZ0gdo4oIAQEksV1lvuKoPuSDcehJA6mUYux2btlIvd5sBO0jkhpDz6hrQrZBdVqrqJv6wH8ytxvI7zoesSwZ0GmB6QlX4Tj%2BMOGVCA6hZ%2FoStdItFN9azQLrSb0K%2FIh2Iy17XcU6NdOKhDGfJ%2FKGXKB9jXooDTDiInRFMhjbJNCpJwBn%2FGETX6dqR5Kqf5XuWOSGu6SDSqu76aoimIZoA%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2F175eade38eb9a1ac91b348f50e3e19f9%2Fca5bd20227a7a18e54641ce9f17376c0.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/175eade38eb9a1ac91b348f50e3e19f9/ca5bd20227a7a18e54641ce9f17376c0.png?Expires=1798217844&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=AQCSUXFLoQcjNOoHb1VdG3fMEXbM7Ok%2BOn7SWARqeyrjyohupdP%2FzAiXaOVKKcaoZvS1%2BYyq78YsNK%2FGi84eYCAv6r41XBtv1OmUktFLMKwNu1vMdexMmKOpQ22Lc634xTIHMgTV7Ws44ZYFrJTkH0Yh%2Bw2PVN3XonDB86gY1usvowXROfQoKGk2qPZoctXgDwoP8ELE4PqELme%2Fw1GAWYwgMWuJXHSjizcVEJbcMqjSj6ymUPtcsjTcL%2F3Gx0LTCRnqqOqpHpaMLKol7n6PmKln5XWOtC0ftb5EaILDrfCDyFLMD5quYYXmZAEa6DvsV0kg4r%2B8R2dEWefWmfh4uw%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2F175eade38eb9a1ac91b348f50e3e19f9%2Fca5bd20227a7a18e54641ce9f17376c0.png)
 
 #### Reactions
 - **Emojis:** 👍 (1)
@@ -769,7 +769,7 @@ No post
 
 [https://d.kuku.lu/zac2dazrg](https://d.kuku.lu/zac2dazrg)
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads/2309299121/9d4db61a8c4370b5cdcdaa802cae25b2/20250113_1631_90cb3b280e4aa52c2147d3a897610ab7.webp?Expires=1798214420&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=ydv2bvhK2GakcSlTY3Q9SPdKWNbo6kYys%2Fewz254%2F0Ekw0HOfSSSwRC5Q43uX1Oya%2FUochYsGWqBNZPVmxHsYmTH34%2BZAYlboPjk1%2FHZjMYeiDoHJW7Cdakv52VCk3YLs2jOJEAwDFQAr%2Bk%2BCd%2FpwKVIFxp8ht%2BJWHvUhM3tIl50%2BHslUnzqH5ys87wagZJe2ayZKS043gTcDxWTvocftaoS1YrpM1UQBqAIqDtXL8DfyCXKkYDd7VQBPSD28pxilSfKujVbNTKUh5r4Qg5l4z9Bc0qZJ4LbSsC9%2FNpXhVUn9sNU%2BLI7IxOxA8ZS2IO6QjyhHLXvFXfP1X5nOhzICw%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads.storage.googleapis.com%2F2309299121%2F9d4db61a8c4370b5cdcdaa802cae25b2%2F20250113_1631_90cb3b280e4aa52c2147d3a897610ab7.webp)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads/2309299121/9d4db61a8c4370b5cdcdaa802cae25b2/20250113_1631_90cb3b280e4aa52c2147d3a897610ab7.webp?Expires=1798217844&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=Ae0YQ6TsUig%2B96S4v8kuiBwwBwZ2x3JBixMSnto0C%2FqGHbe%2FFbabKARcArUYNAqsOHf9SqWSKNkPf39pA9A3Ewv4iHfQqreGaKw%2FickQs8ChKMEOSI675WGpaG4CvwLX%2BCjLZiGmS0vcbvjkzzMGChXdunNHmeBgmj3r7W1pcXhvzP1FPN1G6ZEVk%2FQnWyZDbayC7wbXwx3EUC0CSxX9sKMATf%2BHxZAzpw2cr%2FUG%2BH%2BTCe%2FGpC1qJudi0NtWjnC79aiS2JhpwIdRVvomf5SqGBc%2FoIar5fL9Abx9QI%2BpBrNccTpa%2FzqoGbBwSRxwjqCbMdwaGyvfxNrfX6FzV1q8Vg%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads.storage.googleapis.com%2F2309299121%2F9d4db61a8c4370b5cdcdaa802cae25b2%2F20250113_1631_90cb3b280e4aa52c2147d3a897610ab7.webp)
 
 #### Reactions
 - **Emojis:** 👍 (1)
@@ -784,7 +784,7 @@ No post
 ### 2. AI高画質版Stats
 **Author:** ᏁγᎶ » Tøka_Kuŋ_ (Toka_Kun_)
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/10f06c832a890f30f0b52a6a4c02a1cd/20250113_1631_90cb3b280e4aa52c2147d3a897610ab7.png?Expires=1798214420&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=lIOOwh%2BxB4J1A%2BTWGK1y9RGdnXyEyI6nmaBw5QWnGgGa30m7hIVcv8vLqv%2BYGa8JV63WWUhYN8HfnUvNNBcBksn8ub4UpfhG5Z7c1O0UVSQYe5XiJaqmcDxbNg3GIfYZE0fU8ffTEcniR62VsM0A2xfSiAmEUXTl4xF5iqKqL5d8AccM3CIA1zIAjBM%2B3Vn%2BgW%2FlgrINAPMvE3uutzYcLqy97tA%2FAl60WeScRyGb1GakgkDRf6zF3hwJ%2FKD3YggzNEabKmp0sKnCumRAnn0jiWBq5V3FCbePvjxDu1PEj2ckBr9QGmDpD3xDx%2Bf3ntS8V5KiJejuLQ6QJLDphaMXLA%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2F10f06c832a890f30f0b52a6a4c02a1cd%2F20250113_1631_90cb3b280e4aa52c2147d3a897610ab7.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/10f06c832a890f30f0b52a6a4c02a1cd/20250113_1631_90cb3b280e4aa52c2147d3a897610ab7.png?Expires=1798217844&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=fZgjRbNM91bAoCeI49JtYLZsKNXe3rycybzfZBbIWUmSUaP%2Bm2XzMbge%2FDmxhbcpipCawvufOYPliCYQ%2FgAWHT3G%2FdviQRER5sxlwUt66pWZm%2BhVonLT7LrtTJqZLqxzEd3brbt9TnvJ9nKbAfDyWRmY8hJkIPmOPGCPYOTed26i9cMtq1bOFSxfqH6UBt0BQJ9saqzHG2c9ZGuZLkOcqiaKF47kRL%2FdW3uHWvRZGYInOCFo5egVxXijkjSxjMA5nn1zP0z6foUaB3WdJzUZZtXQZPoeJ6JSkpJVteZnLmLVBLCRojOBLKl6huGkbM8aWBS%2BFHTk5cP24Llqf5m04Q%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2F10f06c832a890f30f0b52a6a4c02a1cd%2F20250113_1631_90cb3b280e4aa52c2147d3a897610ab7.png)
 
 #### Reactions
 - **Emojis:** 👍 (1)
@@ -812,7 +812,7 @@ GMB **5 - 0** NYG帝国連合
 - [ファイルなう](https://d.kuku.lu/6sf3xy4bz)
 - [Kick](https://kick.com/nesutosama/videos/d4343a85-a0d0-4a30-9915-d094c60ae394?t=392)
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/aa291fc917681307e572c7b1ef3db8a0/fb6aa746c3e3dbeff1272f4409135750.png?Expires=1798214420&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=orYnSltwMlDcve%2FVkHwh0pYsEaa1UUBtzEBO2Y5BUrWoj%2FkMJuEzh1J5lcvVcRFCL0vyfaAJv8AgOu5JhaGPIeHNiYvhf8ONzw6f5pkfnaTiafgfgWU0Ti5IyJjfP3i%2FnoiY8XeGGcO%2FG32mBp3VzGzmYAX2xmtWfcbCM8gN%2BkoRf3lqEO1tey9e%2FoG%2FmmW1EX1IcBIntctm7891DSrhLadd5S%2FvvMnXlHrQILk2kHFTzXhkws61a%2B%2BThP6apXixzuemOObAfjbdXeCyqiBZHYWa%2ByP%2BHNJ2qssA3Dch140nDq7wkLnnfXvwFYiv7dlP9XN4TjUcqRTPh%2BiOlmlqQg%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2Faa291fc917681307e572c7b1ef3db8a0%2Ffb6aa746c3e3dbeff1272f4409135750.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/aa291fc917681307e572c7b1ef3db8a0/fb6aa746c3e3dbeff1272f4409135750.png?Expires=1798217844&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=5LlH4cWQzGvVr6y0YgEHQgVX6nrgVPuvfI9e5GMKf5%2Ff%2BRldz8uckTwek0FzsyczuhJIO0xXjS2YkalNpAdlIZPu%2FrXD19uABvIeWd5IWCDlcaapc%2BwWFaRjhIeF4ffkdadg64J05t2fKvPUKJCvG8qzYkOg%2BylsHA5Nolf6vz%2BJPA5X64b83QAkaJWohXGhq8SQ9PrZI0eE%2FX6k7%2BTzLs%2Bezv9qUskHrHmr9E6RdjvAeAZFEpCZrYdZy%2F1bYoPO52u1Wo24PYHWvIs7O5trsMc%2FRfankq4Zx9evjZf96W8xsXhRrHHoCHK24EMihdWT9b3gMsJRo7deH45TVQAtWw%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2Faa291fc917681307e572c7b1ef3db8a0%2Ffb6aa746c3e3dbeff1272f4409135750.png)
 
 #### Reactions
 - **Emojis:** 👍 (1)
@@ -834,7 +834,7 @@ GMB **5 - 1** NYG帝国連合
 - [ファイルなう](https://d.kuku.lu/thd8h4kpp)
 - [Kick](https://kick.com/nesutosama/videos/1a2bdde9-304f-4d7d-8bfa-5b95cd4246f1?t=287)
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/b0be79dfb45f10e801a3d5040983a6ea/819506757b927d8dfa71a7cc4573e861.png?Expires=1798214420&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=ck3CFStgZCGzhWuHZUqzQDzG0iuKWjO2v8biDLd2ybgqfO6J24mw4OZ%2B6VVDTHJUl7Z%2Fd6kM6Hu8EFHxUTKe%2F3PVe6YjLYGPVP4tg5qtwcyuXxp1nkFZqVKJof9DRdjR0kL5xBwz9Bwt7JClpJjPbPQr5FV6Gn5nXK5x9BhDcQ6r9lJkPacQXZqujEAJ2Cj1Ceb6ymeAJAXcY1NoWUTG9LwUg163Fke%2FENuJpi%2ByOk%2FBAfd8AZw55recBxa8zkWRK7BQcf2w1u2kH1%2FLzg93bEw8Lq%2F9vcQHi%2BkzONruKOfwoVwkUvmwpPqUo83iZr8KHGybMrjlQbAhCFW99Wo0oA%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2Fb0be79dfb45f10e801a3d5040983a6ea%2F819506757b927d8dfa71a7cc4573e861.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/b0be79dfb45f10e801a3d5040983a6ea/819506757b927d8dfa71a7cc4573e861.png?Expires=1798217844&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=UoHBjX9YGP2qFzj4HKeDifBAaMkTtDk3UhpUB2rltJohwfR4NGj1TcfOE1PSH5S3AYJFZIWVDDlS2e76JKQH5ZHIu1fkiP8GTJUKOzDlixL0%2BhgPwRq9Z0y4kvkkWBuI5mmEGXP2eURZUv5mzLj6n4CdsknhUkvWqN54X5teOuW%2F6CtKbOBldzpv8wPV8%2FhNsfmSoh1sErHjTubWe4XL1XRk0NIUwbb7Xwb3oJe7Rc8L6X4Lgtt42r2YkO2WcjnGd7zgLeWurYslgWjp4zWqScrVOlsaFpVxuMLEzX3TEmh8lpNHsN0Vz0gTzxCIyrlVSWhKqbYp74drxVyCM6TV6g%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2Fb0be79dfb45f10e801a3d5040983a6ea%2F819506757b927d8dfa71a7cc4573e861.png)
 
 #### Reactions
 - **Emojis:** 👍 (1)
@@ -855,7 +855,7 @@ GMB **5 - 0** NYG帝国連合
 
 - [ファイルなう](https://d.kuku.lu/8hnzjpucp)
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/be197082308d4fefbbcdf9f7166154d3/e20d4612451c4d7b521aa427bdccdb83.png?Expires=1798214420&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=uaiBGCcCoBh86OU7Nfc3agN2YlYZ5OL8vj%2F%2B8nZl07y1hwpiOWc8rGaQRw2gwA2iKezyaNZ%2Fs%2BK4Jjy%2FyeSsvPyTcS1tcuIwT3EuTKPwu%2BsUd6qfix2CbYkjDXfCVgwSvTBCzSX%2F%2Fg1%2FN1cgZHUcafu%2BluHZK9Aeuq0AcUaXrJU9%2ByXMtMxtukMnZhr5u0amhwg0PLfOVefcAMpbq5t6%2BXbTdJMRn3YPwcORJlVr4XqjD7QkKMtk74lRcLI034chaHRBGs2abgLSdjjoaZ0ayIRapYfuIsWGnjDF0zm8vSkLZ99E9UzpIDgwCUjIBKLWB4A8d6rtukqBdo8GJi%2B9ug%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2Fbe197082308d4fefbbcdf9f7166154d3%2Fe20d4612451c4d7b521aa427bdccdb83.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/be197082308d4fefbbcdf9f7166154d3/e20d4612451c4d7b521aa427bdccdb83.png?Expires=1798217844&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=d3OMmkCPBhL6aJZcca5gUygODzg6d7QTm5klJTHywaywhX%2F240ZQUIKXgT6hw%2BVc1biSdV32jemp6f2cjPB%2BP7pRF29y96fL2Va4ryuZgc%2BJNO3lk%2FLyQBrecJKPUxV2pcWfQj5HbSzbeq5Ah5MM%2FvMwqjjgOhbAIEb6l9DP11Io2IU4qxEq5rT99zMGCu8DgtnefwT%2Fvqie7BN12q3KKWdLSIRabIkGLssuvzbYJ5PFtxT%2BaTU8ZNlaN8e6pHMos%2Bg%2FgL4gvf3EOg6UD5r1aynuIInRrR1vBE3Y7dNVqeRWlQOA4Hq91kdKBZGeiWtZz4rbfu4s7zqdw%2BnO%2F%2BE29Q%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2Fbe197082308d4fefbbcdf9f7166154d3%2Fe20d4612451c4d7b521aa427bdccdb83.png)
 
 #### Reactions
 - **Emojis:** 👍 (1)
@@ -876,7 +876,7 @@ GMB **5 - 0** NYG帝国連合
 
 - [ファイルなう](https://d.kuku.lu/8hnzjpucp)
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/d6337331f5b8e4c58794230058c1a53c/99a9a30d08b22001807a6992a766be2c.png?Expires=1798214420&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=tIR0pLm96cDXKsnYITIm1cs6NDrbUqDFd1lFvo23GqBTiUpHsC73BmFBm1CXAVwvaxf3Oob6bYMpnBhEBs7lbjSY8GusjrhyN6gRlIhkUXeC%2F26m3VI2%2BuB3LUx4K22nbYI9PivcBWFgC3cQrtoDkku4f1NPoSEPlOIuECp348mwBu2kHaBrEnLfAQzCNRZEf9M0b9Xx3y6ZH1jofC6HeeZnZqdPr3R1jgumtQ9GkyS5cajZC0%2F5OeaQTFCjszXodOkt3krbjQKN5zQDzYK05%2Ff3v2WvdegqajHAwIQTe0kH4Oiz6pV%2BfpQnd1TpY5hv53wb1C2rRYIkJD6bVRxqGQ%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2Fd6337331f5b8e4c58794230058c1a53c%2F99a9a30d08b22001807a6992a766be2c.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/d6337331f5b8e4c58794230058c1a53c/99a9a30d08b22001807a6992a766be2c.png?Expires=1798217844&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=Rt9BbO6AofyuAWVL%2BeKIKztbRqfD6tHooJyZRlBG9xaT136Q3bkCSKaZHCWhwW%2Fq%2FTRsXsHln%2FuMKFf8H0RLjaPZHBfM8nA2oxEdrWsPDiVZ1XHuDYrsLkxQJTkksF6YaP2tetRvchGxv4p0yBikcw9u1GagDiivsV2OqIl2PVWM5vKLlemtg6YzWMCuREZ%2Fdl0GnTenwgTv2Tms6MqpJySBOeJ%2FTnqLQ3Jis8kIgZzqMo1UZqh69C0i5sFsyZqko6%2FtwJiZxf0A%2B6pKLYZQ3fbeu87xTGiJCnejRSBlSB5o2k%2BMS9EqvmtQPRERXue6Buch7H9vIjqdPd8Xvss8og%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2Fd6337331f5b8e4c58794230058c1a53c%2F99a9a30d08b22001807a6992a766be2c.png)
 
 #### Comments (3)
 - **yottyan** (Jan 27, 2025 02:05am): 40killできたーー
@@ -896,7 +896,7 @@ GMB **5 - 0** NYG帝国連合
 ### 5. 整理したStats
 **Author:** ᏁγᎶ » Tøka_Kuŋ_ (Toka_Kun_)
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/aaafee93029502f14dffc259097f8af8/Screenshot_2025_07_13_01_32_23.png?Expires=1798214420&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=7pSUvzKjhwTPO%2FklB4UritS6nQM032P1X4ty4e97My0CIoKi1YUQDvBVUgJgfHenG2M7%2FjCXukSiuEYpshj3%2BrCZejK1DD%2FkfiKUOgCeaHkQ7TqMVgD0VppxIHPTOip%2BDDU8OX2npOH5jOPqLuaIuyrZrMk%2BubnmxG26VZd%2FSyCmYlHy7r42cxmQ1itc7UZVzqqZM%2BruEFOSImRcc5OC1UBvrwYRzW7fqW4u%2FAEGtn2u1gKpp4JsnieZRftxgQBCiSf1TGKA616090K9BIYtBbw8XpsZPR37gHWmgPJMg7mSYLQdE00LfERjQK7%2Fbt4uWW0NQNrldZ0gAh2%2FhLSVDg%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2Faaafee93029502f14dffc259097f8af8%2FScreenshot_2025_07_13_01_32_23.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/aaafee93029502f14dffc259097f8af8/Screenshot_2025_07_13_01_32_23.png?Expires=1798217844&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=kqc2YE9SaV5xMlhUiyRE9hJnW8qsuAXG0BfsuM4N4s4qMWKbz7cwHB8HQ7pzfTzYdkAgtBH42r0L5TXhZkub1IBMEJgxGHG0iAVOoCQsQo2gG0pxSnqweqgerRLi1WBT4WewT0w%2BQ7Y3exMD2mGFH%2B%2F%2FcGasCLa4w903iNMreqfE%2FXDHGw1H4n5tLVk0ape8uzRmjCWR28d53jB%2Ba3QOOMsN6GAlFQsM34H04BRzcy6HcPk%2FT6%2BX8wtq4wDLQOf%2BO%2Fg95R7N57ciD9tUDwclCfXa%2FpY%2BDLxsjpdMGxqE2PRC17GS2L6880NZ7CLAyI9ZXSjIZNPDsWdwM6MiYHRjxQ%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2Faaafee93029502f14dffc259097f8af8%2FScreenshot_2025_07_13_01_32_23.png)
 
 #### Reactions
 - **Emojis:** 👍 (1)
@@ -915,7 +915,7 @@ GMB **5 - 0** NYG帝国連合
 
 GMB **5 - 1** NYG帝国連合
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/80147c81dfb398f6a2eed82843d895f3/f6bdbe16fd54869e801b4a4157e2ee54.png?Expires=1798214420&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=s%2F3R9m5O8qmKBjDNZ7gnS347cvY4YWKsqOh2azrHAGWCdOtFVDUtzv%2FOb05CElY5oxQwowmYIMEhHDMhYlNW2StJJsHDyvnG%2FTR0b7vX73UUaLXrwj7Oo6%2BIcwhrJoQUPhoMRNV87kBzybqBoacvFDBvo8dV7PDeuPk7zSc%2FjD0ah1aPdS62eKhu19w5lD1KtEokjVezKIY%2FOWMVEvLOXTHIAdIYxCQh%2BhKPsuni9kwhMChOtEjIDCbdmcGKcB93sPMau8etJWQ92fu3X8Dsv9zl6I0t%2FEns32B71qL6XLMF4v%2Fnw0TIe%2FwEbMqWIgNn9Gq%2BD81kjUuJGa3I31Yxng%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2F80147c81dfb398f6a2eed82843d895f3%2Ff6bdbe16fd54869e801b4a4157e2ee54.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/80147c81dfb398f6a2eed82843d895f3/f6bdbe16fd54869e801b4a4157e2ee54.png?Expires=1798217844&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=ZUceRliQ%2FF55byJwPJYW9DrX%2FJeSSmu1lAu9q%2BfL86hcgz7lhPDa%2Fw7KOL5L7RCaRqKM9HZ86ffToQIhFQm5ys%2FAsUYNlbe3oK53sOwU%2Fps9ns%2F5or3lJf06jPWHyGa7LSkcMD%2FGR2isZihwellkoIBmy6R5BPnlx2VZpNDAAT%2BcNew2VGvWN%2BF2x22pgYetZ0rJVXhxX6ALgb3bjPfoaWemaMGnhvTdBXwBRLSCYMxoxHQEvh7AjaC2f3ElezY2BSJh7giGowQhqBTdeIzuH%2Fn0CAg2SLt1auzDNL50xJRuY%2Feml4DD23qDgs%2F8gyCuCbPI6DUCq6xmFcJe8VBf8w%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2F80147c81dfb398f6a2eed82843d895f3%2Ff6bdbe16fd54869e801b4a4157e2ee54.png)
 
 #### Reactions
 - **Emojis:** 👍 (1)
@@ -936,7 +936,7 @@ GMB **5 - 1** NYG帝国連合
 
 - [ファイルなう](https://d.kuku.lu/vchtka5kz)
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/38c23ed0ef54912993cd96eabc644369/9395fccbd1bbb844e1e46ffcac0b1c4f.png?Expires=1798214420&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=PdIyQzrje1gNmcmq55Y008wikJ0D3UXwjLqVu7a4nqbqsVNo7lAzXvhIqZNu2DfdLdF3bXL6xVm5T3ZFMuUj8Sbodi6vuZ4ZWnZIKfQLwat6WmJwCh06%2F0Odl13V65zdbiwU0b20f3risNz2DGN8%2FNfw8xFmkyaQkid%2FAwQrF0a0uvJW0IasC%2BTpmJyuwc%2Ftae3fgWGBLpyk8EwY5JOH0qekZcKHvbaIrLKhgaKy4XfniX0qzuvOhEb%2BYEvIFdsySUka5SanPyno2O1mRsahz3x3C%2BqIBTG1e78%2B5Uigz%2BG5MieDgEJKMbB4wj7a8MHuQKdM10tbIiM%2BY13fC6WSKw%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2F38c23ed0ef54912993cd96eabc644369%2F9395fccbd1bbb844e1e46ffcac0b1c4f.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/38c23ed0ef54912993cd96eabc644369/9395fccbd1bbb844e1e46ffcac0b1c4f.png?Expires=1798217844&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=YzOj5FqCtSEgdkorJ2FJSmCVDtI%2BUdu5jm7jIxEnbeSlCF%2FlYUvXBudXTzq8NnW33yHwq9EvrwKL%2B7A%2FSeGrfBIp5BN%2FwStW9CTslyjvpghTwZmmhG12KYlsGQQ4Wi7SAgFYnwsUaLAIdsVJ49Kiu%2BhRDIZOHkToIGv%2BQQrp5mZcSf2nyJPGcM3J%2FoLnM%2FtMz%2FmO7RYFlYhnTWTT2fdbNpz5zG07o4bgW8ZQPuOC0BLk1lfeDiii39jG2uxfWCpa42nrdc9R60Wo0%2BgYxYZKRonbjWzW5h6v2cnH1ubwW3YFLdfA5MO58v9h%2BguhbYmsXo9TS%2BkwJW0Ig8LPqtdU4g%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2F38c23ed0ef54912993cd96eabc644369%2F9395fccbd1bbb844e1e46ffcac0b1c4f.png)
 
 #### Reactions
 - **Emojis:** 👍 (1)
@@ -969,7 +969,7 @@ GMB **5 - 1** NYG帝国連合
 ### 4. 整理したStats
 **Author:** ᏁγᎶ » Tøka_Kuŋ_ (Toka_Kun_)
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/26665ac78d58a4de1d82046eceb1e583/Screenshot_2025_07_13_01_36_42.png?Expires=1798214420&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=KI%2B1chuWAqiUde0s%2FHNx75jBQ%2FdYNBmVfXWkzsddZKV9ZVUeANBlTgUo9JQAanlooJMhg9NidLoHc20tr8OB7AO7I0Zm46HekstBH7X%2BsIwWQ5xNkRtU0BwBGRbMifiiN%2BEGZelOqq0hRwlyE9TN6qX26XQOqdFu%2FTcEtd32Hu4o62j2OZhTP9QnME%2FjYGZmDHd1kslNoTPBzQR6CUWdn1i6HpwKA%2FXx4PvAjr6GgXeZLF3dEO2Y6GQfnevmakKuh69ic6R6oKqTJEnz7RJ6auLwaFpXpKH0Y8Fhlk93nqZdG%2Bn67eXQnYsGTvedDeXZX6eQCF8AIXVGZ8QFvHULIw%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2F26665ac78d58a4de1d82046eceb1e583%2FScreenshot_2025_07_13_01_36_42.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/26665ac78d58a4de1d82046eceb1e583/Screenshot_2025_07_13_01_36_42.png?Expires=1798217844&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=2ZSQ4pgZD3fft821JPr3GPNOiiw%2FKAB5nHMPj9r4LiMOEBnCb4JPCdLJHzhxFWT%2BoP3MfG3XjX1aGPNbMnmKyM97BzIF4rkD7LxlI8tjW3I5w5XLIriT5brrY0bDZQ3dBgPHS%2FM7wIJQ%2FP552b%2FwVQkAwDZ%2FGqUz0tVUAkUmbJzr4Vw%2FL1hzi%2F2N6OjqAo5UtdyxUrCOiiQzpq%2BBr6XWGErpIgMkCcm9tlhdlwxRQ1fop0iKsfr8gbfs5iT3G%2FUOs5hmzzNshCLuP%2F1wD7vV3ImIRiPf1eXpxP6YpdGJIbVzo0SKYx0S3hZYfGMeqlBY67dp6HU4U5ViIrWzudx7Tg%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2F26665ac78d58a4de1d82046eceb1e583%2FScreenshot_2025_07_13_01_36_42.png)
 
 #### Reactions
 - **Emojis:** 👍 (1)
@@ -1044,7 +1044,7 @@ vs
 
 **T2** rido tk 顔 ゆみこ nesuto とまたまご
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/6d33b2606d467ffe3c6ff25894099ad3/56fdeab0bc0b7b44c96e1c9630883e3f.png?Expires=1798214420&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=dXdnnYGnZw%2B3CMB9SJPunvzoSnHbSkgbICWXEIzFTCeOjC25v9tDetu9nBWHHOJ0hFslvNw2BtjzKdd23KSeMsbmHCxD3P2g5cd9%2B7mHUONBhpO6QTusImi3Kh%2FN6b2QBXeUD%2FOj4mVVox9YweQk2hpYeN%2B%2FZ3JaCshTTQr1tYyBsnSM3u2MCXTipA6NK%2FxWCZ%2BXacVeyRBgcuK8GPL0dYprEBRZ62yXIiOeytJX0OwR7jDnTg3fOfMVu5MpV97%2FwZ%2FANr3ijQMU0XUIbs7DLtvMYUOtsQ94abUfn4aWCAXIRc7BJpjRvboIZuQSe6MTgYUlYEH65CQeEJPmoFeRXA%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2F6d33b2606d467ffe3c6ff25894099ad3%2F56fdeab0bc0b7b44c96e1c9630883e3f.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/6d33b2606d467ffe3c6ff25894099ad3/56fdeab0bc0b7b44c96e1c9630883e3f.png?Expires=1798217844&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=LgosOyl3xcxfmRMgb%2FEX%2FHeMgFPxqpBuiCMQQSzEk1XWf%2Fs5QsyUuu8CNBRlpx5JusTTUmTArjdyOGtzijgKqqJqRbRqIXlzm%2BGZdPi%2FWnSFE%2B%2BE5pmqRhBv7JlzrRRzHBf7bLL3TGq6YRz6cAaUhL2MmIrhLIUZeyfw1GzvCguppTG%2F0LqheIS753HRWIO2dxjRVniP2F6QbnPrsAiA3ont9YU1GFcTXF2TwEeNIhzwtMBnw%2Frs38lQ52UgmQqCBkiMLwVhNehjH5gnDoi7LlLSF3KCp2kX46RJ4aBgAvMmaRH6ChGV4qq%2BJWtJX6aL5YZl4mnOFdW2%2BEv7PiNbmA%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2F6d33b2606d467ffe3c6ff25894099ad3%2F56fdeab0bc0b7b44c96e1c9630883e3f.png)
 
 #### Reactions
 - **Emojis:** 👍 (1)
@@ -1097,7 +1097,7 @@ vs
 
 **T2** yanyan tk ゆみこ yottyan nesuto
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/af44cb0d9e9595c6f8dd05388f5ff3e0/3b28b6434b783eaaf255223f4ca684e5.png?Expires=1798214420&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=lAj3TnEXT8Zn4oRRbRWk1X8dukRvqqk3A7RfbQmPeN3yX1qyuspXqx%2BW5PUC58w0QZHq5uafP5i68SbKS1hFmQb2z9s%2FPi4qZBbtmLwJx4BdE7qMp1HEAUOblMbokeHTcb7DhgQTcr0Y8nfUCvK5LiyvTJDBtb0YwQLqrwDVaYxszgCI%2BCTMU7UaVjQbZDWvYHe1s1w9Bc5ULnEWGRMbEFf7g3k5o8GI4k0asAuDlHbivx08uV6120%2B1BfLoZAMgYbvOGIHz8xzt6Txn%2FBp%2BhMhNdY0Xgh13acBvqrQ5ggzbQGMFdqMb9Db84uPO%2FffuHYXZTQTD5sru5w%2BySQbaJg%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2Faf44cb0d9e9595c6f8dd05388f5ff3e0%2F3b28b6434b783eaaf255223f4ca684e5.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/af44cb0d9e9595c6f8dd05388f5ff3e0/3b28b6434b783eaaf255223f4ca684e5.png?Expires=1798217844&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=C1eREpdtGPenEIIjz3%2BKZV2rMUXPhI4KNbtPrTiz5SKzuJHuOQ78FgnA%2B2na9Y5MfCDf7vb98PcPdOsazL2ppq2bZrgVgDFuTYYOwhYuFRhAjn9%2BerznJDTrGmSLqXVrLwotCfZLI08gVA8UNgqsdP5PzWE6sGyYZrd33Rrh77WwIVB0jspS7pghaGAPdPmAYgrwMQK7EslhPbjfO%2BypAolYGBS66qjmwu8D1F0QFVtGR41%2F2m%2BT04xX4Oaylz1w%2Brt36JpnwMaSuPIDXIwd2CejZhKuP91F3PTyJ6KMmJhCG4ma2nAlgt3Mr0oeyluJnFdw%2Blg%2Bv%2FJe5xs40J2gdg%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2Faf44cb0d9e9595c6f8dd05388f5ff3e0%2F3b28b6434b783eaaf255223f4ca684e5.png)
 
 #### Reactions
 - **Emojis:** 👍 (1)
@@ -1117,7 +1117,7 @@ vs
 vs
 **T2** yanyan gattyan nesuto 見た目プロ こんにゃく
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/4fb6276b93186fd89800ae9e33bde3f1/f9cc081656b2485a67d2d86f14ce4d87.png?Expires=1798214420&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=5M48BKqgxhOuq%2F0nfU5ZJRN71w5hyAm%2FAyK4CKDnXtWaf3ahMzrFAL3WoerHzYO79fx%2FduY7HldfvGIZo6k0L3AaqLNCc3p6JFKhFZmK6WXngFeVToxAZ1SVhOn8BxJSRAkIMUSNMNk2wmoSvSuiTpuPtbIXlobMMfccMAtQFWTY1YbSmEImlFh7IJUVt6yD2z83rH9uyve3nEfcbqGkVA2qFBgMKMHV6vTW3q7qXStVbaBug8yEIdQpUd4Qg6Du%2BSEIU6bAKyD1jJTLV9qNL4z2%2F3DGwoVxqoqjQD2akEOqVN%2BNtDh6RWqi7GGxb2m5bagyLgTgMKG4Q622%2BfgymQ%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2F4fb6276b93186fd89800ae9e33bde3f1%2Ff9cc081656b2485a67d2d86f14ce4d87.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/4fb6276b93186fd89800ae9e33bde3f1/f9cc081656b2485a67d2d86f14ce4d87.png?Expires=1798217844&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=5%2FYiVGUScyzZ%2BFQnUnxum3tPWfvIgjarPEBIiILP5%2F0uHH6OLuOxYRs5hnoEEpYR7kT7RBZnS5NVe%2F5HvlKvNji6CSAQHDeRvUS39U9mdf4a6jZSfCYB58Gd4pXfjbcDJkqaw4SE%2BQLEHvygNNOmnq%2F0mlgozNhh%2BATS9pEtpL3aG7KADnkm454T0ZvBj7RClhlUL4IRh2oJ9g75i0lo9XJlZtLtd%2FOliLF9IrqJe5QWeaezkgAu4gpQhA7yErLWonpOdivNwgaYkqkhvM3XN9fzlQUHjtQXBcZvd2ssQfBhYq0xXiYfBLv0%2BNZ0V9v87qRhbi8yjYVL75PkxAxR%2FQ%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2F4fb6276b93186fd89800ae9e33bde3f1%2Ff9cc081656b2485a67d2d86f14ce4d87.png)
 
 #### Reactions
 - **Emojis:** 👍 (1)
@@ -1157,7 +1157,7 @@ vs
 
 GMB **5 - 0** NYG帝国連合
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/b04e96ea2976281b2c1aa107f6200df1/87406a1667f32a343e1577e4271ae142.png?Expires=1798214420&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=z6gHL1Opqd0FeEL%2FMAmAqZDUnxKTyJZmYoyf8VTLxF0eNX2l3W3ohnoeG7SoSgPQC6cPXga%2FEr3kpzdhYV%2F04Do1n14U%2BO9XkYAVXQDnAkTfKfZe9J%2B%2Fvz79U24JZb6GBlOkLE3rBTcV0co5gf6M8AoqC6JwCCyQlNhtPPe8hx7XtGmwycrlxQ4eRBnKvyTsGBYe7cL%2BNL4%2FR%2F5t2Iu73mX%2Fl7CJ1CmE6oUtnWXqMmH%2FJVZ9nIp3DbbkId2MA4%2FiuNmZyJCQ%2BS3ptY9s3iu1mPo0lTgoy2RQOP2520ChM%2BiDvACYuJAYJNzlfeoNpwmkoChsQweOQ9pmynJNUhIRRg%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2Fb04e96ea2976281b2c1aa107f6200df1%2F87406a1667f32a343e1577e4271ae142.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/b04e96ea2976281b2c1aa107f6200df1/87406a1667f32a343e1577e4271ae142.png?Expires=1798217845&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=BiexOYvMhWDzIvb3D1VCVDn2ttcvsWcQ5s9YAKtTZNVMA9aQEOrXMc2Gw87a0mocKZ7XlRX6euuuBLwSjhukO57VcgF1z1k%2BZMKDCnHIcjNw4Mn0%2FZFRcbbjEAL0G6uGbaVoDJ8VBPFIhwiYzdq%2FADXCcs2u09wGJ8Y%2BJm2zOJk7jo0eyFGzfNMIqPfdl7SpQxx0FvGxcdJ1Dt6mhqH1YrXfJVYDrxMZst%2FxTfT8NZ69L1O2vMxp2p10HMejb%2Bjib7TStspk2ie60jMBbH7QbCs4kfxAPghh18ziicA5alnE5Q35ghexpN9sKm10T1GDPoXnop%2BKczt24wRpqslZwA%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2Fb04e96ea2976281b2c1aa107f6200df1%2F87406a1667f32a343e1577e4271ae142.png)
 
 #### Reactions
 - **Emojis:** 👍 (1)
@@ -1183,7 +1183,7 @@ vs
 - [ファイルなう](https://d.kuku.lu/8hrxkamh8)
 - [Kick](https://kick.com/nesutosama/videos/c12a68cd-750d-4b63-a842-910b97e55ac3?t=10)
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/32a0bd7903c8fba26960a17d38d813b6/bce6846de9e3c17fa76810c4241b44ad.png?Expires=1798214420&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=XqmVYFix7GT9Ife0NM8yglNThhPN0hrcC9C93NLnE0fJE7cCGk2r4q757%2Bkn1WFtVeZxZ5AFdyDg5BmrYVx8qbnwgBC4pZ6abbGZW2o1pc3cFR2YNV0BgttFCczvHoqbqmpd4pIjjy%2BfxATEbFuL%2Ffa%2Bu8i0tgSdy%2BNAAnVajLjWl0F6QzOTUHaxX4n4LCNeJxXBQeGcwl%2BlXwxbAPiKzjwnXyXMxMaxcHk7WOtW4T%2Bw3XcghH7jGZgFJVR9otbBf7CnPYXMT4ZSu0PtNdNXEhGEK0LnMt6APKJ8JnNaoEUvz7JAcLQg1mxy8ID%2BEm%2FygWgjJbOCiewURWrmda12vQ%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2F32a0bd7903c8fba26960a17d38d813b6%2Fbce6846de9e3c17fa76810c4241b44ad.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/32a0bd7903c8fba26960a17d38d813b6/bce6846de9e3c17fa76810c4241b44ad.png?Expires=1798217845&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=WPUfbFn6F3QrsNC85IAy1Cg85gHgsJu1%2BPXlrB4RAL51qSBVCqxqjcqwZtnD6kg1oVy3f191LvTVxdE6m2qcahPO%2FctajUBh%2FT4q4eILw2VNu9X8dIwl9qiJalDwy%2F69mxmOJfe1k3n3%2BxergCc%2FPUcTi3kCwJXHaTHWasW%2BFEJUBLzyesGSCG3PrxPtiq4%2BK6qUCXvovGNlbYFUUWzd2%2BUj5N5ODhV%2F9Km%2BA13mDdCO2VqQu%2FqDU2Fp54BRFeLVUTsxFN8%2BoVNeI5yqQ4Xm5WnMEub2yAZUwO4QkqCksCUmzUW%2FPgVwtPMNuAwU3iCmWcdiHdfxPj%2BXCzg49qtW0A%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2F32a0bd7903c8fba26960a17d38d813b6%2Fbce6846de9e3c17fa76810c4241b44ad.png)
 
 #### Reactions
 - **Emojis:** 👍 (1)
@@ -1208,7 +1208,7 @@ vs
 
 - [ファイルなう](https://d.kuku.lu/zej7xfyvy)
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/7df1a40f643ad613c9b85b1779764f80/a838ad812504a56bdde6a3fdd34b7605.png?Expires=1798214420&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=eKbcpYtWWwPGefVwq%2FPlTQ2V7gxNTqEzqrbYNoZ9W%2FDm3PXP16YRBLq0YPfp2tuF3jnb3qwrWq7SRtYKZINMVd5acTalxX4s6jmU1Tzek0jruEVntCvXka40T7tVrlncnHjAIZNu3BnpylCu0UTC9i%2BuxcLEmEFxXTzj%2FS2%2B%2FcUMyNedhHXRlbr5teQEZvWMP2Yexd25lZ6eoD4EZSCjHRaYGI9s3iZDgogc4MCjL1SLQ7hJJ6xJX2Nhw3BK8ntZqe4bdFovwZ%2Fzpo6UzXveimrukHe0lqhe%2BBLO%2Buy3OXf40eq5S3C%2F0USXKaYVZzPMBosfrQSgULvQ5FZ0EmjiYA%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2F7df1a40f643ad613c9b85b1779764f80%2Fa838ad812504a56bdde6a3fdd34b7605.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/7df1a40f643ad613c9b85b1779764f80/a838ad812504a56bdde6a3fdd34b7605.png?Expires=1798217845&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=1aOBxf1Px3MrpfDJ7XcJN8Su621%2FXsq4LMF4uf0CQgEui6Ie1bgHSr0VNrTisYMr%2BcOcTUlMBj2p6fMhBV%2FBI40KOpJt8LrU01oSpp7OPTbStkZpbBQdBc2f5XXw7QhZRLO4W6vmYNlp6nefI8%2BhEnBODVvxi0OmK0tPy%2F17YApcUbNlnPbfTSLm4HHx82%2BHBJQL59IC5Y5CL9E9lXL%2BlsIg6SKjSitEIySRPdDu44AGEwkj7M3Y%2Bidyb8DBNhEiDXo3x8R%2FB0Fndm4TmN02dQXGzYOjMxN3Pl9dvUj29qRXm88Vmp48bCc0Gn9piQrcfpD9U1lvzf15TWk2%2B0PrJA%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2F7df1a40f643ad613c9b85b1779764f80%2Fa838ad812504a56bdde6a3fdd34b7605.png)
 
 #### Reactions
 - **Emojis:** 👍 (2)
@@ -1227,7 +1227,7 @@ vs
 
 青チーム **5 - 2** 赤チーム
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/283ec746c25029f6219436cd69316f8c/fc50926f1f6221f6d202c87032afcf66.png?Expires=1798214420&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=WJ%2F0PPGYYwZrhOH9nW99N7WM%2BW9%2Bpm8bLnOqtyhr68q8uO2cOL%2BOXhknCHXZ5m8zvxW7jl3%2FleDGZCPjlviado5vSuyZcaRx78eLHyrJ3%2FnK8E2rCsphdNXilr5RuXKfi3tlbkSW%2Ba4JwvcIqBA3byzHdAA4tNtpi8%2FZuWKP3D30BRA%2BoUyV%2ByVXoVavZjFMc%2F7qhpH7a%2FhRG%2BGVnKwlUI0PJM4rrlZGn6SIwydtmxKAZdWxszdaD5PN3UVzKwoznV%2BHxCXwXIkHa1oUYUN6lF978YrA%2Bun%2FRXXMVcMKK%2FGfdWG59qxIty%2Fi7UWf2owkpRAdhhGg%2F6Im2ybUrKRBsQ%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2F283ec746c25029f6219436cd69316f8c%2Ffc50926f1f6221f6d202c87032afcf66.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/283ec746c25029f6219436cd69316f8c/fc50926f1f6221f6d202c87032afcf66.png?Expires=1798217845&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=AoUfRoLYzJzV3WdpC3GxYMimc0UT5dELF7mHiGOig9GpAt0QErOT0Svil0x5876QFzEcj6MrE1TFuNeylbsAQBtfZaOvKwdoM3TEsKwN9K5SeeUhgGfSJ0rV%2F%2FCT4U0lx443QJPnEl60UHnJK%2Fex0y9jb7WioxiqjOgWk5IyZgc3j6%2BozoW2%2FDmaw2B7KbY%2Bug4ucTq9ilozF6hPRtLQPEIiVDCK8NmUFcyexJ5OdsygVDVkI%2FDSSmAXuG8H98QtHsym6hZJ7KyHHkHrSLyfKc04y0z%2F77F8jMoN28MGNZqA2dUFXS%2B4HRVFEolFdGOdjoxyGRM9AmRKfW4fVO4KDg%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2F283ec746c25029f6219436cd69316f8c%2Ffc50926f1f6221f6d202c87032afcf66.png)
 
 #### Reactions
 - **Emojis:** 👍 (3)
@@ -1244,7 +1244,7 @@ vs
 
 GMB **4 - 5** NYG帝国連合
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/44ede5bf2dc7bd7931a6a236b63b4fb7/b67f756eee7933e12faee6f47a373da0.png?Expires=1798214420&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=sOrEZN%2Fb2qPNbdueyRpLcp%2BMaCpbWbrtgVthrJh1qPHjVX1L%2B0Tzg38a8aBkiFZxAsQS%2BHe6OzuFyFixpcuvGSP8IZ45RfR2CSYaOhnA%2F%2Fe%2FF6jn6avOWWWRe9i5Aw1345120LRlDLJeCNy2BjmlVg2BlSLSqjcZyap5IK7BVLE%2FOA4mMoWHfnoAfws1yAT5Qib6oJGYkS4Q6a%2B79tvUSb3AhSQhJInGdbsqnHEjc2x5Vm1nGsQ%2FFT%2FOXJPGoH3wjEWELDE9UAnhBRMnLgFjSxbTp%2BUrUvCoz7qN0NmUyKN89iohxtbg7nc8UXx4XWey02aY30QZbSEQtj5q0c95RQ%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2F44ede5bf2dc7bd7931a6a236b63b4fb7%2Fb67f756eee7933e12faee6f47a373da0.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/44ede5bf2dc7bd7931a6a236b63b4fb7/b67f756eee7933e12faee6f47a373da0.png?Expires=1798217845&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=QUbmcvjx3SDX9zAefwwbQmqnzET0oHt9ED4JV7Ek7JBVUPhRauwgh6b%2BU%2Fm%2Fwqz4Zma4OMTTvvGSnc3lX6pYotj1WzPd%2BWBOCzmy2hb53H4OCb%2Byc2HInmtfIaMylAzPyweV0jjJ2jX6iqu3D5NDS%2FTXaTQdOnxsLJ1ub2WR%2FYSeDPeyJo5vdde4U3AWOy5TQcU0XDShdP5eCtmQ4Ao2JypWOqE4K92Ujz%2FqgVvulSKw1PR%2Fe16E%2B7hhMafoopoQePdxmYuoNCyfYlf50jcdRhjnf1dJBVYpDHTvQ5VLsa5CNree5eYTyoMP82Fft6%2Fp%2FGg21BHmd18tkHj5YG9GHw%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2F44ede5bf2dc7bd7931a6a236b63b4fb7%2Fb67f756eee7933e12faee6f47a373da0.png)
 
 #### Reactions
 - **Emojis:** 👍 (2)
@@ -1261,7 +1261,7 @@ GMB **4 - 5** NYG帝国連合
 
 整理したStatsは[こちら](https://d.kuku.lu/m2xxdakpy)。
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/96fa9a0b1a1e906c9ae14926bae4fae4/1eba7029544476cdcb02a12fc4fa620c.png?Expires=1798214420&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=ob7uLlnHSOAP58HQ7FqAECeSRD1J38DeUKlJ%2B7svGwEToMf9qCRvrTywNiJijwCdWCtnIs%2BAnnb4KoJB82kPhzcUmeNHy6HgI7XT00oiEOM9UwDXUIb%2Fsscc9Wehl%2B7vdDUWAFISaTgNmtp%2Bn5rQOxYHnkUY0Xk6U3ABiJDk%2FSV799ebKnnF6lW0fknwlJzNtxN0IAK9zHJlymvWj%2F6gRFMV%2FkhjR048hT1yjiDhnLvRAOKbah3CfxsCr2RErh7x9A8GekShYK1iPTFpyrqUdVQiKi2FcNCps4sgCNPpqNIybSvm4iols8nrj0mZGo7x8CZkOTivP4uchE0Y66lRWA%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2F96fa9a0b1a1e906c9ae14926bae4fae4%2F1eba7029544476cdcb02a12fc4fa620c.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/96fa9a0b1a1e906c9ae14926bae4fae4/1eba7029544476cdcb02a12fc4fa620c.png?Expires=1798217845&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=5W8hnFQpbsuqNoM15sWIPIkgT1sh%2B9ZtMqzWHqAAhQXMIX7m1%2Fk3%2BCnrz7GwcKdsWf1eWQwQler4sbpm0ETRj6xR5Zqki0cBFcgFAD58RxHIU8RLqKDcq1j8l9H3lwjkYjYkm%2BEkOrXh5ifBc5EGQ9Omj5rqHDr5ebS7FgazLDhMsItnjQEwTQBhUJYl%2BVG6kjd%2BznQlye4zKvV4NUc995tOUGiK88qKVmOARkZTyPjmuUNH6ORqPjCoKpwclUDKD9%2B9ddqF8dH1L12Ot%2Bh2T3O7Jt89yls9dWer28Cqxg4tVwjEubkIvPdqst2WkolQl0DqijRWdTrQnBf9DN%2Fnvw%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2F96fa9a0b1a1e906c9ae14926bae4fae4%2F1eba7029544476cdcb02a12fc4fa620c.png)
 
 #### Reactions
 - **Emojis:** 👍 (2)
@@ -1276,7 +1276,7 @@ GMB **4 - 5** NYG帝国連合
 ### 4. 整理したStats (第３試合)
 **Author:** ᏁγᎶ » Tøka_Kuŋ_ (Toka_Kun_)
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/0f40f7536bdcae36407021ff3f213b8e/Screenshot_2025_07_13_01_39_38.png?Expires=1798214420&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=Lobj6HJlYHNRRLshOQj9LBUXl71Mj5NILNa6acAxGPV1GkaEsfZ%2Bzy9hkVFDzM2QVL4YMbmvhrmV17OWIASho2cckEdfLcc%2B349PjxsqNKUat40tzSFLn6n0IbtXbQ%2BdZ0sUG9jV9AzNYpYVfaXlH37mwD52pKs3dpQCubPBXRqyLbeUwB1mgNAcAuRqJpGqaqTi%2FzvryQE3wQmGia7sAMq%2BNddvfFZ90%2Feq3aK4jDwTxQrYTey7sI0hB6mUtqiImam7JE7y61xGYmGPByEgYep5W04%2BGS2pRd1USeR%2BOO6Z9ZK2DgbZMZz34dtDNOzwAtZ4uBoh90%2B7cnyJpA96dg%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2F0f40f7536bdcae36407021ff3f213b8e%2FScreenshot_2025_07_13_01_39_38.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/0f40f7536bdcae36407021ff3f213b8e/Screenshot_2025_07_13_01_39_38.png?Expires=1798217845&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=jRzWfaBVDtu1HcWclclN%2B5oljbYKuzgaEBS4BxCRniSeXQTBEKi7%2FeQdErNLl8kUVBG2I1ZcIr%2FkP1bO8ksLQQnOzSRBOVgN2rp71moHlI0V0lwJUnntnJ4C65xw9c%2FrfGpGbY8AbvdbbGUELe%2B0yrhpyb4t6ZrJ9VZz72Q3b4fURjRK2qrKjxhmto3yBalIQJ5JuFyTjdtKpfuUjwvrs9Xmi05tMyqbFVM1%2B4G1DL%2BcxwRtSF4Cf3w16VIOyKxfHOJPnCUolDfGxK%2BXeDPdFraoziqCrxd4tLujXcGzL%2FAV6WiNFfF0pWH0EiOvVAWDa3bS5wO1H7Pte5l2xz0RHg%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2F0f40f7536bdcae36407021ff3f213b8e%2FScreenshot_2025_07_13_01_39_38.png)
 
 #### Reactions
 - **Emojis:** 👍 (1)
@@ -1303,7 +1303,7 @@ vs
 
 - [ファイルなう](https://d.kuku.lu/gtat5hsxj)
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/ee86f308b906c25bf208798154451a4e/f67cdd9f0a18d53901f8e232c058dc5e.png?Expires=1798214420&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=3fgCHFyczS8IS78wqQHw%2F%2BfV62ZDUa2tYHdFCRM%2BWxfYt77nK49TCmGaOE86VrjdFmzEgOTiGH%2FTdrrfn82za57xK12rpQy7H%2BRHXvCwL807gM7MPMH9OCSf7Tw9vw2RPWkqU1blArE3aLNpDPnW81PaGdGkc89wBWKqHmf3i%2FYKdnJGJLWFCKFbvNoSqFG8P0t2QRa246YPZMo9Enr1ZN%2FfRgJV9%2FBKjKoP7HWNo8E%2BUou6IZymg3FPnpXy8SfTwkjBiT%2B2%2FXrIrZplMPYqWMXmn54FWU0mg69akfM8wjSLKnTVW1wHjOL8JKVuqS7Q2ytEaT2RJ7jNir4itJ6Kuw%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2Fee86f308b906c25bf208798154451a4e%2Ff67cdd9f0a18d53901f8e232c058dc5e.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/ee86f308b906c25bf208798154451a4e/f67cdd9f0a18d53901f8e232c058dc5e.png?Expires=1798217845&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=nWlRpl52JiafrcPL50b1S2oAnx7PVSxinE7AcfEeVfed1C0yYdSjoQdzgFP%2FNxaloKnv9MeDlrLCXEZFuZj1vs8rkAOMH7MFN%2Bf8kl7WoJCJmb6Cbb2JftfSIWa5MCvzzYhHvaONEf862xK82JNEMM3iDreO2CWBZt2jJJMYt9rwESx9CpmJE4sx67kzjFe2w1IDlGBMlirsv%2FbldukWGouiFPeKTKsu3WUvHrqOhog4yQy8mjjATLLOgDHRtuDzci5ejXWaFjP5amGnOasxJ2fHqsMnqhgI4EjWtabP9yQi6oibv787y1ADOC0IBgc6MSTcwY33bE6qv14SnsDLSw%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2Fee86f308b906c25bf208798154451a4e%2Ff67cdd9f0a18d53901f8e232c058dc5e.png)
 
 #### Reactions
 - **Emojis:** 👍 (1)
@@ -1342,7 +1342,7 @@ vs
 ### 2. 整理したStats
 **Author:** ᏁγᎶ » Tøka_Kuŋ_ (Toka_Kun_)
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/60386263dd6adc9771a56d2ee2b61357/Screenshot_2025_07_13_01_41_21.png?Expires=1798214420&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=8AdfsfOxVSDbR5%2FTs3ymBRlNwXuSAPxaCnj5akA1Q2PpF8Fq%2Fr2z1hAxiD6%2BWj%2FuN3ZFkvdhD1%2BbHn4Lh9x%2BYds92wEsnjlFC6M7yW9%2BC%2FFYCznidA2o8%2BPENTasE11Qt8MuDp1Ic1yJbCrcnF4exdmtDeFuxl7qSzFEp3wPBV7F26an3BVP8gBTNlm0A%2BXCckt%2BKVx04WtdUc9vEuoEce8BZ0M3PY8pXJJd%2B7i%2BIOk1DkLR5FSRhmDrRkEWylvGEMop7DdP%2FBB%2F7em936fbbLpKHClPkckp2N84fTsMf%2FtpsxHB%2FDNNdXxfZUftPnf6ZOIEhCoGomKdooBt%2BzOG9w%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2F60386263dd6adc9771a56d2ee2b61357%2FScreenshot_2025_07_13_01_41_21.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/60386263dd6adc9771a56d2ee2b61357/Screenshot_2025_07_13_01_41_21.png?Expires=1798217845&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=CXfZ28vd1itqi9X5Re1FHJyPYB%2B4XRipQEAZQKzlpzzAzbWN40n1r4Gjn1sHjE%2FK%2F3z69BjGE0%2BsGY7QKuIESl6PTR7KuXsZAtqdkTaozErzNn4F40IFa4zFS36Jtq%2B6Rg442yoYDPjIkMo13O8F5puGE%2B80%2BzG0KiReB9Em4SU64lbS3C%2BRxVMLER5KhTMM%2BIgvSQu0E8LwgXV1p1Gf9%2FdTZ3k8dfJJTpWgN1vDAb8qIEPIv%2BmsseleXAjcZhAs%2BNpWRjq%2BfSOqUdOABo2OvDnRByfl6sapGxO2PA93EJAK4IIpnzX5jWzQaslH2z0NirKF5801BiNl50G3EnGWog%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2F60386263dd6adc9771a56d2ee2b61357%2FScreenshot_2025_07_13_01_41_21.png)
 
 #### Reactions
 - **Emojis:** 👍 (1)
@@ -1359,7 +1359,7 @@ vs
 ### 1. 第１試合
 **Author:** ᏁγᎶ » Tøka_Kuŋ_ (Toka_Kun_)
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/afcc1b9ed39e7353a98c42f9221f26fb/171d2798fa9b09e7303c47d120adb5c6.png?Expires=1798214420&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=hdnASyKMREWfXLUnfHrdS9cicoUaKumDwach4kD9171imkyvfLQ8BsfZUfXMQ8kn29i%2BaVe7wcC3HRX2wX0J%2BgYH3tVt9juc36%2F4aUVWL2Sgg7u5gGpNOscXTghwLusOlzdlDH76zQ1wttqG%2Fl6GqMwszPQYvriRL7v%2FEK%2F8QNa8%2FWmxbWARi7FA3HCnpRXORlrk6fb%2FzhCPQxbLsjzmvu0TKjxCREpnE0ZN9sD0hsTaReX2I%2BdlIcexNveYFC7Z4lrCepHJNL5Iov2FTu8s1%2BKh03B%2BD%2BhcQ2gLq1WM39soD17vw7gLfIXs9TiKTpQpx1N7lPTI7pF1KbHSiU41%2Bg%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2Fafcc1b9ed39e7353a98c42f9221f26fb%2F171d2798fa9b09e7303c47d120adb5c6.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/afcc1b9ed39e7353a98c42f9221f26fb/171d2798fa9b09e7303c47d120adb5c6.png?Expires=1798217845&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=2VZFuOrs46bHeHEv1TPRvo91YZpDV73j3YyzCxbMaDWBJzmwS1iLQnC4giRCu3nbBSXJSeVr5o7VbZDc2fPSgDy7vHdXkvkRNe7%2FUPmlZh%2FAtx5fQ%2BOp69DUGPXlgEtCVDIDKQihDfMksPw3nMnG0Ymp9ard%2B1ocSXVOkY6tDoHvc9tLi7foF6sC8ooYtSsl90pcl9Tivk9an3UwfPGFwk1SRp6WMEoicZG8oETO6LmSlNbsTqyy1Z%2B8l7QNBURPqUnQevFQKAAtOCTdM46qSB86b1is1mwRXELoZMM6Koj63XAesaDLjChaUqFzNZNfm9ApeAwzkBuea6l1qfw6Qw%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2Fafcc1b9ed39e7353a98c42f9221f26fb%2F171d2798fa9b09e7303c47d120adb5c6.png)
 
 #### Reactions
 - **Emojis:** 👍 (1)
@@ -1389,7 +1389,7 @@ Stats無し
 ### 3. 第３試合
 **Author:** ᏁγᎶ » Tøka_Kuŋ_ (Toka_Kun_)
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/a1550aac8d1ce31ca82f6586531b7a15/471105a68cc873f09a19c1e788347d08.png?Expires=1798214420&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=RLX7dg2NASmKeSs8dOkIKvFUuk6rHSQrmqFVLR5tumtETmSJZBJvW5h5vOOllzQuoZzgX9qMBFW22cHSbwT%2B2fB2qV81iw8CNWuaATXN4SVyNt7NdlYZtSlUPeeNqTMwAj5qZEiFtcvezqIYkzrj9J0rZ%2BGAKIt3FE5KPaoaXFg%2Bh5RhHn3irSHRhCt%2FfGckXvPy3yhxzIoU%2BfrNVEKJ59YVUf1m7rgRKrFRGB4jtgGde8nr7XGCcVaaKRklVyrSblyuxxSCTGya%2BdinU5%2BpqP8NaG8j4eJlLamL1yJJ2gYYGVuCmG5yHgpdvAT0Skmv86og6cyYp%2BQzfwu89ZGJyg%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2Fa1550aac8d1ce31ca82f6586531b7a15%2F471105a68cc873f09a19c1e788347d08.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/a1550aac8d1ce31ca82f6586531b7a15/471105a68cc873f09a19c1e788347d08.png?Expires=1798217845&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=6NS0vuGVgufHMzGFHE%2B2VWOIE%2Bw6wABwSE0tQS7uPwGvJsmDNwMSpYu5u9oenjXPCVRrGLAeoqMF%2FYDvxvOPFvFK%2Fx7b8DF8tkMSQ9Pst1CngiZ6LvNn1MFxeoSwcYi5ULU0cMOtMfIVR9nJHu8%2BFQlolawigeMU09D3e%2FUxRAWaK9EsrpatlLH7pZE4J%2BTKy1EwASODSMu3x9fJ52OIam8a18lkUIf98Vb%2FNC5xz30YFblq5x9OaRn08jW6P9Pt%2F5g1ypZKAjaQWVaAymyCE8kYra8VsxQiuIK21y3rxjgHaqmxZqUYwyVDXa1P5h2sj3Ys2eVphrcTz%2BDKCOoMuw%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2Fa1550aac8d1ce31ca82f6586531b7a15%2F471105a68cc873f09a19c1e788347d08.png)
 
 #### Reactions
 - **Emojis:** 👍 (1)
@@ -1406,7 +1406,7 @@ Stats無し
 ### 1. 第１試合
 **Author:** ᏁγᎶ » Tøka_Kuŋ_ (Toka_Kun_)
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/c44fd5266c91ecacf3c65041ec7dece9/ef47a9a1a81fb07e1ef23b819d2d98c8.png?Expires=1798214420&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=vtWvpQm8CjAsiqwDDfiVjMUUEf3DOipx6vYWo1kZx0Q7iaoM7YgEC1FT7qEFhiUmbI%2B%2BlIkt6qfJs8KvAxzPXbyTFSwC7nKtkytrzLiZ9AiduV9GfzqoiU3BnHUecRV7iCAQ7pHOoVt3YQP%2FMhR7X0kxBXnBsMVl%2BDs%2Bq%2B5gu4v%2BNQ7y%2BA3c20AeKvMDgy%2FMcdH%2F7rlezlvjbbC2aL1i42eV87NVexfbMyBNxvagTW47N40APV7L%2Fj%2FZe0oa3LI588Vpr31yrfn7wdgU%2FXLLNV%2BjPqVMEhk70FhZikZqtdvYjHCGufaN7VUavb8c4zniTHcs%2Fb7H4nSdh8dbc8d6wQ%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2Fc44fd5266c91ecacf3c65041ec7dece9%2Fef47a9a1a81fb07e1ef23b819d2d98c8.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/c44fd5266c91ecacf3c65041ec7dece9/ef47a9a1a81fb07e1ef23b819d2d98c8.png?Expires=1798217845&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=ipWdzpgzygFFH7ijWawK8Ej5XMXnU1jx5%2F8CiNDZiIYHHBu%2BUwICUwm9S2D805eAsheTgMdC7upGdWyjATtJ7T1EY6fjH06JAHtLsD8b5a7NmvSnbw5ycdLO%2FZXGT95UoGmtSusdidPExhaEiMxMZkSXi3M3%2BpbWg%2FUh6eg5FcdV7Z62VrS8VKGnkWvPVODKgKGBjMLU9Dvf2F91rkcBLsE%2BI3if1Ug9FRTnEoLhyNwTNT7X8AmzcmhGTAqx%2Fsh2ItLEgZgI95cGc2aEGmT%2BO0XRRpxszIaFob5Vh31YXRA%2F1x4M0xddexzM6beVOim4qFdYzYDsXgLWlUWICKBPdw%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2Fc44fd5266c91ecacf3c65041ec7dece9%2Fef47a9a1a81fb07e1ef23b819d2d98c8.png)
 
 #### Reactions
 - **Emojis:** 👍 (1)
@@ -1421,7 +1421,7 @@ Stats無し
 ### 2. 第２試合
 **Author:** ᏁγᎶ » Tøka_Kuŋ_ (Toka_Kun_)
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/903d95b0698dcc7695c1a428e9ef0887/0227d222fb6a673b10841ffb1440e940.png?Expires=1798214420&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=M6X9EHjvsQCEenKhsWje1iw1dKBXMSUiAl3U9Ky%2BuBG53iSjE2iz12UXxuG%2FtoDfBUFfRqop6SElnRy7w80kWVKsCX9f848HrwF37x4DxKcZ3jD3eg9leqv6DOcqnZYSHsR%2F32D9apx0g2AM6f4%2BgLEtCnDfMRToSgDbftTn9W3BVM%2FNNsBQDuTeMBQ0hn2Xn4Esaz0%2BwyZwcF1Y2M5Xe%2BLL0z0ro8VGPzcjxPyEIjIU2538KEqomvhFI75zShyuNr0gWu1NPj85ZjHamDnQbkkJWoD0aqIIZPJ%2BSD5G570%2BO2yAC1s0QIIrZUQYBIa6DqGTc3UcDkDi6pIMyFHPnw%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2F903d95b0698dcc7695c1a428e9ef0887%2F0227d222fb6a673b10841ffb1440e940.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/903d95b0698dcc7695c1a428e9ef0887/0227d222fb6a673b10841ffb1440e940.png?Expires=1798217845&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=mRZDWpJQHSI%2BKl0Ks945d%2BtS%2FfVmkjrpSon2yUZ0PTbbYEt%2BDmgGiVvMn0AMYb0ZbjcI8z0GbFNatdyl%2FF%2BMawhvU%2FO4Qlrh8P3Ql28OiCCaj9Y%2BqXVkYFQT%2FLNm4LOaUTIQI%2Fs98otxB98YQ7eM9RF9OuMpcI3zB88y0%2Be9MwSqqtc%2Bu%2Bx8YIhqAlO5xt3mbjM188N9jJHWSy0LyVGrK8FfBDcVKe7zAdfMzMa0qEt4DiMP7fB02qhJDGeSCeqmuBiA94v4lKHqgVZSycpcTiXUSmvY0x1CkrwwMDJ%2B5xnit0NcfZ78aic%2FJxryrZLkKWLD3TlicpX4dLcfdAlElQ%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2F903d95b0698dcc7695c1a428e9ef0887%2F0227d222fb6a673b10841ffb1440e940.png)
 
 #### Reactions
 - **Emojis:** 👍 (1)
@@ -1436,7 +1436,7 @@ Stats無し
 ### 3. 第３試合
 **Author:** ᏁγᎶ » Tøka_Kuŋ_ (Toka_Kun_)
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/accae65d10c66f20caba584b1d76f138/a221da394bc40ebf35875488ef90de21.png?Expires=1798214420&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=7dAB7RVjamCJdV%2FzpNGlJ%2BAUceERg89z%2BtVjZPydenGciLvB%2FcUKYFq%2BRgHeCxMtonNB9AvJDl9zUUDZbhRHtEErWGXRnEJHfh0sKiYrJtWBmhTUmx2hwYNLS5wFCYS%2FR5spcKphTJIyQ4CGAST87QEkGhtLEiCK6Svmc6O7rpl54ZkcYFid9x7yofblLeG8HGhnNjDTtfVefDJsshvLHAoBT1uJVsrTotJk7uG%2FNhifnip79i6RPu2R1Uam8vas5JcVLuTDdmAp7S0fCxBBmK%2BfUOoQTsOxyhmkTNK16kCFrZsIfEgj4u0dgGjV%2BaUnjhsQXtOnnnl9vBYgQMWfxw%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2Faccae65d10c66f20caba584b1d76f138%2Fa221da394bc40ebf35875488ef90de21.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/accae65d10c66f20caba584b1d76f138/a221da394bc40ebf35875488ef90de21.png?Expires=1798217845&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=hcWm2tq97lfEoMRXY9y2JM5YKwgnqbwaEI66f0ivzNBumaLObBQNz4lTEumBt9WmLYXbUnMtQB8RKQ5XLZfkgUKbn6%2F7hEJQeAJsg1yhhynbnC7EowcSpYKF6TO6RyuuWp8Ghq1O6TzaXMwokpnt7QQtalI%2FhLmMNt2zbaXQS6kLuGUb%2B%2B63GQsmBMl0DgfNBn0Z9sn7InmQdNqfIPVMkLtM2RN2kZYCD9OcriRqZVcz3cS9lJTgtD%2B%2BPrhXAG1X5YCaB1GE6K1TXiAV%2FI9YEvK%2Fbf4sm9YTfP8pJIzAY5GnKkQrPAC9PHbIBVzABByrsH5L2pX5IhA78CZ8DEoWbw%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2Faccae65d10c66f20caba584b1d76f138%2Fa221da394bc40ebf35875488ef90de21.png)
 
 #### Reactions
 - **Emojis:** 👍 (1)
@@ -1453,7 +1453,7 @@ Stats無し
 ### 1. 第１試合
 **Author:** ᏁγᎶ » Tøka_Kuŋ_ (Toka_Kun_)
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/3c0c19454c1126ff77d2a37a17e31d69/47252fa432935c2a8cdd756fd1084592.png?Expires=1798214420&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=pLqwdGkd5irWONHuuGcOGpvXfOm%2Bk1Ey3HmJoAg%2FtB42AHFq4ZK94NRTZpyXnVJEzSX3KSA%2FsMOpczhZ8WiUdCpUIlfMhAxqVvOY2%2BIKKwDbb8w1KLCSbMU7McXnVI%2BdrMg2UCgstPo3cTkPYJZmH5Kd1TEZz03Eofja5qpyhQtE%2BuQOv93eUNh4NXkWyRqfLqjXbVI8DOngWSnly5UVnK3P2TF9zVbpXte2xVE0ir99uvP%2B5re4kucFJZHR6wtlomIP5QVNuk4ZN5pVkqGUhy934FzurvR%2BgP%2FXr%2BGdTrBiM%2BE0HIsUfjTGXCpQ%2BM1EUXy9l5Zw%2BPHQwVY6GbeoYw%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2F3c0c19454c1126ff77d2a37a17e31d69%2F47252fa432935c2a8cdd756fd1084592.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/3c0c19454c1126ff77d2a37a17e31d69/47252fa432935c2a8cdd756fd1084592.png?Expires=1798217845&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=XP1Kowvyu7O3WOCrAG%2Fjb13U%2BaeanT%2BZdfXU4cj2GbBevjtCnFpteEHKIFJgflGnGSS69qRNjPNQnJHhWIK5eN7ECBy%2B89qF5QT2Omzs31DlTkP4R0lLjYrlZqlLm9S5UAqJWRgywGgL755N%2FunxVbhvg9Zb6ctkX8t0DGcPPqnWPCe3NMsJgvV8HpO9ujNjQ1FM6XlrKOP1WxtkKp7BKa18mZM1ZkUXvM4OR7L3Z1p8IPqNT1YIvstJC2kzHH0YxxJkqcVNbo3cmzDBeHOfGY3miiNq7xNT6ziMgR0rDUF%2B9XyMs3%2FQeimFKeMsK8I4YDxlw4qlHau5N2mHN4JkGQ%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2F3c0c19454c1126ff77d2a37a17e31d69%2F47252fa432935c2a8cdd756fd1084592.png)
 
 #### Reactions
 - **Emojis:** 👍 (1)
@@ -1468,7 +1468,7 @@ Stats無し
 ### 2. 第２試合
 **Author:** ᏁγᎶ » Tøka_Kuŋ_ (Toka_Kun_)
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/b0a23eb76eea787b1670841b37f0165c/3d590ccba9dc00d7811115e8ffdafdf6.png?Expires=1798214420&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=VJrhhoMBhtFlxGQU3deYAVdEFMB0AGc%2FtRWEELpdXkan2jM5bpZWbTuPdUhjUM9GA0iu0032PngvEXAAl3XaWBZH8tPlAvcjMDMzdyvoHYcD48D%2BMIvVAwHxUVHe77aHWTiBPKuTB%2F7UqOEzNTj5tBYi8VY4HFpJFh2rlvZ8hGCKLWRg1FmVJSFE09QMnGDIly5J2c8wAI%2B84%2FfccuK3QiOAhegkqS%2Fe3uwe0quhh1P1NItQ1XCsKKKZ35kcbCOqDxlKMwRkbzR98IOpTU491MiT5OS4FveSEkgm%2FY0lDbDd6%2FBfMPswcmXB06ZB%2BJa89I4xSd1jTD%2FjuUw0sezjxQ%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2Fb0a23eb76eea787b1670841b37f0165c%2F3d590ccba9dc00d7811115e8ffdafdf6.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/b0a23eb76eea787b1670841b37f0165c/3d590ccba9dc00d7811115e8ffdafdf6.png?Expires=1798217845&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=XglITlw2J3MlS7PMkcAjgtyXy85T17kH9EQS9Rez8Xz77iY8fSb0%2BMDL5sgvFH8aKL%2Fox5n98%2Fec%2Fa3QNo3LzduiKXkQRDhmqwdjAOQg9rQdAYka%2F5zrizs8v%2FOW0Hf8tJ5UV%2BU8c%2FzZ3gfXPnRAszOK0BWb%2BhEzo7hk2Oc48PJUD7wY%2FhPezCwHDwc8k6gBz3pkPr117LsoMYa3eMFT9d%2FaToRoF4oZzO0T0DiVsenaHz50luKKzwMSFE4TbncPsTzSLF94mE5EiPagBPxNOYwkYJmkwtPkiYD6VA72wbxUFuDbhM6%2FmfQ7cUngYgMAm4%2Fmdht9z3aWIqZT6D5p%2Bw%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2Fb0a23eb76eea787b1670841b37f0165c%2F3d590ccba9dc00d7811115e8ffdafdf6.png)
 
 #### Reactions
 - **Emojis:** 👍 (1)
@@ -1544,7 +1544,7 @@ Stats無し
 
 - [ファイルなう](https://d.kuku.lu/evej4kbaj)
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads/2309299121/3001b04494bc87fd22b2e111e84c3b5c/20250316_2145_993987e31461fb2bc41b58fd9d31808e.png?Expires=1798214420&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=vSZtDxVbm6coVv%2BAONPQR5B%2B4sH72ccvaQ9SnZy%2BEusFzFGJrHR4RvLyjbXaMOqAp8vnvTdFIJii8Gcgj%2B8Gnr8owoqjdWs0sCsxCLRtFZ2IHo0nADJHEYDN8bmm8F9uHFWz4yK%2Bbx1lBXuZsYk%2BHT5Y5MWRBUOXqnPDLSav%2BpAR3OtsKRrzoH66%2FTurmgN2h0b0qKsA1Q%2B%2FMxicWxs9TaBGUP2znn0wAK962ZM5rkyaFA9ecO9GV%2F5KIxqvb8aIk2FmiCdC9Y4rlsMTrFZR7VGlOEZtCsUqZ7HolkpeTuP7bYiKk1vL%2FUTbvPsXk3JNFv9mdOr5zWDpQo52KDGmoQ%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads.storage.googleapis.com%2F2309299121%2F3001b04494bc87fd22b2e111e84c3b5c%2F20250316_2145_993987e31461fb2bc41b58fd9d31808e.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads/2309299121/3001b04494bc87fd22b2e111e84c3b5c/20250316_2145_993987e31461fb2bc41b58fd9d31808e.png?Expires=1798217845&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=HZVJ1IeFuTY5DTd%2F7DUzo4qWCRfB%2B6azItd5hCVto06hWxR8n86AYItuNMDCIvSMfJEdzN3ya6ZdbnnrNUlw7D%2BzLDhoMIHqnthd%2FWWmPBcatYeFPIXa%2Flu390JzQVGiq00FTMBzS2jH9Al%2FCec9O423gHkIwwVZU%2FaUE9gxvMT10ZMvu0J9QfTXqePFPJv7%2FANj2eXNsLt1U2QmXu3xjXFvI%2BbfOuYLvSIsv5TJx04sV4Dlj3i%2BPvnWMtVxdmbVBJkMtt%2BO5Do6WeWtc6UeSXGj3yyv%2FjN5yskLeT2QFG7cwBXdQ%2B5V67J%2BAGOHw6gILc3R%2FliSmSBpfwVXUcxMdg%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads.storage.googleapis.com%2F2309299121%2F3001b04494bc87fd22b2e111e84c3b5c%2F20250316_2145_993987e31461fb2bc41b58fd9d31808e.png)
 
 #### Reactions
 - **Emojis:** 👍 (1)
@@ -1565,7 +1565,7 @@ Stats無し
 
 - [ファイルなう](https://d.kuku.lu/muxeeb8dv)
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads/2309299121/74e6bfc4204fe93aaf801e50dc9b4faa/20250317_2138_db93214f207e958ca5635bfaf4050bba.png?Expires=1798214420&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=OFNu9P1cbRPI%2BsEh17ULg5UfhuMHJcSf5nt9G2GUS%2FaZszEYs1c8qT42PgL38UyZ0t1ZiEmtjtHKNYZHcfwKxC5IPxF89lBa8Kc8NXBcPLGrD5PipCO4YfL65GB6TAdA%2Bp7EcgxvVht3jfCpjw4kAEhT2WblP%2FtuQmhT5PDSFd%2B%2BkKbt8C6VtSmf1Rbhuu3%2BDEIIvlQHk3bc1qW1kQFP%2FpRmCjrRt4LpvT0UySzWyP4HUVJM6G6w5tBAAD2c2g%2FubMuk8i6c%2BqYxvJOfzwTzSLAbuFV4AWrvDmswvXGIV3NTli19TGZM%2BUffGW01ctbYI%2F3TK9K9%2Fc4uHbfm3vSIjA%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads.storage.googleapis.com%2F2309299121%2F74e6bfc4204fe93aaf801e50dc9b4faa%2F20250317_2138_db93214f207e958ca5635bfaf4050bba.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads/2309299121/74e6bfc4204fe93aaf801e50dc9b4faa/20250317_2138_db93214f207e958ca5635bfaf4050bba.png?Expires=1798217845&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=hSt%2BFMkrL6qVm78%2F1skwzRfQ%2FXztgM4thg7Szgnot6NhZbDaWSoQzdwaLJFxserP9v6A4Mdu94JqEn4ltcteKp7yAI%2BoA90LHC8zD7rhaebR%2FSFIQrk1QXCeHFEwQWzFcgF9qDciDCTuOEUnDbc9JUI1sA9lIomYIhOwi6zhtNQuZ4EkpuHQazfpBFxMPTg6qOLYeU%2BX41U0SFKRk8xegtxasCgufhxhPYbM%2FfAu4wWUW%2FEbZKvYNfBlGPMUQw9cv0Qmp7aisocd1a8rIbYciC8%2FwkPYkYC9Zue5gLVmtxaYi9BDVaWkUJzxnwmiLa%2F7zTzQsRphbYsdbM5Do93UJg%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads.storage.googleapis.com%2F2309299121%2F74e6bfc4204fe93aaf801e50dc9b4faa%2F20250317_2138_db93214f207e958ca5635bfaf4050bba.png)
 
 #### Reactions
 - **Emojis:** 👍 (1)
@@ -1586,7 +1586,7 @@ Stats無し
 
 - [ファイルなう](https://d.kuku.lu/suz8ae3ks)
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads/2309299121/d244ba5be4fbacde86192ae8a73518a6/20250318_2100_7f07066f586fdd58a793024c9a9afeae.png?Expires=1798214420&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=7UuBYmNP%2F2orAkCK7lVNyCIjsRHySKzoGzb7JAFTjDHEm7dpUWuxnINk7pHz%2BJSpqmOMw4ubXl7VCxu%2F0mjHdhF%2Fhmn69VEofApV0iu8ZulBhPZp5ylDJ8%2FgwU6E2YDKejt4sCDJFcYLcxxUSpZ2j3EnMEk9sSY6GHJWWntb48HLs6NbV6p%2FmThQ7C8BsFfKE9n8bo3WXVuy402lHN%2Fpxo%2FD6stnNpKzCp9NVlpI3d%2BQ9Jz4R7w1fMULuB8pRPfGoakUGRzr3a0JquBWtqAoiz6mzNxWkwZM4KY4wbDkGtz18HZTj1XK%2FZN5GfL8wYqfbdaJF0muSBj9HURHdV9krw%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads.storage.googleapis.com%2F2309299121%2Fd244ba5be4fbacde86192ae8a73518a6%2F20250318_2100_7f07066f586fdd58a793024c9a9afeae.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads/2309299121/d244ba5be4fbacde86192ae8a73518a6/20250318_2100_7f07066f586fdd58a793024c9a9afeae.png?Expires=1798217845&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=qq2OXKbNr%2Fl4H0bffzQml0D6fAmadpcqPX3dyfwo3p7SlkFlSfQdTOF20%2BSK6Ev26xfEQS%2FOiF3fIpcti1Rntyx3xPcMbKkd1mrOF1uz2N7T6c92FnyQMWjcfSS4m8of4OJxLcPU85wtDxvAZIP1sSHlZu9iOnCIhuCQeWAXQQ39OJhxaTlgXM2yiquD%2FE9JWLhMKIMVMIzYBYgBgmhGgum6w8EN%2BdUPKJnloV9PKiuXRrHnfbWBCz3uYq%2FTxmYTeF7aNd6dvnXRcr8DXDxLDI%2FTv80Fh3u7wdLF3tYs%2Bj88JaT37e6GoCqR2R%2BBPWMe7jCiw9T4NN7Jf4JeH%2FDlpw%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads.storage.googleapis.com%2F2309299121%2Fd244ba5be4fbacde86192ae8a73518a6%2F20250318_2100_7f07066f586fdd58a793024c9a9afeae.png)
 
 #### Reactions
 - **Emojis:** 👍 (1)
