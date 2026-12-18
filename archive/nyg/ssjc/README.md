@@ -1,4 +1,4 @@
-最終取得: 2026/12/18 17:08:02
+最終取得: 2026/12/18 18:54:24
 
 # Shell Shockers 集会所
 
@@ -70,7 +70,7 @@
 
 [https://www.youtube.com/@%E3%81%97%E3%82%8D%E3%81%8F%E3%81%BE\_shirokuma](https://www.youtube.com/@%E3%81%97%E3%82%8D%E3%81%8F%E3%81%BE_shirokuma)
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads/3024116910/2ca4861000cc8f71f871d9bbc39dc0fc/channels4_profile__1_.jpg?Expires=1798186112&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=ajbYYSx3VOobv01toh5TM5Rym3iauSaHTU07r4aEql24sU7XxiWigWpfGyUD5iXGhUgvhlToHJuev8%2FfxSk6T6xnKyKPAia7T1VHX61Ioibmk8e1OOdF%2B464iCGIHJWK7JmMJV%2BZGYqu3S%2FiZOnRj%2BhfhJt425%2FjJYrhSbVr02Y%2BbCI9PVRAlKLijDr%2FvBI5NiCF8EqD7X7R9oC8IaRiJllWHBpzKQQBtFzQejM%2BA7nOjAx8TWATACEqnF6c8kbtXWEGcoWbfJbbc4KPeqFxFd%2BhstXP5MM%2FTDFGJ4C7n2v4%2BpRi6oQNHAn6AqH3caXWVTYU%2BOdmM22GDWSczwfXqQ%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads.storage.googleapis.com%2F3024116910%2F2ca4861000cc8f71f871d9bbc39dc0fc%2Fchannels4_profile__1_.jpg)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads/3024116910/2ca4861000cc8f71f871d9bbc39dc0fc/channels4_profile__1_.jpg?Expires=1798192493&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=BUOyuK9nSuyya%2B1ry5%2FhGMwQW4%2FiF9yqcRgqKV08qiJiya3r9j2Q5rA9z4wqIkbdinfJ6PT3XM1qeIu4KQ5%2FPzbgBQ9QMq7FjeOATm4ZuTQj6dnVn7cAsPOeVeuV4bxiH%2FprgfcbMD5EtHysA7fiTV15d2QcHciU4TNmOOx5QeQSWKc99nLnORsOAqwNBzwZ8vlSaak9%2FQ%2BXO6HqTqYThXpfqDBk53kT5YCKZum3wzxHvNs3zPMW2rHiC2eu%2FVa4lg8FMWKz1nlROyF%2FOjupOcijgSU40YmujXTVY3xZCpyb8hPx6Yw3iaoPafI9%2Fly276Z2dDQ4tTsDINSgX%2F%2B9kQ%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads.storage.googleapis.com%2F3024116910%2F2ca4861000cc8f71f871d9bbc39dc0fc%2Fchannels4_profile__1_.jpg)
 
 #### Comments (5)
 - **𝓗𝓪𝓻𝓻𝔂 𝓟𝓸𝓽𝓽𝓮𝓻信者　wawawa　１７０フォロワー突破ｗ** (Dec 09, 2024 06:30am): 後で見るわ
@@ -136,7 +136,7 @@ LegacyShellは、BWDからのDMCAに従い、プレイできなくなりまし�
 
 これはおそらく、私が今取り組む最後の主要プロジェクトになるでしょう。
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads/2309299121/9fc50cf55ecf7e22bc21ffe6aefc92cb/Screenshot_2025_04_03_01_19_35.png?Expires=1798186112&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=nZfYDARTDwo0J1N2dV%2BlVofPpYYvsnz0L16NmVIPNpKh760TYEiS3QOvP6WB4T%2FcqKxxKjN6kt%2B4HEWl67L%2BuUzySLajgbtv4oBrxq2bptJ9kPO9%2FwQDZcC1DpL77VXVJSWvaHUOAvh9paUp6MCOxC%2FgpndWvS8hIf%2FzIACXYJNNQJGVpuIjQuKHw0v1N2UVAuUixLozyY%2FdaSMGllRXi2d5D0Moh9x70u495a2qPN4FdFkxe3NHDnbAc9UE6XJODWwoYeLgFNGtMlESPnQ1xArv48SO%2FZzsvZ853wKpw2zkENSQk555a5DZ2jKNBaZS89BnpFs81ctg%2Bt8kHBtkBw%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads.storage.googleapis.com%2F2309299121%2F9fc50cf55ecf7e22bc21ffe6aefc92cb%2FScreenshot_2025_04_03_01_19_35.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads/2309299121/9fc50cf55ecf7e22bc21ffe6aefc92cb/Screenshot_2025_04_03_01_19_35.png?Expires=1798192493&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=poD1VLJa8Ed8WjxBK5E3uzG1Q5LYlj%2FIGsFAfTHvWQiP84mklIjrzgSYVX8Gn0V4zcFO%2Fpe6K9jHlxOWDp24VrEeSpPZluxke2Nd9FDdNmZ%2BX4%2Fqcv8qITcqtisq2APJaNEXI5HrXx5Mtc4afdZ4%2BeIy9I0W6EunxodA52Rly0AjYsB4sHoATrsKZWSRN87E6vv8DWH8Ex3J5wdUsTLtbcRIs56ZldwltBtVDxr9gPn%2BIrSsqb9Gon6Uag71WKlGcwiVJFj09wI46eTNkKjGGpGiaXYZuvZvp6O3BhlfzTDTMROoHn1p4qyPnXhyQVRaFfjzwUkdVp7iWpku%2BCPHLQ%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads.storage.googleapis.com%2F2309299121%2F9fc50cf55ecf7e22bc21ffe6aefc92cb%2FScreenshot_2025_04_03_01_19_35.png)
 
 #### Comments (9)
 - **典型的なこきです** (Apr 02, 2025 04:24pm): GGでした
@@ -171,7 +171,7 @@ LegacyShellは、BWDからのDMCAに従い、プレイできなくなりまし�
 
 ということで、使えるようになるかすら不明とのことです。
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads/2309299121/ad0889616effd011acaac6ed7e65766c/20250320_1251_ef7e163e98eded0b178986f8cd361283.png?Expires=1798186112&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=2YENntcj3p4Tgt6P26bErfsDiFr7mTR7EFNO0hDkDssxcnNy6IPi%2B%2FL83p0LnVzogdgEZ0Wy2axKGcrhsjd1iOl782trhOnoo0ZnuMXMGfZQyYPc1MhYmLfHTNCIQnjdjQnXKZIBz5jgpU6YICP0fZKCnht0IMg6%2BMi79NSRKTzzwAYORVLNN5JBb1x2I3xHnEImTdR9vTp36WM5%2BjVRxAnd%2F3Fb2rYm5djWLzU%2FfFOZX2do0E0qkjenJbtDfmFYGTfCLRqBnv1WIXOTAX76g4W%2F3lvM%2BzEneJ5YC7qrRfym2WvodX8Q0Dg7ZAo1UU2UX8G7HmlRC2x7oaCdI8S0%2Bg%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads.storage.googleapis.com%2F2309299121%2Fad0889616effd011acaac6ed7e65766c%2F20250320_1251_ef7e163e98eded0b178986f8cd361283.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads/2309299121/ad0889616effd011acaac6ed7e65766c/20250320_1251_ef7e163e98eded0b178986f8cd361283.png?Expires=1798192493&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=uez8f7tZfgO7L4MNgiRb1ODmkSGOjrp99UXMOgR4Soliso%2F0wyryr8M449bu6PNxUAybQ%2BTCz5d5ZjgBLMlQg3pvjDRiZez2Xv2g1FZKIHVpekymGFzQB4OiGHGbTD1HdrgQL79aH9coH%2F9uaLk2ifeex%2BXp2QQMnzAIVUrC5rh%2BtTpazojmuTMI1Pe5pWZc%2BGAuVi8FykHJjbTwuJ3G39NQvqffIiQF%2FRzUPwCwlmK4s5qDyi48hrfpvlZbnvx%2BExRUIdWzEN0kHNmbrEKU%2BTS2keUuSA0UddmJx%2BcrrOjeTz0ijHWr%2BWFkFVzNGOrZCuqLpNY0GBv00yaFpyy%2FdA%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads.storage.googleapis.com%2F2309299121%2Fad0889616effd011acaac6ed7e65766c%2F20250320_1251_ef7e163e98eded0b178986f8cd361283.png)
 
 #### Reactions
 - **Emojis:** ❤️ (3)
@@ -290,7 +290,7 @@ LegacyShellは、BWDからのDMCAに従い、プレイできなくなりまし�
 ### 4. るるるです！趣味は仮面ライダーの絵を書くことです。皆んなか良くしてね☆
 **Author:** るるる　バルコク共和国の大統領 (barukokukyouwakoku)
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2373055819/b5aeabdaef656ffc5beea2cf057741a3/canvas__2_.png?Expires=1798186112&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=x%2Bm52c8zj296dOo0q6reQrSCmBbrimlTJmXIeQgr0jDq3fkytvRrztPwcznYLPKkSaYat7slH7PQEob44Rmmcmj%2BlZL8oZoFkUbeujFAur4%2BVEM8PBMRNtSTy33L13%2FVN8Ru7P0%2BTuBl3pgiAQOOSfLfljAtCMQw0yCOBrmWLWZesPHphsovMw0T87Zxvp7SAmv1RTBJMfUy0dM7F3Lg4Emzpjbf%2FvQ4pGqcggg7EFA98KCP049lFiiXF5ThbM9TG6B9XohVpWgxMA%2B0fGIlD3hCuHm8ZW6vXdn%2FMseBY1LK7qayTXiBpxdaOydH81QEa9EYqo55zgroo%2BHh59y3tQ%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2373055819%2Fb5aeabdaef656ffc5beea2cf057741a3%2Fcanvas__2_.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2373055819/b5aeabdaef656ffc5beea2cf057741a3/canvas__2_.png?Expires=1798192493&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=RPfex3GsQa0qd30lpM7RsRhMG4r5xYWP49QeksAbdGH6IR0f%2B%2B0WNzcQzB4qBp%2FGjCBC%2F1Hxh%2Fp%2BBrFfrQCRovJG2BVFEnmZzpfLcgpr2Z%2FIRJiIl4XC5gVpNWjB95p3YJcnsEva2vNAffchkRBviS6WgxJ9K4FI3vuZAg21J%2BfFIu%2FTNTEujw9UvCVvfdefpsqJhkuecfdK%2BvsqNI3UXxYojvxbw1thHyCf0y1Bgtp1cM2W4tvaMBRC8YMmCQRHvUr%2Fe4qxY3aGJXu6x0rZlHzqSaVGE5456vuv1v8uZpFICMdWldCPhGFvPAGodBwcJq86Jne7GEoZm%2BOWfjmomA%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2373055819%2Fb5aeabdaef656ffc5beea2cf057741a3%2Fcanvas__2_.png)
 
 #### Comments (4)
 - **Adventurous Moth** (Mar 05, 2026 11:28pm): かっこよー  
@@ -726,7 +726,7 @@ yuraさんとSAWAさんと1v1やった
 
 神引ききちゃー！
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads/3239136421/034da9ba845bbf1e347b695b79557829/Screenshot_2025_01_13_22_37_10.png?Expires=1798186112&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=neyvsnejEr6f8wLOwVX8%2Fyk0GrbOucqBQiHdvEre4X2j2nkX3cSgVvkgNGzZ6XG0dJiRoqDR2slC2f%2FmhJuhF8KkXc5h6cfvIO0569ckzia2iKYlS%2BcGVg0L13Sgn1AF%2BgxzAM%2FGi7cicLJzTwnd51fv6%2Bv1oJzOArYpxCH6IaD%2FklJWspidQtZrXJL6sMryn0FJmDYkClapTqTZp51zZPD6V8MbafZ4iAwNwQDefcVt83lmV1djeGpt8W5YXwJ4srJslfMQU0zGm5p%2BkdOovhD%2BFp54Fovu5LfAuGIpFIQeRp7ToBxCXlpITmJRmbha9scpjSUXO9VGiVyIex1ctw%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads.storage.googleapis.com%2F3239136421%2F034da9ba845bbf1e347b695b79557829%2FScreenshot_2025_01_13_22_37_10.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads/3239136421/034da9ba845bbf1e347b695b79557829/Screenshot_2025_01_13_22_37_10.png?Expires=1798192494&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=hJ7nMhp9nDe09Qc4ClI%2FjzijCzqZpC%2BBswXFNF1IgJbAObrN70B7u1%2FcQkiI0yw%2BkVq2SJJVluqRo9ddoUfQu5sDKvzOsFUQ3BKV1HphTCxYV8lz5uCruSL5XlpZU2IOmo%2BBmQUmwZbnYUSSluykQdQTigmzZCOX3Rmq8fpaf4dcQzBzYS028apNGLfE2vIID%2FiaPenEQYA%2BXV%2FZ8iGqPQ%2BEXAqJleyHGMKpZGSKoDXrnAKXKKPXm4RvVahveMNg2owQ5yWq8VZ%2F2nVPs%2B6v0l9VA16SiNTb%2B%2Bv6Q7QB%2FgevsSxLI9jWVAfNU%2FnC%2BtDmSRbWEMgfZs%2Fea%2FmzPpSNsw%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads.storage.googleapis.com%2F3239136421%2F034da9ba845bbf1e347b695b79557829%2FScreenshot_2025_01_13_22_37_10.png)
 
 #### Comments (5)
 - **りどすまほ** (Jan 16, 2025 01:01pm): 🖕
@@ -748,7 +748,7 @@ yuraさんとSAWAさんと1v1やった
 ### 34. albino eggk-47 引いたぜ！
 **Author:** 見た目プロ (j5555522)
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads/3239136421/0dff9039d2c99c808d54576cb4956dbd/Screenshot_2025_01_13_22_37_10.png?Expires=1798186112&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=XunY49WEEt8L5%2BaNiFgpRA%2FMGwHT05FOskxN6k5%2BuR7drUtvhMXWItw2UUP5fwPedLoMP1cTJSmMocrAgxZCzCekwbfgY%2Bq6aWKrPbWNntc4WmEyNd7T2YgxNtZrIezWnPXSodL3S2wGbedl5ICRMaIODeJTu22FoxoYgqXkGUwrtGVvaaPfW7Xy%2B0bfW61RSTZcIH6pm3ofd6EitD84JVnIAAWIbaIb8dKe%2ByEs4cEPRL%2BMdXG0XzOb%2BwqkGlgToPUAzlPEKVwidkYOv%2B4YHq%2B7n8dbchaAN7DF4A9mqdfv5Cp1TbS%2FzK4ctrCHfK%2Bwmr76HpS9AydduI4PCRk0wA%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads.storage.googleapis.com%2F3239136421%2F0dff9039d2c99c808d54576cb4956dbd%2FScreenshot_2025_01_13_22_37_10.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads/3239136421/0dff9039d2c99c808d54576cb4956dbd/Screenshot_2025_01_13_22_37_10.png?Expires=1798192494&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=it%2B6UUz6HZAovPmQQuEfzIVNtEsFnOLLUbzHCrt3B2CpiMHoz76%2F0aspExgF1KS6WRw009tSiVtgCCcwtoMEaayDnErVnisl1BkM%2BoEAwyESQVocAt%2FyinLU0J4XMwIBwnACu3znKrEVh1f3qCi0Hn8RfrxoW2mK8qmw4Zo6ei%2B%2B6%2B6RJ0P5KuRf%2F9%2BRr%2BEAIyX5dI66YwG56mzCZKd4ZbuBW6nTvLiEsccD7%2FIRQ44NhhGqUnsNDj6lv6jG%2FNc7eVTXk5GhwNb%2BkXUTJYXalMJ6asTasQcnoxQfigeOs3wC82KNLI6HGQ9m5ej6Et87lXVDWRGXi70LYtL5PkfDRg%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads.storage.googleapis.com%2F3239136421%2F0dff9039d2c99c808d54576cb4956dbd%2FScreenshot_2025_01_13_22_37_10.png)
 
 #### Comments (2)
 - **OBUTAMAダス** (Jan 28, 2025 01:10pm): いいなぁ
@@ -976,7 +976,7 @@ Nanachikiです　なんかTokaに招待された　ここ掲示板的なやつ�
 ### 50. killua
 **Author:** rido_k4mo (rido_kamo)
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads/2499250589/751de5a404f0d4b22066fe424f8720e2/e60afe54_c58c_4569_9235_99d783b34a94.jpeg?Expires=1798186113&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=xj3WWsvgUDgN9lhQCkqWUshXln%2Fp9tQ5plO%2BB%2B5qaAtSWeDsy1s9%2BSryhpAVlwxDwAFPb%2BMbCm1%2F8DE%2BApfSsKndzyiR2L3%2B6xGUqgRrhTPW8xTlHH5yaoLRS2fiJfAa95Y0I66Hf1xhktmI5EnoaZafBfn9zcycwh4P4%2FDBKHr0cERxxRlFTT0a6H3PR6hQSR6xaIzHg%2BT9mtW5LG6wVeAubroO0Tkhiw8NTY6HD8uB1O%2FJX8pPr12Yi%2Bf3wBbNPf3%2Bh%2BoPstHyPrDX%2Fbzr%2BV9%2BTMMpB%2BD7wBwlgpSOyCVZLte9cjCm2d8gpLG0rfsTdaLMJFoOOUVf3NGajEhLUA%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads.storage.googleapis.com%2F2499250589%2F751de5a404f0d4b22066fe424f8720e2%2Fe60afe54_c58c_4569_9235_99d783b34a94.jpeg)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads/2499250589/751de5a404f0d4b22066fe424f8720e2/e60afe54_c58c_4569_9235_99d783b34a94.jpeg?Expires=1798192494&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=PHX5iFt%2FN%2FIQSHAhuHSdBuxc2OJ3kejPzqHbc3vZkmHi0jvSPWqQ8H3sZp3YR%2FppQsTljLjIxeaKLJtfrzdxJDMgjNcBgc4VXrfeJJv0ZN7hfJri7R8VCiNgb3KEo%2FpSg9uYQZdrpsUPv4IXt0r4rDrj7hyQyeOeKFTKt63fqerYNedPC33RRQVtJ51%2F889Kev50HOTqJY98pYGZsQ6OXTBsOVCg2jIfDaZMj1bbYjldSbIIZX93HzH4RapBvV9rGvJuRf6Q7hUNl6uTgwo7WTimP6rDTQSYmW2e5dajQzlHjnTieHYxPa4OMwdgAJyIAmgmyKA2mY6rcuMjaxyyyQ%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads.storage.googleapis.com%2F2499250589%2F751de5a404f0d4b22066fe424f8720e2%2Fe60afe54_c58c_4569_9235_99d783b34a94.jpeg)
 
 #### Comments (62)
 - **ᏁγᎶ » Tøka_Kuŋ_** (Jun 03, 2024 07:18am): 一応いるで
@@ -1077,7 +1077,7 @@ shellshockersチャットから来ました！
 
 名前 プレーン 始めた日 ??? 主武器 全種類
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads/2446597452/ab6501cc36c7846180888d26aecc5a36/______.png?Expires=1798186113&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=iWZD83hifsoID3X7kNbWXo5RvRKJHz7D7fpYzWZ2kSgWwBVkdCd0hT9ZiABo%2BaHjo0AYgNRBz7fo8n0CRpMwKwEDmxy%2B3ZHROmcRYxgdDBSolb8Rb3%2BvLRsos7tDJXRGmfzNt7EjGQR3yJALDx%2BSTPtNZfX%2Bym%2F23dy6pPNCigB2BuGfyFT2%2F7i9qW0WD9OyKXx%2FR4tm90MbnTIy5eb48x8GXfl0UCghhlbK1PLghvwvqhzq3W5HnE4OvIOKQuhayrw7v6EkZzoNIjqBfHKOiw8CgbWXsVyF0nQfOY39mE%2BerxzOdPKNxhnXO42KNiKfNaFFQfWBBIMA3XhyXVFT1w%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads.storage.googleapis.com%2F2446597452%2Fab6501cc36c7846180888d26aecc5a36%2F______.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads/2446597452/ab6501cc36c7846180888d26aecc5a36/______.png?Expires=1798192494&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=fFVbKqu7Iasah7yp5hXFnwgGPurfjG7EttP6E0yOWOsTqJu0cA5lfa9skz3pg6KSwVU3x91djYyMfKQlU4mXufblQ7Pb4aXETrrC%2Bu%2Bm%2F9NAf3q4p6AUOY0HgmzTgKE7sLftgRe2ZfeoOCTarLG2CrOOoUkR3Gkco15Qwt8n9x6guA0%2FmaeReyQNbzviLVUbvzLX4bbVJ5WVdOVxcfTonw3ZsOtGqqrzVQL5E%2BIDJvV0fPOKBzB9ltXCjafXljjSCyBEGWnQBPkKbDEQVTb9xdjH%2FiLsf%2FxVWRvyyus%2Fg6lA9xace5je4m0iAKUGSSeGZBgriRsAck8WVuEBs064Hg%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads.storage.googleapis.com%2F2446597452%2Fab6501cc36c7846180888d26aecc5a36%2F______.png)
 
 #### Comments (2)
 - **Anonymous** (May 08, 2024 03:26pm): よろしくね。
@@ -1096,7 +1096,7 @@ shellshockersチャットから来ました！
 ### 53. ᏁγᎶ » 麒麟🐲
 **Author:** KIRIN_RYU (KIRINRYU)
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads/2170841205/e767d620a2fe3752038c03065a4fe5cc/hunterkirin.webp?Expires=1798186113&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=a0Ilgf392RethDybCLh2Qy7e4pYbcC6R7g8UaCkpeaUWdONGC%2FhFHnsiD4yFyyURs6rsTWH2QoA4rewmXB%2FPzVU4LjZvP15bndqeumsGQNJfPJvorafp3xhcUtxLZXmNF8%2BIpm%2F79YJiw7t0xC7%2FzDEROU4MfZbAMM97392e0mjksis7z21i1pWh45m4Z6jj71Sz6OEB5jYGu4890DxLWhtPoBUDFi6oY6FYHoNt7ez3Iqtk6W5V0iO70%2B3VRos1lungJqTxTBDItdJp7hded6xpKeXgcR20%2Bouk0zaKB3KFAuwfXJO8uwckXhpA5%2FBv3jyFnTI2fqc1tBQjJfoo5g%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads.storage.googleapis.com%2F2170841205%2Fe767d620a2fe3752038c03065a4fe5cc%2Fhunterkirin.webp)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads/2170841205/e767d620a2fe3752038c03065a4fe5cc/hunterkirin.webp?Expires=1798192494&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=sa2WAJCSFfMN9YsI7RfPONZZujbWsOAbIwDLhLFUa1b6QqWHI08b9eUcSnZOipq1lGPxsuKXcMEnwRW9%2BthyQ%2BTzHmdT73XFI9ApRMxPBDt5CdzvkWfJsR%2BzIZVvtylUGKrcS2uoiZSAut2fL%2FRYyrpzOHgtSMM5S99e2AjUzCQMmWwOQ7NDGbXX7Efjpjj9r12Ls%2BPo58HVEoFMzIO67nNhwN7v2MXxQ32%2FglNsHAGvB1VMWbKSVHu7uxmNIZiT0ixDOgsT9DJ10%2BQMJndNmcz6BnrdogLpcckFiush43mGn%2B%2BuMU4DmYRKrOJ4TrHaP5RXO5863nzcXaDbfeJcWg%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads.storage.googleapis.com%2F2170841205%2Fe767d620a2fe3752038c03065a4fe5cc%2Fhunterkirin.webp)
 
 #### Comments (1)
 - **はるきんぐ１２** (Feb 13, 2025 01:28pm): まじかみ
@@ -1139,7 +1139,7 @@ shellshockersチャットから来ました！
 ### 1. 普通に酔いそうになった
 **Author:** あいうえお (gtr35aiueo)
 
-[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/3232514883/ec2e3ee1f4983361b025d3e4056c56e3/Video_Project_41.mp4?Expires=1798186113&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=Uzq6zw8R4xfpiO22SbE0eI%2But7biWQQtYfulph1QaHVPK4UOV2kE5jaEQBBDgloQIg4ea2%2FglY9CMNEjejgYaG%2FA1vkWhcMMQujqJZGYCCag3Cl1Ia4S0r1qUTz5ilAYN90n24MWzla4uuUmkLNje9LlvZmgObl3L%2B5mLas2pUJrAxolmy7qvajDLQnpz1tLlZrklnn%2BT614e2wNWDTj0eZhbF%2F6H%2F7K82KFJ%2F%2F5XwOgKw%2F41eTNuJujWWiB5FOuGJ%2F4eZRVkGbULwPOC%2F4tjpen5v00QqC4wK3Zf4PCYl6Kh4Lwg%2BWNCRAbYgWIZSNs9jNSg9m4S2kuzUbnMdluZA%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F3232514883%2Fec2e3ee1f4983361b025d3e4056c56e3%2FVideo_Project_41.mp4)
+[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/3232514883/ec2e3ee1f4983361b025d3e4056c56e3/Video_Project_41.mp4?Expires=1798192494&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=ecNgHR6x%2BHHfMK6RxpqlYt958IpeCZVGyfZF46QACFVRd1h%2FVtt87vFThPK%2FCs2LuOH5C3k%2BKWtosIwVxyxUk4HDaWQ7lmZrVTDGU%2Fe3BDqz9y6Nicb9vVK2wNHemalIWJd5jM%2Fy0rlbeVkqRSk5A9nr2vfdRIjtV1UFn4fc3Y9vqpglCVnZW8b1dRt0jy40BujPk2WzvGLNM3j9zzn8G%2FmFatuf0DXqTBlSPZjfGO6v2no5pdH05IRYfFOEh5q08BBYinJ6UUiZY4AGcWYyI5QWQXIDjVbpuT7aDi5OaFx5ToZcwTn%2BrLWYE5DhOe4msW658XDWlUs8hLzgDNNs5w%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F3232514883%2Fec2e3ee1f4983361b025d3e4056c56e3%2FVideo_Project_41.mp4)
 
 #### Reactions
 - **Emojis:** ❤️ (1)
@@ -1173,7 +1173,7 @@ shellshockersチャットから来ました！
 ### 3. チーターがBANされる瞬間
 **Author:** あいうえお (gtr35aiueo)
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/3232514883/e27deabde1f0af0e0b3760dd95820742/__Shell_Shockers____CrazyGames_______Google_Chrome_2026_11_03_16_33_37.png?Expires=1798186113&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=VyPAm2euUTEW2JOuRWbtru6uBIwmfQCEwb8sz806uDX27kj60rU13VVGjgV%2FO0aVVZMK7HlLcXDT2HvGpJd2URwD9qD%2BTeG0ji02eudW7YSFDKfkpKX0p5g5YsVs%2Be5R1lLpNFLE5EVi8k1mVC48bUWxq1%2BbIdO8VZfAmFxc98L4DDOt2rwIYF1vL3AZmGs8XYoXiFu%2BRFwPB3sxc0pJWYl9u5nhkXIVLo1i4Q5A8Busye3UeLEQAv2egRWEooMW8S7CNDMsFZ8hIu2kATuF1xsGTGMIaGeAtKf8PT%2FesKVJIttqgYAp4BU9KtjreVaMiHq28hjTcJX8YqESb62CSA%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F3232514883%2Fe27deabde1f0af0e0b3760dd95820742%2F__Shell_Shockers____CrazyGames_______Google_Chrome_2026_11_03_16_33_37.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/3232514883/e27deabde1f0af0e0b3760dd95820742/__Shell_Shockers____CrazyGames_______Google_Chrome_2026_11_03_16_33_37.png?Expires=1798192494&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=jxLs3LNrybM0vGDrKSIar6qjpKu11Rj%2FqeB572J7K%2Bf4AGxGs%2Fd8OIVn2J4eFs%2BoKnfrcgPBydse%2F5MLoVkCbLeyPep6ILheF6iAonrHXEVgCJInqAEL6ytF0M4PqWilUm%2B9yZwVgGpcrtPlE8acayRVRAbhd2Whzq%2BjWUIQ7o1yQulfhF2TM0cNCRmDlyBPyHDr5fGUYgulVSsBgCkTul3hYR04JlC7FufIsEKllx7Wlc6zEekIwe0ofUJPvyKbn0I8ImAnze9A%2F9QRnkD%2Bn1OX%2BcCp4TWBIIqVEVFKBC4SYU7PUwfQGkjh0DDyWTYAnGXjadIeFA1Hm7dSr7yd2w%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F3232514883%2Fe27deabde1f0af0e0b3760dd95820742%2F__Shell_Shockers____CrazyGames_______Google_Chrome_2026_11_03_16_33_37.png)
 
 #### Comments (1)
 - **あいうえお** (Nov 03, 2026 07:38am): 報告されまくって無事BANされた
@@ -1192,7 +1192,7 @@ shellshockersチャットから来ました！
 
 どんだけ素の状態雑魚いんだよww
 
-[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/3232514883/e8ec81890c61ba9a8412aaa7ef6da421/Video_Project_32.mp4?Expires=1798186113&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=SgsDpjZkcR%2F3KcgcJNlZjsF0U4Wg%2FWFDoo4yUoJRxJyKz%2FsveE1jPM8mDBhgEqJD5X7y%2BW566HU3sQWFv5i0%2BNrzErv%2B8O6h0ijbmQ9%2FiCR%2B8613bHWCbpyaTbMsN2d5PHlp6P2R1u%2FDbEeV%2BcY7HyPydirQD0ARVezsFSCg17aT4%2FjQgZ5K1L56Hg95Fp%2FXqVEcptEhX5PxNPGnTmHCtUXa4qAIwMGubeEo9Fe1JyybhibchjF%2FUoRm2mDjTaJLnzIFtaZ2MVMRz52FKbGkoV%2FgwKZqztXnIZohgNaeMi%2FNqwbGiX%2BH53WW4a9fhkiq3v99CJXohCHvKKD8fFLBZQ%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F3232514883%2Fe8ec81890c61ba9a8412aaa7ef6da421%2FVideo_Project_32.mp4)
+[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/3232514883/e8ec81890c61ba9a8412aaa7ef6da421/Video_Project_32.mp4?Expires=1798192494&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=TkMG148jUugLGAyl5gjvHJuM%2BDXUFBbLMUQtlTIeihkC4uUv%2BpYva9ycKqx1NL9tKUVjYsqIoI0O6SojBIgPhY%2Bh6DlzhYgyuY5DPTSs7iCm4tU72EbxKoO3UmiKcad2oJnYOGuaOBtnCiuF3tKoalIcZsxOrEB%2F%2BI3wfUPapmMHsCAWxiUX7v81euDlUNfl8boBoa3MNzFXMLXHzNaBrc6erULWIzVc3YWje%2BOd5kZAMHtwltMCrEp%2B94EjkSE79BafYGh9jguKGXet%2FMqQLwt%2Bc3e8yrtaZ%2F3KItu6Av%2BeowHh9fOB%2BKVMUhYVJHW7vTW6brUfS2wortednZ6qDA%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F3232514883%2Fe8ec81890c61ba9a8412aaa7ef6da421%2FVideo_Project_32.mp4)
 
 #### Additional Information
 - **Post color:** White
@@ -1208,7 +1208,7 @@ botじゃなくて普通に人間が操作してる(ピストルから切り替�
 
 オートエイムとダーメージ増強のチートかな
 
-[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/3232514883/48ef89f830784c9ebc57ac2fb5cdd39e/Video_Project_30.mp4?Expires=1798186113&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=GouTfGKdPw32RpjpDQZquta8uS6cgPbBwZQwTTlKrYmXIL7cXm9HH2TVx2A%2BNLlVLyux6PtPerP5R5W2IO2FIKZedlGtyz1Z2UK0i26ysCaSTSDXrksox3r9iXQ7XgqaJON9KHPSBqtARbgVy3bRA4OUF2rLd%2BW%2Bea3kft8HanyP0esck3iovhp0gpFxHgzFVfFmWu6bR%2B21zhbWSRR3O%2BfagVLRYyhxRMO%2BGewPzn5Vhc%2Fr1SdAJsMaugtSNdbw2mcJXnpd03BSnhY6N5GlxQyk7aYepIIB%2FmkDIMsZkZli0qZmlPh5lzjSFPQ7KXqBidDJ2dGRY%2FA5cGfQUaM8EQ%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F3232514883%2F48ef89f830784c9ebc57ac2fb5cdd39e%2FVideo_Project_30.mp4)
+[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/3232514883/48ef89f830784c9ebc57ac2fb5cdd39e/Video_Project_30.mp4?Expires=1798192494&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=X4JnNPSI80motjIUZa9YC3wjjBcbMb1mhfL1EuRQdYe8%2FgRqorNJCLlYD5b9qIr1fT%2BueHZ3Dt7dOqabSNyPlfOxw8ZgKVUzSjK9fARz2lgfuRRuHpLJ%2F6rWc5ZtLq0R3Ndt%2FA9Ie4amAOvAjKUpiF4%2FUS0%2FFwnpPRFG5nsvniPGenCP9j3nAhyHobr%2Bgy9wuDaGLesuzg3LZAFApfOQiH6oEctmHm5xEfPAIgmxhX4rkV4AMMDATDnvvn1g5TPUBX0HkdfKFB91AsrbZwMkaHUqC92htGvYH8OX0x0NsEfo6XU1%2BwOkmwqwVuRfflvGQKNUEtu%2BCsq7%2BzfjnEMEsg%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F3232514883%2F48ef89f830784c9ebc57ac2fb5cdd39e%2FVideo_Project_30.mp4)
 
 #### Reactions
 - **Emojis:** ❤️ (2)
@@ -1225,7 +1225,7 @@ botじゃなくて普通に人間が操作してる(ピストルから切り替�
 
 同時に二体消えたってことは絶対そうだろ
 
-[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/3232514883/699fbe63618538274529281ecfb85e5a/Video_Project_28.mp4?Expires=1798186113&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=qv%2FT6gD0J1V3aEMV1DTZpsPyq1JZykVVaPXLjx6pmGfLPprAGx%2BlyNANDWjOiv%2F2Eu2Jau9W57%2FlIV8Q3x2pMQdLnE2sYB764xfc4VaOlIeaIrNu6qg1K0ewpDn63VaxXr%2BthZPrZWEn%2FlqJar7isJnt%2F1Tmp9qiEitlN82gVIrIQJuF7%2B00xfdSUa4YN8F0TrjkXnPenUoVe0n62x5JJDXSVFtBIkhf1MtbaOtyvsdECV02DicvWdjwfj15qVDBs8J0ms%2FBLpRwib3mpO2xkjD9XLaC6Yrmubo6Lc3luphH8ivtNCr4TNUoYLLD4SO4L3QH4vKlvvSMP65VMrP9Mg%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F3232514883%2F699fbe63618538274529281ecfb85e5a%2FVideo_Project_28.mp4)
+[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/3232514883/699fbe63618538274529281ecfb85e5a/Video_Project_28.mp4?Expires=1798192494&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=2gMabGsouI9TBFanGERDEthPt6ENLL%2FAv159OPwgI4LmanZ%2BrXE2jkzI9zgL82Ftxm3hdhLVPJQE5gLDUZ%2BOiLKAmE0CYE%2F1Ob5h0jLyAt0RWKesorjXhyUkof0f%2BTubFmU4fxAzhcp9sxr6U3YZ0PWEiOuoJ%2BuEwxInyyFJs7n5U5i8%2BeeQnOim8xU7tyLzAiTz20tsjMepG4dcI9LDusPVPeFIaw9hxHgIk1YbF07ul5exHQ1ux0TdylIZSjPtcc5e1bxxP1u%2FlkzV6tmpLmw9xxU38aD%2FzCE2hVZAlLBArhC78Bxrl7qW41wh759GE%2BtIK9s1rI9%2F%2FQgjA%2B0B1g%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F3232514883%2F699fbe63618538274529281ecfb85e5a%2FVideo_Project_28.mp4)
 
 #### Comments (1)
 - **MC車椅子レーサー** (Sep 28, 2026 04:40am): すごすぎ
@@ -1274,7 +1274,7 @@ botじゃなくて普通に人間が操作してる(ピストルから切り替�
 ### 9. ケツついてる
 **Author:** あいうえお (gtr35aiueo)
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/3232514883/5a06207ecacbf9d8a6ec8daa5ed06c31/Shell_Shockers___Play_on_CrazyGames___Google_Chrome_2026_04_02_18_52_18.png?Expires=1798186113&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=cvJKYqALQa%2BYCVzt1wCy8dbdIPrnvg%2B2ZwhiPC%2BeAprZsxT9eEHmxwSmp2lKgbQzF9%2FSy37aC7cDS8i%2Feg16I9xwPdcawIRB3o8uChcMtX9ZD%2Bv5r%2FodlDcT4ntTA6n9oHBkNS4v4R5n%2FcS%2FqGnlrFGWAT7Xa0xNFgf5naVWJHUQTiS%2FpiqyLt1cZo4VgL0SFdmJVWEujwtwJTGPkhIwi51L5DoLRofs3ex6EtTfVbKZ%2FIak1tVwCff6FG3ztZ%2BJw2tUF0k8eEbbfGzt6bF%2FeRtS4Ef45ks%2FQ3AZVTr1pau4Iyn6x12COhiWQ7%2F1yUBHX47f2s6JjTxMRfTAweRwtw%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F3232514883%2F5a06207ecacbf9d8a6ec8daa5ed06c31%2FShell_Shockers___Play_on_CrazyGames___Google_Chrome_2026_04_02_18_52_18.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/3232514883/5a06207ecacbf9d8a6ec8daa5ed06c31/Shell_Shockers___Play_on_CrazyGames___Google_Chrome_2026_04_02_18_52_18.png?Expires=1798192494&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=jh2eA0wK9rybSPYomhnqi8Uo1F84AzEd22na8kRIkSJ87dtcqLuMqMaM0UTw5I8L1ytzARVIbGHrYpRP7cenI4uc9c1IXrYOkBw4yla6g9KzgrFrIgy7mUBnbIaNX6jJYlC%2F%2FKSlsjdJndzIXftiKQMa8oQPDpAbSmJWqdBfEYIJ0VrZFszKr5d74McCZsaHOjJQ4%2FAvrtLdbFe8o2hVzkVfWX3Vi5wctJtUemwOyMM%2BS%2FcarQ0ZD4RaLB%2BYj0sE65%2Fu78HT0AAZmIspShkNqWIPvbQpax9k5Hv%2BmMps84EqKm4HLtqbbF922c%2B%2B4ON8K1anew4Myo6AjlTTIjSXcQ%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F3232514883%2F5a06207ecacbf9d8a6ec8daa5ed06c31%2FShell_Shockers___Play_on_CrazyGames___Google_Chrome_2026_04_02_18_52_18.png)
 
 #### Comments (1)
 - **日本国民の鑑** (Jul 07, 2026 12:19am): 草
@@ -1302,7 +1302,7 @@ botじゃなくて普通に人間が操作してる(ピストルから切り替�
 ### 11. ロード画面から進まんのやけど
 **Author:** sknt
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/5192848575/49b20111b3b0a3c33553262b908ceeb4/Screenshot_2026_02_17_21_43_49.png?Expires=1798186113&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=xIanh8L%2B%2F3HpotMdgJPjVa9SxzgUqOxCdrNRhWHsz%2B%2BYeEe1tzjpG1%2FH3LVt%2FGjUi9TZDyjPhqffnbuxh5W8c1hLp9oj%2FrWpaUhZa%2FOjJHAyCuTeB1hnLSXxqHm9GZCTvDUfgZ6wzdUrdNb5ayFBTaVrdcUJlnrywmr9PpUwl%2BUoVSnhXj9QKiIiy%2BRLORIoVhRbim4BaUs9hdR9r3sIcsp0mgQXhtEwOqTNgV9HTnaHNDRQ3XKp7vZLlS%2F3ipPmZSiAUSJl%2BmBVg4ArHkdeSnwh99dMxrDlOW5gb%2BszXCbjDYgtT8gS15NkuAMyqrvCPhKezsehqCKqmA2LDtxh%2Bg%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F5192848575%2F49b20111b3b0a3c33553262b908ceeb4%2FScreenshot_2026_02_17_21_43_49.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/5192848575/49b20111b3b0a3c33553262b908ceeb4/Screenshot_2026_02_17_21_43_49.png?Expires=1798192494&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=p%2B%2BR1vg66JmGBES%2BAMbn90KaAkjqexL7IAyDDkHY0a49qHfE9L6NphsKRo1VLPTS%2FyymB%2BLiso9NSdS%2Beze2qzYoUtwBz2BgCTR7Yh%2FsL3BVr%2BjA8Wy82tdC6z%2FdeiJm8hTL2SkbFlVmg0itTZ3TsUrC7q9Jfbeo7ufQOp7MJphlmlDfYBlWCL4BDRRoSDr0f%2BdXKBgeCfBa3DP6amDSd%2FPYI%2FPWR1dj%2FgeM%2FcznAmI4nEn3CeRJZ6ahFgxgdq08nz9QUjKwlXSqlmBG3XpmSS%2Ff1SITxVQCns90%2FOcCKuFH2C%2F%2BwggwFIqitrShfkj8CKDH%2FaVbI8tJz%2BMWxQ6KuA%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F5192848575%2F49b20111b3b0a3c33553262b908ceeb4%2FScreenshot_2026_02_17_21_43_49.png)
 
 #### Comments (4)
 - **＃総統閣下とペア画！ ✨️🇩🇪🟩ふっじーの「ふ」の母音の「う」になりたい.........🟩🇩🇪✨️＃煮物さん＝神超え、jojo＝神、ふじ＝最高** (Feb 17, 2026 11:03pm): それなｗｗｗ
@@ -1322,7 +1322,7 @@ botじゃなくて普通に人間が操作してる(ピストルから切り替�
 
 ｻﾐｼｲﾅ
 
-[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/3232514883/0f07c544bf60d683c56314317d71c349/LegacyShell___Google_Chrome_2026_02_10_21_11_42.mp4?Expires=1798186113&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=8C7CIyIUg6eoWW%2BYieIlLarUtOQIyTaTacGBXWHQ8X7g0kvSNexUliL8%2BUOJMn5nqdnviSjdAyJ%2FBW7qOckEyGLVLWPRWVh1cuuELJCdr675G0k09biVqk8IiQ1bB%2Bg9l9IhLw1osMZD9WKPTEzpOUgYvHLeqhx6%2BhSQJT2xGCYcq0FLe5yVH3O93DRLcFhj%2FWYLiCfW9YBVbF0ooDpsd0y7%2B95V6Mk4H6AlucZuBv35jKjNT6RHpQoROF4NnSqlNgDknfI24IQU7VggEuAx%2BALYyNWVMkc2urwVUvF1VboZwGdCRHMR0Zb%2BcmdbBypUszRcmr1t0EeCKvkVX%2BFW5g%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F3232514883%2F0f07c544bf60d683c56314317d71c349%2FLegacyShell___Google_Chrome_2026_02_10_21_11_42.mp4)
+[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/3232514883/0f07c544bf60d683c56314317d71c349/LegacyShell___Google_Chrome_2026_02_10_21_11_42.mp4?Expires=1798192494&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=5JntD1ddFRdrbP0KkrIFzFSIapHPhKJC91xp%2Br8jgf2F%2BWWFlMLe7L%2BiGZ51ps839wS9CpMnMSvbflACW0rmmrEDaLSplrncRd9gGAIhwL%2F%2FcGf2zAaUtYaHzWO%2FdR0wWAkggjl27r0%2Fw%2Fby7gJKVoPQOg8dpbuRzwPROd%2FXs3p7Be6rYVjfEbloh3%2FDYv5jSs%2BdfCC4gdb8x9xoOrKHlUJiRh%2BirEksvF849anSO2YtVIE9%2BMqcNf51Hd5PRUDNPVMwcDhPJ2HYnmJuMtUEmIT0a%2FTCZO40Z5IfcItont0CxhgFoOBy3WNLd31eswQzuCsq5PG0Bfla2YbYtsebxw%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F3232514883%2F0f07c544bf60d683c56314317d71c349%2FLegacyShell___Google_Chrome_2026_02_10_21_11_42.mp4)
 
 #### Reactions
 - **Emojis:** ❤️ (2)
@@ -1337,7 +1337,7 @@ botじゃなくて普通に人間が操作してる(ピストルから切り替�
 ### 13. imihumei
 **Author:** あいうえお (gtr35aiueo)
 
-[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/3232514883/8a4e938fcdf952ac10a8405752f4ab6e/Shell_Shockers____CrazyGames_______Google_Chrome_2025_12_03_17_55_32.mp4?Expires=1798186113&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=UiyGv1SMnQa%2FTFJrSPEwprtIlSAOVn3DLUCNfCrYpeHuJ%2BT5hzc%2FJczSEaWdEYTJ8T6H%2B5hL%2Bf6f49o77p12rGYABcGJueIdE%2B%2FG7R71CUBMZBbUYol%2FLMZhKneOUInRmTF4tvF16CEmLb%2FUjwFS5YdqbfHCyKdDA%2BNBMMcxFfbBYEM7B2ru3rvsIBcFa2ozhSZXhKx2KpDhkabm4oLf2PjU53Xl%2BafNsXOMTIdsmyV2H60VqpQs7n9O86QBvOd8SaW7M1Oz%2FzT9modaJTsBBGgHMER4Gg4%2FNHUubd9Mul5aw4yg7D9UxMsO7QSCq%2FF%2Fkj%2BH13LvBfmpjTQTMxVUCg%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F3232514883%2F8a4e938fcdf952ac10a8405752f4ab6e%2FShell_Shockers____CrazyGames_______Google_Chrome_2025_12_03_17_55_32.mp4)
+[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/3232514883/8a4e938fcdf952ac10a8405752f4ab6e/Shell_Shockers____CrazyGames_______Google_Chrome_2025_12_03_17_55_32.mp4?Expires=1798192494&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=MCqA6LUAuoZPYl8tcM9QUrP6HCByq1F9V0RADggdZg0i0h293dur%2Bz3gh6wejdRCQeeVMFyKQvvg2SEFf2VcjZ9FyvmrQ6nTIdILa12UkNNcqDDBMSHdSUalhgQZIX%2FrjEgjS4z9B10yx1sVYE81WldNMCwbbFcSwWaA0LjgqCh3nnYaaNFF4gZOgfGMBDOLWy2Jt1ISw%2FPEtFbcntoxn6Jut3zVzXgJZv535gFNilw3JYTWrDzGG%2BhjEdP9qXm%2Brz83iWUy4y%2BXqwM24G6qZ3ZANuenxY8Ag2MTa2Ty1UBk4CYW5QVRIlRVkBZ%2BkAUZ2Dfje3J9KenhVgn7os4sAA%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F3232514883%2F8a4e938fcdf952ac10a8405752f4ab6e%2FShell_Shockers____CrazyGames_______Google_Chrome_2025_12_03_17_55_32.mp4)
 
 #### Comments (16)
 - **ᏁγᎶ » Tøka_Kuŋ_** (Dec 04, 2025 06:34am): ww
@@ -1394,7 +1394,7 @@ botじゃなくて普通に人間が操作してる(ピストルから切り替�
 
 YouTube: [https://www.youtube.com/watch?v=oWk54O7s9Qs](https://www.youtube.com/watch?v=oWk54O7s9Qs)
 
-[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/873f011812cafeb8d3a0098fd6fa5718/Shell_Ranked_Collab_X_1v1_Tournament.mp4?Expires=1798186113&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=T1DNwhIO8A6r3vn1Ix7zWZ%2BiFxfTL8fjMvYvnf7UrJ8DgMrPqSTMTtI70pJCq14VbAstKNAPNydcoyVLOQFNWCQQnw7tJphrAh7e2jVv7le52QEsenVufobYfCKLSz4V5fweqUS%2Fxs%2FGcWfg%2F%2Bj7UAJzyhpZXOsX99FrHFsA1VA8ruy3tL5jsWlgStyrV9MxYRtn7vWpvgMj6KMIgbw%2FDgHlpD96uxVjt6dVSH07r6oIb31exo0ID%2Be%2B9uDAihFf07aXtwj7QejCM%2BDU9Fvc28TYbcOlCKjH1XLrBT5XTJmQfiprQUQzCglKhLOffMaXqCrjRzZsuRwCUCT2Mqc2zw%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2F873f011812cafeb8d3a0098fd6fa5718%2FShell_Ranked_Collab_X_1v1_Tournament.mp4)
+[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/873f011812cafeb8d3a0098fd6fa5718/Shell_Ranked_Collab_X_1v1_Tournament.mp4?Expires=1798192494&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=ktswjTWcRY99gzXOWp1Cq6LapEgBxXlPzpu3yI96YtzzZyG8FRQRshV6hDT0lxGcYZblJYYATbmOpwXdVMAtcoost8LOfWWHujOiMZvzJw6UggCqPPKgMtZTqcImwgJHER0172cqLJjKFtzL1aj4E58jiRF3%2B%2Fajk4oACU2wUTub2ppf7iDhkhfoXCAYBOgiEDhwmZgURblAbR2HUSdkZbvsa4UDHhL963ZUWDDVNTTU54klCvEgVJL8JUHh3qqH%2BicCbCx09Exp3%2BkFKszSM6uG9EbMX0ujuq%2BTOo7bpX5vaEt7PiJK6Ws90dTkJhPH4K%2FyPaZdP%2BE2hyBOUpt73A%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2F873f011812cafeb8d3a0098fd6fa5718%2FShell_Ranked_Collab_X_1v1_Tournament.mp4)
 
 #### Additional Information
 - **Post color:** White
@@ -1437,7 +1437,7 @@ YouTube: [https://www.youtube.com/watch?v=oWk54O7s9Qs](https://www.youtube.com/w
 
 **Author:** ᏁγᎶ » Tøka_Kuŋ_ (Toka_Kun_)
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/935db3c32cd5b4cb88ac90bc9453cb2e/image.png?Expires=1798186113&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=2l3Lzc%2FnJgMHjjWlDzLubhGtsG68KVbjaQfQyEG%2BYySj9w%2FhetiFIIn8VqoP4tUKjgolEORnfDbdJ%2FbpnPbAnUOTaX%2FndVPC2vfKS0s1xwwB%2Fnog855ITV%2F7uueYM%2F1auptLwY%2FvbMxsXu8vZf2wpPsKbBnXwM5KnVpPQ1c%2BF8zmF6CfRG%2B%2BCJbOsZS7DLcWWnCGXDW5JIHDO6vTDGVUGxu%2B1phRVuLV8AbZd6NbUKYj5vHoxj3ehpwKek2l5fFWrCaOhqXXzTquiXIT4V1XNdQJOKbc0dC3ojlnTeLoc5m8R6qSwin8PrRlC5qyipLicDyEF1ezz%2Fw9evIUw%2FkYyQ%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2F935db3c32cd5b4cb88ac90bc9453cb2e%2Fimage.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/935db3c32cd5b4cb88ac90bc9453cb2e/image.png?Expires=1798192494&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=t8BhndQQ3gCot74nenrBjs8pp3SqvKNcBfHAILycPPsz9ogVD4mEmJOuO%2BsIB3x6Y8lK5jhCTe2pPXgaSJEKuHdaorifg8JQBsc7t0eFut0Eck7xUk%2FWi2567PWv%2FYoyaBXnBDZpDpkiseewLDZzhIF5ZdxVSpW9f%2Fk70PpccQEDzSKJkecRIykKI4HpZGoP6A74DIPObMvu5Mzl8fhh2YRjToks7rM%2Fd2rcTpkUv1an2FwoU69%2BCtXZrqi2%2FjAKh%2BSbgbN9BSY6Atz0rxf3DhitILR5AOvwO3iZm5NsKVQTEddFYDTKBinrlpWk3avvObqJPAEFMFCtcFywWqNXZw%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2F935db3c32cd5b4cb88ac90bc9453cb2e%2Fimage.png)
 
 #### Reactions
 - **Emojis:** ❤️ (2)
@@ -1452,7 +1452,7 @@ YouTube: [https://www.youtube.com/watch?v=oWk54O7s9Qs](https://www.youtube.com/w
 ### 20. Zaxonius stampっていうcode当たって俺持ってるから抽選で誰かにあげようと思ってるんだけどそもそも欲しい人いる？
 **Author:** taba (nova82812397)
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/3346092100/816d0d105e69300c3257cacffc1dc1dd/Zaxonius_Stamp.webp?Expires=1798186113&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=T3u0d31ykClC%2FHrHYElBjggcds1T6QNXVdQ9UfwbPsQuaMXSQDg6kKnFJVTgmTRSmGEnhaAJRlMSE0oOyaWJe2JLHj9MoXgBPluHviNKlcXPXJp7yHa6nUnJj3vdTOTSTO3iE%2BpSn8vnRhP4shovE9RlU%2FD9DnqeoNwsmiIpR%2FTaXU8twMYDLAyvRM9dzV9mHnU2O%2Fa9ovkiqyGfLZ1UrTgAzyw%2BpuSztnMy9UQO5gFTftJaMCRhpVWuRIkjtgD51OY5oR6uwvEeEwUQnfxF9%2BKxpXZIXYFjympE6KHSXmhYABfAG2szseQKt2pHzEB0mHnMlmWohxBmd6fkdnZ%2FiA%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F3346092100%2F816d0d105e69300c3257cacffc1dc1dd%2FZaxonius_Stamp.webp)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/3346092100/816d0d105e69300c3257cacffc1dc1dd/Zaxonius_Stamp.webp?Expires=1798192494&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=GfP8s8of0FK7CMYF4bbAytnmNBIt773hJ%2BsSq77nd21R3setVGh8IdySycEBsKKk0RPXvM%2BzL3Ux%2Fb7%2BtkHXiIHsbyjonztjfO4jurZlIz7ClPTmmY9vzZIQ4qZAcH7YD3fnw6Dag5x9%2BGv0P9wnf%2FtTTLouS8zxMutKeF1ZN9slnAFER1XjLJjbXmu3LnJuga77lpg3fPxQGJR8usnxWQSZ54S750lbnWXkRNGK9D8Uv9flGKIiiH9KYBqQtyP7vL2iwJHSxRDWPu9dLEJxwNzX8WfSJINcy%2FO8mCbG29up%2B%2F8P1akQ6WlPL16SYxl8fnggj4XYewuluuWHO2Epag%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F3346092100%2F816d0d105e69300c3257cacffc1dc1dd%2FZaxonius_Stamp.webp)
 
 #### Comments (3)
 - **ᏁγᎶ » Tøka_Kuŋ_** (Aug 03, 2025 03:13am): くれええええええええええ
@@ -1832,7 +1832,7 @@ YouTube: [https://www.youtube.com/watch?v=oWk54O7s9Qs](https://www.youtube.com/w
 
 あと宣伝で身バレしたくないので
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads/2619376486/810de6256bcca593c429580dc97f10a4/_________.png?Expires=1798186113&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=JT50ZOjNEPAYexo0rtub15IKEz3aThJqIk1TfQtGhLtP2Ii%2Bu2qUScUDrTIVi5qW214alXGHCOyafCkkSlh61x7oyssqX7hGwQPGA%2BaYg%2FM4QvDHGziXPS48Og6UevdPSM6skG3zBfabai0NoNuQR4DHZwDkrN3MlByZyb3v2j9f25wdSY7P04o8RRkQ2bLToqCj6g7gaYhCBlEAzjDgvtVgzPwT4Z0UGQus6BiSJ3KB1%2Bn26sowaZCZFNxQRgvILsqlmnWsjzyl7NpuqbwjFBpj8WnzztzO5um4ia2JIjGJUK6h6Qt8lqAn8dhnfnRHzqsw6lEGVgN3H1DROYNOhw%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads.storage.googleapis.com%2F2619376486%2F810de6256bcca593c429580dc97f10a4%2F_________.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads/2619376486/810de6256bcca593c429580dc97f10a4/_________.png?Expires=1798192494&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=y%2FVPpSFhe0eMIguUXRn09GnBeCLpQ6pV6JyvVkkECi363K0SFFkzd%2FRSd3XWLJLDcKdNNbtKVKGa4XWGD7tnL0CSaEu%2BR8d8jTkSfwbkmx41ntDkMYZTmIm7nP0L1GN8x2msZCPNOL%2Fj8p941Q27WL%2Blv%2BtPOKFhCGAPVNURv%2BWNsS3cZYlGJ7NyON0K06%2BbUxNY8tk9GjV2UbJgTxlj0SRnaryaJiceHT6bNEPWsL%2B6J3B3BwaBFoVVoua3FhzDfDGIrMdAvfLdzGr9anr9oKA5iFUupOjq4j0P9F0LhLYoAFCMWVcmTjYnPv06m0GaFZaVBOCFrauPJA4ukjwKNg%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads.storage.googleapis.com%2F2619376486%2F810de6256bcca593c429580dc97f10a4%2F_________.png)
 
 #### Additional Information
 - **Post color:** White
@@ -1844,7 +1844,7 @@ YouTube: [https://www.youtube.com/watch?v=oWk54O7s9Qs](https://www.youtube.com/w
 ### 41. 学パソ民です、KDRください
 **Author:** 典型的なこきです (kokkiEX)
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads/2619376486/805c64e6e3993e48a7781b1c604093a9/Screenshot_2024_04_14_21_14_48.png?Expires=1798186113&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=oBzG72IBLyZAiXM4NI9UVjfTmwX%2BtHJAQjAQvP71ShxpSXJ7lGG60rcC89txZBccdZ1YsoZ%2B083kOYp1hCKMxRVnOUQS3bUDLFSls09r0fXN23ickQT8%2FtHVPd%2FsKVBF93CXzrXiGvgZrwuuJGcYMT3Rj6zr5r6RbCKiuSAg3TBOSS2mwc7%2BndmTtBYoCc4McZlR8bHrW5GS5no%2Fadcme1hRvO2AQVHbvBBiwN%2FFQ2t0nj1ZmS9C%2FqkMzYMaxfuyU49mo%2FfFkNKFlL3eZBuWmvM1Yc0jv4tUL8XGhttrf7Y0TJndRG22boaMk%2F2CbRt0whC7TiewlUnHN6zC3yKZgQ%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads.storage.googleapis.com%2F2619376486%2F805c64e6e3993e48a7781b1c604093a9%2FScreenshot_2024_04_14_21_14_48.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads/2619376486/805c64e6e3993e48a7781b1c604093a9/Screenshot_2024_04_14_21_14_48.png?Expires=1798192494&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=2f6IWJz2BPDZFK%2Fy6ot9D%2B2c0u2IbhMs6zVW1YxYy68ND6SJUSVEONzOt7SX3E%2B7G8zTMys1PB3hGyIgxynVUa9OxcFJ5zTDRP0U%2FtP4y51bKv2nSfggoQHf%2F%2B6RM8V7MRsbXpDiskoNNPFIsp3ybEaDphIEC2K3tvBy8XV4Yd3pgQwV772oSLt9PKHvehZGTkDEAIlxrQ9%2BUUid3pAVCknOHErO28z2z%2B1I6bx8ociWcbNdWe4weuwcOJOqu1df3ONSZ%2BOKpmTriwZ8fhGuj5MVhJeuEk2R1NG7OqHrEPhluGm4ufu%2BUNA9WeTm3zVQTagmBaWtv5ZU7FEmy31n3A%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads.storage.googleapis.com%2F2619376486%2F805c64e6e3993e48a7781b1c604093a9%2FScreenshot_2024_04_14_21_14_48.png)
 
 #### Comments (3)
 - **ᏁγᎶ » Tøka_Kuŋ_** (Mar 03, 2025 01:17pm): 去年の4月のやつやw
@@ -1861,7 +1861,7 @@ YouTube: [https://www.youtube.com/watch?v=oWk54O7s9Qs](https://www.youtube.com/w
 ### 42. テンプモンキー消えた
 **Author:** 典型的なこきです (kokkiEX)
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads/2619376486/249218cc18f0b0543b6bce64ae387603/__________2025_03_03_221104.png?Expires=1798186113&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=WjJGlnfmc4PllyxsNzngj6jXW0obB79%2F7oBeJWXl%2F%2FFyVVbE6MJyzAWyg3rVdiYR0ZSyDLngJD7Dx%2ByYicCZqklQdcZd1XCRk9uD4vXv0Ft%2FKb3kyAjBfZkK5hb9cMQ4hrO3KNYcl%2FsA%2F88GiE5jxbjQm7t5jdG%2BWERC5Z7YLL%2FS2iLIcYTNn27Tl85ujhPAFf96AtMZujrVAGIReP6MtE9XyTzCwejVR5cD1hS8bxfthLepakIGP7NEe%2F%2BxDevUKIQ0Sn7K72cVXnagGm2yDZUziciMFc5640RrUbj51U%2Bln4tizVFR8ex%2Bfgue9u3th0jfjJtxMlv%2Bh3Gn8icn9Q%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads.storage.googleapis.com%2F2619376486%2F249218cc18f0b0543b6bce64ae387603%2F__________2025_03_03_221104.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads/2619376486/249218cc18f0b0543b6bce64ae387603/__________2025_03_03_221104.png?Expires=1798192494&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=Sa8xxL43ovHK5RAB12aRsfgmYz5nhpkqAPg%2B2xVZD7MoS%2ByPknpsKp5zUgT6314hCW2IEY%2FqQqGkmunPQ2DkSY0cKPHhZYwgUkKlwGi7QZP2RIyeuWeKiyA%2BynDjmFmdFHoZq8Sqqq%2BpTWJUKIiF4GLGCOQDJCmqU9jMNpxa98Z6zPGR%2FUm%2FU3WlSwsq00s6fBZsjIlA8SFVPGfpwIAtJsWUptFdDlumhRSuPmtAJ%2B%2B12c1KG2Q73gUQur0j%2BycqnpA8aqg%2Bvkr3W7pWfLq1lIow3yNWkIxINkBU3Vf%2FUdq1tltj3EujuSgqrEe4WibFTeBT79dMp6ncKRbiqvGt%2Fg%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads.storage.googleapis.com%2F2619376486%2F249218cc18f0b0543b6bce64ae387603%2F__________2025_03_03_221104.png)
 
 #### Comments (8)
 - **ᏁγᎶ » Tøka_Kuŋ_** (Mar 03, 2025 01:12pm): あらら
@@ -1968,7 +1968,7 @@ YouTube: [https://www.youtube.com/watch?v=oWk54O7s9Qs](https://www.youtube.com/w
 ### 47. FIRE DRAGON
 **Author:** サユ (SAYU_r32)
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads/2339269554/d00f63206c172dd679f11429afd340b6/Screenshot_2025_02_24_09_54_49.png?Expires=1798186113&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=zctVkLWxBLTTvx%2BEUOpia4shIyNwD73T44j1ZNi4R3FJjHVP5LhAmruAuPtfgcUNIDu2rm6%2FtIHTgTTBWaJKxXaWoWBEWpj4DK%2Fr17Bv8mtBSH%2BMHFoilRibTyHGOWitMYhHggcGcJrfnbsXSzTGYYkzm5qlMZMVJ5oN3qlZmjjU3Quz6vraZWELIVF8ehiTiwSG1ExYP7JglWQo40GZvThy%2F5Rhw6cTymlV3H33wTJGE0OjAB3KfeTL6aKov41hzX6To5MoPznlrnm580TAAkcZfLNZUThnq%2FPcjS7aw6jkr%2B11Bpt6ycQC%2FWMGT%2Bg5xZdB3sgTHuv8qQBwX7TgbA%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads.storage.googleapis.com%2F2339269554%2Fd00f63206c172dd679f11429afd340b6%2FScreenshot_2025_02_24_09_54_49.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads/2339269554/d00f63206c172dd679f11429afd340b6/Screenshot_2025_02_24_09_54_49.png?Expires=1798192494&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=Ianp1WsW2hAzpfCIANZIyeZOxWxMiQ4kgZ29cWPUzqvd1UCB6wMDGBzuQVSowUUqWKi2yhLw4QnLoL2nnLaZNVUKi6ZsU4qG2h5W6wUiO4eZApq9SZ6D6usa2uFXtC8gzBxfionJYrEfW7xLvr4DpvgCysG73UUqVcF8Bg%2B%2FK6tUS0u4H7Kaa%2Fn%2BtkQORKvtVMbvqt6yK%2FL4zgvPuiVo4M69T4qMAc49sCZ%2F7BGSiBf3zcqfhUNfjtfKeWbArRYSLoxTB%2FpeP8qVB7GoGcT%2BErCvjtwoND%2BNE4et6ep1l4BRKBANm82ca3HnCuWR6oT5EbpGGcyemrQkJEnGeVqtJw%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads.storage.googleapis.com%2F2339269554%2Fd00f63206c172dd679f11429afd340b6%2FScreenshot_2025_02_24_09_54_49.png)
 
 #### Additional Information
 - **Post color:** White
@@ -1980,7 +1980,7 @@ YouTube: [https://www.youtube.com/watch?v=oWk54O7s9Qs](https://www.youtube.com/w
 ### 48. この服とかってどうやってゲットすんの
 **Author:** サユ (SAYU_r32)
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads/2339269554/8ad812230c565abf34dc9cf7e1f76b1d/image.png?Expires=1798186113&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=4fixnFH8M%2BdoGKXvY7KRyJmkZu5jIyzP700zQC79%2FBM0%2Ben8d9BGrJG0jJOppxg%2F3YaH9W7dBtgjxW0aiOFm0Qie%2B0n%2FKKWtWtE23iM%2Bb93dNMZI23mqfDwEbTn0SKXOlR1sfzxvwMAsPBh0VO0d9TXf4ByXQVi23ciUJYyAtr48wykEcEix6NQ8NU4IS99rmaKqS%2B1nKunm7Ok1jv7HX19Tt32QfPXVkffOifyqaON%2BS4stn8kEOQ0k4hl5C6L8vqrOy6QzQCYBqLvIebiwQy69ouVYf%2B7s%2FUOh3%2BWX%2BniYeL3AKRh35roXb7ZcrUcbh9bSG8J8ARB2r%2FvXRZSBNw%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads.storage.googleapis.com%2F2339269554%2F8ad812230c565abf34dc9cf7e1f76b1d%2Fimage.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads/2339269554/8ad812230c565abf34dc9cf7e1f76b1d/image.png?Expires=1798192494&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=nEzw%2B92EvKh%2BbByWnKY75W7li2xUOgSYBYKkj%2F5Y%2B3D6ZohhVuR4F0n6adz2XX3c3DDqGQo72ho5XtMw4WhdXxNBrzKqk%2Fp3vGRh3JQz6b%2BmQAfJzB%2BNaWuxCRcduFc5lnUIUKKT55Ogl5HbqxOHvWhUgXwOrNj%2FUHDZF%2BT62GpG1lhaTBbCj60XbinPH6tt%2BL%2Fsbbm0zM2axPOIAGUo%2BqU%2F4ZZpbK9RYW3sTbpHVDcZSXp2eteKOFy%2Bik5DNPJvzW1HVbV4mU%2FuWt0kfEWRMcCFTpbxcLJYWcW9shFmtaaVOTEatUZmYlIUxgN8iXBt8WY3AGL%2B5yx%2F4bAUMaPkKA%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads.storage.googleapis.com%2F2339269554%2F8ad812230c565abf34dc9cf7e1f76b1d%2Fimage.png)
 
 #### Comments (11)
 - **ᏁγᎶ » Tøka_Kuŋ_** (Feb 23, 2025 09:11am): 左にのってるMerc Zone Final Giftってやつ
@@ -2073,7 +2073,7 @@ YouTube: [https://www.youtube.com/watch?v=oWk54O7s9Qs](https://www.youtube.com/w
 ### 53. プレミアムのピストルでた　課金のやつ？
 **Author:** 近所のクソガキ (021932198413289034)
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads/3384299668/ee86fe712cf168eadca0a3f1294b6fad/Screenshot_2025_02_12_09_10_05.png?Expires=1798186113&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=vHyvzP%2BGZgk8nMAATzGlKkotnXmdlgsuNQBoCD9uMKR644V4ZMW%2BT23W%2FFgUPYXGM4qq0Erk%2BepRJYd8uplrn%2B5C8%2FdKMgoHYEUB7kqrPxRMgOFQkPoxVrYWaJ25zOmhDI3csc682kXzy9gOxKSKU5slBX440fL3k%2BqzEFyRy%2FRWFt2u7g%2B5u9LRGJUCa1fS4ydyf3F73QeOpQ3zoS6IHXkzLzE%2Fnb4fJXKnIz3REkrs1UZ0wxIArAKjeHyf02AZKYxsjmZwYWjVBf8DNFWsCkKywYBtjOMfNtzrHmumBlkVbW%2B%2F8MLqiIMvgAtFYur%2Fb7s%2FmYeA43tmGgFP5gsscQ%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads.storage.googleapis.com%2F3384299668%2Fee86fe712cf168eadca0a3f1294b6fad%2FScreenshot_2025_02_12_09_10_05.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads/3384299668/ee86fe712cf168eadca0a3f1294b6fad/Screenshot_2025_02_12_09_10_05.png?Expires=1798192495&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=X6TeEi5n5SvtCDcvrPBHDMVfWQHT8FMwzCTR%2FI3g1d%2FglJPToIrF19kwX0RfX9GJY9mF5JkzFEoBTkI902znsMWbrKAULmLSBrGytOv3zT%2Feu4hSvCzAEu1lUQRWKa9y2N8ds1rL%2F2os%2FOspVR0YIZokP%2FcTa2mRYRitG70tUq18Wj8%2Bnn8pYD%2B28YGxaewKCMl7hA2Wf2nUOsuX0FSi1KhNMmddW16xwpthLldx7ZLJ8V8lDe1w4tBtVPyZ0Du8zOGg06H6YRK1xd27csIPyebjxGNla1K%2Ff6bpJdczE8YsdAiGSluEaTFEQDKPHDEoGsK%2BchbBAwU68nFuw2%2FRdA%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads.storage.googleapis.com%2F3384299668%2Fee86fe712cf168eadca0a3f1294b6fad%2FScreenshot_2025_02_12_09_10_05.png)
 
 #### Comments (1)
 - **ᏁγᎶ » Tøka_Kuŋ_** (Feb 12, 2025 03:32am): 課金では無い
@@ -2136,7 +2136,7 @@ YouTube: [https://www.youtube.com/watch?v=oWk54O7s9Qs](https://www.youtube.com/w
 ### 56. でたーでたでたぁ
 **Author:** サユ (SAYU_r32)
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads/2339269554/47078a830e5bd9d4f567e9db88080a52/Screenshot_2025_02_01_07_06_39.png?Expires=1798186113&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=P6QZmr%2Bb%2FrFZGIxvP6CJOWptgZe8DrBUZRcQGdc20JbYgCKYMjPSMcS2tI9NEJOkJAMLhv924tTvW8ugcz6dCeFhrG%2B2J9MIs3qZe%2F4XUjJd1%2Fs9K4IYKJArYD62VN9Y6IGqI%2B3xY4ZNb42RjofeVcA3ZC%2FRYKvR1nZMqnr7M68A%2FRSxfMVLtmOy0ByLwsnckU3bxYY6BP9r8or4s7yu72ScXAJkVGt8CSBbcPGlkizIa2nE7WtU7Or%2Bzf1p8ErQ94B0TdrLsf2mN%2BtCA747ouvjK4jSSs5k1BH1EYi3AbhhVge6aK7PPf1ZSjI%2B3pT9J8hhZ2L2pXPOt8C2Cz777g%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads.storage.googleapis.com%2F2339269554%2F47078a830e5bd9d4f567e9db88080a52%2FScreenshot_2025_02_01_07_06_39.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads/2339269554/47078a830e5bd9d4f567e9db88080a52/Screenshot_2025_02_01_07_06_39.png?Expires=1798192495&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=vp4VadH6pd%2Fbik1clRIraHxYEZcYdHXfSd7qKSauQ%2FQXfg3QOCoO2%2FgYYNb64du99jU4GNeFYs828az4qO4SgkxvOboiyX%2BwGBcma27gB88HmMpXhMPCPNIel8bUSsiRr6KBul94j4HUyZDRMlrIDEtoUMWIBgDZZl3MtsiamEKLT2tkWCFFkb3EVptYWdYOtavU8Uz3kqUWC5i%2BBNn4kKj4h0yFbPzJdDnq1v3ElpMKaNzp%2BxyLGZRDdPXQAx9m9MsGkASVDxo7PpyYYLIu3ljL%2FX3xVM3TVG63lYED9T1nB1CzpyZ3EINJ1P90bmKjfyptOAC0b%2FGsgY3t4TKuXg%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads.storage.googleapis.com%2F2339269554%2F47078a830e5bd9d4f567e9db88080a52%2FScreenshot_2025_02_01_07_06_39.png)
 
 #### Comments (1)
 - **近所のクソガキ** (Feb 11, 2025 12:24am): いいなああ
@@ -2168,7 +2168,7 @@ YouTube: [https://www.youtube.com/watch?v=oWk54O7s9Qs](https://www.youtube.com/w
 ### 58. 規制解除の何かsiteある〜〜？
 **Author:** 近所のクソガキ (021932198413289034)
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads/3384299668/203bae3e8bdfdd53240ad5fd4c3f5bba/89aeb4f3f2203f40775473af4e13c718.gif?Expires=1798186113&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=qkZhvhhlNyzgr5Dsh2DbUxTBhmQQU04LuYJ9WPSa%2BhSBqmi3LbO1K%2FT8pUS0x7LwDjyjVcDYJL%2B2evdOxwEXpseeQWkUO9C7YR%2BryJd0WvBpmVPGjDUWhIRt0cTVpkuq5v9OccBA0R6frJbC%2BpcvY9N%2BxXq6r0j%2Fqq%2F9B91FbnCLzGEaujiuRtsX%2BtaxmXBrALV5PLuB8YUn%2Fe65auDi9Do8IHXhaI9jcRHUbm4tZElLy8qHP8zVm5iZwr7c4bmUFN4PQYUoZOdIegX9E84kZeFvAaV4VxGX%2BtNoiZDJhELM%2BshyNjG9B4RWYemRr%2FVa0om0izJ9DljWuZ5gq4vfVQ%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads.storage.googleapis.com%2F3384299668%2F203bae3e8bdfdd53240ad5fd4c3f5bba%2F89aeb4f3f2203f40775473af4e13c718.gif)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads/3384299668/203bae3e8bdfdd53240ad5fd4c3f5bba/89aeb4f3f2203f40775473af4e13c718.gif?Expires=1798192495&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=t12cxlQiBXYCZ1fcAWQ3pF9PXm%2BSJPIvUc6hYpdkeCr2g4MsgQ%2FL66pLiMCxJQzLqc7ZFN9rSFMYciGomrTg4piI4Rgz3J5AjaT1OE1waOj6pYwmxVIGPTiJG%2Fp33ZnwKi%2Fom%2F3ZnmTa9HiGJfTpB%2BukeFa84wUzarjPq0wXYfyJdSQi8Ki7FjWSJOiDApZvaYf0BUWbj7dj0M%2FzBTR33nP3v5J1xLlVta8hgtOXOSv%2FY0pGD3Gl4D5ad%2FbZ76Nc4MF4XyWAQe3K%2BFzjU73YTHeAWFjAS%2BRG0GbCzjCHWQxXWY4Or%2FKq%2BTqAvwTXvdTwvu9jj6MPc61AeO8W%2FR5flQ%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads.storage.googleapis.com%2F3384299668%2F203bae3e8bdfdd53240ad5fd4c3f5bba%2F89aeb4f3f2203f40775473af4e13c718.gif)
 
 #### Comments (5)
 - **近所のクソガキ** (Feb 10, 2025 11:51am): あと、コードってどうやって自分で作るの？
@@ -2571,7 +2571,7 @@ albino(白蛇)がもらえるチャンスかも！？下記のコードを参照
 ### 81. Post 81
 **Author:** rido_k4mo (rido_kamo)
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads/2499250589/651351c690ab9f6d9aaffeb81a4c35c3/Screenshot_2024_12_05_00_14_42.png?Expires=1798186113&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=GU4wgvjUWZ0%2Bz5uLKP8skIVtnE6eGBSv%2BLhP81SewNrgtWH4f3GVHTruXUbYQq4tOznQ%2B8%2FoX%2F6v817mDsCWLkLn7YuIEsz8HuAzWfYtPd8YnXANj3s35uEBRDX9GIWjtuh7we%2FerF%2BwaMvVmYsv%2FuGd7tpk%2BrCxcSvrBG0EbWv3vy%2FJoTccBTz81qoZOwjb9VHLjDh58duxVJ3fuj6SmsZBRnua%2Bi0hWj3viN4%2BQB%2FrHe8L8y3KUj0exmOQtSFvdQceRj8mhWo9Iyp1drgi2BGCtf5bE%2Bnf%2BO02fLBGVQIQ%2FTxammU3kzBFmUg0qmWrYng7qrKBXf3bsB1F3uOO%2Fg%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads.storage.googleapis.com%2F2499250589%2F651351c690ab9f6d9aaffeb81a4c35c3%2FScreenshot_2024_12_05_00_14_42.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads/2499250589/651351c690ab9f6d9aaffeb81a4c35c3/Screenshot_2024_12_05_00_14_42.png?Expires=1798192495&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=yStS4TlwLF%2Bys6loTg7UYeyCXGwOsuHFv0pL8S5mMG2pFjfWuwI5MkuQn8h%2ByWyQT0qXJtOXkL9mdrxr3siHuBojICcUshoW5gNcUARkvVyiKyen0%2BCiTf0YLoUi8k3z64zpt6G9UkaWaxWfxdDUiMjegvo%2B%2FGEmOEnVlElCgC40Xio94XGWNLAKVcVoeuyA1wqCYQ%2BVbhDpFT%2BazjZJxuD%2FbqHnqDW0kymwmFP7BUG6O%2B%2Blj%2B0wzwQYrIbl%2Fch1vfp7%2FYXRTurAA5FjjpS%2BDiPnLC%2Fg%2BdzpMi324bmuj2H%2B9tLkUKtdPwXaE92nmkOOhLMHxTChvMHldZ6LYVwLnA%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads.storage.googleapis.com%2F2499250589%2F651351c690ab9f6d9aaffeb81a4c35c3%2FScreenshot_2024_12_05_00_14_42.png)
 
 #### Comments (3)
 - **rido_k4mo** (Dec 04, 2024 03:16pm): captula the なんとかのやつのkdrってどうなん？
@@ -2820,7 +2820,7 @@ YouTubeサイト教えて
 
 親に切られた
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads/2309299121/3d648e3fbc31ac845255327234d9cba9/Screenshot_2024_04_30_21_37_28.png?Expires=1798186113&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=I%2FFpFqk4BydPLBrgD7J5wFmBy3yIFr9%2BXtpxxVKeAKxZyeNT%2F8cm1AwRgXx0kGl7g92qKDLBsg%2F4w1%2FDUG8aSex6e6DfO4GaCb1ig3s1e8Iemh0K%2FPkownYZNCkJ4mgSzafvOryGxLpVBXWuhP4j6otkfblsjuCBIbXn4nLZbzisw97SkoiinrHOwE%2FYyE7woXMxJZkWa8T%2FXJohMJa%2BiKkyY4UBP38hhs8VSB4ul%2F7NcoU70NAFUE%2BahHrHXx%2Fr7A8B1vbv5949lYyOMnfi8ApY87ztBoszLqyZW1Yk4KzkgrfUrbpHJItKiThcN1EWgo3qPw6oThoRYVReStZh7Q%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads.storage.googleapis.com%2F2309299121%2F3d648e3fbc31ac845255327234d9cba9%2FScreenshot_2024_04_30_21_37_28.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads/2309299121/3d648e3fbc31ac845255327234d9cba9/Screenshot_2024_04_30_21_37_28.png?Expires=1798192495&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=h59211z3zZK2KL8%2FI2ND2w9OdA0F0JzmyrKvq9SZHmreQN9C8q63mqa8%2Bmg50%2FDKgMD2oUG8Kn14RWzSJ8xBljLlMay%2BXY%2F%2BU1MJHPw2RlC6wotWr2Cbumdl45t%2FTj%2BTt76sToH%2FYplmUDVN3AXR%2Bs77KzROjHy%2FziPeLzC1OpwowTEUGiANV0SIPELiAI95tTGleCKgYoUJOWinKJheN0nSv8Xylu7Y8WS2lSET%2Bh51WpFbqbs4Ckn8UCqsDF2UbX0VG8sFNWyXH%2BVVMl0Z1QYI83vT5eqEPO9GZxuZ%2F%2BKmBIg%2B0G8r3ifrnUTseW0vYy1v3RKZCPid5%2FjPkU%2BhYQ%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads.storage.googleapis.com%2F2309299121%2F3d648e3fbc31ac845255327234d9cba9%2FScreenshot_2024_04_30_21_37_28.png)
 
 #### Reactions
 - **Emojis:** ❤️ (3)
@@ -2939,7 +2939,7 @@ YouTubeサイト教えて
 ### 102. Eggwalker Crackshot
 **Author:** ᏁγᎶ » Tøka_Kuŋ_ (Toka_Kun_)
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads/2309299121/dc25b040c464c23bd6ae5f7125c10141/Screenshot_2024_03_08_12_46_45.png?Expires=1798186114&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=nbKXGRHKVarAmVeWqI7V0ma%2B8iONlh%2FFSXD%2B3bF%2FcB8aii5wh2YzmkHnUiOW2RX4fVxslR3NKPVBG1gSIVmm4oZ6GkYmMbtcjO%2BvxGzUWWynW1NYt%2F1vut6xodmJJuBvQs85V3Ka3xYNJ6zI30LLQUgAIkFfLTuU4Z6jSBgJ4otVmReP7aEfAZ%2FaN6EuPiuAJpak62WeaXrUW8QMNHE6z8Vwc4wQtCcM1YiV2pxWO1xvCimGT8fQelm9zMr3AM%2BBa8HVhhXO%2Bsx37SXkVLhUR3O5lSSZrH0m7jg8DIkRuNN5khUejP7V6R93rLxUaAZeLMvZoZc1gZQRtKZg4PeR3g%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads.storage.googleapis.com%2F2309299121%2Fdc25b040c464c23bd6ae5f7125c10141%2FScreenshot_2024_03_08_12_46_45.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads/2309299121/dc25b040c464c23bd6ae5f7125c10141/Screenshot_2024_03_08_12_46_45.png?Expires=1798192495&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=3SYHHJocBJIZZXF%2Fm9j0j6YJdnpTi18RwhDXLN%2Bo3x01AqmihT7a2EEob9BfFjCH6dXMc7l4itN2mLGmTWXphm5ImZ3LhhpYURArZAKsjjB7dn%2FS3FrriCGe7qUJBGhHiaebpNtnxaHp4FL0WYRMbYnJOwxOxT0EkE0krfUn%2FvPXFGArETQdVsZyLcqkTqwGCESKy6Oih7cs6o3koFVL4BBB4BBrmymlMTHnrvoiQeuhBVcWBpemciny%2FRWYmIA%2FOVVjTW4h8iNDueZnIZN3autOVIn27Yxl2OYsyzYSAedrThBuTA4NCKSm%2FqvQpJGbyIZ5wAA%2FDgbKaVzoB7HheQ%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads.storage.googleapis.com%2F2309299121%2Fdc25b040c464c23bd6ae5f7125c10141%2FScreenshot_2024_03_08_12_46_45.png)
 
 #### Comments (1)
 - **Anonymous** (Mar 26, 2024 05:38am): なんでやぁ
@@ -3014,7 +3014,7 @@ twitchに貼ってあったリンクから来ました
 
 [https://www.twitch.tv/zaxonius/clip/RamshackleBlushingMilk4Head-yKjMmOX2u69mcMyt](https://www.twitch.tv/zaxonius/clip/RamshackleBlushingMilk4Head-yKjMmOX2u69mcMyt)
 
-[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/a317feaa6e0be3ea255062f017bcf9a6/Battle_Royale.mp4?Expires=1798186114&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=qMXAualIGvYGPHStq7eC5%2BfcOTGf2F2ijnC8Uoq0G%2BpHwj7qfH1seVEDx7aq8obSau96HXwRl41AtVb3cEYLCpCpjq53tmvmQ27o1v1QuDYA49CD7pKX1EqxQ6SDFaEX1DDHiv08dJUy3zWKpkskGQMGJVZMoqAuXMMBuBj13%2FkzlYGeiyqbDb%2BXc%2BHQ1qkL6pTYkAeaHPcx0v63Wg%2Bm0twQaG1fKaEhyY0C65KyImN%2B3d30Qhc5uvb3HUyAHddNa7TT55SIH49Ud93GGetk4dGsEucEReHlStr%2FSHWOhOAmYzLhYkp%2F7X3pC%2BvnF3WQ3ZuXR775lg3Dxl0OkC0Qzg%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2Fa317feaa6e0be3ea255062f017bcf9a6%2FBattle_Royale.mp4)
+[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/a317feaa6e0be3ea255062f017bcf9a6/Battle_Royale.mp4?Expires=1798192495&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=M17IpUtzQMhQl9OGIiC19vxwpYnbQuv3wnc%2BrRdHQcY%2FgHgb%2Bqo%2F6CnfRfJu3z2jNKOyD20Dt%2Bvs094YOUNMSutghb6r6q3Pdsb4I9t7FS8LK45Zh46K%2BtRXQsKwnzGCXnsUqmHCi4to1fRSlBNpgztd7SXE4TCidaVY7Pwg%2BcUEhBdhFZUmYTk6A9twy8hSKtNWjX%2FMzh5FzHd4wQ397xQrawNToyWUqF33PsprPUQgufPWmvasrAmFdGYQjCIPhbcc5b5mNGQjxMFF6yEjzcaFImm1zrWcgN5DtNpm3gquSuOnabevPUnhl8Mr0vFCHRcB1ADcXd2CIPu3wpu7CA%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2Fa317feaa6e0be3ea255062f017bcf9a6%2FBattle_Royale.mp4)
 
 #### Reactions
 - **Emojis:** ❤️ (2)
@@ -3029,7 +3029,7 @@ twitchに貼ってあったリンクから来ました
 ### 2. Post 2
 **Author:** taba (nova82812397)
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads/3346092100/e7b2dc5f89f01a5cf288eac1e36a24d5/Screenshot_2025_04_09_07_27_58.png?Expires=1798186114&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=ely%2FFMlv7oDT9Zqb8PHLZpnGSAwNA3XKSvjiNtQXapadf2go5neJi1MbDyGYYdh2%2FHw1FLQuBcBlURVx6YcQf7CUzy5x5uttu9qxEuEZZBr0fC%2BMTZHWBTihzqDMoqsPtI2F%2FMEMc5Xlgx5HloF2iWcM7FO7l5jDc6S4lCu2oUyPWRUk0WdBuhjYHyv5ibpu0C8a%2Fkg%2FqgliXbfFs6cIoVy%2F4EL1rv5XecAUmrpVgpFuUocCJle12xwT1IZWVmQ7QRmg2iWBjvKC7TkUD3t%2BI5YjHt6Q3VQohclclDQfKrQRTLxNwTiU3LsDCFb2v0HfLnIaIANJ7A6sjsidTydYSQ%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads.storage.googleapis.com%2F3346092100%2Fe7b2dc5f89f01a5cf288eac1e36a24d5%2FScreenshot_2025_04_09_07_27_58.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads/3346092100/e7b2dc5f89f01a5cf288eac1e36a24d5/Screenshot_2025_04_09_07_27_58.png?Expires=1798192495&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=qqr4%2BzzGJ9uKQu6KsyjnWcronjInI9aSYn3ciwTKPQ9kt%2F0sEgzwh4bLAAjOO%2Fl7%2BjtQdpKzm95ZkHognugL9S6cE%2BymGk7E%2FgpiPXYNr9GwxmeUPLMVanazwCm9PgQdcswUoXDFKy73OA9iJRAtQp4StcqUfcEN7QB2ecTF2isDlv0CtIQBsmp89xb0qE0rJFUhvgLyUVhLVQwpJjEhbRApGVf9gnCRgtjSnUNl2a062qf4Ut%2FqzIqYgp%2BDwMZAEBtLMopDe1DyzjeFcWMxriG6P6PSgvztJw2UZPTYXGN%2BW90pKZzgsyaw5ul%2F2aLqjAzOLMx3jFT%2FX9jxjKveug%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads.storage.googleapis.com%2F3346092100%2Fe7b2dc5f89f01a5cf288eac1e36a24d5%2FScreenshot_2025_04_09_07_27_58.png)
 
 #### Comments (8)
 - **ᏁγᎶ » Tøka_Kuŋ_** (May 01, 2025 11:25pm): F*ck
@@ -3056,7 +3056,7 @@ twitchに貼ってあったリンクから来ました
 
 [https://www.twitch.tv/itshazmatt/clip/GlutenFreeCoweringElephantNotLikeThis-Sg3k17KOZnNLFXmy](https://www.twitch.tv/itshazmatt/clip/GlutenFreeCoweringElephantNotLikeThis-Sg3k17KOZnNLFXmy)
 
-[Attachment 1](https://storage.googleapis.com/padlet-uploads/2309299121/835d795a7f2deeb04bd54975a6468ee9/20250331_GlutenFreeCoweringElephantNotLikeThis_Sg3k17KOZnNLFXmy_source.mp4?Expires=1798186114&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=qK8P7K%2BQ%2BHBNjZzf5HX2RWx7HP9ZUrRHM%2F6uqlykQv1mcrAkEA1%2Fne3LDR%2FsJGN3GqylYqeMZOgXx597G0dH3zndg5vbHdHMg2Wi4odZOBrXKSeIytsgHgvNQGnMyv5WsFpDgvR38OwF4NyiGDYZ1hV5%2BjXjULtQ9Dy8G2nMYX%2Bh64jwvPiHXs6TegSOb8Q1qIJ8fG%2FeJV0Ho6ZGxkXvaYNZ4IPnXrZcN%2BZ7kt8y3xfLZtZulOJJplNr%2FmtvK62cbUeOJORH5%2BypKlITvd9lk25tP1zkKcpCvC5kMbWsthGDGWBft5J5X1VRBJ0%2BIom9%2Fx9mkxqg7Na7ef5vQ9dZzQ%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads.storage.googleapis.com%2F2309299121%2F835d795a7f2deeb04bd54975a6468ee9%2F20250331_GlutenFreeCoweringElephantNotLikeThis_Sg3k17KOZnNLFXmy_source.mp4)
+[Attachment 1](https://storage.googleapis.com/padlet-uploads/2309299121/835d795a7f2deeb04bd54975a6468ee9/20250331_GlutenFreeCoweringElephantNotLikeThis_Sg3k17KOZnNLFXmy_source.mp4?Expires=1798192495&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=FhJu4%2BFr%2BlyyqbWchqYggt8YpWkobiFujm%2FtmU4EjzD4tr6VvJ%2BHbcobhbYQTvt8wkdFCXf%2Bc3lOUe%2Fev27CbZTqjdCSs7178YuOVVyWvv1X87q1kFaN7oNZOT3XvQulJlOXzDs%2B9Oe%2Fn6YVzP18hX5Z9bx3oejwukbXuVZpzVVW29dXzMCgxrA%2Bpd%2FA2peu%2BDT7eASZf2vxrCLBycQvHtIfUyFtpX7ykmfMfW23vXpgokfte6sWenOQudsvla2gg1KwXFG1NV5tscOKdhTviTvAQ%2BCO6RVsQx2j%2FSidHx4ub9XIbXAZYIA%2FitRcCeGrV6UB3J4gPSwGxdJUhVh2Uw%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads.storage.googleapis.com%2F2309299121%2F835d795a7f2deeb04bd54975a6468ee9%2F20250331_GlutenFreeCoweringElephantNotLikeThis_Sg3k17KOZnNLFXmy_source.mp4)
 
 #### Comments (1)
 - **ᴎᴇᴏᴎ❤️‍🔥 ぴゅらむ** (Jun 06, 2025 12:15am): おお
@@ -3177,7 +3177,7 @@ twitchに貼ってあったリンクから来ました
 ### 9. Post 9
 **Author:** サユ (SAYU_r32)
 
-[Attachment 1](https://storage.googleapis.com/padlet-uploads/2339269554/58d5f012bdaf8816ac285b7af0fd93d3/Screen_recording_2025_02_24_09_10_53.webm?Expires=1798186114&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=EI00uw%2BU8WtxkLZ8m2cEof4Z4DbGaC1JDc%2Fd%2FGRNJpGZi7uRHXAVxbQCUmecQv1LGvGBGfsNxevWEJGR0xzrSnrTG73JAELZzSzVSoY2Db4uchQO4699lNvp7H%2Fh8DtWG01Ii%2FfoZMo3kXFaDO4QVqc%2F%2F2oZwKiqz4ADfS0llH2pq8Ismyvj7RsARw6q3ALfp4H5RBQQwgfnKESX8Rq0FLUbNhLBtARZKzkARRtuwzdqBGRUzlJU5%2B2Cx%2F99xwI%2BYVxFK8bBMEROuEGDitXYCBVzFjn8f9wjSTnmqPid1JfCu6aYDf%2FJvria3VJ4J%2FZLHAyRhYT7PMvZqsGxCAj9LQ%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads.storage.googleapis.com%2F2339269554%2F58d5f012bdaf8816ac285b7af0fd93d3%2FScreen_recording_2025_02_24_09_10_53.webm)
+[Attachment 1](https://storage.googleapis.com/padlet-uploads/2339269554/58d5f012bdaf8816ac285b7af0fd93d3/Screen_recording_2025_02_24_09_10_53.webm?Expires=1798192495&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=yGjyRtKxDKoYNWWTiWeTz6JO03hJT2LiIOdoXRseTERFtyDx8EmpIjOUmRx5NCmk1FUV7IoP2AaujgvBQTHIOP%2FWTz86FBlcnzeFeH52Xa%2FVStWTSR3OQfDBS%2FKCg%2FJNat3gWo5s5uIJgWH%2BL%2FM5inzgSEbwCnahqbynnIHrDn%2B%2B%2Bbos3tmdgBqc5URMOxXmldKmJTUeDiVhB6vCv7VwXPjr1LCLbrs0SgH1I7isuSKXF50XnwItWlOH0dDQVq7r8v%2BVQAjLocbrr0ZpDlxOhn0EFKwHSi2wR5xmPxPaNU7V1C8ypCQ0W4XeVejcwx3JyDhx7MfJ%2Bt0vnFW2XwA9wQ%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads.storage.googleapis.com%2F2339269554%2F58d5f012bdaf8816ac285b7af0fd93d3%2FScreen_recording_2025_02_24_09_10_53.webm)
 
 #### Comments (2)
 - **ᏁγᎶ » Tøka_Kuŋ_** (Feb 24, 2025 02:07am): https://v.kuku.lu
@@ -3195,7 +3195,7 @@ twitchに貼ってあったリンクから来ました
 
 fireeeeeeeeeeee
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads/3332121381/9fa1a1fa0070bff6cdbfe57dc4255d55/91C1225B_6796_4B68_889B_ABF35C1197BB.jpeg?Expires=1798186114&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=bnH1UYRNFPtqc84aETNSgE60KnT3uY5cg01MWw4d5K3iTgw%2B27RwccOSVWrAy31wJIvNvNCIUuxm7JMXptXoypiLtxkcqgXpJy7dAm%2BPj1ree249a%2BWWLsFfQTI6h0i%2FmjP%2FG9hikEiX1wIBhu2rwZoV6o5%2FmwYWLieDKws0oZCGY8f1RwdVDdb1hbBL7IrMn9Cmb5q2v%2FNVWL2ZmxSYNI%2FViI1OZKQZOV41Ekf8T1WXlV1BFpQE02B90e6tmh%2FhLsQf2aVnfAxRM2zI4wtreDDingjMF7940QoQRPyFFD4JPKAVB%2BumeLva5zn8n30QWxpyh4baKZU15y7K3ymDbw%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads.storage.googleapis.com%2F3332121381%2F9fa1a1fa0070bff6cdbfe57dc4255d55%2F91C1225B_6796_4B68_889B_ABF35C1197BB.jpeg)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads/3332121381/9fa1a1fa0070bff6cdbfe57dc4255d55/91C1225B_6796_4B68_889B_ABF35C1197BB.jpeg?Expires=1798192495&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=t1UY74H%2BLwgaNzZt8pbl7K5W%2FxWyzsdyGrkze3lxNo0t1%2BzRFEtbb%2FqRFKNatVH4yOwK5xH8u%2BDeKITSVHvlNWpSyEQuYnOZBkjLtsYPbGR%2FEbA5CFe%2BGlX3VbO6uEHKrduXtcKfRAUbDCDUZCaR8gXpRVVe3ac5rCUGj%2BqJ1l5kyahvxFV5ALxZYzG44sqXwFcD%2BW6pUb0%2BS9objButFhUYyMFFB2TxUR5RhK2P0Fx3mrRw1%2BMKCbyqERWyE7YQ8ZdZyTA7aa9%2FdBMLQGyw1GlYIFCEJQJLdug%2FwJdHMhdhsg0c%2FyZS8zq7PsirrQmDvuRls9UEaYvqBqIpXQVPDw%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads.storage.googleapis.com%2F3332121381%2F9fa1a1fa0070bff6cdbfe57dc4255d55%2F91C1225B_6796_4B68_889B_ABF35C1197BB.jpeg)
 
 #### Comments (1)
 - **ᏁγᎶ » Tøka_Kuŋ_** (Feb 06, 2025 12:58pm): :o
@@ -3228,7 +3228,7 @@ fireeeeeeeeeeee
 ### 12. ｶｼｬｯ📸
 **Author:** taba
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads/3299828264/2689fdd874b40202ffc7185abac18e08/Screenshot_2025_01_22_22_59_03.png?Expires=1798186114&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=WnIridEyx93lP6U6lIjWUCvznlggy45eEMzIE%2FcDmohcmvJ37uGtW390LgLxuY%2Blc%2FZAQRBLk%2FgzJJCHpf8S9AeFS2TgtgUZCTVBu4wRjqH9%2BEvSKTX6365%2Fr%2FMPWpPaPu6z1z2L1crbyr6ZbtK7%2FbsJpXnRrPiLm0Og5jbdiQ9uLC2PJH%2BxBV2Df4gr0gqyBN6BcEWUZrW9ISyPDVbH%2Fj3YyDbdtX1FtFpJjUGd6DM8UCcfdLeZkDqOnu7YJuEw0CAUVHqGmfpPMbC9rFIUPGDyaXYB5wJH4ylwTRXkTX26Tqe%2BZPrJEGrsXK4jEM4uvslTVZ1ELXFqpaeYxxY6Zw%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads.storage.googleapis.com%2F3299828264%2F2689fdd874b40202ffc7185abac18e08%2FScreenshot_2025_01_22_22_59_03.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads/3299828264/2689fdd874b40202ffc7185abac18e08/Screenshot_2025_01_22_22_59_03.png?Expires=1798192495&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=SexRvZJMEkQg5oQ65RB9jzZNuGfj6fqB8lDQ1KpP8nHRBtXd5XqHSNzDI9hS1uthEp90nQf%2FKPpGMTV4%2B8%2BCRS0zKaINLg6DlWPt%2Bl0qGN51ZmhFJIyi5dtjEZTK4a1OmltCniY3bmIG%2FkbvbMSvPAzNz2Ih6x2gZZUKK4WCiXzSH534PI70Dc%2FMQt5s9wsgtxhn9t0WWoY239QlSXpgJJd2X6DcXNiBaO0FYc6hmzDLLF%2BYUWNfyaXsh72bue92ZGQjBOvFNXfxsQWUXH%2FYPdZqOXyt%2FwVVs1OIrEb5bYq9N4Rj5bNidYl1Ni1p34ZfDueQzhJtmcYO3vu799dy%2BA%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads.storage.googleapis.com%2F3299828264%2F2689fdd874b40202ffc7185abac18e08%2FScreenshot_2025_01_22_22_59_03.png)
 
 #### Comments (3)
 - **yurayura** (Jan 23, 2025 06:49am): おおすぎ
@@ -3314,7 +3314,7 @@ fireeeeeeeeeeee
 ### 18. いぇい
 **Author:** 削除済みユーザー
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads/2178111101/7f90a7df5e4f7da591dedf606127e234/Screenshot_2024_09_09_22_01_06.png?Expires=1798186114&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=WdX0ygFYKzI0xjn47AZJIpy6OJ2E3C2N4%2F84e47EjTgyBhLblTJtFvatR20aSun3yUMIullvXhEJGmyV8h4rsOYVGyEm%2F0YWA%2BaKcx06mlxauWKDZgcCNpwe0M4ItkdTMUc9XzDA1Pfx4I4u4TS38ekrj480LfsMWlE6LMuMQGkOTEatLC20Km2eEURm%2FO%2B38LXPEbvTQ3uX7O74nzBoo4%2Fj%2BA5Rq6r53shmEH07EGQpUiWsfzRcdjNJKbkilSYsIZaPlyzI9TaW6hXhHuF%2Bb7xgpLTwj2w68JY7%2BXb8yxj%2FXMcSNQwOk0S60IEnCKf47UNuSWtyiIF4xnCQX9ijgQ%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads.storage.googleapis.com%2F2178111101%2F7f90a7df5e4f7da591dedf606127e234%2FScreenshot_2024_09_09_22_01_06.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads/2178111101/7f90a7df5e4f7da591dedf606127e234/Screenshot_2024_09_09_22_01_06.png?Expires=1798192495&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=JeyLEWNtiIImS1tUJEqIhFRkDkhnXGdpVbtUfdF1H2L%2BjFZ1vZnIPCyrPilGe6jebSgwYh9fC2pBVo4nPQ62nViwsONKuBBdxhTAXmN0HSq1UDJVhNpO9KVkqJ4Wp7Fc3muxmwUGBFER%2B8It8FXYTfF1ud1WNGFCW1AjjCrt3zgiuBHqssdE5zYQmMRcobnXCFaiAtqWlYvqp4PIyvzrG7VUKOT0KMt3PqaYroqs%2BAmFAvSRxdDAA%2BQ%2FSuoOD0U3mtoN1v6lbvPvSaKHc%2BjavB4n5nckD%2FTHoeNiXWltMeMC6t3xONIqIVuqlzP1OQXJ0G66hNJL7%2FMRICXxFR8OeA%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads.storage.googleapis.com%2F2178111101%2F7f90a7df5e4f7da591dedf606127e234%2FScreenshot_2024_09_09_22_01_06.png)
 
 #### Reactions
 - **Emojis:** ❤️ (3)
@@ -3363,7 +3363,7 @@ fireeeeeeeeeeee
 
 [https://www.twitch.tv/the\_rogue\_contractor/clip/AgreeableDistinctAmazonBCouch-D9NzNlfJFLTwvKud](https://www.twitch.tv/the_rogue_contractor/clip/AgreeableDistinctAmazonBCouch-D9NzNlfJFLTwvKud)
 
-[Attachment 1](https://storage.googleapis.com/padlet-uploads/2309299121/f2e6b9892a61af4d6dffdbc1dfdb0ed9/Mid_Air_on_Rogue.mp4?Expires=1798186114&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=MtT9CaYGeYGSAFWO27y%2F4RuWTZaTIHI72HeA0yXQoV2JdWBrJhTihSYIkI9WlKG35it75ulB3wV3XpkOlO7NdEHJVxxRHN0zRNdJKN07HZGzpyWvVR8UABqT6lZw1idf6hu%2FQkXCHNC1j86q7vBHeORaCvP0oWfj0lbbKH%2FHHDdy9iffJBItSDrsENDohabgJ1VVReVYTcRHSoGz772s20%2BCpkgwxZrRY35Zk6CW9%2FMvvrCWMDKgS%2BSbaVAcskklXMD6YyFwjhVzKj%2FeYEzrqoro1%2BTaZtkZJfMniae57FV0EVyvWMGYTOiB9XzAdVxEG4Q%2B7TGm2O6bHpV5O2i1fQ%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads.storage.googleapis.com%2F2309299121%2Ff2e6b9892a61af4d6dffdbc1dfdb0ed9%2FMid_Air_on_Rogue.mp4)
+[Attachment 1](https://storage.googleapis.com/padlet-uploads/2309299121/f2e6b9892a61af4d6dffdbc1dfdb0ed9/Mid_Air_on_Rogue.mp4?Expires=1798192495&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=CbKds5m6XF6SlI54UqHXjOcrrHIzxrs509Mw%2B%2FYEZLLdROA0PziOuqOPtTQ6T0xXVodjoe2OFQ3C2d%2BC8IoaC4vASdEj%2Bn99sJqxDhfNdLKZpRWKLTKMY2K6qFAacqFS7sI2PBtqK4VxmIKDCfuAZMPmHegFNl7%2BG7yKNpsuz21suuHlKMKHfIwNzTWs4PB6rYl0YSK5R%2B5VaFcdukpizRk5RzvqwBltmRKCs7WDUfNS76dOzf%2BW2KAD2p7CFxihbYWurYcLJP5Vu6zrs3YiPMrx94nSslASsl80JFxW2orL9g5pp4I5ocltqFFLMBNf%2B8fXmnBDvhvM%2BhoyT1aBEw%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads.storage.googleapis.com%2F2309299121%2Ff2e6b9892a61af4d6dffdbc1dfdb0ed9%2FMid_Air_on_Rogue.mp4)
 
 #### Reactions
 - **Emojis:** ❤️ (7)
@@ -3419,7 +3419,7 @@ fireeeeeeeeeeee
 
 [https://www.twitch.tv/lucigamezdreams/clip/ImportantSuccessfulLocustPunchTrees-daTJ3eDPqZTZZuz9](https://www.twitch.tv/lucigamezdreams/clip/ImportantSuccessfulLocustPunchTrees-daTJ3eDPqZTZZuz9)
 
-[Attachment 1](https://storage.googleapis.com/padlet-uploads/2309299121/effa0d3e15ba9c096f71afc7d7f82ff1/Luci_360_d_me.mp4?Expires=1798186114&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=w3o62CsLrdFottSBv%2FIqiSIuxDFO451yRs77Pcni25DfMXwkJq6udWZxWXAQM6ezFXsXseFJyruDqDXKHMCye7uP1WB3dCYdKfEoonl%2BiuEX42h5dMrV7qbdmuKdBQ4FvXFQM6sqU1TOtlXsXF8%2Bhw1jdKoYhcNFvNlUnKpSz5HY1ZsiBe3OwAfakzOyLbFPHMhTMGFlnvHK6Tn9MRqEZbgCtVqDMvchiSAN84LdcHCS3mMsexI%2FMfgxHYGLI%2FTef%2BhWkL6a0hyud7aCZwQxR0PeptO8S7oVM0OzdhBgHj1sM%2BpgC0aDB3t0fGMTqVf7PseRxSFOeqZFp0Fkz1uqgQ%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads.storage.googleapis.com%2F2309299121%2Feffa0d3e15ba9c096f71afc7d7f82ff1%2FLuci_360_d_me.mp4)
+[Attachment 1](https://storage.googleapis.com/padlet-uploads/2309299121/effa0d3e15ba9c096f71afc7d7f82ff1/Luci_360_d_me.mp4?Expires=1798192495&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=bpyVZSlpe8ylEummDZAjarYhJyJ56UZTEEWdeLaxTXPujfkYIPNG3zuOpFc2tKiAD8Wb9bW2UTdGw%2BF4mMk9LMrkUayL3RG4bWYygDHG5yJlSV61v6i7nRayUoJLsQOG0PRC7yeX3GSk9B34jtvceLOZ3aKYN3ypgbnzRLTXLtLH4DLAoKorrcp0bQtxLUjw9iLcbx15BsfSriuffKIYmin2ACuNhjOw5yWeGhj9r4j4rxyoVVliPJDQF4ZcXArj8XStpl0Rc0jZRFOIJvJY3fms09nSoQMF%2F2a1jHbAkShfWQm0DwgqnIe0bxYKdo7Zh0dPH3%2FeIqRe4MkoflltRA%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads.storage.googleapis.com%2F2309299121%2Feffa0d3e15ba9c096f71afc7d7f82ff1%2FLuci_360_d_me.mp4)
 
 #### Reactions
 - **Emojis:** ❤️ (6)
@@ -3436,7 +3436,7 @@ fireeeeeeeeeeee
 
 The Spatula Fell Off The Map | Shell Shockers
 
-[Attachment 1](https://storage.googleapis.com/padlet-uploads/2309299121/a13eee3fc00afb556720dfcef27120e5/video__2_.webm?Expires=1798186114&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=ZhxGFTWWSaBOQmN5NlKXV46RiOdnuD8wmj5zl8jux09iWQohMQpq3gGsfOZAMiF8e6D5nNGbO1PeloWU%2FLNifD7dfgUCfcG7QBk6UP7QhuOSidx1bmTPvHZSZRMKhpI8Q%2FlbFwOZX5z5gGTFbxygvPy2%2FwYplen7WSg4zbF1nMmHRkIlYW%2BK18SnP0GHYpQ4%2FtwEeKXrFr8Ys0JMrSlwxWHjM9jcb%2B9xHogbfs%2FrRySVpVvAOUTaB0o2re56w%2BhzWY1DpZiXGaVIhFeHsVEfpaL2Xz1TYj%2Be%2FlV3owdA9a4LSXrGXxxnejPu%2FJ5Q8OLt7Gp1%2B9PZD4R%2FdhmFaBo2Qg%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads.storage.googleapis.com%2F2309299121%2Fa13eee3fc00afb556720dfcef27120e5%2Fvideo__2_.webm)
+[Attachment 1](https://storage.googleapis.com/padlet-uploads/2309299121/a13eee3fc00afb556720dfcef27120e5/video__2_.webm?Expires=1798192495&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=kPGCQ3PzH7UMrzaB%2F4v2Oy%2Fp5xVwZmNdAFb6KC0yoN7pCwl4nXJTFmMDga5dZO7BMprTHR523EIe0D7s3LAvHRHIyd0KjJrezo06TA5jVFlBRNbRh%2BLzhCGpaUg8wC06UzGXN94IsF6AQXAwVNZW0FQYa8NTHGAsOuzCzDH8%2Bm78TPXf3pMeatrHf7ExzJyk5itT6mBajJj7fRRpM0tLja8ifi9TxET1NvMEKABoei9yRBPbAWA3aZ5Byd2yqzeLFm8Hln0pBdRiS2Y3SatXyqKvwICOCTIq8%2F538TkdUEClHbWiny8xzkXnVc1aRIN6osSYy42QXsAHjLSQ8F4uNw%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads.storage.googleapis.com%2F2309299121%2Fa13eee3fc00afb556720dfcef27120e5%2Fvideo__2_.webm)
 
 #### Reactions
 - **Emojis:** ❤️ (6)
@@ -3453,7 +3453,7 @@ The Spatula Fell Off The Map | Shell Shockers
 
 Rogue Forgot To Reload :P | Shell Shockers
 
-[Attachment 1](https://storage.googleapis.com/padlet-uploads/2309299121/580841c5af4742d22bdbbfd42d6df517/video.webm?Expires=1798186114&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=0GFg4ZxDE%2BHynEfiU9ecW5E0cg%2B74kA8iDzV3FxBqcJ1i7XlOgaB0vJccfaxAFf%2Bnbez8%2FLPftounTlyGVsVC7pPHo10pFEEW0ze%2FIru6Z0Gzdk9jrA6p6EzXE0m2zpHPivDAgO6fv92cdKkqCVd9xtDA4cMcnt%2B61MlDxfp41mC9PrPeXG804ICwJPUABZmj2ZKG%2BuR%2BpX67EfU7%2BjfnLSJmhNE84BCxmyXidYEOxtpO0iieg%2B8egjlExrYnJ3%2Bu2KRt0t0D6O7sYY0G841Ec5D14NwtiliYNRgdicp7tmvvyaJIpQuxu3xQ3XxDiaE79Z%2BNj6oiOXf7mLUbI9gqg%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads.storage.googleapis.com%2F2309299121%2F580841c5af4742d22bdbbfd42d6df517%2Fvideo.webm)
+[Attachment 1](https://storage.googleapis.com/padlet-uploads/2309299121/580841c5af4742d22bdbbfd42d6df517/video.webm?Expires=1798192495&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=ONBjnO0b0c4EKEGlMloun4aYbcu98j5zWCVpoTyONgc2AY3E5ApTFAVFtDF8Ao6Q4k81T2QJCO3kDt%2Bqm7eQhFyDSBTUiiiVXlvVsZr1finGbiTCEziNv0%2BxLC1hmJkeQ7K9OrPpPAmVf3mRLkSOkC%2BEf7Pz4ZCxs4FeIjgNsKQouaUbceX324UuxcNIRGhvI%2B0g6P2BC7WmBqHAH6dVvrymnkpFrf3k0Mpc0bXQ1uwwRBzTlEREKVmOofoTAEzAG%2B72MW%2FXstdpDGM%2BSxXM53n4hTzEDAK0OcAzhlHZ%2FoaYClwD0wbZ9LGSJgyj0a7Gtxm13aWqTOUDNphcy4%2FH2A%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads.storage.googleapis.com%2F2309299121%2F580841c5af4742d22bdbbfd42d6df517%2Fvideo.webm)
 
 #### Reactions
 - **Emojis:** ❤️ (6)
@@ -3897,7 +3897,7 @@ Shell ShockersとTwitchのアカウントを連携させて、Shell Shockersの�
 
 弾が向こうに行かない
 
-[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/3232514883/f954a43441d0e7ced1f538ec9d3dd49c/Shell_Shockers___Also_at_deathegg_life___Google_Chrome_2025_08_18_07_59_35.mp4?Expires=1798186114&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=0oX5vTy8nDhQRxIzBIcW2iwWBWQrBBkbbN0BrEOj5rZw%2BJ4rzS6XQQ%2Bd%2B6ZC18zp%2FtBlvutSJl7rRwe4SFLkUPg7tBni7%2BzeovN9di%2FC7UabhY0t%2Fj3uocMDvYebco0G15l8Ipp4nI4ab35c3d6rIhIbRoM0YDMAK1B3dpFCom4ZKHHZxuiEeVbc9kykTNZyVBrJZvqwH%2BoVDDpZ3PMlmJ3PB3He0%2FaD1jX6cr%2F4VGD%2BoUT264rCnX%2BTbeqse9mXANwn%2FmJUaMBbJPkcFnTJH2j8YuRxrIdrueYTLLHGieycJWA2jpJzN599rcKifYccJpwMdOmZ%2FuxPE%2BVz6xHAyQ%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F3232514883%2Ff954a43441d0e7ced1f538ec9d3dd49c%2FShell_Shockers___Also_at_deathegg_life___Google_Chrome_2025_08_18_07_59_35.mp4)
+[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/3232514883/f954a43441d0e7ced1f538ec9d3dd49c/Shell_Shockers___Also_at_deathegg_life___Google_Chrome_2025_08_18_07_59_35.mp4?Expires=1798192495&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=TZLEkPy7R9uyy1XypPtcHMmS52pqDkDODI%2BObcpWpLtn40w4sk%2BFx2XNqVpU3kYnFkPOJp1IxK9gfeP0DMP7zkUd4mh%2FyEO%2FY0zaJoxdJ8dA%2FSPNWQk2DYZMZ1qj%2BhFS8mJsqJaeCPxAR5Cvqhn05Rz7pPtVI0c7iNfNgdoZD2VziziUbcyJKAITAIPgtCsGHzj268hSfC9cdbxGM79RnuvvP4vnBSFkrrAnPQ0x0RWwr6bmsJzKP5qFQ%2BOVQromXsgHy8YPtQ%2F49ycy51VhxrATVtsLDhjTY1sgJ6vIqJVNzLg4O17AinAuO37myjUmXhXWOq%2Bl15RR7T1rY7AZtw%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F3232514883%2Ff954a43441d0e7ced1f538ec9d3dd49c%2FShell_Shockers___Also_at_deathegg_life___Google_Chrome_2025_08_18_07_59_35.mp4)
 
 #### Comments (9)
 - **ᏁγᎶ » Tøka_Kuŋ_** (Sep 05, 2025 11:25am): 軽くね？
