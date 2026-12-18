@@ -1,13 +1,13 @@
-最終取得: 2026/12/18 10:45:39
+最終取得: 2026/12/18 12:14:00
 
 # 学タブ規制回避共有掲示板
 
 ## Summary
 - **Link:** https://padlet.com/20174373/padlet-1tycqnl33538fc6f
 - **Builder:** メロン (20174373)
-- **Posts:** 1784
+- **Posts:** 1786
 - **Created At:** Oct 22, 2025 08:22am
-- **Updated At:** Dec 18, 2026 01:09am
+- **Updated At:** Dec 18, 2026 02:58am
 
 ### 1. Post 1
 **Author:** ばなな (20190011_28)
@@ -34823,5 +34823,33 @@ Youtube見れるプロシキ教えて
 - **Post color:** Yellow
 - **Created At:** Dec 18, 2026 12:55am
 - **Updated At:** Dec 18, 2026 12:55am
+
+---
+
+### 1785. Post 1785
+**Author:** PIKATYUU133_sub (2108101_1)
+
+YouTubeを見れるサイトを教えてください！
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 18, 2026 02:26am
+- **Updated At:** Dec 18, 2026 02:26am
+
+---
+
+### 1786. Post 1786
+**Author:** スプラ民
+
+しりとりしよ〜
+
+りんご
+
+　↓
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 18, 2026 02:58am
+- **Updated At:** Dec 18, 2026 02:58am
 
 ---
