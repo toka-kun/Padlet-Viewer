@@ -1,13 +1,13 @@
-最終取得: 2026/12/18 08:55:45
+最終取得: 2026/12/18 10:45:39
 
 # 学タブ規制回避共有掲示板
 
 ## Summary
 - **Link:** https://padlet.com/20174373/padlet-1tycqnl33538fc6f
 - **Builder:** メロン (20174373)
-- **Posts:** 1782
+- **Posts:** 1784
 - **Created At:** Oct 22, 2025 08:22am
-- **Updated At:** Dec 17, 2026 02:17pm
+- **Updated At:** Dec 18, 2026 01:09am
 
 ### 1. Post 1
 **Author:** ばなな (20190011_28)
@@ -124,7 +124,7 @@
 
 夜桜さんちの大作戦知ってる人集まれー！
 
-#### Comments (10)
+#### Comments (11)
 - **コバエ** (Dec 01, 2026 01:54am): はーい
 - **謙五大好きマン** (Dec 01, 2026 02:32am): なんのキャラが好き？
 - **謙五大好きマン** (Dec 01, 2026 02:33am): 俺は謙五と開花の凶一郎がすきだよ！
@@ -135,6 +135,7 @@
 - **k** (Dec 14, 2026 01:41pm): えっめっちゃ好きなんですけど１期2、3回観た　ちなみに七悪と太陽がすき
 - **N** (Dec 16, 2026 12:43am): 漫画やっと最終巻までかった！
 - **ハナニジ** (Dec 16, 2026 01:39am): 出雲めちゃ好き
+- **高校生の光合成!!** (Dec 18, 2026 12:29am): 面白いよね
 
 #### Additional Information
 - **Post color:** White
@@ -34433,10 +34434,11 @@ w
 
 え
 
-#### Comments (3)
+#### Comments (4)
 - **キティー** (Dec 16, 2026 04:01am): [Attachment](https://padlet.com/20174373/padlet-1tycqnl33538fc6f/wish/wKmOZ5KdL14VazMA) 去年友達と行って来た！可愛いと思った人は返信してね♡
 - **ひまり** (Dec 16, 2026 04:26am): かわよ 
 - **tuki** (Dec 17, 2026 03:04am): 双子コーデかわよーうちはできんわ
+- **ホシオ** (Dec 18, 2026 01:03am): きつ
 
 #### Additional Information
 - **Post color:** White
@@ -34500,6 +34502,9 @@ w
 **Author:** ひまり
 
 Tevr見る方法教えて欲しいです
+
+#### Comments (1)
+- **ホシオ** (Dec 18, 2026 01:03am): あ
 
 #### Additional Information
 - **Post color:** White
@@ -34789,5 +34794,34 @@ Youtube見れるプロシキ教えて
 - **Post color:** White
 - **Created At:** Dec 17, 2026 02:17pm
 - **Updated At:** Dec 17, 2026 02:17pm
+
+---
+
+### 1783. Post 1783
+**Author:** Gorityosu (h1619016_1)
+
+誰かutopiaのサイト教えて
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 18, 2026 12:46am
+- **Updated At:** Dec 18, 2026 12:46am
+
+---
+
+### 1784. Post 1784
+**Author:** 野獣
+
+ユーチューブみたいですお願いします🙇🙇‍♀️
+
+#### Comments (3)
+- **ホシオ** (Dec 18, 2026 01:06am): https://script.google.com/a/macros/myojogakuen.ed.jp/s/AKfycbxTQ9Wrrsd5jkcOUupl04cos54iqENH1eRtBlrKg301o-mmh_aVVOArIiu9HjPSxuil/exec
+- **ホシオ** (Dec 18, 2026 01:06am): これ
+- **アキノソラ** (Dec 18, 2026 01:09am): [Attachment](https://padlet.com/20174373/padlet-1tycqnl33538fc6f/wish/kxodWG58RL1gQgP7) 
+
+#### Additional Information
+- **Post color:** Yellow
+- **Created At:** Dec 18, 2026 12:55am
+- **Updated At:** Dec 18, 2026 12:55am
 
 ---
