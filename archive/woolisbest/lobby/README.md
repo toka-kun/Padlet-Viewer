@@ -1,4 +1,4 @@
-最終取得: 2026/12/19 00:59:40
+最終取得: 2026/12/19 11:42:23
 
 # 受付と匿名用
 
@@ -9,7 +9,7 @@
 - **Builder:** woolisbest (woolisbest)
 - **Posts:** 5
 - **Created At:** Jan 13, 2026 12:01pm
-- **Updated At:** Dec 18, 2026 03:15pm
+- **Updated At:** Dec 19, 2026 12:53am
 
 ## 受付
 
@@ -18,8 +18,9 @@
 
 [Attachment 1](https://padlet.com/woolisbest/woolisbest-f46agi7nbsmz8boy)
 
-#### Comments (1)
+#### Comments (2)
 - **青葉  @低浮上 #さくらもちの弟子#無法地帯最高 #かめ一族** (Nov 28, 2026 06:10am): 重いから掃除
+- **青葉  @低浮上 #さくらもちの弟子#無法地帯最高 #かめ一族** (Dec 19, 2026 12:53am): ログインして欲しいかも…
 
 #### Additional Information
 - **Post color:** Red
