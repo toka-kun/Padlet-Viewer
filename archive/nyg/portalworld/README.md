@@ -1,4 +1,4 @@
-最終取得: 2026/12/19 14:45:41
+最終取得: 2026/12/19 18:05:05
 
 # Padletポータルワールド
 
@@ -9,7 +9,7 @@
 - **Builder:** ᏁγᎶ » Tøka_Kuŋ_ (Toka_Kun_)
 - **Posts:** 173
 - **Created At:** Aug 31, 2025 08:58am
-- **Updated At:** Dec 19, 2026 04:32am
+- **Updated At:** Dec 19, 2026 06:50am
 
 ## 部屋はこの下のセクションに投稿されます。
 
@@ -771,7 +771,7 @@
 ---
 
 ### 29. あ
-**Author:** tooooi　＃tooikyo　＃nisemono (r0102923)
+**Author:** と〜ぃ＃tooikyo　＃nisemono (r0102923)
 
 いろいろなプロキシやyoutubeダウンローダーなどをおいている部屋。主がICFSなのでICFS民は歓喜のProxy部屋だと思う
 
@@ -1974,7 +1974,7 @@ YouTubeやゲーム，プロキシなどが少しある。
 ---
 
 ### 78. K1Nの雑談部屋
-**Author:** K1N #チタニウムkin族 (k1n)
+**Author:** (K 1__1 N) (k1n)
 
 今なら多くの部屋で無視されるような投稿をしても部屋主とかが9割がた返信してくれます！
 
@@ -4191,7 +4191,7 @@ a
 ### 1. Post 1
 **Author:** ᏁγᎶ » Tøka_Kuŋ_ (Toka_Kun_)
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/7fe65f50e8d99dc4fcbb26cd145f7593/68747470733a2f2f73746f726167652e676f6f676c65617069732e636f6d2f7061646c65742d75706c6f6164732d757363312f323330393239393132312f66613739346235323131653832353837313039623864316263363163326532392f5f5f5f5f5f5f5f5f315f2e706e673f457870697265733d3137.png?Expires=1798263973&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=BNlptAy%2FgAQTe7bTxc5hhr2B3NGfHgWxU2PKnVaxsxyerIndEX%2FUDT7ufsKXr6vk7DAeoCpwKrs7GxkF70k7gCcrr4ziRrJXvuWoPaf4GRtsoPMTmGRGlg%2BtWatLhAS0In4OplXzWCufM3acCQ1lQt2jGv1qTAZrrgBlonbS9H%2FN%2B%2BGXr9UhHJtUD%2By6oBwRcS3MZ3ufAI%2FIV9JN%2FUqy2dXyGGod7ToF%2Bg7jc42Bu3q%2FslPTDqjrW1AO717pWOIeZywBvu9pshkxflrgDxFomXKTUatKLcG4EpcGGgjO65o5t6MPpgG4Ew6j2lJ53PBp8azr67cTVzDONr%2FTskJauQ%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2F7fe65f50e8d99dc4fcbb26cd145f7593%2F68747470733a2f2f73746f726167652e676f6f676c65617069732e636f6d2f7061646c65742d75706c6f6164732d757363312f323330393239393132312f66613739346235323131653832353837313039623864316263363163326532392f5f5f5f5f5f5f5f5f315f2e706e673f457870697265733d3137.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/7fe65f50e8d99dc4fcbb26cd145f7593/68747470733a2f2f73746f726167652e676f6f676c65617069732e636f6d2f7061646c65742d75706c6f6164732d757363312f323330393239393132312f66613739346235323131653832353837313039623864316263363163326532392f5f5f5f5f5f5f5f5f315f2e706e673f457870697265733d3137.png?Expires=1798275940&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=tWpWBy7lUuPSPGkwN%2FNSxyDeflkAPOtD%2BpDaZ4ej7FX39WJJJYI2VMtMjTYUpA%2FurXihcrD%2FaMXfZSw6KAntn%2BacbCAOW5cqOUA8q3FymzsFu5aROteEFYz6zAtY8RQvePJWy4%2B4BmnqmG88NdfrsbgmU2dAlU5MfbNWZurU7NKmpA6J%2Bj55wz9kyieQrOZZaswDIcb0mh%2Bh7rShar%2FUNVq3Vnisp8o49daVUgvPrKnGyqcnwqiZl9V3l3NGmXXtYfVdp%2FqSZikQuJTwOApFH3ESI52ZjL7iO3lhryzlfq3LpPG9sdzUPSSi%2Fu2FdmHpGfRs%2FrTH8nv0j0U8jb%2FfdA%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2F7fe65f50e8d99dc4fcbb26cd145f7593%2F68747470733a2f2f73746f726167652e676f6f676c65617069732e636f6d2f7061646c65742d75706c6f6164732d757363312f323330393239393132312f66613739346235323131653832353837313039623864316263363163326532392f5f5f5f5f5f5f5f5f315f2e706e673f457870697265733d3137.png)
 
 #### Reactions
 - **Emojis:** ❤️ (4)
