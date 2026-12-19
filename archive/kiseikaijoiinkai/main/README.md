@@ -1,4 +1,4 @@
-最終取得: 2026/12/18 12:14:00
+最終取得: 2026/12/19 23:57:41
 
 # 規制解除解除委員会
 
@@ -7,7 +7,7 @@
 - **Builder:** とるっぷい#超新世代 (TORI_TORI2)
 - **Posts:** 20
 - **Created At:** Apr 12, 2026 10:30am
-- **Updated At:** Dec 18, 2026 02:20am
+- **Updated At:** Dec 19, 2026 02:43pm
 
 ## 受付
 
@@ -16,7 +16,7 @@
 
 [Attachment 1](https://padlet.com/HONDA_Believer/padlet-5db70e80bto7rnxl)
 
-#### Comments (68)
+#### Comments (69)
 - **ゲーム教えて** (May 15, 2026 02:58am): 学タブでできるゲーム教えてください
 - **ｈ** (May 18, 2026 02:17am): 2048風ゲームとかテトリス風ゲームとか結構できるのはあるよ
 - **久保寺航希** (May 22, 2026 05:55am): リンクも欲しいです
@@ -85,6 +85,7 @@
 - **tntn10** (Dec 14, 2026 03:25am): https://www.tiktok.com/ja-JP/
 - **雪** (Dec 14, 2026 11:28pm): 見れねえええええええええええええええええええ
 - **松川** (Dec 17, 2026 05:43am): YouTubeのリンクほしいです
+- **なあな** (Dec 19, 2026 02:43pm): 全部見れね
 
 #### Additional Information
 - **Created At:** Apr 12, 2026 10:39am
