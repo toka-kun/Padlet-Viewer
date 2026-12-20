@@ -1,4 +1,4 @@
-最終取得: 2026/12/19 23:57:41
+最終取得: 2026/12/20 10:14:25
 
 # 規制解除解除委員会
 
@@ -7,7 +7,7 @@
 - **Builder:** とるっぷい#超新世代 (TORI_TORI2)
 - **Posts:** 20
 - **Created At:** Apr 12, 2026 10:30am
-- **Updated At:** Dec 19, 2026 02:43pm
+- **Updated At:** Dec 20, 2026 01:09am
 
 ## 受付
 
@@ -391,9 +391,10 @@ s2000941@g.ueis.ed.jp
 
 [https://scratch.mit.edu/projects/1273960008/editor/](https://scratch.mit.edu/projects/1273960008/editor/)
 
-#### Comments (2)
+#### Comments (3)
 - **おおぬき** (Jul 08, 2026 04:59am): [Attachment](https://padlet.com/TORI_TORI2/padlet-g07iihoi22rh2q7l/wish/lkROZPprvLOOZjMg) カスタムエンドスポンドのURLを開いたときに教育委員会のセキュリティによってブロックされます。突破の方法を教えてください
 - **やりますねスギィ** (Dec 17, 2026 08:39am): ロードが長いから改善よろしくお願いします
+- **ホシヤネ** (Dec 20, 2026 01:09am): 「しあtubeサーバーに接続できませんでした」が一生出てきて出来ない
 
 #### Additional Information
 - **Created At:** Apr 12, 2026 11:12am
