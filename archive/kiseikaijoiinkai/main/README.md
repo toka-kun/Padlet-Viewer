@@ -1,4 +1,4 @@
-最終取得: 2026/12/20 10:14:25
+最終取得: 2026/12/20 15:14:09
 
 # 規制解除解除委員会
 
@@ -7,7 +7,7 @@
 - **Builder:** とるっぷい#超新世代 (TORI_TORI2)
 - **Posts:** 20
 - **Created At:** Apr 12, 2026 10:30am
-- **Updated At:** Dec 20, 2026 01:09am
+- **Updated At:** Dec 20, 2026 04:17am
 
 ## 受付
 
@@ -213,7 +213,7 @@
 ### 1. なんでもいいよー
 **Author:** 中居正広はイケメン。#鳥肉(ｸﾙｲﾄﾞﾘ)大好き#最近体がいたい人😭#勉強してください (INMUKING1DAIME)
 
-#### Comments (12)
+#### Comments (13)
 - **ネムリコ** (Dec 03, 2026 05:21am): 誰かの規制あっても使えるai作ってください
 - **見知らぬ猫** (Dec 06, 2026 06:36am): YouTubeどうやって見るか誰か教えてー
 - **t c a** (Dec 06, 2026 11:12pm): https://lgbtqspace.org/#search
@@ -226,6 +226,7 @@
 - **なごみ** (Dec 13, 2026 10:59am): 結構自分の学校ブロックされたんですけどその中でYouTubeを見る方法教えてください 
 - **なごみ** (Dec 14, 2026 02:33am): お願いします
 - **t c a** (Dec 17, 2026 10:53pm): https://www.startpage.com/sp/search
+- **なごみ** (Dec 20, 2026 04:17am): ダメですね
 
 #### Additional Information
 - **Created At:** Nov 18, 2026 11:27am

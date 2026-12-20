@@ -1,4 +1,4 @@
-最終取得: 2026/12/20 10:55:52
+最終取得: 2026/12/20 15:14:09
 
 # 学タブ規制回避共有掲示板
 
@@ -7,7 +7,7 @@
 - **Builder:** メロン (20174373)
 - **Posts:** 1799
 - **Created At:** Oct 22, 2025 08:22am
-- **Updated At:** Dec 20, 2026 01:48am
+- **Updated At:** Dec 20, 2026 05:23am
 
 ### 1. Post 1
 **Author:** ばなな (20190011_28)
@@ -32747,7 +32747,7 @@ INMU KING
 
 プリンかもん
 
-#### Comments (220)
+#### Comments (221)
 - **プリン** (Dec 08, 2026 02:07am): うんち 
 - **孫悟空** (Dec 08, 2026 02:07am): プリン 
 - **プリン** (Dec 08, 2026 02:07am): なんだよ 
@@ -32968,6 +32968,7 @@ INMU KING
 - **⚔️SYU⚔️** (Dec 10, 2026 12:33pm): [Attachment](https://padlet.com/20174373/padlet-1tycqnl33538fc6f/wish/XGyBQb36Nvk9ZL6K) 今流行ってるやつ多分
 - **孫悟空** (Dec 11, 2026 04:27am): うんち
 - **シカ** (Dec 16, 2026 08:03am): SYUのは流行ってるん？見たこと無い
+- **ゆるふわ** (Dec 20, 2026 05:23am): え、syuってだれ？、しかも
 
 #### Additional Information
 - **Post color:** White
