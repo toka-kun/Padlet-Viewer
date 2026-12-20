@@ -1,13 +1,13 @@
-最終取得: 2026/12/20 15:14:09
+最終取得: 2026/12/20 17:11:49
 
 # 学タブ規制回避共有掲示板
 
 ## Summary
 - **Link:** https://padlet.com/20174373/padlet-1tycqnl33538fc6f
 - **Builder:** メロン (20174373)
-- **Posts:** 1799
+- **Posts:** 1800
 - **Created At:** Oct 22, 2025 08:22am
-- **Updated At:** Dec 20, 2026 05:23am
+- **Updated At:** Dec 20, 2026 07:24am
 
 ### 1. Post 1
 **Author:** ばなな (20190011_28)
@@ -35038,5 +35038,21 @@ YouTubeを見れるサイトを教えてください！
 - **Post color:** Blue
 - **Created At:** Dec 20, 2026 01:08am
 - **Updated At:** Dec 20, 2026 01:08am
+
+---
+
+### 1800. Post 1800
+**Author:** Y㌠ (Rs_y)
+
+[https://padlet.com/Rs\_y/rs\_y-s026ivolwj0rusrqpiau](https://padlet.com/Rs_y/rs_y-s026ivolwj0rusrqpiau)
+
+作ったんで来てくれたらうれしいです
+
+まずはいったら自己紹介をして、ルールを読んでください
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 20, 2026 07:24am
+- **Updated At:** Dec 20, 2026 07:24am
 
 ---
