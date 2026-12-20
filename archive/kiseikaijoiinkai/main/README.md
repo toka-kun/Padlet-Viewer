@@ -1,4 +1,4 @@
-最終取得: 2026/12/20 15:14:09
+最終取得: 2026/12/20 21:51:59
 
 # 規制解除解除委員会
 
@@ -7,7 +7,7 @@
 - **Builder:** とるっぷい#超新世代 (TORI_TORI2)
 - **Posts:** 20
 - **Created At:** Apr 12, 2026 10:30am
-- **Updated At:** Dec 20, 2026 04:17am
+- **Updated At:** Dec 20, 2026 10:33am
 
 ## 受付
 
@@ -16,7 +16,7 @@
 
 [Attachment 1](https://padlet.com/HONDA_Believer/padlet-5db70e80bto7rnxl)
 
-#### Comments (69)
+#### Comments (72)
 - **ゲーム教えて** (May 15, 2026 02:58am): 学タブでできるゲーム教えてください
 - **ｈ** (May 18, 2026 02:17am): 2048風ゲームとかテトリス風ゲームとか結構できるのはあるよ
 - **久保寺航希** (May 22, 2026 05:55am): リンクも欲しいです
@@ -86,6 +86,9 @@
 - **雪** (Dec 14, 2026 11:28pm): 見れねえええええええええええええええええええ
 - **松川** (Dec 17, 2026 05:43am): YouTubeのリンクほしいです
 - **なあな** (Dec 19, 2026 02:43pm): 全部見れね
+- **ののきあ** (Dec 20, 2026 10:32am): 無料ブラウザゲーム集｜インストール不要・登録なしですぐ遊べるフリーゲーム集｜AMIX GAMES
+- **ののきあ** (Dec 20, 2026 10:33am): 無料ブラウザゲーム｜スマホ・PCで登録不要｜今日も手探りです。
+- **ののきあ** (Dec 20, 2026 10:34am): ブラウザゲーム意外とおもろい
 
 #### Additional Information
 - **Created At:** Apr 12, 2026 10:39am
@@ -186,7 +189,7 @@
 - **カルパス伊東** (Dec 07, 2026 12:27pm): [Attachment](https://padlet.com/TORI_TORI2/padlet-g07iihoi22rh2q7l/wish/jpoxajk3bRk4QbPE) これはどういうこと？誰か教えて
 
 #### Reactions
-- **Emojis:** 😆 (3)
+- **Emojis:** 😆 (4)
 
 #### Additional Information
 - **Created At:** Apr 13, 2026 12:22pm
