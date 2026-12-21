@@ -1,13 +1,13 @@
-最終取得: 2026/12/21 23:24:11
+最終取得: 2026/12/22 07:10:13
 
 # 学タブ規制回避共有掲示板
 
 ## Summary
 - **Link:** https://padlet.com/20174373/padlet-1tycqnl33538fc6f
 - **Builder:** メロン (20174373)
-- **Posts:** 1812
+- **Posts:** 1813
 - **Created At:** Oct 22, 2025 08:22am
-- **Updated At:** Dec 21, 2026 11:52am
+- **Updated At:** Dec 21, 2026 09:45pm
 
 ### 1. Post 1
 **Author:** ばなな (20190011_28)
@@ -35194,8 +35194,9 @@ YouTubeを見れるサイトを教えてください！
 
 YouTube見れるサイト知ってる人いますか？
 
-#### Comments (1)
+#### Comments (2)
 - **ツバメノ** (Dec 21, 2026 11:47am): 友達が知っとる俺知らんけど
+- **たつ** (Dec 21, 2026 09:46pm): わかりました
 
 #### Additional Information
 - **Post color:** White
@@ -35228,5 +35229,17 @@ YouTube見れるサイト知ってる人いますか？
 - **Post color:** White
 - **Created At:** Dec 21, 2026 11:52am
 - **Updated At:** Dec 21, 2026 11:52am
+
+---
+
+### 1813. Post 1813
+**Author:** たつ
+
+あ
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 21, 2026 09:45pm
+- **Updated At:** Dec 21, 2026 09:45pm
 
 ---
