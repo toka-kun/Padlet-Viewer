@@ -1,4 +1,4 @@
-最終取得: 2026/12/22 07:10:13
+最終取得: 2026/12/22 08:48:58
 
 # 学タブ規制回避共有掲示板
 
@@ -35055,7 +35055,7 @@ YouTubeを見れるサイトを教えてください！
 ---
 
 ### 1800. Post 1800
-**Author:** Y㌠ (Rs_y)
+**Author:** Yこそが豪族 (Rs_y)
 
 [https://padlet.com/Rs\_y/rs\_y-s026ivolwj0rusrqpiau](https://padlet.com/Rs_y/rs_y-s026ivolwj0rusrqpiau)
 
