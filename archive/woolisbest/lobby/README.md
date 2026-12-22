@@ -1,4 +1,4 @@
-最終取得: 2026/12/19 11:42:23
+最終取得: 2026/12/22 15:38:43
 
 # 受付と匿名用
 
@@ -9,7 +9,7 @@
 - **Builder:** woolisbest (woolisbest)
 - **Posts:** 5
 - **Created At:** Jan 13, 2026 12:01pm
-- **Updated At:** Dec 19, 2026 12:53am
+- **Updated At:** Dec 22, 2026 06:02am
 
 ## 受付
 

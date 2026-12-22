@@ -1,4 +1,4 @@
-最終取得: 2026/12/22 12:24:48
+最終取得: 2026/12/22 15:38:43
 
 # ゲームサイト共有場
 
@@ -9,7 +9,7 @@
 - **Builder:** タッカルビ (092017038)
 - **Posts:** 1
 - **Created At:** Jul 10, 2025 05:07am
-- **Updated At:** Dec 22, 2026 03:24am
+- **Updated At:** Dec 22, 2026 06:23am
 
 ## ゲームサイト
 
@@ -18,7 +18,7 @@
 
 適当に貼ってってクレメンス
 
-#### Comments (8276)
+#### Comments (8278)
 - **タッカルビ** (Jul 11, 2025 05:34am): ↓プリーズ
 - **メロン** (Sep 10, 2025 07:59am): https://www.dailytoolz.com/cubes-2048/#google_vignette
 - **メロン** (Sep 10, 2025 08:06am): https://momo-edu.konami.net/rb/
@@ -8295,9 +8295,11 @@
 - **じんのすけ** (Dec 22, 2026 02:48am): 活きてるか
 - **じんのすけ** (Dec 22, 2026 02:49am): https://padlet.com/t_0x514/padlet-s02693cr4bq3mtlx7gorhttps://padlet.com/t_0x514/padlet-s02693cr4bq3mtlx7gorhttps://padlet.com/t_0x514/padlet-s02693cr4bq3mtlx7gor
 - **じんのすけ** (Dec 22, 2026 02:51am): https://momo-edu.konami.net/rb/
+- **セローム** (Dec 22, 2026 06:23am): 上のやつは生きてねぇ
+- **セローム** (Dec 22, 2026 06:24am): 授業パスねぇと桃鉄もできない
 
 #### Reactions
-- **Emojis:** 🔞 (107) 👎 (71) 🤝 (42) 👙 (34) 👍 (30) ❤️ (28) 👨❤👨 (20) 🥰 (19) 😆 (18) 🎿 (16) 🥵 (16) 🐐 (16) 🎉 (15) 👈 (15) 🫥 (13) 👆 (11) 🤪 (9) 🥶 (9) 😍 (9) 🫂 (6) 😉 (6) 🤗 (1)
+- **Emojis:** 🔞 (107) 👎 (71) 🤝 (43) 👙 (34) 👍 (30) ❤️ (28) 👨❤👨 (20) 🥰 (19) 😆 (18) 🎿 (16) 🥵 (16) 🐐 (16) 🎉 (15) 👈 (15) 🫥 (13) 👆 (11) 🥶 (9) 😍 (9) 🤪 (8) 🫂 (6) 😉 (6) 🤗 (1)
 
 #### Additional Information
 - **Created At:** Jul 11, 2025 05:34am
