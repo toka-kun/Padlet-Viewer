@@ -1,4 +1,4 @@
-最終取得: 2026/12/22 15:38:43
+最終取得: 2026/12/22 19:34:56
 
 # 受付と匿名用
 
@@ -9,12 +9,14 @@
 - **Builder:** woolisbest (woolisbest)
 - **Posts:** 5
 - **Created At:** Jan 13, 2026 12:01pm
-- **Updated At:** Dec 22, 2026 06:02am
+- **Updated At:** Dec 22, 2026 09:32am
 
 ## 受付
 
 ### 1. 入りたい人コメントしてね
 **Author:** 青葉  @低浮上 #さくらもちの弟子#無法地帯最高 #かめ一族 (Aoba108)
+
+権限欲しい人はログインしてえええ
 
 [Attachment 1](https://padlet.com/woolisbest/woolisbest-f46agi7nbsmz8boy)
 
@@ -25,7 +27,7 @@
 #### Additional Information
 - **Post color:** Red
 - **Created At:** Nov 28, 2026 06:06am
-- **Updated At:** Nov 28, 2026 06:10am
+- **Updated At:** Dec 22, 2026 09:32am
 
 ---
 

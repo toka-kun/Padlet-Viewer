@@ -1,13 +1,13 @@
-最終取得: 2026/12/22 16:04:26
+最終取得: 2026/12/22 19:34:56
 
 # 学タブ規制回避共有掲示板
 
 ## Summary
 - **Link:** https://padlet.com/20174373/padlet-1tycqnl33538fc6f
 - **Builder:** メロン (20174373)
-- **Posts:** 1821
+- **Posts:** 1822
 - **Created At:** Oct 22, 2025 08:22am
-- **Updated At:** Dec 22, 2026 06:59am
+- **Updated At:** Dec 22, 2026 10:36am
 
 ### 1. Post 1
 **Author:** ばなな (20190011_28)
@@ -35337,5 +35337,17 @@ YouTube見れるサイト知ってる人いますか？
 - **Post color:** White
 - **Created At:** Dec 22, 2026 06:59am
 - **Updated At:** Dec 22, 2026 06:59am
+
+---
+
+### 1822. Post 1822
+**Author:** （＾＿＾）
+
+[https://sites.google.com/view/unblocked-games-interstellar/whack-your-boss](https://sites.google.com/view/unblocked-games-interstellar/whack-your-boss)
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 22, 2026 10:35am
+- **Updated At:** Dec 22, 2026 10:36am
 
 ---
