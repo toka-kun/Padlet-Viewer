@@ -1,4 +1,4 @@
-最終取得: 2026/12/23 09:45:19
+最終取得: 2026/12/23 10:24:35
 
 # 規制解除解除委員会
 
@@ -31,8 +31,8 @@
 - **小笠原優子** (Nov 13, 2026 01:00am): うん
 - **黒人細胞ペロペロ系インフルエンサー（すね毛モサモサJK）** (Nov 17, 2026 04:57am): ロブロックスしたいです
 - **黒人細胞ペロペロ系インフルエンサー（すね毛モサモサJK）** (Nov 17, 2026 04:57am): ブロック解除したいですやり方教えてください
-- **中居正広はイケメン。#鳥肉(ｸﾙｲﾄﾞﾘ)大好き#最近体がいたい人😭#勉強してください** (Nov 27, 2026 01:24am): https://unpkg.com/classroomduck@1.0.29/index.html#/class/gun-spin
-- **中居正広はイケメン。#鳥肉(ｸﾙｲﾄﾞﾘ)大好き#最近体がいたい人😭#勉強してください** (Nov 27, 2026 01:25am): https://sites.google.com/classroom.center/view-1/
+- **中居正広はイケメン。#鳥肉(ｸﾙｲﾄﾞﾘ)大好き#最近体がいたい人😭#野獣協会** (Nov 27, 2026 01:24am): https://unpkg.com/classroomduck@1.0.29/index.html#/class/gun-spin
+- **中居正広はイケメン。#鳥肉(ｸﾙｲﾄﾞﾘ)大好き#最近体がいたい人😭#野獣協会** (Nov 27, 2026 01:25am): https://sites.google.com/classroom.center/view-1/
 - **soya_508** (Nov 30, 2026 12:36pm): YouTubeが見たいです 
 - **南本卓凜** (Dec 02, 2026 10:42am): どうやるの
 - **うちのお兄クズでござる〜** (Dec 03, 2026 04:13am): おはよー
@@ -214,7 +214,7 @@
 ## 雑談(コメンター用)
 
 ### 1. なんでもいいよー
-**Author:** 中居正広はイケメン。#鳥肉(ｸﾙｲﾄﾞﾘ)大好き#最近体がいたい人😭#勉強してください (INMUKING1DAIME)
+**Author:** 中居正広はイケメン。#鳥肉(ｸﾙｲﾄﾞﾘ)大好き#最近体がいたい人😭#野獣協会 (INMUKING1DAIME)
 
 #### Comments (14)
 - **ネムリコ** (Dec 03, 2026 05:21am): 誰かの規制あっても使えるai作ってください
@@ -225,7 +225,7 @@
 - **ヨッシー** (Dec 09, 2026 10:55am): これ見ろ
 - **匿名** (Dec 12, 2026 09:44pm): https://s3.amazonaws.com/rookclass/index.html 多分いけると思います
 - **ナゴミ** (Dec 13, 2026 08:25am): あのー聞きたいことがあるんですけど栄養一？みたいなプロキシのやつのURエルって持ってたりしますか 
-- **中居正広はイケメン。#鳥肉(ｸﾙｲﾄﾞﾘ)大好き#最近体がいたい人😭#勉強してください** (Dec 13, 2026 09:51am): ない
+- **中居正広はイケメン。#鳥肉(ｸﾙｲﾄﾞﾘ)大好き#最近体がいたい人😭#野獣協会** (Dec 13, 2026 09:51am): ない
 - **なごみ** (Dec 13, 2026 10:59am): 結構自分の学校ブロックされたんですけどその中でYouTubeを見る方法教えてください 
 - **なごみ** (Dec 14, 2026 02:33am): お願いします
 - **t c a** (Dec 17, 2026 10:53pm): https://www.startpage.com/sp/search
@@ -241,7 +241,7 @@
 ## 雑談(ライター用)
 
 ### 1. Post 1
-**Author:** 中居正広はイケメン。#鳥肉(ｸﾙｲﾄﾞﾘ)大好き#最近体がいたい人😭#勉強してください (INMUKING1DAIME)
+**Author:** 中居正広はイケメン。#鳥肉(ｸﾙｲﾄﾞﾘ)大好き#最近体がいたい人😭#野獣協会 (INMUKING1DAIME)
 
 s2000941@g.ueis.ed.jp
 
@@ -507,7 +507,7 @@ https[://utopia.iei---trumpet-0006.dinprima.ro/](https://utopia.iei---trumpet-00
 ---
 
 ### 2. Post 2
-**Author:** 中居正広はイケメン。#鳥肉(ｸﾙｲﾄﾞﾘ)大好き#最近体がいたい人😭#勉強してください (INMUKING1DAIME)
+**Author:** 中居正広はイケメン。#鳥肉(ｸﾙｲﾄﾞﾘ)大好き#最近体がいたい人😭#野獣協会 (INMUKING1DAIME)
 
 [Attachment 1](https://publer.com/es/tools/photo-video-downloader)
 
@@ -590,7 +590,7 @@ https[://utopia.iei---trumpet-0006.dinprima.ro/](https://utopia.iei---trumpet-00
 ## その他
 
 ### 1. Post 1
-**Author:** 中居正広はイケメン。#鳥肉(ｸﾙｲﾄﾞﾘ)大好き#最近体がいたい人😭#勉強してください (INMUKING1DAIME)
+**Author:** 中居正広はイケメン。#鳥肉(ｸﾙｲﾄﾞﾘ)大好き#最近体がいたい人😭#野獣協会 (INMUKING1DAIME)
 
 [Attachment 1](https://script.google.com/a/macros/mitaka.ed.jp/s/AKfycby9LEZGBGrpIG4IQkAIQVzUV66T1o44sMfAsYbQWDUeP61ttPflcZa5hAxO6Q9My2c81Q/exec)
 
@@ -608,7 +608,7 @@ https[://utopia.iei---trumpet-0006.dinprima.ro/](https://utopia.iei---trumpet-00
 [Attachment 1](https://app.apponfly.com/trial)
 
 #### Comments (9)
-- **中居正広はイケメン。#鳥肉(ｸﾙｲﾄﾞﾘ)大好き#最近体がいたい人😭#勉強してください** (Aug 23, 2026 01:36pm): ナイス
+- **中居正広はイケメン。#鳥肉(ｸﾙｲﾄﾞﾘ)大好き#最近体がいたい人😭#野獣協会** (Aug 23, 2026 01:36pm): ナイス
 - **ホタル** (Sep 07, 2026 03:38am): 2026/09/0712:37使えんくなった確認プロキシ情報によりブロック
 - **けけ** (Oct 02, 2026 02:56am): 最悪
 - **根釧台地(元いときち)** (Oct 02, 2026 10:19pm): めんご地域学校によってはブロックされるかも
