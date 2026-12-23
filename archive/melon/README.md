@@ -1,13 +1,13 @@
-最終取得: 2026/12/23 11:59:43
+最終取得: 2026/12/23 16:12:05
 
 # 学タブ規制回避共有掲示板
 
 ## Summary
 - **Link:** https://padlet.com/20174373/padlet-1tycqnl33538fc6f
 - **Builder:** メロン (20174373)
-- **Posts:** 1826
+- **Posts:** 1827
 - **Created At:** Oct 22, 2025 08:22am
-- **Updated At:** Dec 23, 2026 02:19am
+- **Updated At:** Dec 23, 2026 04:14am
 
 ### 1. Post 1
 **Author:** ばなな (20190011_28)
@@ -35398,5 +35398,17 @@ YouTube見れるサイト知ってる人いますか？
 - **Post color:** White
 - **Created At:** Dec 23, 2026 02:19am
 - **Updated At:** Dec 23, 2026 02:19am
+
+---
+
+### 1827. Post 1827
+**Author:** ひまり
+
+学タブでテレビ見る方法教えてください
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 23, 2026 04:14am
+- **Updated At:** Dec 23, 2026 04:14am
 
 ---
