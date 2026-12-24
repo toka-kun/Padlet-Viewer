@@ -1,4 +1,4 @@
-最終取得: 2026/12/23 11:59:43
+最終取得: 2026/12/24 10:24:19
 
 # 規制解除解除委員会
 
@@ -7,7 +7,7 @@
 - **Builder:** とるっぷい#超新世代 (TORI_TORI2)
 - **Posts:** 20
 - **Created At:** Apr 12, 2026 10:30am
-- **Updated At:** Dec 23, 2026 01:42am
+- **Updated At:** Dec 23, 2026 11:40pm
 
 ## 受付
 
@@ -513,7 +513,7 @@ https[://utopia.iei---trumpet-0006.dinprima.ro/](https://utopia.iei---trumpet-00
 
 [Attachment 1](https://publer.com/es/tools/photo-video-downloader)
 
-#### Comments (7)
+#### Comments (8)
 - **eitoiku** (Oct 10, 2026 03:17am): 使い方わからん
 - **ミライから来たニート** (Dec 05, 2026 11:44am): 同じく
 - **制限ええて** (Dec 15, 2026 12:51pm): まじの方でつかえるやつください
@@ -521,6 +521,7 @@ https[://utopia.iei---trumpet-0006.dinprima.ro/](https://utopia.iei---trumpet-00
 - **ooipi** (Dec 16, 2026 02:54am): これの設定からDuckDuckGoにすればいける
 - **ハルオト** (Dec 17, 2026 09:36am): うｙいｋ
 - **ナツヒ** (Dec 22, 2026 10:48pm): できなかった
+- **匿名M** (Dec 23, 2026 11:40pm): wispサーバーが見つからんとか
 
 #### Additional Information
 - **Created At:** May 14, 2026 01:10am
