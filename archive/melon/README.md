@@ -1,13 +1,13 @@
-最終取得: 2026/12/24 18:04:22
+最終取得: 2026/12/25 00:39:56
 
 # 学タブ規制回避共有掲示板
 
 ## Summary
 - **Link:** https://padlet.com/20174373/padlet-1tycqnl33538fc6f
 - **Builder:** メロン (20174373)
-- **Posts:** 1834
+- **Posts:** 1838
 - **Created At:** Oct 22, 2025 08:22am
-- **Updated At:** Dec 24, 2026 09:00am
+- **Updated At:** Dec 24, 2026 11:28am
 
 ### 1. Post 1
 **Author:** ばなな (20190011_28)
@@ -1674,7 +1674,7 @@ Hey guys do you no this? \[[https://script.google.com/a/macros/kunied.jp/s/AKfyc
 You can findout lot of games and youtube websites here.                                                     \[[https://ja.linoit.com/](https://ja.linoit.com/)\]
 
 #### Comments (1)
-- **⌖ ⏣ ⏢ ⏣ ⌖ ᎶᎧᏝᎴᏋᏁ ᏗᎮᎮᏝᏋ ⌖ ⏣ ⏢ ⏣ ⌖** (Jun 20, 2026 03:07am): おっきー？
+- **GoldenApple** (Jun 20, 2026 03:07am): おっきー？
 
 #### Additional Information
 - **Post color:** White
@@ -16559,7 +16559,7 @@ k
 ---
 
 ### 615. Post 615
-**Author:** 宇郷奏多　🌟ゆうま🌟 (14113716)
+**Author:** 宇郷奏多 (14113716)
 
 [https://padlet.com/padlets/s023misqfyvoxl8sv36h](https://padlet.com/padlets/s023misqfyvoxl8sv36h)
 
@@ -17657,7 +17657,7 @@ YouTubeみかた教えてください
 ---
 
 ### 680. Post 680
-**Author:** 宇郷奏多　🌟ゆうま🌟 (14113716)
+**Author:** 宇郷奏多 (14113716)
 
 ロブロ好きの人入って❤️
 
@@ -18195,7 +18195,7 @@ fdymader
 ---
 
 ### 715. Post 715
-**Author:** 宇郷奏多　🌟ゆうま🌟 (14113716)
+**Author:** 宇郷奏多 (14113716)
 
 学校のタブレットのブロック解除法教えて下さい。
 
@@ -18211,8 +18211,8 @@ fdymader
 - **アメヒカリ** (Nov 06, 2026 08:21am): 教えてもいいよ
 - **アメヒカリ** (Nov 06, 2026 08:23am): ブロック解除教えて欲しい人ーーー
 - **ティティティーン** (Nov 09, 2026 05:34am): 絶対嘘で草
-- **宇郷奏多　🌟ゆうま🌟** (Nov 09, 2026 07:47am): そゆこと言わないで！
-- **宇郷奏多　🌟ゆうま🌟** (Nov 09, 2026 07:47am): 教えて下さい！
+- **宇郷奏多** (Nov 09, 2026 07:47am): そゆこと言わないで！
+- **宇郷奏多** (Nov 09, 2026 07:47am): 教えて下さい！
 - **ミズモ** (Nov 11, 2026 10:11am): いいですよ
 - **ミズモ** (Nov 11, 2026 10:12am): 僕わからんやった
 - **アメヒカリ** (Nov 11, 2026 10:16am): お兄ちゃん読んでくる
@@ -18228,7 +18228,7 @@ fdymader
 ---
 
 ### 716. Post 716
-**Author:** 宇郷奏多　🌟ゆうま🌟 (14113716)
+**Author:** 宇郷奏多 (14113716)
 
 こんにちは
 
@@ -18332,7 +18332,7 @@ fdymader
 ---
 
 ### 723. Post 723
-**Author:** 宇郷奏多　🌟ゆうま🌟 (14113716)
+**Author:** 宇郷奏多 (14113716)
 
 Hello
 
@@ -18541,7 +18541,7 @@ Hello
 ---
 
 ### 737. Post 737
-**Author:** 宇郷奏多　🌟ゆうま🌟 (14113716)
+**Author:** 宇郷奏多 (14113716)
 
 学校のiPadでのロブロのやり方教えて下さい。
 
@@ -24925,7 +24925,7 @@ YouTubeが見たい
 ---
 
 ### 1143. Post 1143
-**Author:** 宇郷奏多　🌟ゆうま🌟 (14113716)
+**Author:** 宇郷奏多 (14113716)
 
 h
 
@@ -35492,13 +35492,61 @@ YouTube見れるサイト知ってる人いますか？
 ---
 
 ### 1834. Post 1834
-**Author:** AKANE (Avicii2011)
+**Author:** ツキハナ
 
-あ
+A
 
 #### Additional Information
 - **Post color:** White
-- **Created At:** Dec 24, 2026 09:00am
-- **Updated At:** Dec 24, 2026 09:00am
+- **Created At:** Dec 24, 2026 10:00am
+- **Updated At:** Dec 24, 2026 10:00am
+
+---
+
+### 1835. Post 1835
+**Author:** ツキハナ
+
+A
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 24, 2026 10:02am
+- **Updated At:** Dec 24, 2026 10:02am
+
+---
+
+### 1836. Post 1836
+**Author:** （＾＿＾）
+
+[https://youtubergacha.org](https://youtubergacha.org)
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 24, 2026 11:28am
+- **Updated At:** Dec 24, 2026 11:28am
+
+---
+
+### 1837. Post 1837
+**Author:** （＾＿＾）
+
+[https://www.laxis.com/ja/games/breaktide/](https://www.laxis.com/ja/games/breaktide/)
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 24, 2026 11:28am
+- **Updated At:** Dec 24, 2026 11:28am
+
+---
+
+### 1838. Post 1838
+**Author:** （＾＿＾）
+
+[https://www.aquallc.jp/game/](https://www.aquallc.jp/game/)
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 24, 2026 11:29am
+- **Updated At:** Dec 24, 2026 11:29am
 
 ---
