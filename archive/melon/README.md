@@ -1,4 +1,4 @@
-最終取得: 2026/12/24 11:03:38
+最終取得: 2026/12/24 16:52:08
 
 # 学タブ規制回避共有掲示板
 
@@ -35071,7 +35071,7 @@ YouTubeを見れるサイトを教えてください！
 ---
 
 ### 1801. Post 1801
-**Author:** Yこそが豪族 (Rs_y)
+**Author:** Yこそが豪族 #タコス教 (Rs_y)
 
 [https://padlet.com/Rs\_y/rs\_y-s026ivolwj0rusrqpiau](https://padlet.com/Rs_y/rs_y-s026ivolwj0rusrqpiau)
 
