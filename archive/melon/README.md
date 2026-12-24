@@ -1,13 +1,13 @@
-最終取得: 2026/12/24 16:52:08
+最終取得: 2026/12/24 18:04:22
 
 # 学タブ規制回避共有掲示板
 
 ## Summary
 - **Link:** https://padlet.com/20174373/padlet-1tycqnl33538fc6f
 - **Builder:** メロン (20174373)
-- **Posts:** 1833
+- **Posts:** 1834
 - **Created At:** Oct 22, 2025 08:22am
-- **Updated At:** Dec 24, 2026 01:59am
+- **Updated At:** Dec 24, 2026 09:00am
 
 ### 1. Post 1
 **Author:** ばなな (20190011_28)
@@ -2817,7 +2817,7 @@ Spotifyログインして、ビデオにすれば、動画みれるよーログ�
 - **！ー！** (Jun 24, 2026 01:07am): 中1😭
 - **ブロスタ　54000→55000** (Jun 25, 2026 03:45am): 年齢も関係ないよ！
 - **ツユアケ** (Jun 29, 2026 03:31am): 中1デス‼︎
-- **subaru** (Jun 30, 2026 02:13am): 中２〜
+- **葉琉＠寝不足** (Jun 30, 2026 02:13am): 中２〜
 - **余暇人** (Jul 09, 2026 12:16am): 中3
 - **佐藤マサカズ** (Jul 18, 2026 12:36pm): ３
 - **桜** (Jul 25, 2026 02:33am): 中1だよーーーーーーー
@@ -5002,7 +5002,7 @@ YouTubeを見る方法を教えてください
 - **誰ですか誰ですか** (Jul 02, 2026 03:13am): なんでだ
 - **誰ですか誰ですか** (Jul 02, 2026 03:15am): https://vidstream-513.preview.emergentagent.com/↑これは？
 - **朔** (Jul 02, 2026 03:25am): ブロック、、、
-- **subaru** (Jul 02, 2026 03:40am): ぶろ
+- **葉琉＠寝不足** (Jul 02, 2026 03:40am): ぶろ
 - **ABCDいいえ藤井** (Jul 02, 2026 04:40am): ひさしぶり
 - **誰ですか誰ですか** (Jul 05, 2026 09:25am): [Attachment](https://www.youtube.com/watch?pdlt=1&v=ivsjWqUJzEo) 
 
@@ -5651,7 +5651,7 @@ YouTubeのサイト開いたら、Safariのurlの四角の所押して、モバ�
 ---
 
 ### 255. Post 255
-**Author:** ぼさ (mazimenihimasugiru)
+**Author:** ぼさ (kuribotti)
 
 色んな人とチャットできるよ！
 
@@ -35488,5 +35488,17 @@ YouTube見れるサイト知ってる人いますか？
 - **Post color:** White
 - **Created At:** Dec 24, 2026 01:59am
 - **Updated At:** Dec 24, 2026 01:59am
+
+---
+
+### 1834. Post 1834
+**Author:** AKANE (Avicii2011)
+
+あ
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 24, 2026 09:00am
+- **Updated At:** Dec 24, 2026 09:00am
 
 ---
