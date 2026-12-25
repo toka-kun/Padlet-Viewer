@@ -1,4 +1,4 @@
-最終取得: 2026/12/25 10:17:01
+最終取得: 2026/12/25 17:05:28
 
 # 規制解除解除委員会
 
@@ -7,7 +7,7 @@
 - **Builder:** とるっぷい#超新世代 (TORI_TORI2)
 - **Posts:** 20
 - **Created At:** Apr 12, 2026 10:30am
-- **Updated At:** Dec 25, 2026 01:16am
+- **Updated At:** Dec 25, 2026 06:43am
 
 ## 受付
 
@@ -582,8 +582,10 @@ https[://utopia.iei---trumpet-0006.dinprima.ro/](https://utopia.iei---trumpet-00
 
 [Attachment 1](https://mangakoma.com/home)
 
-#### Comments (1)
+#### Comments (3)
 - **緒方森羅** (Nov 15, 2026 11:44pm): なんか反社会行為って出たwww
+- **ウェスリング海** (Dec 25, 2026 06:43am): https://padlet.com/s11230014/padlet-s026pmsccpjajufkkvsh
+- **ウェスリング海** (Dec 25, 2026 06:43am): 入ってお願い
 
 #### Additional Information
 - **Created At:** Apr 27, 2026 10:23am
