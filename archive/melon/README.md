@@ -1,13 +1,13 @@
-最終取得: 2026/12/25 17:05:28
+最終取得: 2026/12/26 00:40:54
 
 # 学タブ規制回避共有掲示板
 
 ## Summary
 - **Link:** https://padlet.com/20174373/padlet-1tycqnl33538fc6f
 - **Builder:** メロン (20174373)
-- **Posts:** 1845
+- **Posts:** 1846
 - **Created At:** Oct 22, 2025 08:22am
-- **Updated At:** Dec 25, 2026 06:32am
+- **Updated At:** Dec 25, 2026 11:02am
 
 ### 1. Post 1
 **Author:** ばなな (20190011_28)
@@ -81,9 +81,12 @@
 
 あああああああああああああああああああああああああああああああああああああああああああああああああ
 
-#### Comments (2)
+#### Comments (5)
 - **ミズホシ** (Dec 16, 2026 12:28am): 邪魔
 - **白玉** (Dec 16, 2026 12:28am): やっほー
+- **颯斗** (Dec 25, 2026 09:45am): [Attachment](https://padlet.com/20174373/padlet-1tycqnl33538fc6f/wish/94PGWnLEEKN0QLRV) はは
+- **颯斗** (Dec 25, 2026 09:50am): どうや
+- **林尊理** (Dec 25, 2026 10:03am): はじめてでぇぇす👍
 
 #### Additional Information
 - **Post color:** White
@@ -139,7 +142,7 @@
 
 夜桜さんちの大作戦知ってる人集まれー！
 
-#### Comments (16)
+#### Comments (17)
 - **コバエ** (Dec 01, 2026 01:54am): はーい
 - **謙五大好きマン** (Dec 01, 2026 02:32am): なんのキャラが好き？
 - **謙五大好きマン** (Dec 01, 2026 02:33am): 俺は謙五と開花の凶一郎がすきだよ！
@@ -156,6 +159,7 @@
 - **どっかの誰か** (Dec 21, 2026 01:44am): [Attachment](https://padlet.com/20174373/padlet-1tycqnl33538fc6f/wish/do3MQJdVR236W15w) 嫌五が大好き！！
 - **ヒトヒラ** (Dec 21, 2026 02:23am): 知ってる
 - **ニートの日常は楽しい!?** (Dec 22, 2026 12:10pm): 結構面白いよ
+- **颯斗** (Dec 25, 2026 10:20am): 辛三が好きかな
 
 #### Additional Information
 - **Post color:** White
@@ -458,7 +462,7 @@ deeeep.ioやりたいー
 - **ツキスズ** (Sep 17, 2026 12:28am): お
 - **ツキスズ** (Sep 17, 2026 12:28am): お
 - **ユウバネ** (Sep 21, 2026 11:02am): blob:https://turbowarp.org/31344636-a9ee-418a-916e-f7c93921b8ec
-- **どっぱり（サカナクション）#らら教信者#True教信者#とーい教信者#つばさと同盟中#初代つばさ教** (Oct 06, 2026 09:46am): あかさかは神！！！！
+- **どっぱりだお⭐︎！(^｡^)（サカナクション）#らら教信者#True教信者#とーい教信者#つばさと同盟中#初代つばさ教** (Oct 06, 2026 09:46am): あかさかは神！！！！
 
 #### Additional Information
 - **Post color:** White
@@ -27975,7 +27979,7 @@ YouTube見せてください
 
 なう2026、7時半夜11月18日
 
-#### Comments (571)
+#### Comments (572)
 - **春巻き** (Nov 18, 2026 10:32am): やるぞ
 - **ツキヨコ** (Nov 18, 2026 10:42am): いいよ
 - **ツキヨコ** (Nov 18, 2026 11:43am): うい？
@@ -28547,6 +28551,7 @@ YouTube見せてください
 - **謙五大好きマン** (Dec 02, 2026 11:59am): 笑
 - **謙五大好きマン** (Dec 02, 2026 12:00pm): w w
 - **ニジハネ** (Dec 09, 2026 02:16am): クリッカー系の学タブでできるゲーム教えてくれ
+- **林尊理** (Dec 25, 2026 10:49am): 初めてデェス 
 
 #### Additional Information
 - **Post color:** Green
@@ -34865,6 +34870,9 @@ Youtube見れるプロシキ教えて
 
 YouTubeを見れるサイトを教えてください！
 
+#### Comments (1)
+- **林尊理** (Dec 25, 2026 10:31am): 今は観れるかわからんけどYouTubeを保存って調べたら検索結果のサイトを見たらいける
+
 #### Additional Information
 - **Post color:** White
 - **Created At:** Dec 18, 2026 02:26am
@@ -35628,9 +35636,30 @@ t
 
 しあtubeで使えるプロキシ欲しい
 
+#### Comments (1)
+- **林尊理** (Dec 25, 2026 10:45am): 確かに
+
 #### Additional Information
 - **Post color:** Red
 - **Created At:** Dec 25, 2026 06:32am
 - **Updated At:** Dec 25, 2026 06:32am
+
+---
+
+### 1846. Post 1846
+**Author:** 林尊理 (19005496)
+
+日常組好きな人たち集まれぇぇぇぇぇー
+
+#### Comments (4)
+- **林尊理** (Dec 25, 2026 10:44am): [Attachment](https://padlet.com/20174373/padlet-1tycqnl33538fc6f/wish/goElQy5dwO84Q3yY) 
+- **林尊理** (Dec 25, 2026 10:53am): [Attachment](https://padlet.com/20174373/padlet-1tycqnl33538fc6f/wish/goElQy5dwO84Q3yY) ［ザ・ワールド］時よ止まれ
+- **林尊理** (Dec 25, 2026 11:02am): 他にもあるでぇ
+- **林尊理** (Dec 25, 2026 11:03am): マエスケとかウォーターチャレンジとか
+
+#### Additional Information
+- **Post color:** Yellow
+- **Created At:** Dec 25, 2026 10:09am
+- **Updated At:** Dec 25, 2026 10:32am
 
 ---
