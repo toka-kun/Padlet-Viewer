@@ -1,13 +1,13 @@
-最終取得: 2026/12/25 00:39:56
+最終取得: 2026/12/25 10:17:01
 
 # 学タブ規制回避共有掲示板
 
 ## Summary
 - **Link:** https://padlet.com/20174373/padlet-1tycqnl33538fc6f
 - **Builder:** メロン (20174373)
-- **Posts:** 1838
+- **Posts:** 1839
 - **Created At:** Oct 22, 2025 08:22am
-- **Updated At:** Dec 24, 2026 11:28am
+- **Updated At:** Dec 24, 2026 11:47pm
 
 ### 1. Post 1
 **Author:** ばなな (20190011_28)
@@ -35548,5 +35548,17 @@ A
 - **Post color:** White
 - **Created At:** Dec 24, 2026 11:29am
 - **Updated At:** Dec 24, 2026 11:29am
+
+---
+
+### 1839. Post 1839
+**Author:** いぱっお
+
+[https://s3.amazonaws.com/readingsets/index.html](https://s3.amazonaws.com/readingsets/index.html)
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 24, 2026 11:48pm
+- **Updated At:** Dec 24, 2026 11:48pm
 
 ---
