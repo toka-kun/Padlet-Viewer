@@ -1,4 +1,4 @@
-最終取得: 2026/12/26 16:16:57
+最終取得: 2026/12/26 17:36:02
 
 # 学タブ規制回避共有掲示板
 
@@ -7,7 +7,7 @@
 - **Builder:** メロン (20174373)
 - **Posts:** 1851
 - **Created At:** Oct 22, 2025 08:22am
-- **Updated At:** Dec 26, 2026 06:26am
+- **Updated At:** Dec 26, 2026 07:46am
 
 ### 1. Post 1
 **Author:** ばなな (20190011_28)
@@ -4320,7 +4320,7 @@ Googleアース学校のタブレットでする方法ない？
 
 [https://app.metalife.co.jp/spaces/lsWD2OMEvU9rhy8gERz6](https://app.metalife.co.jp/spaces/lsWD2OMEvU9rhy8gERz6)
 
-#### Comments (10)
+#### Comments (11)
 - **匿名** (Jul 02, 2026 02:25am): https://sites.google.com/view/unblocked-games-interstellar/lilcelldagoat-runner-2
 - **荒井リモ** (Jul 02, 2026 03:01am): なにこれ
 - **匿名** (Jul 02, 2026 04:25am): https://sites.google.com/view/unblocked-games-interstellar/game-menu
@@ -4331,6 +4331,7 @@ Googleアース学校のタブレットでする方法ない？
 - **ASMAAAAAAAAAAAAAA** (Jul 15, 2026 02:48am): 草
 - **フワユキ** (Sep 01, 2026 07:13am): 健全な子は絶対に開かないように！バリきもい
 - **☻** (Sep 25, 2026 02:50pm): 終わった、、、、履歴残るやん、、、、、
+- **それはなぜ** (Dec 26, 2026 07:46am): 何がどうやばいん？
 
 #### Additional Information
 - **Post color:** White
@@ -35079,7 +35080,7 @@ YouTubeを見れるサイトを教えてください！
 ---
 
 ### 1801. Post 1801
-**Author:** Yこそが豪族 #タコス教 (Rs_y)
+**Author:** Yこそが豪族 #タコス・ゴーレム教 (Rs_y)
 
 [https://padlet.com/Rs\_y/rs\_y-s026ivolwj0rusrqpiau](https://padlet.com/Rs_y/rs_y-s026ivolwj0rusrqpiau)
 
