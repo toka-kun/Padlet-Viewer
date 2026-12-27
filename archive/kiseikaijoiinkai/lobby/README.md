@@ -1,4 +1,4 @@
-最終取得: 2026/12/27 19:09:28
+最終取得: 2026/12/28 01:11:18
 
 # 規制解除委員会(ライター受付)
 
@@ -7,9 +7,9 @@
 ## Summary
 - **Link:** https://padlet.com/HONDA_Believer/padlet-5db70e80bto7rnxl
 - **Builder:** いときち (HONDA_Believer)
-- **Posts:** 41
+- **Posts:** 30
 - **Created At:** Jan 30, 2024 08:52am
-- **Updated At:** Dec 27, 2026 04:35am
+- **Updated At:** Dec 27, 2026 01:32pm
 
 ## 規制解除委員会
 
@@ -18,7 +18,7 @@
 
 [Attachment 1](https://padlet.com/TORI_TORI2/padlet-g07iihoi22rh2q7l?lang=ja)
 
-#### Comments (52)
+#### Comments (51)
 - **むなお** (Nov 12, 2026 12:13am): わかるー
 - **緒方森羅** (Nov 15, 2026 11:36pm):  俺もロブロしたい
 - **黒人細胞ペロペロ系インフルエンサー（すね毛モサモサJK）** (Nov 17, 2026 04:50am): [Attachment](https://www.youtube.com/watch?pdlt=1&v=asxmcyIEXMw) 
@@ -62,7 +62,6 @@
 - **セタマ** (Dec 16, 2026 11:53pm): ユーチューブの見方教えてください！お願いします
 - **tntn10** (Dec 17, 2026 04:34am): 音楽聴けるサイトありますか？
 - **BALM** (Dec 18, 2026 04:29am): わかめで１ユーチューブみたいんだお
-- **ハギノネ** (Dec 24, 2026 08:34am): [Attachment](https://www.youtube.com/watch?pdlt=1&v=BxqawQFkqek) 
 - **あっきー** (Dec 19, 2026 11:42am): ゲームサイトいっぱい知ってる
 - **あっきー** (Dec 19, 2026 11:50am): 知りたいなら言ってね
 - **タビノハ** (Dec 21, 2026 12:55am): 知りたいです
@@ -151,12 +150,13 @@
 
 [Attachment 1](https://dia-tube2.lovable.app/)
 
-#### Comments (5)
+#### Comments (6)
 - **まなこだよ** (Nov 23, 2026 10:59am): ブロ
 - **永瀬 翔** (Nov 25, 2026 06:07am): https://dia-tube2.lovable.app/
 - **yu²** (Dec 06, 2026 12:07am): 4kba97b2
 - **ユメブネ** (Dec 13, 2026 10:39am): クラウドムーンっていうサイトがブロックされているので解除して欲しいです
 - **さぼんぼん** (Dec 19, 2026 03:13am): なんか見れないくね
+- **レンゲ** (Dec 27, 2026 01:33pm): みれない
 
 #### Additional Information
 - **Post color:** Black
@@ -244,43 +244,12 @@
 ### 1. メアド貼ってね
 **Author:** 中居正広はイケメン。#鳥肉(ｸﾙｲﾄﾞﾘ)大好き#最近体がいたい人😭#野獣協会 (INMUKING1DAIME)
 
-#### Comments (28)
-- **𝓜𝓫𝓪𝓹𝓹𝓮́ 🟩♯つつきの森1番弟子♯狂鳥族2代目♯9代目女真族♯だいまだの9番弟子♯makunami族15代目♯りおとの4番弟子** (Nov 04, 2026 11:48am): gs215671@nerima-edu.jp
-- **はーちー** (Nov 05, 2026 01:57am): s16210029@ed-tachikawa.jp 
-- **takagi** (Nov 11, 2026 01:17am): s218089@odawara.ed.jp
-- **だいっち** (Nov 12, 2026 12:20am): 1853003@cen.ama-net.ed.jp
-- **𝓝𝓪𝓰𝓪𝓷𝓮𝓰𝓲＿ねぎっち🟩** (Nov 14, 2026 01:11am): gs215691@nerima-edu.jp
-- **ℳℯ𝓉𝓉𝓎𝒶𝒽𝒾𝓂𝒶_𝟠𝟞𝓈𝓊𝓀𝒾 🟩** (Nov 14, 2026 03:28am): なんか練馬区民多いな
-- **ℳℯ𝓉𝓉𝓎𝒶𝒽𝒾𝓂𝒶_𝟠𝟞𝓈𝓊𝓀𝒾 🟩** (Nov 14, 2026 03:28am): gs215860@nerima-edu.jp
-- **緒方森羅** (Nov 15, 2026 11:36pm): r03-03476@koto.ed.jp
-- **シロツキ** (Nov 16, 2026 11:59pm): s218089@odawara.ed.jp
-- **ささき** (Nov 17, 2026 12:22pm): r0204290@ict.adachi.ed.jp
-- **人間** (Nov 19, 2026 11:40am): はひ
-- **ゆーま様** (Nov 28, 2026 11:41am): https://youzhensongben617@gmail.com
-- **堀朋子** (Dec 01, 2026 12:59am): 19791ng@nago.ed.jp
-- **Luke** (Dec 04, 2026 02:03am): 216100@city.hamamatsu-szo.ed.jp
-- **Luke** (Dec 04, 2026 01:16pm): 2310049@city.hamamatsu-szo.ed.jp　これ誰？
-- **くろ** (Dec 05, 2026 10:26pm): hj2213fu＠nerima-edu.jp
-- **江戸川民** (Dec 06, 2026 03:15am): S454519198585@edogawaku.ed.jp
-- **unnpi** (Dec 08, 2026 02:17am): puppetsunsun15@gmail.com
-- **unnpi** (Dec 08, 2026 02:19am): 2225501036@giga.sapporo-c.ed.jp
-- **るいたまお** (Dec 08, 2026 11:24pm): TikTokが見たいからリンクください
-- **ニートの日常は楽しい!?** (Dec 10, 2026 05:01am): 22720051@g.kochinet.ed.jp
-- **ニートの日常は楽しい!?** (Dec 10, 2026 08:12am): お願いします。
-- **匿名** (Dec 11, 2026 11:43am): [Attachment](https://padlet.com/HONDA_Believer/padlet-5db70e80bto7rnxl/wish/1xkVaqRv9pARQl0e) 
-- **ハナフネ** (Dec 12, 2026 11:16am): やりますねー
-- **ゆきち** (Dec 14, 2026 12:36am): gs213891@nerima-edu.jp
-- **ニジミチ** (Dec 14, 2026 08:51am): 4126035@g.yamaguchi-ygc.ed.jp
-- **サラダ** (Dec 17, 2026 02:30am): Jitsi Meet😄
-- **シロスナ** (Dec 18, 2026 02:22am): 6490638@school.city.osaka.jp
-
-#### Reactions
-- **Emojis:** 👍 (3) 👌 (1) 🎉 (1)
+入れたら消してく
 
 #### Additional Information
 - **Post color:** Black
-- **Created At:** Nov 04, 2026 03:15am
-- **Updated At:** Nov 04, 2026 11:46am
+- **Created At:** Dec 27, 2026 12:53pm
+- **Updated At:** Dec 27, 2026 12:53pm
 
 ---
 
@@ -336,9 +305,9 @@
 ### 2. Post 2
 **Author:** song MAD
 
-[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/6594847222/0df574b14cf534d1d0636b4de24433e3/IOrbP1OqNsg.mp4?Expires=1798971078&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=Qr9SqCv5wkstpS%2FBe01CUo9Og4Y%2BDy0SO7uerFhJiX6v4T7kLR8tDSud6l8MOsiR4T9J59t0YfhDCYTg4jSpjRfHA5NXL8Aoy94olav3PhgUAV0slEoGPg2Yuodcx9sFuLnsmF%2BcHLgIlyxNQwmTpVMyf4ocOQ%2FWeUI160nDef2C4%2Bf6oADQNfaohIT2JiiKel6uuDyjzpkJDeRMXFJcoWxIbqL%2FnhbL7Ik6j5EOEsMLAmv%2Bvgo8LBJzyYnnnyQ3XCrF7hrAS2UDnqpEMk3g%2BFPCm0PlptkY9poP%2F7BvPydtikxbTuE%2B5LuCpWukTvE9qsmLgMD%2Fgpy4cFNn0CxIJg%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F6594847222%2F0df574b14cf534d1d0636b4de24433e3%2FIOrbP1OqNsg.mp4)
+[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/6594847222/0df574b14cf534d1d0636b4de24433e3/IOrbP1OqNsg.mp4?Expires=1798992806&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=pSe%2B1IQeASrjtFDyj2kMU60kXYfi9Fwe%2FoMhGk5QPV1WW3F4b5MMJJvSZ%2F%2FFrsG%2BDoPG28VJGKJFrMVBu7sUuGXT0Kd5sZ8%2FzcuWJgNUPQiIcCu07grDMAvk3WM0xnkkiFr1jedbekldpNpvgR2vYSVjhvtcOeqDQCdupPz2CbIjui955iz%2FWQF307q2RhwDqKN2dUGZEOYgZvWAkoC0Su2TEMm3nxZYXzM%2FkyPmTHKNEIAt7IOmk%2BLBABZle1c0L%2FILQj%2BAf5J6j00ZwyGaWXdNPqNAa%2Fnspt%2F4VZVetBRC5SapLIuHesAwVgEPK42p4sXz3cb4I3ebmh2ObUMk%2BQ%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F6594847222%2F0df574b14cf534d1d0636b4de24433e3%2FIOrbP1OqNsg.mp4)
 
-#### Comments (18)
+#### Comments (21)
 - **song MAD** (Oct 31, 2026 10:58am): サビ 0:28 1:16
 - **takeshi furuta** (Nov 07, 2026 06:16am): [Attachment](https://padlet.com/HONDA_Believer/padlet-5db70e80bto7rnxl/wish/yEPVZkRV7N11Qb0Y) 
 - **takeshi furuta** (Nov 08, 2026 08:15am): [Attachment](https://padlet.com/HONDA_Believer/padlet-5db70e80bto7rnxl/wish/yEPVZkRV7N11Qb0Y) 
@@ -357,6 +326,9 @@
 - **黄身** (Dec 23, 2026 04:00pm): [Attachment](https://padlet.com/HONDA_Believer/padlet-5db70e80bto7rnxl/wish/yEPVZkRV7N11Qb0Y) 
 - **黄身** (Dec 23, 2026 04:02pm): [Attachment](https://padlet.com/HONDA_Believer/padlet-5db70e80bto7rnxl/wish/yEPVZkRV7N11Qb0Y) 
 - **黄身** (Dec 23, 2026 04:03pm): [Attachment](https://padlet.com/HONDA_Believer/padlet-5db70e80bto7rnxl/wish/yEPVZkRV7N11Qb0Y) 
+- **yume** (Dec 27, 2026 11:08am): [Attachment](https://padlet.com/HONDA_Believer/padlet-5db70e80bto7rnxl/wish/yEPVZkRV7N11Qb0Y) 
+- **yume** (Dec 27, 2026 11:09am): [Attachment](https://padlet.com/HONDA_Believer/padlet-5db70e80bto7rnxl/wish/yEPVZkRV7N11Qb0Y) 
+- **yume** (Dec 27, 2026 11:10am): [Attachment](https://padlet.com/HONDA_Believer/padlet-5db70e80bto7rnxl/wish/yEPVZkRV7N11Qb0Y) 
 
 #### Additional Information
 - **Post color:** Black
@@ -368,7 +340,7 @@
 ### 3. Post 3
 **Author:** song MAD
 
-[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/6594847222/101bb0b57d61b05c416ddfdd202b3a58/7wtfhZwyrcc.mp4?Expires=1798971078&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=XzjplDOvVHpVm%2B3u01OgX9iIP%2FxdNf%2Fhf7XZ0maIhOPsmOdffv2i3fgae2oZJT4gdUODiaRzrzQN2p7lUbWpZInoYmVaPDuBSzh8ogc0fi%2FD%2FAbSZMLaSZn2k3iF9KH0YGcHGc%2BJtT66J6eq6L%2Bm9ALhbv68MwY42J5JC9HZSwzHXGW7a1nqacDjwvNrdZnyeENJz4qGgK9GKdb5EYTeW9%2FaElfqO%2BE97bVNm2VecGTt2FW7YFhXlMKGD9ljA22dFF%2Fwg7QTQMno87dj1mARIk55R2EuSXMZhr6dUECK%2BYMiFTZO3YMs%2Fc226d2tvLoMlW6wxnGYcr0V6zvwhaF4xA%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F6594847222%2F101bb0b57d61b05c416ddfdd202b3a58%2F7wtfhZwyrcc.mp4)
+[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/6594847222/101bb0b57d61b05c416ddfdd202b3a58/7wtfhZwyrcc.mp4?Expires=1798992806&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=6CgnwPLgMEZyCXdQg50JpEzAcYKBTazG2wm%2BoJzho8TELuuiUiu8HBsu3qGTYMiKh2Fmtr%2BmULUKFupKehHRnvb8lJcFSIMEUb3X2IHdiSVMOA5XC3SdjWL2J1l5y7dxex3YevuuQv7ilENAULRs2HN2a7gGT80yoApJCI50hzMc8uo5cev9YZI5tPK8LbJIoOl3o2Ia38AG3qTqpqsUGS8kIadyax9J61a%2Bq6F3Huhl9zPkqqBcg3UwP7aLYmBQIta3vzpwD559X2GO%2FF3lOkDxj2ry%2FEnfULI4nHrWL7u6RbB7yQA8cucdPXTBoXiNVDWN54bTvZOiPkmE8CQJMA%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F6594847222%2F101bb0b57d61b05c416ddfdd202b3a58%2F7wtfhZwyrcc.mp4)
 
 #### Comments (1)
 - **らいき** (Nov 10, 2026 04:52am): https://jp.piliapp.com/game/reversi/online/
@@ -381,51 +353,9 @@
 ---
 
 ### 4. Post 4
-**Author:** ミチシオ
-
-[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/6582365695/6f002c2767e53cbc347ef45176bbb5d8/___________________OFFICIAL_MUSIC_VIDEO_.mp3?Expires=1798971078&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=R7Yj5sQniqDAF4St0TXAoBhqOJIfyCfkUL21jZOth%2B%2B7uQ9%2FJMLHQJWhMcGf087f61z6qK3feFYu%2FQkvVn%2BNlyI9gOhbbxleT7qyNV90zxoUItQL2Yfst8NtBRgaAsDpdbDOyb2AA00giJq8fwETGzV%2Fh2rxIQpGpPB4I29VELm1Y%2FcP97T4MKMQxRxwditpU4diWRtGvb8fx5wdQRkF2QvlyhQCvd8AGBWrHQNG0outIy%2Faf1nNSxYwbQnYKCEm%2FvWNJCTahHPn1HsIOZRo6x4DLo%2BqoPungWR9PEVr9Loc5xZkjV0G%2BajMViDPKwf1WpvzXjzzWask0VxOjov7Vw%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F6582365695%2F6f002c2767e53cbc347ef45176bbb5d8%2F___________________OFFICIAL_MUSIC_VIDEO_.mp3)
-
-#### Additional Information
-- **Post color:** Black
-- **Created At:** Oct 29, 2026 09:07am
-- **Updated At:** Oct 29, 2026 09:07am
-
----
-
-### 5. Post 5
-**Author:** ミチシオ
-
-[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/6582365695/c7eac410006cfbc65ad151c8f41cfbb1/______.mp3?Expires=1798971078&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=02chiLWB9MRyzX7K7lhvJU77owFOSZ1cqXbp1ruuPrwfHpO7rzoSVCgl%2FoV1ROyqKwXOMyo%2BJbqSINGfYf3l5zgFIYZGGXFROwyucmjU2EZXaZUk8F1wU%2Fz%2FQlc722gzpaiUq1q9br84wF96VSA%2Bmcgxw8qys3RKC9St3np%2FTU1uXyrtMpWuGD%2BIRYjAM6NokkvxwYn25upEtIEyxBN%2BNs1rk%2Fv%2FF0wHvixs1kdv2Hvv7JK0F9B1KYtEGQzC36DDjlR7szBzO4hhkPOYK2TtOy85cWq8ofIuwwdS0%2BtyzKO2Ox2FfM3Dvpbe25BLQi3p9J8BlPHETtW9bE%2Ba%2BpmpCQ%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F6582365695%2Fc7eac410006cfbc65ad151c8f41cfbb1%2F______.mp3)
-
-#### Additional Information
-- **Post color:** Black
-- **Created At:** Oct 29, 2026 09:02am
-- **Updated At:** Oct 29, 2026 09:02am
-
----
-
-### 6. EUVECA
-**Author:** らい
-
-人狼
-
-#### Comments (4)
-- **らい** (Oct 28, 2026 05:00am): みてーーーーーーーー
-- **らい** (Oct 28, 2026 05:00am): こーどだよーーーーーーーーーーーー
-- **まなこだよ** (Oct 28, 2026 06:30am): おけ
-- **ナツノキ** (Oct 28, 2026 07:03am): 誰だ君
-
-#### Additional Information
-- **Post color:** Black
-- **Created At:** Oct 28, 2026 04:59am
-- **Updated At:** Oct 28, 2026 04:59am
-
----
-
-### 7. Post 7
 **Author:** ツユハレ
 
-[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/6549034888/0a454fef9ef94e3aa1024b2d2526fb78/Ayumu_Imazu_______Lyric_Video_.mp4?Expires=1798971078&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=SkFAqKgryRsoIP5UCZ%2BUprGETQSktAUm9Tamw7BrZnL8FsMRuSrnscGjLF6ecj9vtlNJBf8g4hc6MlFsZDpU3fTgbXtW8tipiF5BdOTluTb3fHzv8xMf0zjH434%2BJu7rza1IvqUe24CfSp1BqiY9hKPpCFnI8V%2F1ZUp%2FVlRZ9tW5p5yNdMkb335fSBq2grnjIopnf5OTEbcCrVIhV3rOxCmDw42hc7FpJMaMkDoTLDXJbqbOt%2BuS5Aq8Sg4xAyx0KSkFfr2HkifrFfyfsAvjTjizlYnKdjbfC9BqWN6YwEeGKe1IFqTYZVZf0vZmSNBQvH8Q142F6Ooe%2Byw6P0wofQ%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F6549034888%2F0a454fef9ef94e3aa1024b2d2526fb78%2FAyumu_Imazu_______Lyric_Video_.mp4)
+[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/6549034888/0a454fef9ef94e3aa1024b2d2526fb78/Ayumu_Imazu_______Lyric_Video_.mp4?Expires=1798992806&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=boToxxNYnk7mvyi4qJb3qDcM6%2Fd8d1X3d5EazMPeq%2FOK0cxNoxEyamSUewXBCPLeGbJfIfloFJEPxFEgGpjZ8cGDACozTW2FRDO2Bpgp9pXUnGNOWiIKMQcQfqzhFYpWR%2B7FLfB6zPRAqi7U4Qnzsw%2F0qgZ9hiLzTfkN7tnAKaN8BgcA33GNXA3mZPbM%2FxWWDKnVlhMInobR02H48A1LNw2wX%2By4fnKr%2FVh7KfG7d54v%2FjUNe%2FS1SogsaoPlSKU1cj6DmujFJdlKDxekbwULsNmYOVj9ysLw2bkg1i%2FO3%2FuOHZXOhsIeReXm04SVGQoK50do36eb4s2XZ1YVcceGwg%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F6549034888%2F0a454fef9ef94e3aa1024b2d2526fb78%2FAyumu_Imazu_______Lyric_Video_.mp4)
 
 #### Comments (2)
 - **ミナトノ** (Nov 07, 2026 02:15pm): 最高
@@ -438,10 +368,10 @@
 
 ---
 
-### 8. GON
+### 5. GON
 **Author:** ツユハレ
 
-[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/6549034888/7dbaf31c82f22870d15011617acf8629/Trust_Me.mp4?Expires=1798971078&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=0j7PVg9b0o7O69uzq8uGNLvxCfAox2Z6OO06mkMgKQAAj5oIZ71pxhI9lvICnM9lIghM%2BsPYvarggCB1Os07YKvwyg731HUDMaBA15WISdWRlePgV2xpxxMWC38I%2FQOFAMkt7CjIUQ4iPGy4jAKsJ7iXeH7FAEqDI0EDk%2BSKZjWEqqnvyUFB9vJ06Dcc0JDz9E19zYQz02UypFbbJfvnw6aAYvS4kAny%2FUoIE6iVqdMlyyFS5fbD4Ah7lH8OaPXiATR7tyJYh1bunVmIIjdVZz0DHH6nfwJePNymDnmqrPJxF0B8kREztvhPvP869%2Fu%2FXDyc4TAXmTOjaNVqJavqAg%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F6549034888%2F7dbaf31c82f22870d15011617acf8629%2FTrust_Me.mp4)
+[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/6549034888/7dbaf31c82f22870d15011617acf8629/Trust_Me.mp4?Expires=1798992806&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=D5ONyibxza7t63YVF6hPVbd%2BU8M2c%2F%2FmMaf4hvqEWEK5bPsRjV%2F4O4k2Mwa7tfuz8skKNAF0jCnWKGc6qNBAIeQuyCsi3ByuSewCx4pYjtmBH7IMo6OAj5jCkMeJBRbED%2FK25%2FAUXha%2FOsvN9fYpCkhFbv23RBtsDv3RJT1LODYVm%2FCeXtu75rZVHM7DztM9EZviyRSEZxzh0IZIA3YtVoetD1eR%2FgpztKnKxLzky6QJ0O1RGwqFWImvOk%2Bv%2B79Ru08MJlLH95dFBu%2F7HNoCi%2B3UaUSigSjH7Kq5zw8unzI63wAQZShLKNcgIQKkUOF5YPhT9janAY8%2FSX4hFF5qIw%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F6549034888%2F7dbaf31c82f22870d15011617acf8629%2FTrust_Me.mp4)
 
 #### Comments (1)
 - **チータ東京ニキ** (Dec 15, 2026 02:08am): この歌知ってる
@@ -453,7 +383,7 @@
 
 ---
 
-### 9. Post 9
+### 6. Post 6
 **Author:** yu² (46yu2)
 
 [Attachment 1](https://space.nana.hidict.cn/)
@@ -465,160 +395,7 @@
 
 ---
 
-### 10. 通話
-**Author:** らい
-
-#### Comments (50)
-- **らい** (Oct 21, 2026 01:11pm): 10時半
-- **彩** (Oct 21, 2026 01:22pm): 何でなくなっちゃったんだろうね
-- **彩** (Oct 21, 2026 01:23pm): まってリンク貼っといてほしいかも
-- **らい** (Oct 22, 2026 07:39am): おけです
-- **らい** (Oct 22, 2026 07:40am): できる日は10時半ぐらいに入っときます
-- **らい** (Oct 22, 2026 07:40am): https://talk.ubports.com/join/tuuwa2026
-- **彩** (Oct 22, 2026 12:33pm): はーい
-- **彩** (Oct 26, 2026 02:18am): ごめん、なんか入れない
-- **らい** (Oct 27, 2026 01:05pm): うそお
-- **らい** (Oct 27, 2026 01:08pm): https://talk.brave.com/8mjOSrzVtyDQpMnds6Y4EB5q_ja7BCvw2YMzstESFu8
-- **らい** (Oct 27, 2026 01:08pm): これやったらいけるかも？
-- **彩** (Oct 28, 2026 12:53pm): 無理そうかも😖
-- **彩** (Oct 28, 2026 12:58pm): え！まっていけた！入れる！
-- **らい** (Oct 30, 2026 07:33am): 今日行けるかもです
-- **らい** (Oct 30, 2026 07:33am): 10時半入っときます
-- **らい** (Oct 30, 2026 09:09am): いけるならこっちはいってきてください
-- **らい** (Oct 30, 2026 09:09am): https://talk.ubports.com/join/tuuwa2026
-- **彩** (Oct 30, 2026 12:29pm): はーい
-- **らい** (Oct 31, 2026 12:08am): すみません再起動発動しました
-- **彩** (Nov 01, 2026 11:11am): 全然大丈夫だよー
-- **彩** (Nov 05, 2026 05:35am): 今日できそー？
-- **らい** (Nov 05, 2026 10:35am): できるかも
-- **らい** (Nov 05, 2026 10:35am): まじで怪しいとこです
-- **彩** (Nov 05, 2026 01:10pm): そかそか、できそーだったらしよーね
-- **らい** (Nov 05, 2026 01:11pm): あい
-- **彩** (Nov 06, 2026 12:49pm): 話したいことあるんだけどさ、今日できそう？
-- **らい** (Nov 09, 2026 03:55am): すみません見てませんでした
-- **らい** (Nov 09, 2026 03:55am): なんですか？
-- **彩** (Nov 09, 2026 09:53am): んー通話で話したい
-- **らい** (Nov 09, 2026 10:03pm): おっけです
-- **彩** (Nov 10, 2026 12:38pm): はーい
-- **らい** (Dec 05, 2026 01:13pm): おひさしぶりです
-- **らい** (Dec 05, 2026 01:13pm): 規制解除自体がブロックされててみれませんでした
-- **らい** (Dec 05, 2026 01:13pm): すみません
-- **彩** (Dec 10, 2026 12:58am): あらま
-- **らい** (Dec 10, 2026 11:49am): 返事来た！
-- **らい** (Dec 10, 2026 11:49am): 来ないと思ってました
-- **らい** (Dec 10, 2026 11:49am): また通話しましょうよ
-- **彩** (Dec 14, 2026 01:12pm): 全然いーよーできるとき教えて
-- **らい** (Dec 14, 2026 03:32pm): はい！
-- **彩** (Dec 15, 2026 10:23am): んふふ
-- **らい** (Dec 19, 2026 01:30am): きょうしませんか？
-- **彩** (Dec 20, 2026 12:02pm): あれ、見れてなかったごめんね
-- **らい** (Dec 20, 2026 02:05pm): 大丈夫ですよ
-- **らい** (Dec 20, 2026 02:05pm): いまからでもしますか？
-- **彩** (Dec 21, 2026 11:03am): ごめん、これも気づいてなかった🥺今日はできそう、、？
-- **らい** (Dec 23, 2026 08:31am): まじですみません
-- **らい** (Dec 23, 2026 08:31am): 冬休みなんでいつでもできます
-- **彩** (Dec 24, 2026 02:53pm): おけおけ
-- **彩** (Dec 24, 2026 02:53pm): 明後日とか話そーよ
-
-#### Additional Information
-- **Post color:** Black
-- **Created At:** Oct 21, 2026 01:11pm
-- **Updated At:** Oct 21, 2026 01:11pm
-
----
-
-### 11. なんだこの部屋えぐいな
-**Author:** 𝓝𝓪𝓰𝓪𝓷𝓮𝓰𝓲＿ねぎっち🟩 (Naganegi_1)
-
-#### Comments (7)
-- **中居正広はイケメン。#鳥肉(ｸﾙｲﾄﾞﾘ)大好き#最近体がいたい人😭#野獣協会** (Oct 21, 2026 12:23pm): は？
-- **らい** (Oct 21, 2026 12:43pm): あれ
-- **らい** (Oct 21, 2026 12:43pm): 部屋がなくなってる（泣）
-- **ヨゾラコ** (Oct 21, 2026 12:50pm): どゆこと？
-- **彩** (Oct 21, 2026 01:22pm): ほんとだ
-- **ジョビン　下田** (Nov 10, 2026 05:23am): SEX\\\
-- **ジョビン　下田** (Nov 10, 2026 05:23am): NA\\\
-
-#### Additional Information
-- **Post color:** Black
-- **Created At:** Oct 20, 2026 06:34am
-- **Updated At:** Oct 20, 2026 06:35am
-
----
-
-### 12. 誰か通話しよ
-**Author:** しょー
-
-#### Comments (2)
-- **削除済みユーザー** (Oct 17, 2026 12:03pm): おｋ
-- **はろー** (Dec 10, 2026 10:54am): いーよー
-
-#### Additional Information
-- **Post color:** Black
-- **Created At:** Oct 16, 2026 05:01am
-- **Updated At:** Oct 16, 2026 05:01am
-
----
-
-### 13. Post 13
-**Author:** コケノイシ
-
-[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/6475927658/babd869015db2f69c23ef3f10b81758d/MONTAGEM_INMU_KING.mp4?Expires=1798971078&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=U79lq4sGsUK8fwl5mAlqbi5bkHCqjBdzft5S8hSsIKhk7FDeUV7BRZViyWTwNwMF%2B83DwCsSD%2FYKjhLnQ%2BJ7AWcQe9f1QwCktQACKEGJ6Ge7fG5BAoF6pteWgYK6t6VTUj0QKG2sBsaXqEB01CHEzm5hQaFf2jUJ2iIXMvIQU7hqj0CiyZYIEs1YqMFOMMupeQ4mC6YEZf3ahLFlLXKunPRz8G3MQRCUdll%2BDyGcoOKO4qxut8oywD5DXAWeeKITRsBNweUSPSCPFwx4bQqsmys9z8NibNHux1ubxVCIEdr0lkDFg%2BDVrTYKaGdYUsqk2sEyc0PdmGyhZo5XQuxTjg%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F6475927658%2Fbabd869015db2f69c23ef3f10b81758d%2FMONTAGEM_INMU_KING.mp4)
-
-#### Comments (16)
-- **陽** (Oct 17, 2026 05:07am): あざます
-- **せっくぬふぇなくりとりぬ** (Oct 21, 2026 02:36am): 大好き 
-- **ミナミカ** (Oct 26, 2026 11:01am): ヤバイってｗｗお前やりますね
-- **ミナミカ** (Nov 26, 2026 01:07am): [Attachment](https://padlet.com/HONDA_Believer/padlet-5db70e80bto7rnxl/wish/KxJvagrOE28AWAg0) これも聞いときます？部外者の僕が上げるのも変だと思いますが
-- **ユキトケ** (Oct 27, 2026 02:10am): やりますねすぎ
-- **ポーク** (Nov 07, 2026 11:19am): やりますね〜///、
-- **カゲヒ** (Nov 09, 2026 01:47am): あん
-- **ホシノネ** (Nov 09, 2026 01:50am): せっくす
-- **セックヌふぇなくりとりふ** (Nov 18, 2026 04:15am): えど
-- **ナミマド** (Nov 26, 2026 07:57am): やりますねぇ
-- **ソラツバサ** (Nov 26, 2026 08:06am): やりますねぇー
-- **アワビ** (Nov 26, 2026 12:38pm): 田所浩二
-- **ミカンイロ** (Nov 26, 2026 11:25pm): いっきい９
-- **ミナセ** (Nov 26, 2026 11:28pm): こおん
-- **サクラネ** (Nov 27, 2026 08:02am): 荒らしやー
-- **ハルユキ** (Dec 16, 2026 06:24am): 最高やん
-
-#### Reactions
-- **Emojis:** 👍 (2)
-
-#### Additional Information
-- **Post color:** Black
-- **Created At:** Oct 14, 2026 09:35am
-- **Updated At:** Oct 15, 2026 01:31am
-
----
-
-### 14. これYouTubeサイト
-**Author:** うる
-
-サイトに入る人はコメントしてね
-
-#### Comments (11)
-- **うる** (Oct 06, 2026 12:58am): https://chocotube-plus-nana-001.up.railway.app/
-- **うる** (Oct 06, 2026 01:00am): https://dogeub.storage.googleapis.com/index.html#/search
-- **だ〜** (Oct 06, 2026 08:28am): あざす
-- **だ〜** (Oct 06, 2026 08:28am): でもブロックポイ感じで見れないです
-- **コエノハ** (Oct 10, 2026 10:37am): 入りたい
-- **カゼヨミ** (Oct 13, 2026 09:37am): 入りたい
-- **ツバサノネ** (Nov 24, 2026 02:36am): [Attachment](https://www.youtube.com/watch?pdlt=1&v=ub-oC-r7JQM) 
-- **サーターアンダギー** (Dec 03, 2026 04:21am): こんいちわ
-- **うちのお兄クズでござる〜** (Dec 03, 2026 04:22am): yaho
-- **Anonymous** (Dec 03, 2026 04:25am): こんにちは
-- **ウタドリ** (Dec 10, 2026 09:12am): こんちわ
-
-#### Additional Information
-- **Post color:** Black
-- **Created At:** Oct 06, 2026 12:57am
-- **Updated At:** Oct 06, 2026 12:57am
-
----
-
-### 15. 規制解除
+### 7. 規制解除
 **Author:** 根釧台地(元いときち) (Dopagaki_67)
 
 ChromeBookユーザーへ。
@@ -635,60 +412,6 @@ ChromeBookユーザーへ。
 - **Post color:** Black
 - **Created At:** Aug 02, 2026 01:40pm
 - **Updated At:** Aug 07, 2026 12:38pm
-
----
-
-### 16. Hなことしたいぃ❤❤❤❤
-**Author:** えろい写真ならたぁくさんとるよ？❤
-
-シコシコされてみたいぃぃ
-
-![Attachment 1](https://u1.padletusercontent.com/uploads/padlet-uploads-usc1/5983466913/58a0d70d03f7fed71c967b4a338cd49d/image.png?expiry_token=5WaHZRdGG3LkUVQGy3SZ-zdRtq89aJeottSBaF_Hii8dmxJqYDvE2-MDbblcM-ZrVekXW99RReKkJFIoMoKio6f_c-QQVrA3126TS4_JyiIUq-7YoVX0E9XeZWhGyVUWtRZ-XXX7q6sbwmmvMm1nC-5t8FhcY2SILZGUYicIfW8uZjrp32f55DO5Vwy9SprN5QxzrNN3r1X1j1iDdd01vQ==)
-![<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCkUGps0k8N34EYpimnxZGHxUBl0kySrHlR9cWtF0Qx3HgUUDnGJVF5GY&amp;s=10" alt="Amazon.co.jp: [ARYESOR] コスプレ セクシー エッチ ランジェリー 制服 セクシーランジェリー 高校生 セーラー服 制服 JK  ミニスカ 女性 過激 エロい下着 かわいい 露出 人気: ドラッグストア"/>](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRCkUGps0k8N34EYpimnxZGHxUBl0kySrHlR9cWtF0Qx3HgUUDnGJVF5GY&s=10)
-![Attachment 3](https://u1.padletusercontent.com/uploads/padlet-uploads-usc1/5983466913/87ea18390afd37c4d9cd7f262e90dab3/Screenshot_2026_07_22_09_36_11.png?expiry_token=5WaHZRdGG3LkUVQGy3SZ-zdRtq89aJeottSBaF_Hii8dmxJqYDvE2-MDbblcM-ZrVekXW99RReKkJFIoMoKio6f_c-QQVrA3126TS4_JyiJJETBcxrltgRdYVXyITa1ore56RNDDQKCEIP5npWA7Qc5QrFBAWRz8ZGyW35Sx71OZzrTYHngdgpENPKJeFKArSCUF_pVLRGKxWy18-51W_b4IowsWGPogoHSlvI5VW4mogfhVMWDuF3CdbTHmldBT)
-![Attachment 4](https://u1.padletusercontent.com/uploads/padlet-uploads-usc1/5983466913/2021a4aea3b5d0c78ab1b098e134ef2e/Screenshot_2026_07_22_09_37_16.png?expiry_token=5WaHZRdGG3LkUVQGy3SZ-zdRtq89aJeottSBaF_Hii8dmxJqYDvE2-MDbblcM-ZrVekXW99RReKkJFIoMoKio6f_c-QQVrA3126TS4_JyiI2ZUzMF_1r25VMYh7oByDhC_HxT3KJcJK6PdbTOPwQqVF7hUYdTkOsgQMLiH-JjhLOT7eI0-sMos-lRb6g4Q-hVMMRvwYMB5qXvNTETG2lop63GrpkTUoTFeAVpYrvFSzpyRb3fsuRh03-ueTrdscB)
-![Attachment 5](https://u1.padletusercontent.com/uploads/padlet-uploads-usc1/5983466913/5dbf0ef5dcc47062141fda0040acff04/Screenshot_2026_07_22_09_39_35.png?expiry_token=5WaHZRdGG3LkUVQGy3SZ-zdRtq89aJeottSBaF_Hii8dmxJqYDvE2-MDbblcM-ZrVekXW99RReKkJFIoMoKio6f_c-QQVrA3126TS4_JyiI9Ix3DigszYVe8OIToihqk2H0Ad1U4X6PiDwxCCPRG90vMgzxqo1vmWlXK2eRlJUOmqadD0V9fslCWTqiPO9wdRD_prxLTe27JATYH-XIn4PTpfD82AejSH5EQxTLz6M0pNR0fBHZn05a-U9C2D9Df)
-![Attachment 6](https://u1.padletusercontent.com/uploads/padlet-uploads-usc1/5983466913/5c0b9982f411a45baa2d11244e1528cd/Screenshot_2026_07_22_09_41_08.png?expiry_token=5WaHZRdGG3LkUVQGy3SZ-zdRtq89aJeottSBaF_Hii8dmxJqYDvE2-MDbblcM-ZrVekXW99RReKkJFIoMoKio6f_c-QQVrA3126TS4_JyiI5GPNpdcMqxgozvZxDYNc_kE4py7mpGxw15pvXNISOCfaODcEMUup27sU5JoleorFbZ85DTPt8a3rVsv-LgUrvXQK0Oo8gQLMlAIG2qikotRiLjM1BZIU98itAGFYrppH2CmxkcKw9vGKFboIgcx-g)
-
-#### Comments (2)
-- **みゆチ** (Sep 26, 2026 10:15am): はだかがいい
-- **うちのお兄クズでござる〜** (Nov 24, 2026 08:40am): やってるやつがいい
-
-#### Additional Information
-- **Post color:** Black
-- **Created At:** Jul 22, 2026 01:03am
-- **Updated At:** Aug 07, 2026 12:39pm
-
----
-
-### 17. Post 17
-**Author:** えろい写真ならたぁくさんとるよ？❤
-
-![Attachment 1](https://u1.padletusercontent.com/uploads/padlet-uploads-usc1/5983466913/5b52c95bef1e316f24d02aff290588f2/image.png?expiry_token=5WaHZRdGG3LkUVQGy3SZ-zdRtq89aJeottSBaF_Hii8dmxJqYDvE2-MDbblcM-ZrVekXW99RReKkJFIoMoKio6f_c-QQVrA3126TS4_JyiKODDkaUHvSHRKVnUA3vW0A7Yaom2nXEVoIVvCrg2oui_doTIcIq4lKY0d2XFo9w9snaJbaDxBjHGc1TFoHwEwdQR2EHHID_-loupPlEGAJpw==)
-![Attachment 2](https://u1.padletusercontent.com/uploads/padlet-uploads-usc1/5983466913/fbe956a50395eddb432858624623e83b/Screenshot_2026_07_22_09_44_32.png?expiry_token=5WaHZRdGG3LkUVQGy3SZ-zdRtq89aJeottSBaF_Hii8dmxJqYDvE2-MDbblcM-ZrVekXW99RReKkJFIoMoKio6f_c-QQVrA3126TS4_JyiKALSBU_gPTEmYx2-MDaIiyraAyruNaqQ0kQo9zr_R7T33d8Y7vRZU_kE9I2LtEXjvZSlwSoILZmWaSTLZuZs3WzgKOSsqJHDNU-_Wp1pa0s38roLr5EmZWU_Dh8_QqWtNTMEQW-HNxlhINUsAUkDQf)
-![Attachment 3](https://u1.padletusercontent.com/uploads/padlet-uploads-usc1/5983466913/dd877d5d3fae9a2d173a520c0dd2f0c6/Screenshot_2026_07_22_09_47_03.png?expiry_token=5WaHZRdGG3LkUVQGy3SZ-zdRtq89aJeottSBaF_Hii8dmxJqYDvE2-MDbblcM-ZrVekXW99RReKkJFIoMoKio6f_c-QQVrA3126TS4_JyiIGknPjRPrztTfmbpfXhqU3bCvT35QhfuVkYtxpaNmMjcF2DVwrxAbEY1PCcSltCSGuc2FJaRPtMjH2-fusPYtMbhKjLsiCDvzmDkjejxgAA_t3kXQzK6tPbHhFHvvjoN9XQNU5BIT8AFm7u4Qh1Yf7)
-
-#### Comments (15)
-- **あ** (Aug 02, 2026 01:24pm): ちょっとおもんないかな
-- **あ** (Aug 02, 2026 01:24pm): ありがたいっちゃありがたいけども
-- **あ** (Aug 07, 2026 12:38pm): 無修正plz
-- **ミナミカ** (Oct 26, 2026 11:50am): NG、ですよね(｡>﹏<｡)
-- **フジノハ** (Nov 18, 2026 11:48pm): ロブロックスができる方法をおしえて
-- **ミナツキ** (Nov 24, 2026 03:29am): ドパ曲ちょうだいおねがい
-- **ウトキロフ** (Nov 26, 2026 01:07am): ななにーちょうだい!!!
-- **白いライン** (Dec 07, 2026 06:59am): youtubeみれるようにしてください
-- **ヨッシー** (Dec 09, 2026 07:35am): ひなテックブロックされたくね
-- **匿名** (Dec 10, 2026 07:09am): なんかくださいサイト
-- **匿名** (Dec 11, 2026 02:18am): 下さい下さい出来れば
-- **いーち** (Dec 14, 2026 12:33am): なんかあったらちょうだい
-- **ユキノオト** (Dec 16, 2026 10:57am): あいうえお
-- **ユキノオト** (Dec 16, 2026 10:57am): https://script.google.com/a/macros/oskedu.jp/s/AKfycbzAtInDKM9ZEx0YK41J5RNilPkmbnD2Bjg-tH9M8FzzZDrSZxjmpgh5W4zKiytMKAxMPQ/exec
-- **小学生大歓迎協会会長** (Dec 24, 2026 02:22am): https://padlet.com/mahiro114514/padlet-s026nrvdhfbiu9ssq5yy
-
-#### Additional Information
-- **Post color:** Black
-- **Created At:** Jul 22, 2026 01:03am
-- **Updated At:** Jul 22, 2026 01:03am
 
 ---
 
@@ -807,19 +530,6 @@ xvideosgod
 
 [Attachment 1](https://padlet.com/Bsyuuu_kohai/padlet-s025t9ogiwz834w78pk2)
 
-#### Comments (11)
-- **ハルユキ** (Dec 16, 2026 03:04am): しますんすん
-- **ナツユメ** (Dec 18, 2026 01:45pm): [Attachment](https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/INMU_KING_screenshot.jpg/250px-INMU_KING_screenshot.jpg?utm_source=commons.wikimedia.org&utm_campaign=parser&utm_content=thumbnail) 
-- **ナツユメ** (Dec 18, 2026 01:45pm): [Attachment](https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/INMU_KING_screenshot.jpg/250px-INMU_KING_screenshot.jpg?utm_source=commons.wikimedia.org&utm_campaign=parser&utm_content=thumbnail) 
-- **ナツユメ** (Dec 18, 2026 01:46pm): [Attachment](https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/INMU_KING_screenshot.jpg/250px-INMU_KING_screenshot.jpg?utm_source=commons.wikimedia.org&utm_campaign=parser&utm_content=thumbnail) 
-- **ナツユメ** (Dec 18, 2026 01:46pm): [Attachment](https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/INMU_KING_screenshot.jpg/250px-INMU_KING_screenshot.jpg?utm_source=commons.wikimedia.org&utm_campaign=parser&utm_content=thumbnail) 
-- **ナツユメ** (Dec 18, 2026 01:46pm): [Attachment](https://media4.giphy.com/media/v1.Y2lkPWNhYmM5OTE4cGt0azI3YWVlejd5M2MxZXQzYWgwaG1mdDQ2dWxiZDV2bHM3NmUwMiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/xmmI7J97bf3t2fU022/giphy.gif) 
-- **ナツユメ** (Dec 18, 2026 01:46pm): [Attachment](https://media4.giphy.com/media/v1.Y2lkPWNhYmM5OTE4cGt0azI3YWVlejd5M2MxZXQzYWgwaG1mdDQ2dWxiZDV2bHM3NmUwMiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/xmmI7J97bf3t2fU022/giphy.gif) 
-- **ナダオト** (Dec 22, 2026 07:09am): [Attachment](https://media3.giphy.com/media/v1.Y2lkPWNhYmM5OTE4NHJsbGI2aDFoc3EwZWlueWNpOGZ4NHJleWxlNGViMXRuM3l1d2dlciZlcD12MV9naWZzX3NlYXJjaCZjdD1n/xmmI7J97bf3t2fU022/giphy.gif) 
-- **ナダオト** (Dec 22, 2026 07:09am): [Attachment](https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/INMU_KING_screenshot.jpg/250px-INMU_KING_screenshot.jpg?utm_source=commons.wikimedia.org&utm_campaign=parser&utm_content=thumbnail) 
-- **ナダオト** (Dec 22, 2026 07:09am): [Attachment](https://media3.giphy.com/media/v1.Y2lkPWNhYmM5OTE4NHJsbGI2aDFoc3EwZWlueWNpOGZ4NHJleWxlNGViMXRuM3l1d2dlciZlcD12MV9naWZzX3NlYXJjaCZjdD1n/xmmI7J97bf3t2fU022/giphy.gif) 
-- **ヒトシズク** (Dec 22, 2026 08:32am): インムキングてどこで見れるの
-
 #### Additional Information
 - **Post color:** Black
 - **Created At:** Dec 16, 2026 02:15am
@@ -862,8 +572,9 @@ xvideosgod
 
 [Attachment 1](https://padlet.com/INMUKING1DAIME/padlet-s02556ptel9a966u95t9)
 
-#### Comments (1)
+#### Comments (2)
 - **萱間惺梛** (Dec 20, 2026 12:15pm): すっごい
+- **小学生大歓迎協会会長** (Dec 27, 2026 12:56pm): 僕の部屋小学生大歓迎ですhttps://padlet.com/mahiro114514/padlet-s026nrvdhfbiu9ssq5yy
 
 #### Additional Information
 - **Post color:** Black
@@ -906,74 +617,6 @@ xvideosgod
 - **Post color:** Black
 - **Created At:** Nov 22, 2026 11:04am
 - **Updated At:** Nov 22, 2026 11:04am
-
----
-
-### 3. 話していいよ〜
-**Author:** 中居正広はイケメン。#鳥肉(ｸﾙｲﾄﾞﾘ)大好き#最近体がいたい人😭#野獣協会 (INMUKING1DAIME)
-
-#### Comments (56)
-- **復活** (Nov 07, 2026 11:44pm): ここまだ生きている
-- **ミチカゼ** (Nov 08, 2026 01:18pm): ｍ
-- **ジョビン　下田** (Nov 10, 2026 05:04am): 荒らしまーす
-- **ナツナギ** (Nov 10, 2026 05:28am): 荒らしいるよ
-- **ナツナギ** (Nov 10, 2026 05:29am): 好きなことをしたまえの、なんだこの部屋えぐいなの下側に、ジョビン　下田が書いてる
-- **ナツナギ** (Nov 10, 2026 05:29am): 通報するべきだと思う
-- **ジョビン下田** (Nov 10, 2026 05:33am): ごめんなさい
-- **ジョビン下田** (Nov 10, 2026 05:34am): ゆるしをください
-- **ジョビン下田** (Nov 10, 2026 05:34am): 悪気をなかったんです
-- **漆黒のダークネス** (Nov 10, 2026 05:35am): 無理だよそれは
-- **ジョビン下田** (Nov 10, 2026 05:35am): 許してください
-- **漆黒のダークネス** (Nov 10, 2026 05:35am): 追放
-- **漆黒のダークネス** (Nov 10, 2026 05:35am): 帰れ
-- **ジョビン下田** (Nov 10, 2026 05:35am): ダイノーズさん
-- **漆黒のダークネス** (Nov 10, 2026 05:35am): 帰れ
-- **ジョビン下田** (Nov 10, 2026 05:36am): ダイノーズさん
-- **漆黒のダークネス** (Nov 10, 2026 05:36am): もうお前の所探すわ
-- **はる１９１９** (Nov 10, 2026 05:36am): 許してやってください
-- **はる１９１９** (Nov 10, 2026 05:36am): お願いします
-- **はる１９１９** (Nov 10, 2026 05:37am): 通報❗️
-- **takagi** (Nov 11, 2026 01:18am): いま学校にいるやついる？
-- **むなお** (Nov 11, 2026 11:30pm): 学校から帰りたい
-- **あ** (Nov 12, 2026 02:40am): https://padlet.com/Toka_Kun_/padlet-scvs0iw7tdatft21
-- **ユメナギ** (Nov 12, 2026 03:09am): 俺今日４時間もうあと飯食って帰る
-- **漆黒の豹戦士パンサーウォリアー** (Nov 17, 2026 05:27am): こんにちは
-- **漆黒の豹戦士パンサーウォリアー** (Nov 17, 2026 05:28am): 色々できるね
-- **01B34 前田和豊** (Nov 30, 2026 02:01am): クラウドムーンサインインできる方法誰か教えて
-- **黒** (Dec 11, 2026 07:26am): 世界遺産強奪業者
-- **黒** (Dec 15, 2026 06:18am): 佐藤大翔くん，腿間蹴るぞ 
-- **黒** (Dec 15, 2026 04:46am): 佐藤大翔強奪業者
-- **黒** (Dec 15, 2026 04:48am): 佐藤大翔 
-- **大倉** (Dec 15, 2026 04:49am): こんに
-- **匿名** (Dec 15, 2026 08:14am): ブロックされないゲーム教えてください
-- **ハルユキ** (Dec 16, 2026 03:05am): 誰かはなそや
-- **黒** (Dec 17, 2026 11:23pm): 私たちは…別班です
-- **黒** (Dec 17, 2026 11:28pm): 次の標的は、マチュピチュです
-- **モモカン** (Dec 18, 2026 03:14am): ラウンド4がはじまる
-- **モモカン** (Dec 18, 2026 03:27am): さらしぼ
-- **黒** (Dec 20, 2026 11:09pm): 任務完了
-- **黒** (Dec 20, 2026 11:10pm): 次の標的は、強奪業者です
-- **トキノネ** (Dec 21, 2026 02:29am): こんにちわ
-- **こうき** (Dec 21, 2026 02:32am): こんにちわよろしくお願いします
-- **モモカン** (Dec 21, 2026 03:01am): 次の標的は世界遺産です
-- **黒** (Dec 21, 2026 05:17am): こうき君こんにちは
-- **黒** (Dec 21, 2026 05:18am): 君も別班任務に配属させました
-- **ナダオト** (Dec 22, 2026 07:08am): [Attachment](https://media3.giphy.com/media/v1.Y2lkPWNhYmM5OTE4NHJsbGI2aDFoc3EwZWlueWNpOGZ4NHJleWxlNGViMXRuM3l1d2dlciZlcD12MV9naWZzX3NlYXJjaCZjdD1n/xmmI7J97bf3t2fU022/giphy.gif) 
-- **業者** (Dec 23, 2026 01:19pm): ひろと、こうせい
-- **りむ** (Dec 24, 2026 06:45am): こんにちはりむですよろしくお願いします
-- **モモカン** (Dec 24, 2026 06:54am): りむ君こんにちは君を別班任務に配属させました
-- **モモカン** (Dec 24, 2026 06:54am): まずは泉の調査をお願いします
-- **りむ** (Dec 24, 2026 06:55am): わかりました、ホームベースの調査もついでにしておきます
-- **土田利史** (Dec 25, 2026 08:43am): こんにちは
-- **土田利史** (Dec 25, 2026 08:44am): 土田利史です。
-- **業者** (Dec 26, 2026 01:46am): え、
-- **りむ** (Dec 26, 2026 08:45am): 土田さんこんにちは！
-- **りむ** (Dec 26, 2026 08:45am): よろしくお願いします！！
-
-#### Additional Information
-- **Post color:** Black
-- **Created At:** Nov 04, 2026 03:17am
-- **Updated At:** Nov 04, 2026 03:17am
 
 ---
 

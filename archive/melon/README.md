@@ -1,13 +1,13 @@
-最終取得: 2026/12/27 18:06:13
+最終取得: 2026/12/28 01:11:18
 
 # 学タブ規制回避共有掲示板
 
 ## Summary
 - **Link:** https://padlet.com/20174373/padlet-1tycqnl33538fc6f
 - **Builder:** メロン (20174373)
-- **Posts:** 1855
+- **Posts:** 1857
 - **Created At:** Oct 22, 2025 08:22am
-- **Updated At:** Dec 27, 2026 08:52am
+- **Updated At:** Dec 27, 2026 02:57pm
 
 ### 1. Post 1
 **Author:** ばなな (20190011_28)
@@ -35778,5 +35778,39 @@ t
 - **Post color:** White
 - **Created At:** Dec 27, 2026 07:51am
 - **Updated At:** Dec 27, 2026 07:51am
+
+---
+
+### 1856. Post 1856
+**Author:** やっほ〜(((o(*ﾟ▽ﾟ*)o))) (w21618)
+
+ハハ重い
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 27, 2026 12:39pm
+- **Updated At:** Dec 27, 2026 12:39pm
+
+---
+
+### 1857. Post 1857
+**Author:** 匿名 (s1057_z4bx)
+
+ユーチューブを見る方法
+
+１．Googleスライドがある場合
+
+新しいプレゼンテーションを作り「挿入」っていう上の方にあるやつを押して「動画」っていうのがあるから、それを押してそしたら、見たい動画のURL とか検索をするだけ。
+
+２．Googleクラスルームがある場合
+
+どっかのクラスルームを開いて、「新しいお知らせ」を押します。下の方にYouTubeのマークがあるから、それを押してあとは検索する、もしくは、URLをはるだけ。
+
+できたら知らせてね！！😊
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 27, 2026 02:57pm
+- **Updated At:** Dec 27, 2026 02:57pm
 
 ---
