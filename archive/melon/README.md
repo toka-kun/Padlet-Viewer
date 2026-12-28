@@ -1,4 +1,4 @@
-最終取得: 2026/12/28 15:52:08
+最終取得: 2026/12/28 18:43:27
 
 # 学タブ規制回避共有掲示板
 
@@ -7,7 +7,7 @@
 - **Builder:** メロン (20174373)
 - **Posts:** 1861
 - **Created At:** Oct 22, 2025 08:22am
-- **Updated At:** Dec 28, 2026 05:52am
+- **Updated At:** Dec 28, 2026 07:31am
 
 ### 1. Post 1
 **Author:** ばなな (20190011_28)
@@ -35652,7 +35652,7 @@ t
 
 日常組好きな人たち集まれぇぇぇぇぇー
 
-#### Comments (9)
+#### Comments (10)
 - **林尊理** (Dec 25, 2026 10:44am): [Attachment](https://padlet.com/20174373/padlet-1tycqnl33538fc6f/wish/goElQy5dwO84Q3yY) 
 - **林尊理** (Dec 25, 2026 10:53am): [Attachment](https://padlet.com/20174373/padlet-1tycqnl33538fc6f/wish/goElQy5dwO84Q3yY) ［ザ・ワールド］時よ止まれ
 - **林尊理** (Dec 25, 2026 11:02am): 他にもあるでぇ
@@ -35662,6 +35662,7 @@ t
 - **そんさん** (Dec 26, 2026 05:35am): 俺はトラゾーが好き
 - **そんさん** (Dec 26, 2026 05:35am): あ、林尊理って俺のことな
 - **そんさん** (Dec 26, 2026 05:36am): なんと呼べば良いですかで変わった
+- **そんさん** (Dec 28, 2026 07:31am): 俺は羅生門も好き 
 
 #### Additional Information
 - **Post color:** Yellow
