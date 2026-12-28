@@ -1,13 +1,13 @@
-最終取得: 2026/12/28 01:11:18
+最終取得: 2026/12/28 09:18:37
 
 # 学タブ規制回避共有掲示板
 
 ## Summary
 - **Link:** https://padlet.com/20174373/padlet-1tycqnl33538fc6f
 - **Builder:** メロン (20174373)
-- **Posts:** 1857
+- **Posts:** 1859
 - **Created At:** Oct 22, 2025 08:22am
-- **Updated At:** Dec 27, 2026 02:57pm
+- **Updated At:** Dec 27, 2026 11:25pm
 
 ### 1. Post 1
 **Author:** ばなな (20190011_28)
@@ -35812,5 +35812,39 @@ t
 - **Post color:** White
 - **Created At:** Dec 27, 2026 02:57pm
 - **Updated At:** Dec 27, 2026 02:57pm
+
+---
+
+### 1858. Post 1858
+**Author:** AX_Slaughter_XK (AX_XK)
+
+誰かログイン使えてフィルタリングも
+
+回避できるサイト知らない?
+
+(フィルターの種類:I-filter)
+
+(機材はiPad)
+
+［今まで試したけどできなかった事］
+
+再アクティベート→再起動
+
+#### Additional Information
+- **Post color:** Green
+- **Created At:** Dec 27, 2026 10:40pm
+- **Updated At:** Dec 27, 2026 10:42pm
+
+---
+
+### 1859. Post 1859
+**Author:** カエデノ
+
+あ
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 27, 2026 11:25pm
+- **Updated At:** Dec 27, 2026 11:25pm
 
 ---
