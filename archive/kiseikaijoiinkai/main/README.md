@@ -1,4 +1,4 @@
-最終取得: 2026/12/28 01:11:18
+最終取得: 2026/12/29 02:50:17
 
 # 規制解除解除委員会
 
@@ -7,7 +7,7 @@
 - **Builder:** とるっぷい#超新世代 (TORI_TORI2)
 - **Posts:** 20
 - **Created At:** Apr 12, 2026 10:30am
-- **Updated At:** Dec 27, 2026 12:28pm
+- **Updated At:** Dec 28, 2026 10:43am
 
 ## 受付
 
@@ -218,7 +218,7 @@
 ### 1. なんでもいいよー
 **Author:** 中居正広はイケメン。#鳥肉(ｸﾙｲﾄﾞﾘ)大好き#最近体がいたい人😭#野獣協会 (INMUKING1DAIME)
 
-#### Comments (15)
+#### Comments (16)
 - **ネムリコ** (Dec 03, 2026 05:21am): 誰かの規制あっても使えるai作ってください
 - **見知らぬ猫** (Dec 06, 2026 06:36am): YouTubeどうやって見るか誰か教えてー
 - **t c a** (Dec 06, 2026 11:12pm): https://lgbtqspace.org/#search
@@ -234,6 +234,7 @@
 - **なごみ** (Dec 20, 2026 04:17am): ダメですね
 - **るいたまお** (Dec 21, 2026 06:54am): https://app.metalife.co.jp/spaces/WaSONqWcpaiElgKyxgGB↑metalifeってやつ。これで会話とか通話しよ
 - **2662104** (Dec 25, 2026 08:20am): もう一つぐらい欲しいです
+- **さぼんぼん** (Dec 28, 2026 10:43am): 誰かwistaのパスワードしってる？
 
 #### Additional Information
 - **Created At:** Nov 18, 2026 11:27am
