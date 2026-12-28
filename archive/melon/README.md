@@ -1,13 +1,13 @@
-最終取得: 2026/12/28 10:41:48
+最終取得: 2026/12/28 15:52:08
 
 # 学タブ規制回避共有掲示板
 
 ## Summary
 - **Link:** https://padlet.com/20174373/padlet-1tycqnl33538fc6f
 - **Builder:** メロン (20174373)
-- **Posts:** 1860
+- **Posts:** 1861
 - **Created At:** Oct 22, 2025 08:22am
-- **Updated At:** Dec 28, 2026 01:38am
+- **Updated At:** Dec 28, 2026 05:52am
 
 ### 1. Post 1
 **Author:** ばなな (20190011_28)
@@ -35858,5 +35858,17 @@ t
 - **Post color:** White
 - **Created At:** Dec 28, 2026 01:38am
 - **Updated At:** Dec 28, 2026 01:38am
+
+---
+
+### 1861. Post 1861
+**Author:** まっすー
+
+学校のiPadでYouTubeが見れるサイトやURLを教えてください
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 28, 2026 05:52am
+- **Updated At:** Dec 28, 2026 05:52am
 
 ---
