@@ -1,13 +1,13 @@
-最終取得: 2026/12/30 12:01:30
+最終取得: 2026/12/30 17:39:50
 
 # 学タブ規制回避共有掲示板
 
 ## Summary
 - **Link:** https://padlet.com/20174373/padlet-1tycqnl33538fc6f
 - **Builder:** メロン (20174373)
-- **Posts:** 1879
+- **Posts:** 1881
 - **Created At:** Oct 22, 2025 08:22am
-- **Updated At:** Dec 30, 2026 02:09am
+- **Updated At:** Dec 30, 2026 07:41am
 
 ### 1. Post 1
 **Author:** ばなな (20190011_28)
@@ -36099,5 +36099,35 @@ s
 - **Post color:** White
 - **Created At:** Dec 30, 2026 02:09am
 - **Updated At:** Dec 30, 2026 02:09am
+
+---
+
+### 1880. Post 1880
+**Author:** INTP
+
+冬休みの課題めんどい〜
+
+イブ前に好きな人に振られてしもた
+
+#### Additional Information
+- **Post color:** Blue
+- **Created At:** Dec 30, 2026 05:23am
+- **Updated At:** Dec 30, 2026 05:24am
+
+---
+
+### 1881. Post 1881
+**Author:** モリカワ
+
+学タブでyoutubeをみる方法
+
+#### Comments (2)
+- **モリカワ** (Dec 30, 2026 07:40am): https://byrumu.1.nebulo.hospitaldelninodif.gob.mx 
+- **モリカワ** (Dec 30, 2026 07:41am): いけたら言ってちょい
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 30, 2026 07:39am
+- **Updated At:** Dec 30, 2026 07:39am
 
 ---
