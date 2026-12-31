@@ -1,13 +1,13 @@
-最終取得: 2026/12/31 19:43:13
+最終取得: 2027/01/01 03:40:07
 
 # 学タブ規制回避共有掲示板
 
 ## Summary
 - **Link:** https://padlet.com/20174373/padlet-1tycqnl33538fc6f
 - **Builder:** メロン (20174373)
-- **Posts:** 1885
+- **Posts:** 1886
 - **Created At:** Oct 22, 2025 08:22am
-- **Updated At:** Dec 31, 2026 08:13am
+- **Updated At:** Dec 31, 2026 12:43pm
 
 ### 1. Post 1
 **Author:** ばなな (20190011_28)
@@ -36181,5 +36181,17 @@ s
 - **Post color:** White
 - **Created At:** Dec 31, 2026 08:13am
 - **Updated At:** Dec 31, 2026 08:13am
+
+---
+
+### 1886. Post 1886
+**Author:** ゆう
+
+[https://openmelater.com/ja/c/rjjcjzwy](https://openmelater.com/ja/c/rjjcjzwy)
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Dec 31, 2026 12:43pm
+- **Updated At:** Dec 31, 2026 12:43pm
 
 ---
