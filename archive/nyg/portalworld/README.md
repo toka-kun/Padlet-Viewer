@@ -1,4 +1,4 @@
-最終取得: 2027/01/01 10:29:10
+最終取得: 2027/01/01 15:43:54
 
 # Padletポータルワールド
 
@@ -9,7 +9,7 @@
 - **Builder:** ᏁγᎶ » Tøka_Kuŋ_ (Toka_Kun_)
 - **Posts:** 173
 - **Created At:** Aug 31, 2025 08:58am
-- **Updated At:** Dec 31, 2026 08:43am
+- **Updated At:** Jan 01, 2027 03:49am
 
 ## 部屋はこの下のセクションに投稿されます。
 
@@ -247,7 +247,7 @@
 ---
 
 ### 7. 教育撲滅委員会　受付
-**Author:** 犬の番長🟩 (wannkobanntyou)
+**Author:** 削除済みユーザー
 
 みんなきて
 
@@ -365,7 +365,7 @@
 ---
 
 ### 12. ゲーム集合！
-**Author:** 犬の番長🟩 (wannkobanntyou)
+**Author:** 削除済みユーザー
 
 どんどん入ってくれえ
 
@@ -456,7 +456,7 @@
 ---
 
 ### 16. サカバン帝国
-**Author:** 紫香楽＃初代つばさ教＃サカバン教教祖＃マイクラ軍事部＃つばさと同盟中 (sigaraki)
+**Author:** こたつでスナイパー＃紅茶飲みてぇー＃初代つばさ教＃サカバン教教祖＃マイクラ軍事部＃つばさと同盟中 (gs2222)
 
 我々サカバン国民は、4億7000万年前のオルドビス紀より受け継がれし「圧倒的虚無顔」と「絶望的な泳ぎの下手さ」を誇りとし、ここに平和でゆるやかなサカバン帝国の建国を宣言する。
 
@@ -4208,7 +4208,7 @@ a
 ### 1. Post 1
 **Author:** ᏁγᎶ » Tøka_Kuŋ_ (Toka_Kun_)
 
-![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/7fe65f50e8d99dc4fcbb26cd145f7593/68747470733a2f2f73746f726167652e676f6f676c65617069732e636f6d2f7061646c65742d75706c6f6164732d757363312f323330393239393132312f66613739346235323131653832353837313039623864316263363163326532392f5f5f5f5f5f5f5f5f315f2e706e673f457870697265733d3137.png?Expires=1799371765&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=uP7h8PkJiL8Vr%2FpOdVmhTGf6KJBn6tQ%2BPI6eRUfacI5icr2LLAC7gGcoFxRQuXn44J54D45NICaAvqzSaxJ4hcBZNmV64LAdN8weUdwmNQHwrvJJDO85Sqmd0FrHoWtJGTqnVtRl3m4Due2sTeyuH5S9NP%2FG2%2FdoUn3IbXVwJqxoqGJa2LnJQq5K0hkXFxsRuPLuZRKASfyeLpwP54igb2JtODK%2F3binrProey3%2FWNgxT%2BUZP4SB221WPb1im6G3ZAv4ykSQ86Is5jFWRV6BugZVP7pwSeqBWh9BETx2ZuQaW8bBrBIfIIZNLlQcnsWY0CtjAFWYIE7ttRrrz9uFjw%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2F7fe65f50e8d99dc4fcbb26cd145f7593%2F68747470733a2f2f73746f726167652e676f6f676c65617069732e636f6d2f7061646c65742d75706c6f6164732d757363312f323330393239393132312f66613739346235323131653832353837313039623864316263363163326532392f5f5f5f5f5f5f5f5f315f2e706e673f457870697265733d3137.png)
+![Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/2309299121/7fe65f50e8d99dc4fcbb26cd145f7593/68747470733a2f2f73746f726167652e676f6f676c65617069732e636f6d2f7061646c65742d75706c6f6164732d757363312f323330393239393132312f66613739346235323131653832353837313039623864316263363163326532392f5f5f5f5f5f5f5f5f315f2e706e673f457870697265733d3137.png?Expires=1799390670&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=jyOOsNr9Jw11I%2BjWUdbY%2FKUslZ1A8LnGnRtm4bzdNBrF7Ao6s7ZItTIkfrnsnqdxcXlSY2D1G3haOKKRdtp3VkglRlyyAxi2bfv9s19hh9cDajdyOaVB2RI1t0QnNnGLlYQ6jXSL9%2BFcgQr8n%2FnCi9ydCIm4eLDkurvlUUCpkyhUunK3U05cYGqzFDCFs%2BijEHJi0LOMWxAYt2ZPz%2FktHhM7kOLhyBLzRplYVMSAQ91%2FiqpFmawVqaRscVySMcEI1iamKYtef3e6yr%2BYLF8a2CzOMtrsfRrrigxs1vmVmNlHEjKs3jG82TwlJHxd5Cce8to7xuy1V7R86swkJy5Aow%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F2309299121%2F7fe65f50e8d99dc4fcbb26cd145f7593%2F68747470733a2f2f73746f726167652e676f6f676c65617069732e636f6d2f7061646c65742d75706c6f6164732d757363312f323330393239393132312f66613739346235323131653832353837313039623864316263363163326532392f5f5f5f5f5f5f5f5f315f2e706e673f457870697265733d3137.png)
 
 #### Reactions
 - **Emojis:** ❤️ (4)
