@@ -1,4 +1,4 @@
-最終取得: 2027/01/02 01:59:41
+最終取得: 2027/01/02 11:55:15
 
 # 規制解除解除委員会
 
@@ -7,7 +7,7 @@
 - **Builder:** とるっぷい#超新世代 (TORI_TORI2)
 - **Posts:** 20
 - **Created At:** Apr 12, 2026 10:30am
-- **Updated At:** Jan 01, 2027 04:17pm
+- **Updated At:** Jan 02, 2027 02:31am
 
 ## 受付
 
@@ -16,7 +16,7 @@
 
 [Attachment 1](https://padlet.com/HONDA_Believer/padlet-5db70e80bto7rnxl)
 
-#### Comments (74)
+#### Comments (76)
 - **ゲーム教えて** (May 15, 2026 02:58am): 学タブでできるゲーム教えてください
 - **ｈ** (May 18, 2026 02:17am): 2048風ゲームとかテトリス風ゲームとか結構できるのはあるよ
 - **久保寺航希** (May 22, 2026 05:55am): リンクも欲しいです
@@ -91,6 +91,8 @@
 - **ののきあ** (Dec 20, 2026 10:34am): ブラウザゲーム意外とおもろい
 - **Haruto1118** (Dec 23, 2026 01:42am): youtubeブロックされずにどうやって見るんですか
 - **Haruto1118** (Dec 23, 2026 01:42am): youtubeブロックされずにどうやって見るんですか？
+- **Hondy** (Jan 02, 2027 02:27am): https://penguinmod.com/↑これScratchみたいで面白いですよ‐
+- **Hondy** (Jan 02, 2027 02:31am): あとGooGle.com.hk←これを検索バーに入れて、一番上のやつ押したら、GooGleの画面開いて、そこからAI使える(これは、規制などでAIが使えないっていう人おすすめです!!)
 
 #### Additional Information
 - **Created At:** Apr 12, 2026 10:39am
@@ -218,7 +220,7 @@
 ### 1. なんでもいいよー
 **Author:** 中居正広はイケメン。#鳥肉(ｸﾙｲﾄﾞﾘ)大好き#最近体がいたい人😭#野獣協会 (INMUKING1DAIME)
 
-#### Comments (16)
+#### Comments (17)
 - **ネムリコ** (Dec 03, 2026 05:21am): 誰かの規制あっても使えるai作ってください
 - **見知らぬ猫** (Dec 06, 2026 06:36am): YouTubeどうやって見るか誰か教えてー
 - **t c a** (Dec 06, 2026 11:12pm): https://lgbtqspace.org/#search
@@ -235,6 +237,7 @@
 - **るいたまお** (Dec 21, 2026 06:54am): https://app.metalife.co.jp/spaces/WaSONqWcpaiElgKyxgGB↑metalifeってやつ。これで会話とか通話しよ
 - **2662104** (Dec 25, 2026 08:20am): もう一つぐらい欲しいです
 - **さぼんぼん** (Dec 28, 2026 10:43am): 誰かwistaのパスワードしってる？
+- **Hondy** (Jan 02, 2027 02:29am): GooGle.com.hk←これを検索バーに入れて、一番上のやつ押したら、GooGleの画面開いて、そこからAI使える(これは、規制などでAIが使えないっていう人おすすめです!!)
 
 #### Additional Information
 - **Created At:** Nov 18, 2026 11:27am
