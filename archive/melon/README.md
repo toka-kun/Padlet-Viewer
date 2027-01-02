@@ -1,13 +1,13 @@
-最終取得: 2027/01/02 00:46:41
+最終取得: 2027/01/02 18:58:50
 
 # 学タブ規制回避共有掲示板
 
 ## Summary
 - **Link:** https://padlet.com/20174373/padlet-1tycqnl33538fc6f
 - **Builder:** メロン (20174373)
-- **Posts:** 1889
+- **Posts:** 1891
 - **Created At:** Oct 22, 2025 08:22am
-- **Updated At:** Jan 01, 2027 10:24am
+- **Updated At:** Jan 02, 2027 05:35am
 
 ### 1. Post 1
 **Author:** ばなな (20190011_28)
@@ -36229,5 +36229,29 @@ w
 - **Post color:** White
 - **Created At:** Jan 01, 2027 10:24am
 - **Updated At:** Jan 01, 2027 10:24am
+
+---
+
+### 1890. Post 1890
+**Author:** バットばつ丸 (kkm0120220019)
+
+[https://japandailylife.com/donut-race/](https://japandailylife.com/donut-race/)
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Jan 02, 2027 05:21am
+- **Updated At:** Jan 02, 2027 05:21am
+
+---
+
+### 1891. Post 1891
+**Author:** バットばつ丸 (kkm0120220019)
+
+[https://padlet.com/h5122006\_txbf/house-s026kdo9igl48xo68mtj/wish/BJkrQA1DGpE6QEge](https://padlet.com/h5122006_txbf/house-s026kdo9igl48xo68mtj/wish/BJkrQA1DGpE6QEge)
+
+#### Additional Information
+- **Post color:** White
+- **Created At:** Jan 02, 2027 05:35am
+- **Updated At:** Jan 02, 2027 05:35am
 
 ---
