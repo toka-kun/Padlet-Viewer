@@ -1,4 +1,4 @@
-最終取得: 2027/01/02 11:59:34
+最終取得: 2027/01/02 12:30:29
 
 # 規制解除委員会(ライター受付)
 
@@ -310,7 +310,7 @@
 ### 2. Post 2
 **Author:** song MAD
 
-[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/6594847222/0df574b14cf534d1d0636b4de24433e3/IOrbP1OqNsg.mp4?Expires=1799463657&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=GEvm5UvZbjzGHC8SeDYoVmrNhzI7isB9845z8cx6GzwSfNz6Prp2z9zx98EX4ktPa1aiBPmkxpYhLTOUVyuY6aE7GyDS9DdpKt9KYQtsNHzKY46u0EMTHM1eE0xwozbqbXAg3rqopX3MjrXHTTO7lSV2P0KoFV2JKaOeJz3lwAtvwujyH8VPqfI55wXx58XuCjjTAi45AM4y47yBJ79YeUsrITdLeaWQx2UTFKxIxt%2FlcWJ4d%2FPhdOOpo9H9mL%2FzXXK00O%2B5S7a%2Fn%2FdC8npgiKux0vKX1W9w4hU0GIsZGKDr75QFMVbe3F%2F9U2L74K4rAxEwI52QrCWDaNE4f2AGuw%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F6594847222%2F0df574b14cf534d1d0636b4de24433e3%2FIOrbP1OqNsg.mp4)
+[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/6594847222/0df574b14cf534d1d0636b4de24433e3/IOrbP1OqNsg.mp4?Expires=1799465508&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=mTjavVc5V8wITC7XIjnSFFGD9FsRICOFz5BCekgE%2BAE%2FxjBD0pLvVcu0aWTfGS8C06HNmmYy3%2B0DxAJ1V8CC9q4Xkwczt4nPMXb6Z8Gzf9DJJm9RwTejEVUjD8BpcKBk2%2FrIWr2BtbuFiA1VmbUPIWIDvMHACm1UAuR04c88QaA%2BwPuqzR3zmMGQtrkcIZeoGbqmAZZp97kuOZXEDo01yaLhRHDKtq03NTAcs1fKuxYVBYc%2BcpnBWhC9GeGviGL6XgLRakbLAsxmujQhvUtorZ%2BiRtFGRPxdA05cF1s0WGppvI6hTXfj9FPxpwUApDNfpSUw%2Bkie5SgnN1nt9ohTIQ%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F6594847222%2F0df574b14cf534d1d0636b4de24433e3%2FIOrbP1OqNsg.mp4)
 
 #### Comments (29)
 - **song MAD** (Oct 31, 2026 10:58am): サビ 0:28 1:16
@@ -353,7 +353,7 @@
 ### 3. Post 3
 **Author:** song MAD
 
-[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/6594847222/101bb0b57d61b05c416ddfdd202b3a58/7wtfhZwyrcc.mp4?Expires=1799463657&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=AaOk4zeNG46GvDlWc4acQZipAS1PwGBuCQnDmW2XGxvoSoIgzv7t6v4w6ZYqUwKOqenuvxJzvrMO4w0mTeEl1grkygchyguLPmR7lgjbnhez%2BlVdk7zFdSQ1ioralyfDcvdxfF64fIbFaKt%2Fq2%2FbiS0dBe%2BrA5zO7mdt5PPVR%2BHS6h5ly%2F64iwVdotlZnhL1xBvVhGqQmlvyzAghY1FRpY%2FDQeSagLwwszL5y5OjHKkDlJCiYd4PwApq1zG7DtF1IgaRvIVJ3t5Sd41RgdQ7NjrzkZeGOga6Zk%2BPS2YO2xL6HhQL%2BLvPovYHHYFEmWtfz87LSBN5%2FSqTR6aT%2BNnD%2FQ%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F6594847222%2F101bb0b57d61b05c416ddfdd202b3a58%2F7wtfhZwyrcc.mp4)
+[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/6594847222/101bb0b57d61b05c416ddfdd202b3a58/7wtfhZwyrcc.mp4?Expires=1799465508&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=Xoe%2FGPiRgFRsCn9W7ZYe5ngrcSwEQaJ63Udam4hybXe8k5AP55IDmUk1xqy5ncIc0kdqe%2BPng5IfXKKbSyz%2FxE1%2FA0Jl6AfVa01hX8r87joPS0XPkMgRo%2Fm8xT5wfYc6EBQhwJTvkPoSZnSaLiaYtNe%2FCUxFBfSN1c%2FvXpNqzBvEqfjk2QJ06wX0l5PwpNAeedE8CShIUezIla0iMgUONpMVL9Ggv%2BDljzDDeD4d7dQTSz6yQBHsP6yicDOV3EbnMFn8t4YGwwXYJbI52PkS4txJI4DUBvU1BRrKrpwO1mWA8p4JyiGT8DL%2BpNR3LTOi%2BjWyUyXG4u1LOfVDAKEg%2FQ%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F6594847222%2F101bb0b57d61b05c416ddfdd202b3a58%2F7wtfhZwyrcc.mp4)
 
 #### Comments (1)
 - **らいき** (Nov 10, 2026 04:52am): https://jp.piliapp.com/game/reversi/online/
@@ -368,7 +368,7 @@
 ### 4. Post 4
 **Author:** ツユハレ
 
-[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/6549034888/0a454fef9ef94e3aa1024b2d2526fb78/Ayumu_Imazu_______Lyric_Video_.mp4?Expires=1799463657&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=O%2BTV7aXG11p4j3Sm8igeSphPiLAOUA6%2FbXuVhJ%2F4zVLQTfwxMrcKm8qqnA7sGmAEVPMJZ9OjCwaLJ%2BnXOL8mnlYfRWI5p5A%2B2n%2FSpZFDTy%2Bc%2FCJDfDDqCVGxyP%2BRzaPrA364idGRRQRIGnoaAOOT7ODYc9hrS%2BUj2EzEvZld3pVk%2B%2Fk7Hmhw74YOzrsRmNpFCTQgRU%2Br46jSoeWfyT0qXswg3INPYznmQF6zMHKTXp4AVIrI61QW0M7viwEfDerVsK2SqQ6xsdTP6hVdk0AvBSUvd4w0xBPOr62V1ikhHAbPK7QiwchHZrfj0N2%2Fz4DAk7ubl4IK1BKVysqmWl3kxw%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F6549034888%2F0a454fef9ef94e3aa1024b2d2526fb78%2FAyumu_Imazu_______Lyric_Video_.mp4)
+[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/6549034888/0a454fef9ef94e3aa1024b2d2526fb78/Ayumu_Imazu_______Lyric_Video_.mp4?Expires=1799465508&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=aFBwTi%2BXLYsgZ8wuZqiaolUp2w382Rt1f93MgCq0plJf%2F8OzQ0ebk5MbKHsGCGit9QoqFDDHFM3Nvmtu8Eu7p4z5MAfmZcYKL6BcxggWJD4zu%2FFINpZEg8YYf%2FzaatX%2FCIU0PI3k1qU4HChb1EvdmAtCHIIwI4Jew2wF5Dv4iKIrrn7bdAvAATtBqIlZcZ96HTW5gWWvJxCGUC%2BWIE31wIleMzTpV%2FSglsh10VxuXmd6f1af39QN3eCcL1Aa5%2BcQLCSqzUe3Orqwbw79Y4TuIAXmmtZezEur%2FhpZbyXgnX5274Dps%2FC3lK1eG1KcomeE8Nu%2BMLyDb4EB3%2By6gZ5u9w%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F6549034888%2F0a454fef9ef94e3aa1024b2d2526fb78%2FAyumu_Imazu_______Lyric_Video_.mp4)
 
 #### Comments (2)
 - **ミナトノ** (Nov 07, 2026 02:15pm): 最高
@@ -384,7 +384,7 @@
 ### 5. GON
 **Author:** ツユハレ
 
-[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/6549034888/7dbaf31c82f22870d15011617acf8629/Trust_Me.mp4?Expires=1799463657&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=H1vxQMKW8QjvphOby4lgu5zz7iBmaD6wKWT9llXhuntnXq%2FhG5GFlfQ%2FKTTJJaPDCHZP715n%2BpCXvj2Q7dALAgaUfmm08msW6MidvsU8nVN0exNUgWV2RJ%2Bu5Jh2nL5F8j5YtO7J1ye2QF3yf%2F1coBh7oK1uk%2B4wC38Dg2hfmSuIi%2FbvugWSpkXvdERt7Jznf5wzd5HlxaJfrlApCiYF%2B7FGD9h1OnOSYMzQb7DRQT0tTdeq89ZMaeMIBVwM%2B3YUW%2FOa%2FNHXFcH7ix3rzq%2Bw130OnzCZGBXCO6Xpq%2FdRljZ2YB8skYTV1yTTpaksg0xD7%2BQZycKhDDGoEHCiMW6cDA%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F6549034888%2F7dbaf31c82f22870d15011617acf8629%2FTrust_Me.mp4)
+[Attachment 1](https://storage.googleapis.com/padlet-uploads-usc1/6549034888/7dbaf31c82f22870d15011617acf8629/Trust_Me.mp4?Expires=1799465508&GoogleAccessId=gcs-url-signer-june2026%40logical-handler-867.iam.gserviceaccount.com&Signature=JRvMiCopXcPD5upedgX1zUmOvBQto8Aks5UlW9CWePS8CrwN4ycjleY3Pc8OVN88eRI7n6OVUTQZmRPsRuNvA9p4Wigg6Nz0Ryk%2BZd8dlnhbtaTnmOXmyEEYgbdZODyutxLlQ%2F38DhxPYWTAX9sdmFe6OXikm3msKFN8WbGyuW56dFleTNuChsB2AAs%2Fhck2KRI6hyQGYY8SvKEBPIzKQ%2FqiE%2BGog8Wq82gsocXAAaDKX20gEIQbBHv1gWjSGm8bHGiA%2Fqrbh6QE8jhOObgFkLdTA93A95G%2F4kCN9i8XMl9b%2B3IbmtaWUDdWzKaUBRMR5xJDG028fntToUPpkFktqQ%3D%3D&original-url=https%3A%2F%2Fpadlet-uploads-usc1.storage.googleapis.com%2F6549034888%2F7dbaf31c82f22870d15011617acf8629%2FTrust_Me.mp4)
 
 #### Comments (1)
 - **チータ東京ニキ** (Dec 15, 2026 02:08am): この歌知ってる
